@@ -5,12 +5,10 @@
 !/README.md
 !/AGENTS.md
 !/THIRD_PARTY.md
-!/baseline/
 !/docs/
-!/upstream/
-!/tools/
-!/LICENSES/
-!/道码版/
+!/验器-原/
+!/道码-验器/
+!/道码-正文/
 !/证明正文/
 
 # 2026-12-04 人令：数学正文源码入 Git；大导出走同仓 Release。

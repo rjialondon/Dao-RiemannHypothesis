@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-04",
+  "scope": "目录归位与活入口复验；不重跑完整正文，不新增数学证明或核验规则",
+  "before_commit": "78694b32803327cd0b7ad1ae5729bfd9915094c5",
+  "baseline_branch": "d45d59a1d6d21ec5a4e5b6409921c3d1b6b36942",
+  "baseline_branch_unchanged": true,
+  "moves": {
+    "baseline": "验器-原/baseline",
+    "upstream": "验器-原/upstream",
+    "tools": "验器-原/tools",
+    "LICENSES": "验器-原/LICENSES",
+    "上游原版": "验器-原/上游原版",
+    "运行记录": "验器-原/运行记录",
+    "上游收存清单.json": "验器-原/上游收存清单.json",
+    "上游收存说明.txt": "验器-原/上游收存说明.txt",
+    "上游文件校验.json": "验器-原/上游文件校验.json",
+    "道-黎曼猜想.txt": "验器-原/来时路/道-黎曼猜想.txt",
+    "道码版": "道码-验器"
+  },
+  "protected_files": {
+    "protected_files_unchanged": 4704,
+    "fixture_manifests": {
+      "首段": 61,
+      "二段": 125,
+      "三段": 200
+    },
+    "full_runner_repository_root_correct": true,
+    "full_runner_locks_loaded": true
+  },
+  "protected_inventory_sha256": "ccd82d781a4b81c2298ce1e9a6f66ec286baf5b1daecda990a6b7ce97dbf43f6",
+  "full_corpus_harness_unit_tests": {
+    "passed": 16,
+    "total": 16
+  },
+  "workflows": {
+    "actionlint_passed": [
+      "checker-baseline.yml",
+      "checker-full-corpus.yml"
+    ],
+    "trigger": "workflow_dispatch only",
+    "changes": "entry paths only",
+    "full_corpus_cloud_rerun_this_turn": false
+  },
+  "original_checker_baseline": {
+    "passed": 10,
+    "total": 10,
+    "results": [
+      {
+        "case": "identity-good",
+        "engine": "rust",
+        "exit_code": 0,
+        "matches_expected": true
+      },
+      {
+        "case": "identity-good",
+        "engine": "lean",
+        "exit_code": 0,
+        "matches_expected": true
+      },
+      {
+        "case": "identity-bad-proof",
+        "engine": "rust",
+        "exit_code": 101,
+        "matches_expected": true
+      },
+      {
+        "case": "identity-bad-proof",
+        "engine": "lean",
+        "exit_code": 1,
+        "matches_expected": true
+      },
+      {
+        "case": "identity-unpermitted-axiom",
+        "engine": "rust",
+        "exit_code": 1,
+        "matches_expected": true
+      },
+      {
+        "case": "identity-unpermitted-axiom",
+        "engine": "lean",
+        "exit_code": 2,
+        "matches_expected": true
+      },
+      {
+        "case": "upstream-punit-prefix",
+        "engine": "rust",
+        "exit_code": 0,
+        "matches_expected": true
+      },
+      {
+        "case": "upstream-punit-prefix",
+        "engine": "lean",
+        "exit_code": 0,
+        "matches_expected": true
+      },
+      {
+        "case": "upstream-proj-from-prop",
+        "engine": "rust",
+        "exit_code": 101,
+        "matches_expected": true
+      },
+      {
+        "case": "upstream-proj-from-prop",
+        "engine": "lean",
+        "exit_code": 1,
+        "matches_expected": true
+      }
+    ],
+    "receipt_sha256": "1e6289d86861fe03d621f0ee9fc579b446421ad8bd0abd05c29dc7f4e02625c2"
+  },
+  "dao_checker_smoke": {
+    "passed": 5,
+    "total": 5,
+    "from_outside_repository_cwd": true,
+    "sources_unchanged": true,
+    "results": [
+      {
+        "name": "01-frozen-identity-good",
+        "passed": true,
+        "status": "accepted",
+        "stdout_sha256": "ca9cbefabebee3c5642d03b62013ae6a3c60943f38fa0d0d1b4a9c773a88f76d"
+      },
+      {
+        "name": "02-frozen-identity-bad",
+        "passed": true,
+        "status": "invalid",
+        "stdout_sha256": "b4872b0af3a9dfc6df58200c6f70fba273636fd247f5e9eba26cb60079ab1364"
+      },
+      {
+        "name": "baseline-identity-unpermitted-axiom",
+        "passed": true,
+        "status": "policy-rejected",
+        "stdout_sha256": "bb5d7f9ea518b99321a23ce3b0e7075676f0d7e27fd08292e9ecca236821e36f"
+      },
+      {
+        "name": "baseline-upstream-punit-prefix",
+        "passed": true,
+        "status": "unsupported",
+        "stdout_sha256": "04e648e90d11fce4dc4412373d21142979e59497038f110df9662054e2711293"
+      },
+      {
+        "name": "baseline-upstream-proj-from-prop",
+        "passed": true,
+        "status": "unsupported",
+        "stdout_sha256": "04e648e90d11fce4dc4412373d21142979e59497038f110df9662054e2711293"
+      }
+    ],
+    "receipt_sha256": "00e2d6bba3d0c780108178c539cd7f7ce629e19f9cf7ecbfc1a3bae0e2d804b4"
+  },
+  "documented_shell_entry": {
+    "status": "accepted",
+    "checked": 1,
+    "code": 0
+  },
+  "independent_audit": {
+    "active_links": "98/98",
+    "public_ignore_probes": "16/16",
+    "runner_roots_and_locks": "pass",
+    "documentation_note": "主支五题工作流只修入口路径；冻结措辞已勘正"
+  },
+  "new_proof_dao_files": 0,
+  "publication": "local upstream snapshots, original binaries/logs and unpacked interpreter remain ignored; no Sifang artifacts included"
+}

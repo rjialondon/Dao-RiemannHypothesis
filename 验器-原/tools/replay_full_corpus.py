@@ -20,7 +20,7 @@ import subprocess
 import sys
 import time
 
-REPO = Path(__file__).resolve().parent.parent
+REPO = Path(__file__).resolve().parents[2]
 TIMEOUT = 40 * 60
 RSS_LIMIT = 12 * 1024**3
 SOLUTION = 'readable-solution.ndjson'
@@ -61,7 +61,7 @@ def verify_file(path, expected):
 def load_locks(repo):
     publication = json.loads((repo / '证明正文/发布索引.json').read_text())
     source = json.loads((repo / '证明正文/来源锁.json').read_text())
-    tools = json.loads((repo / 'upstream/lock.json').read_text())
+    tools = json.loads((repo / '验器-原/upstream/lock.json').read_text())
     expected_names = {SOLUTION + '.zst', CHALLENGE + '.zst'}
     if len(publication['exports']) != 2 or {r['name'] for r in publication['exports']} != expected_names:
         raise ValueError('expected exactly the readable solution and challenge exports')
@@ -332,7 +332,7 @@ def main():
     try:
         work.mkdir(parents=True, exist_ok=False)
         publication, source, tool_lock = load_locks(repo)
-        for relative in ['upstream/lock.json', '证明正文/发布索引.json', '证明正文/来源锁.json']:
+        for relative in ['验器-原/upstream/lock.json', '证明正文/发布索引.json', '证明正文/来源锁.json']:
             shutil.copy2(repo / relative, out / Path(relative).name)
         binaries = {}
         paths = {'rust': args.nanoda.resolve(strict=True), 'lean': args.con_leche.resolve(strict=True)}

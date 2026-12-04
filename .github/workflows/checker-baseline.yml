@@ -33,11 +33,11 @@ jobs:
           export CI_WORK="$RUNNER_TEMP/riemann-baseline"
           printf 'CI_WORK=%s\n' "$CI_WORK" >> "$GITHUB_ENV"
           mkdir -p "$CI_WORK" "$CI_EVIDENCE"
-          cp upstream/lock.json "$CI_EVIDENCE/upstream-lock.json"
+          cp 验器-原/upstream/lock.json "$CI_EVIDENCE/upstream-lock.json"
           python3 - <<'PY'
           import json, os
           from pathlib import Path
-          lock = json.loads(Path('upstream/lock.json').read_text())
+          lock = json.loads(Path('验器-原/upstream/lock.json').read_text())
           linux = lock['ci_linux_x86_64']
           values = {
               'RUST_TOOLCHAIN': linux['rust_toolchain'],
@@ -125,7 +125,7 @@ jobs:
       - name: Replay five shared inputs through both fresh binaries
         run: |
           set -euo pipefail
-          python3 tools/replay_baseline.py \
+          python3 验器-原/tools/replay_baseline.py \
             --nanoda "$CI_WORK/nanoda-target/release/nanoda_bin" \
             --con-leche "$CI_WORK/con-leche/.lake/build/bin/con-leche" \
             --out "$CI_EVIDENCE/replay" 2>&1 | tee "$CI_EVIDENCE/replay.log"

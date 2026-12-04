@@ -467,7 +467,7 @@
     },
     {
       "name": "baseline-identity-unpermitted-axiom",
-      "fixture": "../baseline/fixtures/identity-unpermitted-axiom.jsonl",
+      "fixture": "../验器-原/baseline/fixtures/identity-unpermitted-axiom.jsonl",
       "sha256": "8bcdfe56717f90522515eaccf3cc4848dd756cb2b8f5c387b99c8e62913900ad",
       "expected": "policy-rejected",
       "checked": null,
@@ -475,7 +475,7 @@
     },
     {
       "name": "baseline-upstream-punit-prefix",
-      "fixture": "../baseline/fixtures/upstream-punit-prefix.jsonl",
+      "fixture": "../验器-原/baseline/fixtures/upstream-punit-prefix.jsonl",
       "sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
       "expected": "unsupported",
       "checked": null,
@@ -483,7 +483,7 @@
     },
     {
       "name": "baseline-upstream-proj-from-prop",
-      "fixture": "../baseline/fixtures/upstream-proj-from-prop.jsonl",
+      "fixture": "../验器-原/baseline/fixtures/upstream-proj-from-prop.jsonl",
       "sha256": "5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022",
       "expected": "unsupported",
       "checked": null,

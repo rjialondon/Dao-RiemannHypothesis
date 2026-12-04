@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
 
       - name: Test full-corpus result classification
-        run: python3 -m unittest discover -s tools -p test_replay_full_corpus.py -v
+        run: python3 -m unittest discover -s 验器-原/tools -p test_replay_full_corpus.py -v
 
       - name: Read fixed versions and record the runner
         run: |
@@ -36,13 +36,13 @@ jobs:
           export CI_WORK="$RUNNER_TEMP/riemann-full-corpus"
           printf 'CI_WORK=%s\n' "$CI_WORK" >> "$GITHUB_ENV"
           mkdir -p "$CI_WORK" "$CI_EVIDENCE"
-          cp upstream/lock.json "$CI_EVIDENCE/upstream-lock.json"
+          cp 验器-原/upstream/lock.json "$CI_EVIDENCE/upstream-lock.json"
           cp '证明正文/发布索引.json' "$CI_EVIDENCE/corpus-publication-lock.json"
           cp '证明正文/来源锁.json' "$CI_EVIDENCE/corpus-source-lock.json"
           python3 - <<'PY'
           import json, os, re
           from pathlib import Path
-          lock = json.loads(Path('upstream/lock.json').read_text())
+          lock = json.loads(Path('验器-原/upstream/lock.json').read_text())
           linux = lock['ci_linux_x86_64']
           for engine in ('rust', 'lean'):
               if not re.fullmatch(r'[0-9a-f]{40}', lock[engine]['commit']):
@@ -172,7 +172,7 @@ jobs:
         run: |
           set -euo pipefail
           ulimit -c 0
-          python3 tools/replay_full_corpus.py \
+          python3 验器-原/tools/replay_full_corpus.py \
             --nanoda "$CI_WORK/nanoda-target/release/nanoda_bin" \
             --con-leche "$CI_WORK/con-leche/.lake/build/bin/con-leche" \
             --work "$CI_WORK/corpus" \

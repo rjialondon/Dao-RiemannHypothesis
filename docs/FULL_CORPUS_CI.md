@@ -2,13 +2,13 @@
 
 入口：[GitHub Actions / 完整正文 · 双原器核验](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-full-corpus.yml)。选择 `Run workflow`，在 `main` 上手动运行。提交、PR、定时任务均不会启动它。
 
-本工作流独立于原五题基线；`baseline` 分支、原五题、原工作流保持冻结。这里只编排原 Rust/Lean 校验器，不调用或发布四方鼎，也不扩大道码实现的核验覆盖。
+本工作流独立于原五题基线；`baseline` 分支保持封存；主支原五题及预期不变，原五题工作流只随目录调整入口路径。这里只编排原 Rust/Lean 校验器，不调用或发布四方鼎，也不扩大道码实现的核验覆盖。
 
 首轮云端实跑已经通过：见 [2026-12-04 完整回单](../证明正文/云端复核/2026-12-04/README.md)。两器均退出 0，含构建整轮约 34 分钟；原始小回单已收入仓库。
 
 ## 固定输入与执行顺序
 
-1. 从 `upstream/lock.json` 读取两器提交、Rust 工具链与 Lean 4.36.0 构建工具链；核对源码 HEAD 和 Lean 工具链压缩包摘要，从源码构建 Linux 原器。
+1. 从 `验器-原/upstream/lock.json` 读取两器提交、Rust 工具链与 Lean 4.36.0 构建工具链；核对源码 HEAD 和 Lean 工具链压缩包摘要，从源码构建 Linux 原器。
 2. 从同仓 `proof-corpus-2026-12-04` Release 下载两份完整导出。`证明正文/发布索引.json` 与 `来源锁.json` 必须一致；压缩件及解压件的字节数、SHA256 均需正确。
 3. 串行单线程运行 con-leche、nanoda。第一器核验失败仍运行第二器；下载、摘要或构建不成立则不伪造数学结论。
 4. 核验结束重算正文摘要，保存实际退出码、诊断、资源用量与本轮 Linux 成品指纹。Linux 成品不要求与 Mac 二进制摘要相同。
@@ -39,8 +39,8 @@
 ## 本地复跑编排器
 
 ```sh
-python3 -m unittest discover -s tools -p test_replay_full_corpus.py -v
-python3 tools/replay_full_corpus.py \
+python3 -m unittest discover -s 验器-原/tools -p test_replay_full_corpus.py -v
+python3 验器-原/tools/replay_full_corpus.py \
   --nanoda /path/to/nanoda_bin --con-leche /path/to/con-leche \
   --work /tmp/full-corpus-new-work --out /tmp/full-corpus-new-evidence
 ```

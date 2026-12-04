@@ -3,7 +3,7 @@ from copy import deepcopy
 import json,hashlib
 R=Path(__file__).resolve().parent;F=R/'fixtures';F.mkdir(exist_ok=True)
 PROJECT=R.parents[3]
-identity=[json.loads(x) for x in (PROJECT/'baseline/fixtures/identity-good.jsonl').read_text().splitlines()]
+identity=[json.loads(x) for x in (PROJECT/'验器-原/baseline/fixtures/identity-good.jsonl').read_text().splitlines()]
 base=deepcopy(identity[:-1])+[{'il':1,'succ':0},{'ie':7,'sort':1}]
 def decl(kind='def',name=1,ty=7,value=0,**kw):
  d={'name':name,'levelParams':[],'type':ty,'value':value}

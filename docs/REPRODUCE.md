@@ -40,13 +40,13 @@ cd ../..
 ## 3. 检查五份输入
 
 ```sh
-python3 tools/replay_baseline.py --nanoda .work/target-nanoda/release/nanoda_bin --con-leche .work/con-leche/.lake/build/bin/con-leche
+python3 验器-原/tools/replay_baseline.py --nanoda .work/target-nanoda/release/nanoda_bin --con-leche .work/con-leche/.lake/build/bin/con-leche
 ```
 
 也可指定一处尚不存在的输出目录：
 
 ```sh
-python3 tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-leche /path/to/con-leche --out /path/to/new-run
+python3 验器-原/tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-leche /path/to/con-leche --out /path/to/new-run
 ```
 
 复跑器只编排现成程序；不下载依赖、不编译、不实现数学规则。它核对输入哈希，使用严格配置，单案限时 30 秒，保存完整 stdout、stderr 和实得退出码。验收还要求出现预定关键诊断，不能用同一个退出码遮住不同原因。输出会另立，不覆盖历史证据。
@@ -57,7 +57,7 @@ Rust 使用空公理许可表、`unsafe_permit_all_axioms=false`、`unpermitted_
 
 本次恒等证明题为手写的格式 3.1.0 JSONL，具有合法项结构。坏题只把最后的证明值引用改为 `Prop`，仍是可读的结构；两器均因类型错误拒绝。未调用近似数值计算。
 
-公开日志中的本机绝对路径改成明确占位符；每份日志的原件 SHA256 和公开版 SHA256 分列在 `baseline/evidence/provenance.json`。原件回单的摘要保存在 `results.json`，原件本身留在本地。占位符命令是历史记录，不应原样粘贴执行；实际复跑使用本页命令或脚本。
+公开日志中的本机绝对路径改成明确占位符；每份日志的原件 SHA256 和公开版 SHA256 分列在 `验器-原/baseline/evidence/provenance.json`。原件回单的摘要保存在 `results.json`，原件本身留在本地。占位符命令是历史记录，不应原样粘贴执行；实际复跑使用本页命令或脚本。
 
 首次 Rust 运行曾因输出目的地未配置而出现打印公理的排版错误，随后只调整展示选项再跑；未改变证明输入、公理政策或源码。首次 Lean 解包使用了不兼容 macOS tar 的参数，修正解包方式后继续；官方压缩包摘要核对通过。原始设置失败现场保存在本地，本仓选录最终构建与五题核验的日志。
 
@@ -67,11 +67,11 @@ Rust 使用空公理许可表、`unsafe_permit_all_axioms=false`、`unpermitted_
 
 工作流为 [checker-baseline.yml](../.github/workflows/checker-baseline.yml)，只保留手动触发，不随提交或 PR 自动运行。进入仓库 **Actions → Upstream checker baseline → Run workflow**，选择 `baseline` 可复验固定基线，选择 `main` 可复验主支当前状态。
 
-`baseline` 独立保留本轮对照，`main` 继续开发；主支提交不会自动同步到基线。基线题目、预期、源码版本锁和复跑器与云端已验证的 `081ca92` 相同，本次只改触发方式和说明。
+`baseline` 独立保留本轮对照，`main` 继续开发；主支提交不会自动同步到基线。冻结基线分支保留原题目、预期、源码锁和复跑器。主支另按人令把这些材料迁入 `验器-原/`，现用本页新路径；题目、预期、版本锁和五题复跑器本体均保持原字节。
 
 每轮在 Ubuntu 24.04 x86_64 的新环境中：
 
-1. 从 `upstream/lock.json` 读取两份源码提交，取回后核对 HEAD；核对 con-leche 的 `lean-toolchain`。
+1. 从 `验器-原/upstream/lock.json` 读取两份源码提交，取回后核对 HEAD；核对 con-leche 的 `lean-toolchain`。
 2. 用 rustup 安装明确版本 `1.98.1-x86_64-unknown-linux-gnu`；下载官方 Lean 4.36.0 Linux 压缩包，核对 SHA256 后解包。
 3. 依次从源码编译 nanoda、con-leche，仅构建检查器目标，核对受版本管理的源码没有改动。不会把工具链内附的成品 con-leche 当成本次构建结果。
 4. 调用同一复跑器，输入摘要、严格配置、退出码、关键诊断均不放宽；总工作流限时 30 分钟，单案仍限时 30 秒。

@@ -2,21 +2,21 @@
 
 数学正文另有独立来源，见 [证明正文来源锁](证明正文/来源锁.json)。`lsernau/grh-lean` 固定提交 `72fead102f663d5c7a407964a13dc0cf9d977207` 的本地完整快照原样保留根及两版 LICENSE、NOTICE、ATTRIBUTION（Apache-2.0）。后续按人令公开数学正文：固定源码原字节入 Git；MIT 提供的两份压缩导出原字节作为同仓 Release 附件，附上游出处、摘要及[许可包](证明正文/随附许可/README.md)。页面与上游日志仍只作本地收存；未把 MIT 域名解作 MIT 许可证，也不以源码一份许可覆盖所有依赖。
 
-两份原器的版本、许可证与构建环境见 [upstream/lock.json](upstream/lock.json)。本仓当前不再分发两器完整源码或二进制。
+两份原器的版本、许可证与构建环境见 [验器-原/upstream/lock.json](验器-原/upstream/lock.json)。本仓当前不再分发两器完整源码或二进制。
 
 ## nanoda
 
 - 作者／项目：上游 `ammkrn/nanoda_lib` 项目及其贡献者。
 - 来源：https://github.com/ammkrn/nanoda_lib
 - 固定提交：`7aa17cf6d5aca6a298db935f5a317076db2d1e25`
-- 许可证：[该版本原始 Apache-2.0 文本](LICENSES/nanoda-Apache-2.0.txt)。该版本未附单独 `NOTICE` 文件。
+- 许可证：[该版本原始 Apache-2.0 文本](验器-原/LICENSES/nanoda-Apache-2.0.txt)。该版本未附单独 `NOTICE` 文件。
 
 本仓使用的上游测试资料：
 
 | 本仓文件 | 原路径 | 处理 |
 |---|---|---|
-| `baseline/fixtures/upstream-proj-from-prop.jsonl` | `test_resources/ProjFromProp/export` | 原字节复制 |
-| `baseline/fixtures/upstream-punit-prefix.jsonl` | 同上 | **截取原文件前 26 行**，止于完整 PUnit 归纳族；是本项目制作的前缀样本，不冒称上游独立正例 |
+| `验器-原/baseline/fixtures/upstream-proj-from-prop.jsonl` | `test_resources/ProjFromProp/export` | 原字节复制 |
+| `验器-原/baseline/fixtures/upstream-punit-prefix.jsonl` | 同上 | **截取原文件前 26 行**，止于完整 PUnit 归纳族；是本项目制作的前缀样本，不冒称上游独立正例 |
 
 完整上游文件对应其 `src/tests/util.rs` 中的预期失败测试。本仓保留完整负例并单独记录前缀提取行为。
 
@@ -25,7 +25,7 @@
 - 作者／项目：上游 `leanprover/con-leche` 项目及其贡献者。
 - 来源：https://github.com/leanprover/con-leche
 - 固定提交：`f619b39396be03e2a51ee96aa9ff20f9df6f3b78`
-- 许可证：[该版本原始 Apache-2.0 文本](LICENSES/con-leche-Apache-2.0.txt)。该版本未附单独 `NOTICE` 文件。
+- 许可证：[该版本原始 Apache-2.0 文本](验器-原/LICENSES/con-leche-Apache-2.0.txt)。该版本未附单独 `NOTICE` 文件。
 
 本基线运行该器并记录结果；它使用与 nanoda 相同的五份输入。仓内没有复制其数学证明库或原生辅助实现。
 
@@ -37,18 +37,18 @@
 
 ## 香炉发行成品
 
-`道码版/香炉成品/包/香炉-macos-arm64.tgz` 原字节取自作者公开仓 [WangTian 固定提交](https://github.com/rjialondon/WangTian/tree/8bb5d36b2d1cede499923c2e10f3e4440dd10d92/香炉成品)，本轮按项目作者要求独立收进本仓，不附其源码。
+`道码-验器/香炉成品/包/香炉-macos-arm64.tgz` 原字节取自作者公开仓 [WangTian 固定提交](https://github.com/rjialondon/WangTian/tree/8bb5d36b2d1cede499923c2e10f3e4440dd10d92/香炉成品)，本轮按项目作者要求独立收进本仓，不附其源码。
 
-版权归 Jia Runzhang，成品使用原有独立许可，见 [许可原文](道码版/香炉成品/许可.txt)。本仓所附两份 Apache-2.0 不扩大到香炉，也不因其随仓而改变下游使用条款。出处、原包及逐件摘要见 [来源登记](道码版/香炉成品/来源.json)。
+版权归 Jia Runzhang，成品使用原有独立许可，见 [许可原文](道码-验器/香炉成品/许可.txt)。本仓所附两份 Apache-2.0 不扩大到香炉，也不因其随仓而改变下游使用条款。出处、原包及逐件摘要见 [来源登记](道码-验器/香炉成品/来源.json)。
 
 ## 道码首段改写
 
-`道码版/源码/核验/小核.dao` 和 `表示/导出.dao` 依据上述固定 nanoda 的 `tc.rs`、`expr.rs`、`level.rs`、`parser.rs`、`name.rs`、`env.rs` 等局部规则改写，保留其 Apache-2.0 来源与许可文本；不是上游原字节源码。主要修改是以道码列/籍和显式编号表达上下文、项与回单，限定四形规则及资源边界，新增严格字段验证。符号对应及限制见 [首段说明](道码版/说明/首段.md)。
+`道码-验器/源码/核验/小核.dao` 和 `表示/导出.dao` 依据上述固定 nanoda 的 `tc.rs`、`expr.rs`、`level.rs`、`parser.rs`、`name.rs`、`env.rs` 等局部规则改写，保留其 Apache-2.0 来源与许可文本；不是上游原字节源码。主要修改是以道码列/籍和显式编号表达上下文、项与回单，限定四形规则及资源边界，新增严格字段验证。符号对应及限制见 [首段说明](道码-验器/说明/首段.md)。
 
 `输入/严格JSON.dao` 为本项目新写的严格解析实现；首段入口、制样及编排脚本为本项目工作。con-leche 用作独立规则审查与原器对照，未复制其内核实现或证明来冒称道码也已形式化证明。新增题目为手写结构输入，元数据明确未由 Lean 导出；重复原基线题只作复跑入口，不计为新的数学成果。
 
 ## 道码第二段改写
 
-同一锁版继续承接 `expr.rs::inst`、`tc.rs` 的应用/Let推型、βζ、定义相等、证明无关性、函数η及 `level.rs` 的无参数具体层规则。道码保留开放de Bruijn环境，专门实现移位/防捕获代入；不照搬原器闭合局部变量的前提。规则来源、限制与实际考题见 [二段说明](道码版/说明/二段.md)。新增35份导出题由本项目独立制样，两原器只作外部对照，不由道码调用代算。原许可和归属保持。
+同一锁版继续承接 `expr.rs::inst`、`tc.rs` 的应用/Let推型、βζ、定义相等、证明无关性、函数η及 `level.rs` 的无参数具体层规则。道码保留开放de Bruijn环境，专门实现移位/防捕获代入；不照搬原器闭合局部变量的前提。规则来源、限制与实际考题见 [二段说明](道码-验器/说明/二段.md)。新增35份导出题由本项目独立制样，两原器只作外部对照，不由道码调用代算。原许可和归属保持。
 
 第三段另据同锁定 nanoda `parser.rs` 的 Const/Defn/Thm/Opaque、`env.rs::get_declar/get_declar_val`、`tc.rs::infer_const/unfold_def/check_declar` 改写前序声明与δ规则；con-leche 作独立审读和对照。两器 theorem 透明性的实现差异见三段说明。道码实现及实测不自动继承原器的正确性证明。
