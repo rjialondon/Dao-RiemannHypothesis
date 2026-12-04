@@ -12,7 +12,7 @@ This repository starts with a reproducible upstream-checker baseline for a futur
 
 固定对照保留在 [`baseline` 分支](https://github.com/rjialondon/Dao-RiemannHypothesis/tree/baseline)，`main` 用于后续开发。两者从同一基线分出，主支的新提交不会自动改变基线分支，后续不将主支日常改动合回基线。
 
-此分支基于已通过云端核验的 `081ca92`，只调整 Actions 触发方式和说明；源码锁、五题输入、预期与复跑器保持原样。原始标签 `base-2026-12-04` 继续保留。
+`baseline` 分支的封存快照基于已通过云端核验的 `081ca92`，只调整 Actions 触发方式和说明；源码锁、五题输入、预期与复跑器保持原样。原始标签 `base-2026-12-04` 继续保留。
 
 | 输入 | Rust / nanoda | Lean / con-leche |
 |---|---|---|
@@ -37,6 +37,7 @@ PUnit 的显示计数分别为 3 条常量声明和 1 个归纳声明块，不�
 - [构建、复跑与结果口径](docs/REPRODUCE.md)
 - [上游版本锁定](upstream/lock.json)
 - [分阶段路线](docs/ROADMAP.md)
+- [道码改写任务与验收](docs/PORTING_PLAN.md)
 - [第三方归属](THIRD_PARTY.md)
 
 已准备好两份指定版本的可执行器时：
@@ -48,6 +49,10 @@ python3 tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-leche /path/
 脚本检查输入 SHA256、实际退出码和关键诊断，保留完整新输出。它只编排运行；核验逻辑由 Rust／Lean 原器执行。
 
 公开仓保存小输入、日志、版本索引和复跑工具。原版源码快照、构建二进制、工具链、大缓存及含本机路径的原始回单保存在本地，不收入这份公开基线。
+
+## 改写从哪里开始
+
+现计划以 nanoda 核验核心为第一主线、con-leche 为独立对照：香炉用于日常开发，四方鼎从小切片起同源试编、运行并分别记账。第一批目标是让道码自己核验原恒等证明正反两题；任务、依赖与验收见[改写计划](docs/PORTING_PLAN.md)。目前计划已立，道码实现尚未开始。
 
 ## 云端持续复验
 
