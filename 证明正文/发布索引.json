@@ -40,5 +40,10 @@
     "sha256": "ed3fb04ffbbce2ace74f80db5d62b25917ac4eb54c33b12407d4ef8e35a0cd2a",
     "download_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/proof-corpus-licenses.tar.gz",
     "git_directory": "随附许可"
-  }
+  },
+  "published_at": "2026-12-04T16:42:13Z",
+  "source_git_commit": "0d0fa6bc3004bf4ad17b05df778b0d6d244b76dd",
+  "release_id": 469433170,
+  "verification_receipt": "发布回单.json",
+  "source_remote_verification": "远端源码核验.json"
 }

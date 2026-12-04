@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "checked_utc": "2026-12-04T16:42:16.991763+00:00",
+  "release_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/tag/proof-corpus-2026-12-04",
+  "release_id": 469433170,
+  "release_tag": "proof-corpus-2026-12-04",
+  "target_commit": "0d0fa6bc3004bf4ad17b05df778b0d6d244b76dd",
+  "tag_ref_verified": true,
+  "draft": false,
+  "published_at": "2026-12-04T16:42:13Z",
+  "assets": [
+    {
+      "name": "readable-solution.ndjson.zst",
+      "asset_id": 833017214,
+      "bytes": 573753074,
+      "sha256": "7e99e474ecb7351f8ae2dbca76acab33eb5bfe5e626af34a4f298306762ac09d",
+      "github_digest": "sha256:7e99e474ecb7351f8ae2dbca76acab33eb5bfe5e626af34a4f298306762ac09d",
+      "download_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/readable-solution.ndjson.zst",
+      "unauthenticated_download_status": 206,
+      "content_length": "32",
+      "content_range": "bytes 0-31/573753074",
+      "download_check": "public range/prefix matches local; full digest verified via GitHub asset API",
+      "ok": true
+    },
+    {
+      "name": "challenge.ndjson.zst",
+      "asset_id": 833026997,
+      "bytes": 46679352,
+      "sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05",
+      "github_digest": "sha256:ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05",
+      "download_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/challenge.ndjson.zst",
+      "unauthenticated_download_status": 206,
+      "content_length": "32",
+      "content_range": "bytes 0-31/46679352",
+      "download_check": "public range/prefix matches local; full digest verified via GitHub asset API",
+      "ok": true
+    },
+    {
+      "name": "proof-corpus-licenses.tar.gz",
+      "asset_id": 833027997,
+      "bytes": 35839,
+      "sha256": "ed3fb04ffbbce2ace74f80db5d62b25917ac4eb54c33b12407d4ef8e35a0cd2a",
+      "github_digest": "sha256:ed3fb04ffbbce2ace74f80db5d62b25917ac4eb54c33b12407d4ef8e35a0cd2a",
+      "download_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/proof-corpus-licenses.tar.gz",
+      "unauthenticated_download_status": 200,
+      "content_length": "35839",
+      "content_range": null,
+      "download_check": "public full download SHA256 matches",
+      "ok": true
+    },
+    {
+      "name": "SHA256SUMS",
+      "asset_id": 833028096,
+      "bytes": 277,
+      "sha256": "904aab16aa1fc6bced2615445743ecec727bde4d091653c5f22a8d195370f1ea",
+      "github_digest": "sha256:904aab16aa1fc6bced2615445743ecec727bde4d091653c5f22a8d195370f1ea",
+      "download_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/SHA256SUMS",
+      "unauthenticated_download_status": 200,
+      "content_length": "277",
+      "content_range": null,
+      "download_check": "public full download SHA256 matches",
+      "ok": true
+    }
+  ],
+  "all_ok": true,
+  "original_math_checks_replayed_this_turn": false
+}
