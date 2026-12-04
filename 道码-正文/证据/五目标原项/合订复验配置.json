@@ -1,0 +1,66 @@
+{
+  "binary": "道码-正文/本地产物/五目标原项-20261204/五目标原项合订",
+  "entry": "道码-正文/源码/五目标原项合订卷.dao",
+  "business_sources": [
+    "道码-正文/源码/五目标原项合订卷.dao",
+    "道码-正文/源码/新半平面项图篇.dao",
+    "道码-正文/源码/项图合订篇.dao",
+    "道码-正文/源码/顶部原项/黎曼零点居中线图构造篇.dao",
+    "道码-正文/源码/顶部原项/狄利克雷零点居中线图构造篇.dao",
+    "道码-正文/源码/顶部原项/黎曼猜想原项图构造篇.dao",
+    "道码-正文/源码/顶部原项/黎曼零点实部原项图构造篇.dao",
+    "道码-正文/源码/顶部原项/狄利克雷半平面不消失原项图构造篇.dao",
+    "道码-正文/源码/顶部原项/狄利克雷零点实部原项图构造篇.dao",
+    "道码-正文/源码/顶部原项/本原特化原项图构造篇.dao"
+  ],
+  "graphs": [
+    {
+      "name": "New.grh",
+      "source": "道码-正文/证据/半平面项图/原项闭包.json",
+      "mapping": "道码-正文/证据/半平面项图/局部编号对照.json"
+    },
+    {
+      "name": "New.zeta_zeros_on_line",
+      "source": "道码-正文/证据/五目标原项/原项/黎曼零点居中线.json",
+      "mapping": "道码-正文/证据/五目标原项/编号/黎曼零点居中线.json"
+    },
+    {
+      "name": "New.zeros_on_line",
+      "source": "道码-正文/证据/五目标原项/原项/狄利克雷零点居中线.json",
+      "mapping": "道码-正文/证据/五目标原项/编号/狄利克雷零点居中线.json"
+    },
+    {
+      "name": "riemannHypothesis",
+      "source": "道码-正文/证据/五目标原项/原项/黎曼猜想原项.json",
+      "mapping": "道码-正文/证据/五目标原项/编号/黎曼猜想原项.json"
+    },
+    {
+      "name": "riemannZeta_eq_zero_re",
+      "source": "道码-正文/证据/五目标原项/原项/黎曼零点实部原项.json",
+      "mapping": "道码-正文/证据/五目标原项/编号/黎曼零点实部原项.json"
+    },
+    {
+      "name": "LFunction_ne_zero_of_half_lt_re",
+      "source": "道码-正文/证据/五目标原项/原项/狄利克雷半平面不消失原项.json",
+      "mapping": "道码-正文/证据/五目标原项/编号/狄利克雷半平面不消失原项.json"
+    },
+    {
+      "name": "LFunction_eq_zero_re",
+      "source": "道码-正文/证据/五目标原项/原项/狄利克雷零点实部原项.json",
+      "mapping": "道码-正文/证据/五目标原项/编号/狄利克雷零点实部原项.json"
+    },
+    {
+      "name": "LFunction_eq_zero_re_of_isPrimitive",
+      "source": "道码-正文/证据/五目标原项/原项/本原特化原项.json",
+      "mapping": "道码-正文/证据/五目标原项/编号/本原特化原项.json"
+    }
+  ],
+  "build_source_lock": "道码-正文/证据/五目标原项/编译前源锁.json",
+  "ledger": "道码-正文/证据/五目标原项/待迁常量.json",
+  "expected": {
+    "unique_source_expressions": 4426,
+    "materialized_graph_expressions": 6242,
+    "internal_links": 7,
+    "external_unique_names": 382
+  }
+}

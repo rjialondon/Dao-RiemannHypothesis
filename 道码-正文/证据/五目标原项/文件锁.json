@@ -1,0 +1,124 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2994,
+      "sha256": "e4e2888decb43ca9062239dadd83c91a48c3f7d6d2793500317f7391229c3848"
+    },
+    {
+      "path": "八图原编号合并.json",
+      "bytes": 600218,
+      "sha256": "e1c96c407a2ed329e9ceb257a0325c44e5b9c54be3af8c311f6187da07a26b6e"
+    },
+    {
+      "path": "原记录身份.json",
+      "bytes": 3836,
+      "sha256": "39309abf9d560f89c43371d51c0a274a5ca4d61b8e3f28270091d056630eada6"
+    },
+    {
+      "path": "原项/本原特化原项.json",
+      "bytes": 10128,
+      "sha256": "e024720bcff9e84a289037a1e50d64e99df86fe1f587e48710c5fe3c23e265ec"
+    },
+    {
+      "path": "原项/狄利克雷半平面不消失原项.json",
+      "bytes": 1618,
+      "sha256": "904751f03064c9ece51fda5b79cadf7afc73eb441e8fa39041f0ab81beb83b30"
+    },
+    {
+      "path": "原项/狄利克雷零点实部原项.json",
+      "bytes": 2069,
+      "sha256": "ac6ddb041809b071431290e2216e72efcee2d288be1f8a19477a2b4b41956ccc"
+    },
+    {
+      "path": "原项/狄利克雷零点居中线.json",
+      "bytes": 279967,
+      "sha256": "1f4c4c797767b4848752094d0766e96e1eb3b3fd9650964adfeecaf600a0574c"
+    },
+    {
+      "path": "原项/黎曼猜想原项.json",
+      "bytes": 2061,
+      "sha256": "5c958c30a2587a101958c65860f9258241a618595482584ab6e68db703817c61"
+    },
+    {
+      "path": "原项/黎曼零点实部原项.json",
+      "bytes": 1514,
+      "sha256": "0453167ae269b6e6142ed5b935a5e7631c621368ad2f2a287c23c56e7667c33a"
+    },
+    {
+      "path": "原项/黎曼零点居中线.json",
+      "bytes": 315465,
+      "sha256": "6fb3362e7ffd10dd430a76eb76da35ff3bdea1bbf71e39b23d6fae57bb3c6683"
+    },
+    {
+      "path": "合订.stdout.json",
+      "bytes": 241273,
+      "sha256": "1cbb7164104c12b155814819826e79134996eff21bc5ba63b7968fccaa156c40"
+    },
+    {
+      "path": "合订复验配置.json",
+      "bytes": 3144,
+      "sha256": "138fdb7e920e9d2ccca5db631a7c0d1b0dda92d85c5459277715fb4d9f792300"
+    },
+    {
+      "path": "回单.json",
+      "bytes": 122230,
+      "sha256": "9b511f1338cf593ee3fdf6c24c41b0dd2a6e6e9ac1734c9298450aedec81cd97"
+    },
+    {
+      "path": "待迁常量.json",
+      "bytes": 428978,
+      "sha256": "0aeda823cb16718aaf3d0fa48f90052be4a7ca7f21e5ca6b9c3f63ad9578b81c"
+    },
+    {
+      "path": "独立原项核对.json",
+      "bytes": 7573,
+      "sha256": "a7adef38558eda18dbf4bfa508c7ad587941ba820af91b83c5e37599b291f521"
+    },
+    {
+      "path": "编号/本原特化原项.json",
+      "bytes": 1220,
+      "sha256": "b9baf22ad359d380ef3d2a05ac328fc7267333778fd225b45a4c4c307acc1f66"
+    },
+    {
+      "path": "编号/狄利克雷半平面不消失原项.json",
+      "bytes": 460,
+      "sha256": "f6119d7945d4e6983f39183e9ae833c46643068c0e54b47328f0cb16dc2ac8c3"
+    },
+    {
+      "path": "编号/狄利克雷零点实部原项.json",
+      "bytes": 504,
+      "sha256": "89f02ddefd3a585a5f8af3eeea303969bb14f7da227502a170d5c6802f67ebe7"
+    },
+    {
+      "path": "编号/狄利克雷零点居中线.json",
+      "bytes": 29591,
+      "sha256": "7f9da3d17707c76fd400b88833e009aa4346269695537f779fc51ca26656c164"
+    },
+    {
+      "path": "编号/黎曼猜想原项.json",
+      "bytes": 502,
+      "sha256": "5de0c193c7e1678dc47f6586275760a1ed336612e9a1fb3e6b83cd0f5b2de65e"
+    },
+    {
+      "path": "编号/黎曼零点实部原项.json",
+      "bytes": 449,
+      "sha256": "9b1e05c582a3e961d62ae0eb05348823fd85ce75bd7bd32a79e2044357fb6960"
+    },
+    {
+      "path": "编号/黎曼零点居中线.json",
+      "bytes": 32604,
+      "sha256": "a5eacb836c862a1ad0294e3ac641bcfa6a95fcd0bf187e4b3af8a1a105774697"
+    },
+    {
+      "path": "编译前源锁.json",
+      "bytes": 1501,
+      "sha256": "1d5042ce6fe0cd917ee7caba04c5f7f5c0faee94ffccabb786fd46434f66d056"
+    },
+    {
+      "path": "编译回单.json",
+      "bytes": 1690,
+      "sha256": "3ce920aecefa5200508dd2099768e35b929bf4b84a9dd2b3d8e23c1dcbceaa36"
+    }
+  ]
+}

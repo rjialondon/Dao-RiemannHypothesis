@@ -1,0 +1,27 @@
+{
+  "names": [
+    0,
+    330733,
+    330747,
+    360928,
+    1425861
+  ],
+  "levels": [
+    0
+  ],
+  "expressions": [
+    6352846,
+    80683115
+  ],
+  "source_declaration": {
+    "all": [
+      1425861
+    ],
+    "levelParams": [],
+    "name": 1425861,
+    "type": 6352846,
+    "value": 80683115
+  },
+  "source_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "source_export_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+}

@@ -2,7 +2,7 @@
 
 **主目标：把证明本身道码化。** 从已固定的数学原文出发，逐段承接定义、命题、引理、依赖与推导见证，让道码表达并构造这份证明。
 
-原版验器和已有道码验器保留为核验、对照工具。验器新增规则与证明迁移分开记账；五目标主干已落真实调用，依赖未齐，完整证明尚未迁完。本原四层绑定已有通用模型小验；不把它、原器全文通过或道码验器试题数计作五目标证明完成量。
+原版验器和已有道码验器保留为核验、对照工具。验器新增规则与证明迁移分开记账；五个目标和两条临界线推导的实际原项已能由道码构造，完整证明的依赖仍在迁入。本原四层绑定已有通用模型小验；不把它、原器全文通过或道码验器试题数计作五目标证明完成量。
 
 ## 四处材料
 
@@ -11,9 +11,9 @@
 | [验器-原](验器-原/README.md) | nanoda / con-leche 原版验器的来源锁、五题基线、复跑工具、许可；本机原源码与成品也在此组内，继续只留本地 | 两原器已完成本机与云端完整正文核验 |
 | [道码-验器](道码-验器/README.md) | 原 `道码版/`：已有道码校验片段、试卷、回单和冻结香炉包 | 七形项、具体宇宙层、前序简单声明及归约；200 文件场景、226 小尺已有两链记录，尚非完整 Lean 内核 |
 | [证明正文](证明正文/README.md) | 固定版上游数学原文、完整导出、许可、来源和原器核验回单 | 原件保持原字节，目录不改名 |
-| [道码-正文](道码-正文/README.md) | 证明本身的道码表达、推导、依赖映射和迁移证据 | 五目标主卷仍缺件；十八图已表达合订，含整数界的三条直接推导，完整数学核验待闭合 |
+| [道码-正文](道码-正文/README.md) | 证明本身的道码表达、推导、依赖映射和迁移证据 | 五目标八图与整数界二十五图分别实跑，共覆盖32条原声明。完整数学核验待闭合。 |
 
-This project aims to port the mathematical proof itself into DaoCode. The five top-level calls have been written; the main program still has missing proof dependencies. A four-binder construction has passed a separate generic-model check, not verification of the actual Riemann targets. The upstream proof export has passed both original checkers locally and in GitHub Actions; the full DaoCode proof-body port remains incomplete.
+This project aims to port the mathematical proof itself into DaoCode. A DaoCode executable now constructs the five original top-level proof terms and the two critical-line reductions. Decoded source agreement has been checked, and the full mathematical environment remains incomplete. A four-binder construction has passed a separate generic-model check, not verification of the actual Riemann targets. The upstream proof export has passed both original checkers locally and in GitHub Actions; the full DaoCode proof-body port remains incomplete.
 
 ## 从正文开始
 
@@ -64,3 +64,5 @@ python3 验器-原/tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-l
 同一辅助又已做成[道码直接导出见证的独件](道码-正文/证据/非零辅助独件/README.md)，运行时无需Python格式转换；源码、源锁、原器正反例及启动说明均已收存。四方鼎和机器成品继续只留本地。
 
 整数界匹配定义已接回，随后迁入数据尺度存在、指数处余项界和数据三项估计。十八图整件实跑和逐字段对照通过，现有17条内接及843项外部待接声明。 [十八图回单](道码-正文/证据/整数界三件/README.md)
+
+五个实际目标、两条临界线推导已由道码独件构造并逐字段对照。整数界侧接回星号不等式等七条原声明。 [五目标回单](道码-正文/证据/五目标原项/README.md) · [整数界下层回单](道码-正文/证据/整数界下层/README.md)

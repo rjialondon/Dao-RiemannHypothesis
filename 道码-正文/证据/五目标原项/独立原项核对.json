@@ -1,0 +1,287 @@
+{
+  "scope": "从道码构造独立复读五目标及其三条源推导并按原记录对应",
+  "graphs": [
+    {
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 1936,
+      "names_including_zero": 467,
+      "levels_including_zero": 2,
+      "constant_rows": 278,
+      "expression_kinds": {
+        "全称": 6,
+        "宇宙": 1,
+        "局部": 8,
+        "常量": 278,
+        "应用": 1566,
+        "抽象": 47,
+        "绑定": 21,
+        "自然字面": 9
+      },
+      "declaration_metadata": {
+        "all": [
+          360928
+        ],
+        "levelParams": [],
+        "name": 360928,
+        "type": 6352846,
+        "value": 80683112
+      },
+      "graph_canonical_sha256": "1c7d78ef9631ada7946d598c70fd9a8e66ab487cc1eb3a7d20aefe6aa32e8e09",
+      "closure": {
+        "exact_type_and_value_reachability": true,
+        "expressions": 1936,
+        "names_excluding_zero": 466,
+        "levels_excluding_zero": 1
+      },
+      "name": "New.grh"
+    },
+    {
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 2247,
+      "names_including_zero": 380,
+      "levels_including_zero": 2,
+      "constant_rows": 247,
+      "expression_kinds": {
+        "全称": 14,
+        "宇宙": 1,
+        "局部": 7,
+        "常量": 247,
+        "应用": 1924,
+        "抽象": 38,
+        "绑定": 13,
+        "自然字面": 3
+      },
+      "declaration_metadata": {
+        "all": [
+          330748
+        ],
+        "levelParams": [],
+        "name": 330748,
+        "type": 6352848,
+        "value": 6353722
+      },
+      "graph_canonical_sha256": "c9b9b0932d9c804ebabf57ad6b25be74bba9c319fb89698aa716bcd192cc2b1c",
+      "closure": {
+        "exact_type_and_value_reachability": true,
+        "expressions": 2247,
+        "names_excluding_zero": 379,
+        "levels_excluding_zero": 1
+      },
+      "name": "New.zeta_zeros_on_line"
+    },
+    {
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 2005,
+      "names_including_zero": 318,
+      "levels_including_zero": 2,
+      "constant_rows": 216,
+      "expression_kinds": {
+        "全称": 10,
+        "宇宙": 1,
+        "局部": 6,
+        "常量": 216,
+        "应用": 1727,
+        "抽象": 28,
+        "绑定": 14,
+        "自然字面": 3
+      },
+      "declaration_metadata": {
+        "all": [
+          1425867
+        ],
+        "levelParams": [],
+        "name": 1425867,
+        "type": 80683445,
+        "value": 80683947
+      },
+      "graph_canonical_sha256": "40396c34a4f8734acc6635d78e1767d5269ee886224da1677dc24a2506682b5e",
+      "closure": {
+        "exact_type_and_value_reachability": true,
+        "expressions": 2005,
+        "names_excluding_zero": 317,
+        "levels_excluding_zero": 1
+      },
+      "name": "New.zeros_on_line"
+    },
+    {
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 4,
+      "names_including_zero": 6,
+      "levels_including_zero": 1,
+      "constant_rows": 3,
+      "expression_kinds": {
+        "常量": 3,
+        "应用": 1
+      },
+      "declaration_metadata": {
+        "all": [
+          1425859
+        ],
+        "levelParams": [],
+        "name": 1425859,
+        "type": 80683113,
+        "value": 80683116
+      },
+      "graph_canonical_sha256": "b61972d0c00dc4da544dc2ee5edddf0df222dae707be77819cbbc52cf936563e",
+      "closure": {
+        "exact_type_and_value_reachability": true,
+        "expressions": 4,
+        "names_excluding_zero": 5,
+        "levels_excluding_zero": 0
+      },
+      "name": "riemannHypothesis"
+    },
+    {
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 2,
+      "names_including_zero": 4,
+      "levels_including_zero": 1,
+      "constant_rows": 2,
+      "expression_kinds": {
+        "常量": 2
+      },
+      "declaration_metadata": {
+        "all": [
+          1425860
+        ],
+        "levelParams": [],
+        "name": 1425860,
+        "type": 6352847,
+        "value": 80683117
+      },
+      "graph_canonical_sha256": "63034bc2f0add1322e85dd787608252771fb4c052eec2569a7a95c85086c2258",
+      "closure": {
+        "exact_type_and_value_reachability": true,
+        "expressions": 2,
+        "names_excluding_zero": 3,
+        "levels_excluding_zero": 0
+      },
+      "name": "riemannZeta_eq_zero_re"
+    },
+    {
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 2,
+      "names_including_zero": 5,
+      "levels_including_zero": 1,
+      "constant_rows": 2,
+      "expression_kinds": {
+        "常量": 2
+      },
+      "declaration_metadata": {
+        "all": [
+          1425861
+        ],
+        "levelParams": [],
+        "name": 1425861,
+        "type": 6352846,
+        "value": 80683115
+      },
+      "graph_canonical_sha256": "5ea58e0565d70b9e16a9e123e8c419a1460771a2fb1453573995cd3689156fe2",
+      "closure": {
+        "exact_type_and_value_reachability": true,
+        "expressions": 2,
+        "names_excluding_zero": 4,
+        "levels_excluding_zero": 0
+      },
+      "name": "LFunction_ne_zero_of_half_lt_re"
+    },
+    {
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 4,
+      "names_including_zero": 6,
+      "levels_including_zero": 1,
+      "constant_rows": 3,
+      "expression_kinds": {
+        "常量": 3,
+        "应用": 1
+      },
+      "declaration_metadata": {
+        "all": [
+          1425876
+        ],
+        "levelParams": [],
+        "name": 1425876,
+        "type": 80683444,
+        "value": 80683949
+      },
+      "graph_canonical_sha256": "d93b9c85990cd29cac3d40938c9785c3a671a6bfb306cf254363ba4454c26b02",
+      "closure": {
+        "exact_type_and_value_reachability": true,
+        "expressions": 4,
+        "names_excluding_zero": 5,
+        "levels_excluding_zero": 0
+      },
+      "name": "LFunction_eq_zero_re"
+    },
+    {
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 42,
+      "names_including_zero": 29,
+      "levels_including_zero": 1,
+      "constant_rows": 13,
+      "expression_kinds": {
+        "常量": 13,
+        "应用": 21,
+        "抽象": 4,
+        "绑定": 4
+      },
+      "declaration_metadata": {
+        "all": [
+          1425882
+        ],
+        "levelParams": [],
+        "name": 1425882,
+        "type": 80683961,
+        "value": 80683969
+      },
+      "graph_canonical_sha256": "86e160ca68f37f65502cf25e73d80e65e6ff44ee19d6c06d09a785e155c2116b",
+      "closure": {
+        "exact_type_and_value_reachability": true,
+        "expressions": 42,
+        "names_excluding_zero": 28,
+        "levels_excluding_zero": 0
+      },
+      "name": "LFunction_eq_zero_re_of_isPrimitive"
+    }
+  ],
+  "internal_edges": [
+    {
+      "caller": "riemannHypothesis",
+      "callee": "New.zeta_zeros_on_line"
+    },
+    {
+      "caller": "riemannHypothesis",
+      "callee": "New.grh"
+    },
+    {
+      "caller": "riemannZeta_eq_zero_re",
+      "callee": "riemannHypothesis"
+    },
+    {
+      "caller": "LFunction_ne_zero_of_half_lt_re",
+      "callee": "New.grh"
+    },
+    {
+      "caller": "LFunction_eq_zero_re",
+      "callee": "New.grh"
+    },
+    {
+      "caller": "LFunction_eq_zero_re",
+      "callee": "New.zeros_on_line"
+    },
+    {
+      "caller": "LFunction_eq_zero_re_of_isPrimitive",
+      "callee": "LFunction_eq_zero_re"
+    }
+  ],
+  "compiled_stdout_matches_source": true,
+  "compiled_stdout_sha256": "1cbb7164104c12b155814819826e79134996eff21bc5ba63b7968fccaa156c40"
+}

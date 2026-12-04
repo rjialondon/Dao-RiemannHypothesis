@@ -1,0 +1,1014 @@
+{
+  "source_path": "/private/tmp/diwan-rh-fullcheck-nnkmKW/readable-solution.ndjson",
+  "declarations": [
+    {
+      "thm": {
+        "all": [
+          1424099
+        ],
+        "levelParams": [],
+        "name": 1424099,
+        "type": 80545210,
+        "value": 80545227
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "bvar": 0,
+      "ie": 1
+    },
+    {
+      "bvar": 1,
+      "ie": 2
+    },
+    {
+      "ie": 3,
+      "sort": 0
+    },
+    {
+      "bvar": 2,
+      "ie": 13
+    },
+    {
+      "const": {
+        "name": 53,
+        "us": []
+      },
+      "ie": 224
+    },
+    {
+      "const": {
+        "name": 1,
+        "us": [
+          12
+        ]
+      },
+      "ie": 2238
+    },
+    {
+      "app": {
+        "arg": 224,
+        "fn": 2238
+      },
+      "ie": 2539
+    },
+    {
+      "const": {
+        "name": 639,
+        "us": [
+          12,
+          12
+        ]
+      },
+      "ie": 5625
+    },
+    {
+      "app": {
+        "arg": 224,
+        "fn": 5625
+      },
+      "ie": 5626
+    },
+    {
+      "const": {
+        "name": 1422,
+        "us": [
+          0
+        ]
+      },
+      "ie": 6310
+    },
+    {
+      "const": {
+        "name": 1556,
+        "us": [
+          0,
+          0,
+          0
+        ]
+      },
+      "ie": 7340
+    },
+    {
+      "app": {
+        "arg": 224,
+        "fn": 7340
+      },
+      "ie": 7341
+    },
+    {
+      "app": {
+        "arg": 224,
+        "fn": 7341
+      },
+      "ie": 7342
+    },
+    {
+      "app": {
+        "arg": 224,
+        "fn": 7342
+      },
+      "ie": 7343
+    },
+    {
+      "const": {
+        "name": 1562,
+        "us": [
+          0
+        ]
+      },
+      "ie": 7344
+    },
+    {
+      "app": {
+        "arg": 224,
+        "fn": 7344
+      },
+      "ie": 7345
+    },
+    {
+      "const": {
+        "name": 1567,
+        "us": []
+      },
+      "ie": 7346
+    },
+    {
+      "app": {
+        "arg": 7346,
+        "fn": 7345
+      },
+      "ie": 7347
+    },
+    {
+      "app": {
+        "arg": 7347,
+        "fn": 7343
+      },
+      "ie": 7348
+    },
+    {
+      "app": {
+        "arg": 3,
+        "fn": 2238
+      },
+      "ie": 14078
+    },
+    {
+      "const": {
+        "name": 2744,
+        "us": [
+          0
+        ]
+      },
+      "ie": 14310
+    },
+    {
+      "app": {
+        "arg": 3,
+        "fn": 5626
+      },
+      "ie": 14324
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 7348
+      },
+      "ie": 15069
+    },
+    {
+      "const": {
+        "name": 44408,
+        "us": [
+          0
+        ]
+      },
+      "ie": 880719
+    },
+    {
+      "const": {
+        "name": 362814,
+        "us": []
+      },
+      "ie": 6954361
+    },
+    {
+      "const": {
+        "name": 369687,
+        "us": []
+      },
+      "ie": 7080923
+    },
+    {
+      "const": {
+        "name": 371235,
+        "us": []
+      },
+      "ie": 7105034
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 7105034
+      },
+      "ie": 7106919
+    },
+    {
+      "const": {
+        "name": 371351,
+        "us": []
+      },
+      "ie": 7106921
+    },
+    {
+      "app": {
+        "arg": 13,
+        "fn": 7105034
+      },
+      "ie": 13284650
+    },
+    {
+      "app": {
+        "arg": 7106919,
+        "fn": 6954361
+      },
+      "ie": 22055966
+    },
+    {
+      "app": {
+        "arg": 13284650,
+        "fn": 6954361
+      },
+      "ie": 22056055
+    },
+    {
+      "const": {
+        "name": 789711,
+        "us": []
+      },
+      "ie": 22056245
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 22056245
+      },
+      "ie": 22056246
+    },
+    {
+      "const": {
+        "name": 789785,
+        "us": []
+      },
+      "ie": 22065159
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 22065159
+      },
+      "ie": 22065204
+    },
+    {
+      "const": {
+        "name": 789831,
+        "us": []
+      },
+      "ie": 22066025
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 22066025
+      },
+      "ie": 22066026
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 22066026
+      },
+      "ie": 22066027
+    },
+    {
+      "app": {
+        "arg": 22066027,
+        "fn": 7106921
+      },
+      "ie": 22337928
+    },
+    {
+      "const": {
+        "name": 794133,
+        "us": []
+      },
+      "ie": 22337949
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 22337949
+      },
+      "ie": 22337950
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 22337950
+      },
+      "ie": 22337951
+    },
+    {
+      "app": {
+        "arg": 22337951,
+        "fn": 880719
+      },
+      "ie": 22339572
+    },
+    {
+      "const": {
+        "name": 794134,
+        "us": []
+      },
+      "ie": 22339573
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 22339573
+      },
+      "ie": 22339574
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 22339574
+      },
+      "ie": 22339575
+    },
+    {
+      "app": {
+        "arg": 22339575,
+        "fn": 22339572
+      },
+      "ie": 22339576
+    },
+    {
+      "const": {
+        "name": 794265,
+        "us": []
+      },
+      "ie": 22343492
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 22343492
+      },
+      "ie": 22343493
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 22343493
+      },
+      "ie": 22343494
+    },
+    {
+      "app": {
+        "arg": 22343494,
+        "fn": 2539
+      },
+      "ie": 24761106
+    },
+    {
+      "app": {
+        "arg": 13,
+        "fn": 22343492
+      },
+      "ie": 24761417
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 24761417
+      },
+      "ie": 24761418
+    },
+    {
+      "app": {
+        "arg": 22337928,
+        "fn": 7348
+      },
+      "ie": 42830100
+    },
+    {
+      "app": {
+        "arg": 22055966,
+        "fn": 42830100
+      },
+      "ie": 42830101
+    },
+    {
+      "app": {
+        "arg": 22066027,
+        "fn": 22056246
+      },
+      "ie": 42830110
+    },
+    {
+      "app": {
+        "arg": 22056055,
+        "fn": 15069
+      },
+      "ie": 42830129
+    },
+    {
+      "app": {
+        "arg": 42830101,
+        "fn": 24761106
+      },
+      "ie": 73555312
+    },
+    {
+      "const": {
+        "name": 794172,
+        "us": []
+      },
+      "ie": 80527165
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 80527165
+      },
+      "ie": 80527683
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 80527683
+      },
+      "ie": 80527684
+    },
+    {
+      "app": {
+        "arg": 22339576,
+        "fn": 7348
+      },
+      "ie": 80545206
+    },
+    {
+      "app": {
+        "arg": 22055966,
+        "fn": 80545206
+      },
+      "ie": 80545207
+    },
+    {
+      "app": {
+        "arg": 80545207,
+        "fn": 24761106
+      },
+      "ie": 80545208
+    },
+    {
+      "forallE": {
+        "binderInfo": "default",
+        "body": 80545208,
+        "name": 94957,
+        "type": 22065204
+      },
+      "ie": 80545209
+    },
+    {
+      "forallE": {
+        "binderInfo": "implicit",
+        "body": 80545209,
+        "name": 905,
+        "type": 7080923
+      },
+      "ie": 80545210
+    },
+    {
+      "app": {
+        "arg": 80545208,
+        "fn": 14310
+      },
+      "ie": 80545211
+    },
+    {
+      "app": {
+        "arg": 73555312,
+        "fn": 80545211
+      },
+      "ie": 80545212
+    },
+    {
+      "app": {
+        "arg": 80545208,
+        "fn": 14078
+      },
+      "ie": 80545213
+    },
+    {
+      "app": {
+        "arg": 73555312,
+        "fn": 80545213
+      },
+      "ie": 80545214
+    },
+    {
+      "app": {
+        "arg": 80545214,
+        "fn": 6310
+      },
+      "ie": 80545215
+    },
+    {
+      "app": {
+        "arg": 22339576,
+        "fn": 14324
+      },
+      "ie": 80545216
+    },
+    {
+      "app": {
+        "arg": 22337928,
+        "fn": 80545216
+      },
+      "ie": 80545217
+    },
+    {
+      "app": {
+        "arg": 24761418,
+        "fn": 2539
+      },
+      "ie": 80545218
+    },
+    {
+      "app": {
+        "arg": 42830129,
+        "fn": 80545218
+      },
+      "ie": 80545219
+    },
+    {
+      "ie": 80545220,
+      "lam": {
+        "binderInfo": "default",
+        "body": 80545219,
+        "name": 2871,
+        "type": 224
+      }
+    },
+    {
+      "app": {
+        "arg": 80545220,
+        "fn": 80545217
+      },
+      "ie": 80545221
+    },
+    {
+      "app": {
+        "arg": 80527684,
+        "fn": 80545221
+      },
+      "ie": 80545222
+    },
+    {
+      "app": {
+        "arg": 80545222,
+        "fn": 80545215
+      },
+      "ie": 80545223
+    },
+    {
+      "app": {
+        "arg": 80545223,
+        "fn": 80545212
+      },
+      "ie": 80545224
+    },
+    {
+      "app": {
+        "arg": 42830110,
+        "fn": 80545224
+      },
+      "ie": 80545225
+    },
+    {
+      "ie": 80545226,
+      "lam": {
+        "binderInfo": "default",
+        "body": 80545225,
+        "name": 94957,
+        "type": 22065204
+      }
+    },
+    {
+      "ie": 80545227,
+      "lam": {
+        "binderInfo": "implicit",
+        "body": 80545226,
+        "name": 905,
+        "type": 7080923
+      }
+    }
+  ],
+  "names": [
+    {
+      "in": 1,
+      "str": {
+        "pre": 0,
+        "str": "Eq"
+      }
+    },
+    {
+      "in": 53,
+      "str": {
+        "pre": 0,
+        "str": "Nat"
+      }
+    },
+    {
+      "in": 639,
+      "str": {
+        "pre": 0,
+        "str": "congrArg"
+      }
+    },
+    {
+      "in": 905,
+      "str": {
+        "pre": 0,
+        "str": "P"
+      }
+    },
+    {
+      "in": 1422,
+      "str": {
+        "pre": 0,
+        "str": "id"
+      }
+    },
+    {
+      "in": 1552,
+      "str": {
+        "pre": 0,
+        "str": "HMul"
+      }
+    },
+    {
+      "in": 1556,
+      "str": {
+        "pre": 1552,
+        "str": "hMul"
+      }
+    },
+    {
+      "in": 1562,
+      "str": {
+        "pre": 0,
+        "str": "instHMul"
+      }
+    },
+    {
+      "in": 1567,
+      "str": {
+        "pre": 0,
+        "str": "instMulNat"
+      }
+    },
+    {
+      "in": 2744,
+      "str": {
+        "pre": 1,
+        "str": "mpr"
+      }
+    },
+    {
+      "in": 2871,
+      "str": {
+        "pre": 0,
+        "str": "_a"
+      }
+    },
+    {
+      "in": 43192,
+      "str": {
+        "pre": 0,
+        "str": "Finset"
+      }
+    },
+    {
+      "in": 44408,
+      "str": {
+        "pre": 43192,
+        "str": "card"
+      }
+    },
+    {
+      "in": 94957,
+      "str": {
+        "pre": 0,
+        "str": "D"
+      }
+    },
+    {
+      "in": 330747,
+      "str": {
+        "pre": 0,
+        "str": "New"
+      }
+    },
+    {
+      "in": 362814,
+      "str": {
+        "pre": 53,
+        "str": "totient"
+      }
+    },
+    {
+      "in": 369687,
+      "str": {
+        "pre": 330747,
+        "str": "Parameters"
+      }
+    },
+    {
+      "in": 371235,
+      "str": {
+        "pre": 369687,
+        "str": "q₀"
+      }
+    },
+    {
+      "in": 371351,
+      "str": {
+        "pre": 330747,
+        "str": "towerDeg"
+      }
+    },
+    {
+      "in": 789711,
+      "str": {
+        "pre": 369687,
+        "str": "numInfPlaces_E"
+      }
+    },
+    {
+      "in": 789785,
+      "str": {
+        "pre": 330747,
+        "str": "Data"
+      }
+    },
+    {
+      "in": 789831,
+      "str": {
+        "pre": 789785,
+        "str": "towerExp"
+      }
+    },
+    {
+      "in": 794133,
+      "str": {
+        "pre": 789785,
+        "str": "Φ"
+      }
+    },
+    {
+      "in": 794134,
+      "str": {
+        "pre": 789785,
+        "str": "aPlaces"
+      }
+    },
+    {
+      "in": 794172,
+      "str": {
+        "pre": 789785,
+        "str": "card_aPlaces"
+      }
+    },
+    {
+      "in": 794265,
+      "str": {
+        "pre": 789785,
+        "str": "f"
+      }
+    },
+    {
+      "in": 1424099,
+      "str": {
+        "pre": 789785,
+        "str": "f_eq_card_aPlaces_mul"
+      }
+    }
+  ],
+  "levels": [
+    {
+      "il": 12,
+      "succ": 0
+    }
+  ],
+  "constant_dependencies": [
+    {
+      "id": 1,
+      "name": "Eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 53,
+      "name": "Nat",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 639,
+      "name": "congrArg",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1422,
+      "name": "id",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1556,
+      "name": "HMul.hMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1562,
+      "name": "instHMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1567,
+      "name": "instMulNat",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 2744,
+      "name": "Eq.mpr",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 44408,
+      "name": "Finset.card",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 362814,
+      "name": "Nat.totient",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 369687,
+      "name": "New.Parameters",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 371235,
+      "name": "New.Parameters.q₀",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 371351,
+      "name": "New.towerDeg",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789711,
+      "name": "New.Parameters.numInfPlaces_E",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789785,
+      "name": "New.Data",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789831,
+      "name": "New.Data.towerExp",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794133,
+      "name": "New.Data.Φ",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794134,
+      "name": "New.Data.aPlaces",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794172,
+      "name": "New.Data.card_aPlaces",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794265,
+      "name": "New.Data.f",
+      "body_in_this_bundle": false
+    }
+  ],
+  "internal_constants": [],
+  "external_constants": [
+    {
+      "id": 1,
+      "name": "Eq"
+    },
+    {
+      "id": 53,
+      "name": "Nat"
+    },
+    {
+      "id": 639,
+      "name": "congrArg"
+    },
+    {
+      "id": 1422,
+      "name": "id"
+    },
+    {
+      "id": 1556,
+      "name": "HMul.hMul"
+    },
+    {
+      "id": 1562,
+      "name": "instHMul"
+    },
+    {
+      "id": 1567,
+      "name": "instMulNat"
+    },
+    {
+      "id": 2744,
+      "name": "Eq.mpr"
+    },
+    {
+      "id": 44408,
+      "name": "Finset.card"
+    },
+    {
+      "id": 362814,
+      "name": "Nat.totient"
+    },
+    {
+      "id": 369687,
+      "name": "New.Parameters"
+    },
+    {
+      "id": 371235,
+      "name": "New.Parameters.q₀"
+    },
+    {
+      "id": 371351,
+      "name": "New.towerDeg"
+    },
+    {
+      "id": 789711,
+      "name": "New.Parameters.numInfPlaces_E"
+    },
+    {
+      "id": 789785,
+      "name": "New.Data"
+    },
+    {
+      "id": 789831,
+      "name": "New.Data.towerExp"
+    },
+    {
+      "id": 794133,
+      "name": "New.Data.Φ"
+    },
+    {
+      "id": 794134,
+      "name": "New.Data.aPlaces"
+    },
+    {
+      "id": 794172,
+      "name": "New.Data.card_aPlaces"
+    },
+    {
+      "id": 794265,
+      "name": "New.Data.f"
+    }
+  ],
+  "declaration": {
+    "thm": {
+      "all": [
+        1424099
+      ],
+      "levelParams": [],
+      "name": 1424099,
+      "type": 80545210,
+      "value": 80545227
+    }
+  }
+}

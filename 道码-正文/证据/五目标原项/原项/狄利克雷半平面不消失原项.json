@@ -1,0 +1,97 @@
+{
+  "source_path": "/private/tmp/diwan-rh-fullcheck-nnkmKW/readable-solution.ndjson",
+  "declarations": [
+    {
+      "thm": {
+        "all": [
+          1425861
+        ],
+        "levelParams": [],
+        "name": 1425861,
+        "type": 6352846,
+        "value": 80683115
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "const": {
+        "name": 330733,
+        "us": []
+      },
+      "ie": 6352846
+    },
+    {
+      "const": {
+        "name": 360928,
+        "us": []
+      },
+      "ie": 80683115
+    }
+  ],
+  "names": [
+    {
+      "in": 330733,
+      "str": {
+        "pre": 0,
+        "str": "DirichletLNonvanishingRightOfHalf"
+      }
+    },
+    {
+      "in": 330747,
+      "str": {
+        "pre": 0,
+        "str": "New"
+      }
+    },
+    {
+      "in": 360928,
+      "str": {
+        "pre": 330747,
+        "str": "grh"
+      }
+    },
+    {
+      "in": 1425861,
+      "str": {
+        "pre": 0,
+        "str": "LFunction_ne_zero_of_half_lt_re"
+      }
+    }
+  ],
+  "levels": [],
+  "constant_dependencies": [
+    {
+      "id": 330733,
+      "name": "DirichletLNonvanishingRightOfHalf",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 360928,
+      "name": "New.grh",
+      "body_in_this_bundle": false
+    }
+  ],
+  "internal_constants": [],
+  "external_constants": [
+    {
+      "id": 330733,
+      "name": "DirichletLNonvanishingRightOfHalf"
+    },
+    {
+      "id": 360928,
+      "name": "New.grh"
+    }
+  ],
+  "declaration": {
+    "thm": {
+      "all": [
+        1425861
+      ],
+      "levelParams": [],
+      "name": 1425861,
+      "type": 6352846,
+      "value": 80683115
+    }
+  }
+}

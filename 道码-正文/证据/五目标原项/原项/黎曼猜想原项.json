@@ -1,0 +1,127 @@
+{
+  "source_path": "/private/tmp/diwan-rh-fullcheck-nnkmKW/readable-solution.ndjson",
+  "declarations": [
+    {
+      "thm": {
+        "all": [
+          1425859
+        ],
+        "levelParams": [],
+        "name": 1425859,
+        "type": 80683113,
+        "value": 80683116
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "const": {
+        "name": 328854,
+        "us": []
+      },
+      "ie": 80683113
+    },
+    {
+      "const": {
+        "name": 330748,
+        "us": []
+      },
+      "ie": 80683114
+    },
+    {
+      "const": {
+        "name": 360928,
+        "us": []
+      },
+      "ie": 80683115
+    },
+    {
+      "app": {
+        "arg": 80683115,
+        "fn": 80683114
+      },
+      "ie": 80683116
+    }
+  ],
+  "names": [
+    {
+      "in": 328854,
+      "str": {
+        "pre": 0,
+        "str": "RiemannHypothesis"
+      }
+    },
+    {
+      "in": 330747,
+      "str": {
+        "pre": 0,
+        "str": "New"
+      }
+    },
+    {
+      "in": 330748,
+      "str": {
+        "pre": 330747,
+        "str": "zeta_zeros_on_line"
+      }
+    },
+    {
+      "in": 360928,
+      "str": {
+        "pre": 330747,
+        "str": "grh"
+      }
+    },
+    {
+      "in": 1425859,
+      "str": {
+        "pre": 0,
+        "str": "riemannHypothesis"
+      }
+    }
+  ],
+  "levels": [],
+  "constant_dependencies": [
+    {
+      "id": 328854,
+      "name": "RiemannHypothesis",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 330748,
+      "name": "New.zeta_zeros_on_line",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 360928,
+      "name": "New.grh",
+      "body_in_this_bundle": false
+    }
+  ],
+  "internal_constants": [],
+  "external_constants": [
+    {
+      "id": 328854,
+      "name": "RiemannHypothesis"
+    },
+    {
+      "id": 330748,
+      "name": "New.zeta_zeros_on_line"
+    },
+    {
+      "id": 360928,
+      "name": "New.grh"
+    }
+  ],
+  "declaration": {
+    "thm": {
+      "all": [
+        1425859
+      ],
+      "levelParams": [],
+      "name": 1425859,
+      "type": 80683113,
+      "value": 80683116
+    }
+  }
+}

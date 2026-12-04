@@ -1,0 +1,178 @@
+[
+  {
+    "name": "New.zeta_zeros_on_line",
+    "name_id": 330748,
+    "type": 6352848,
+    "value": 6353722,
+    "ordinal": 364216796,
+    "sha256": "6c8b4a6b3e33cba42d16f00df7fe2506b2a89ee9b283b56d6bcc63c6d7260fdb",
+    "expressions": 2247,
+    "kinds": [
+      "app",
+      "bvar",
+      "const",
+      "forallE",
+      "lam",
+      "letE",
+      "natVal",
+      "sort"
+    ],
+    "levels": [
+      "succ"
+    ],
+    "New_dependencies": [
+      {
+        "id": 330749,
+        "name": "New.zeta_zeros_on_line._proof_1_2",
+        "body_in_this_bundle": false
+      },
+      {
+        "id": 334312,
+        "name": "New.zeta_zeros_on_line._proof_1_3",
+        "body_in_this_bundle": false
+      },
+      {
+        "id": 334314,
+        "name": "New.zeta_zeros_on_line._proof_1_4",
+        "body_in_this_bundle": false
+      }
+    ]
+  },
+  {
+    "name": "New.zeros_on_line",
+    "name_id": 1425867,
+    "type": 80683445,
+    "value": 80683947,
+    "ordinal": 4485863988,
+    "sha256": "7298013068b18a3acf081e4959071b5a0b2f1d43c81c3ae5f097acdb86fa6086",
+    "expressions": 2005,
+    "kinds": [
+      "app",
+      "bvar",
+      "const",
+      "forallE",
+      "lam",
+      "letE",
+      "natVal",
+      "sort"
+    ],
+    "levels": [
+      "succ"
+    ],
+    "New_dependencies": [
+      {
+        "id": 1041886,
+        "name": "New.gammaFactor_eq_zero_or_LFunction_one_sub_eq_zero",
+        "body_in_this_bundle": false
+      },
+      {
+        "id": 1425868,
+        "name": "New.zeros_on_line._proof_1_3",
+        "body_in_this_bundle": false
+      }
+    ]
+  },
+  {
+    "name": "riemannHypothesis",
+    "name_id": 1425859,
+    "type": 80683113,
+    "value": 80683116,
+    "ordinal": 4485815891,
+    "sha256": "25cac843b702fe60ffcb801d8e0b66ba974aae18b4ad7b0e9cd46808a777478a",
+    "expressions": 4,
+    "kinds": [
+      "app",
+      "const"
+    ],
+    "levels": [],
+    "New_dependencies": [
+      {
+        "id": 330748,
+        "name": "New.zeta_zeros_on_line",
+        "body_in_this_bundle": false
+      },
+      {
+        "id": 360928,
+        "name": "New.grh",
+        "body_in_this_bundle": false
+      }
+    ]
+  },
+  {
+    "name": "riemannZeta_eq_zero_re",
+    "name_id": 1425860,
+    "type": 6352847,
+    "value": 80683117,
+    "ordinal": 4485816093,
+    "sha256": "3d3c25722ac0b0faab390843864b2e0d4ccb51c0d3e67a6d8772c9de8d331e3d",
+    "expressions": 2,
+    "kinds": [
+      "const"
+    ],
+    "levels": [],
+    "New_dependencies": []
+  },
+  {
+    "name": "LFunction_ne_zero_of_half_lt_re",
+    "name_id": 1425861,
+    "type": 6352846,
+    "value": 80683115,
+    "ordinal": 4485816254,
+    "sha256": "135aff5d0159ac3bc1ce74d67927610fa4e272378d97e7d2991ff38b0763ef44",
+    "expressions": 2,
+    "kinds": [
+      "const"
+    ],
+    "levels": [],
+    "New_dependencies": [
+      {
+        "id": 360928,
+        "name": "New.grh",
+        "body_in_this_bundle": false
+      }
+    ]
+  },
+  {
+    "name": "LFunction_eq_zero_re",
+    "name_id": 1425876,
+    "type": 80683444,
+    "value": 80683949,
+    "ordinal": 4485864241,
+    "sha256": "b4f7470682fa8b0a6a6f1e4b16b4b8a26c722786dae571ba7f04292c2e3abf1b",
+    "expressions": 4,
+    "kinds": [
+      "app",
+      "const"
+    ],
+    "levels": [],
+    "New_dependencies": [
+      {
+        "id": 360928,
+        "name": "New.grh",
+        "body_in_this_bundle": false
+      },
+      {
+        "id": 1425867,
+        "name": "New.zeros_on_line",
+        "body_in_this_bundle": false
+      }
+    ]
+  },
+  {
+    "name": "LFunction_eq_zero_re_of_isPrimitive",
+    "name_id": 1425882,
+    "type": 80683961,
+    "value": 80683969,
+    "ordinal": 4485866581,
+    "sha256": "d1fd3622d861d14dcd8dac504c32ad7e5510b2a1ccd87ac579183228098d1e1b",
+    "expressions": 42,
+    "kinds": [
+      "app",
+      "bvar",
+      "const",
+      "lam"
+    ],
+    "levels": [],
+    "New_dependencies": []
+  }
+]

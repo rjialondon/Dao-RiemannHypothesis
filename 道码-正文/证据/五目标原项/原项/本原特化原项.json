@@ -1,0 +1,654 @@
+{
+  "source_path": "/private/tmp/diwan-rh-fullcheck-nnkmKW/readable-solution.ndjson",
+  "declarations": [
+    {
+      "thm": {
+        "all": [
+          1425882
+        ],
+        "levelParams": [],
+        "name": 1425882,
+        "type": 80683961,
+        "value": 80683969
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "bvar": 0,
+      "ie": 1
+    },
+    {
+      "bvar": 1,
+      "ie": 2
+    },
+    {
+      "bvar": 2,
+      "ie": 13
+    },
+    {
+      "bvar": 3,
+      "ie": 25
+    },
+    {
+      "const": {
+        "name": 53,
+        "us": []
+      },
+      "ie": 224
+    },
+    {
+      "const": {
+        "name": 4789,
+        "us": [
+          0
+        ]
+      },
+      "ie": 36046
+    },
+    {
+      "app": {
+        "arg": 224,
+        "fn": 36046
+      },
+      "ie": 36047
+    },
+    {
+      "const": {
+        "name": 11902,
+        "us": []
+      },
+      "ie": 101244
+    },
+    {
+      "const": {
+        "name": 4118,
+        "us": [
+          0
+        ]
+      },
+      "ie": 101248
+    },
+    {
+      "app": {
+        "arg": 224,
+        "fn": 101248
+      },
+      "ie": 101249
+    },
+    {
+      "app": {
+        "arg": 101244,
+        "fn": 101249
+      },
+      "ie": 102833
+    },
+    {
+      "const": {
+        "name": 23796,
+        "us": []
+      },
+      "ie": 249657
+    },
+    {
+      "const": {
+        "name": 4229,
+        "us": [
+          0
+        ]
+      },
+      "ie": 334979
+    },
+    {
+      "const": {
+        "name": 28870,
+        "us": [
+          0
+        ]
+      },
+      "ie": 564000
+    },
+    {
+      "const": {
+        "name": 21697,
+        "us": [
+          0
+        ]
+      },
+      "ie": 569539
+    },
+    {
+      "const": {
+        "name": 62926,
+        "us": []
+      },
+      "ie": 762227
+    },
+    {
+      "app": {
+        "arg": 249657,
+        "fn": 334979
+      },
+      "ie": 2253076
+    },
+    {
+      "app": {
+        "arg": 762227,
+        "fn": 2253076
+      },
+      "ie": 2253077
+    },
+    {
+      "app": {
+        "arg": 249657,
+        "fn": 564000
+      },
+      "ie": 2254382
+    },
+    {
+      "app": {
+        "arg": 2253077,
+        "fn": 2254382
+      },
+      "ie": 2254383
+    },
+    {
+      "app": {
+        "arg": 249657,
+        "fn": 569539
+      },
+      "ie": 3155165
+    },
+    {
+      "app": {
+        "arg": 2254383,
+        "fn": 3155165
+      },
+      "ie": 3155166
+    },
+    {
+      "app": {
+        "arg": 102833,
+        "fn": 36047
+      },
+      "ie": 5512052
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 5512052
+      },
+      "ie": 5512053
+    },
+    {
+      "const": {
+        "name": 328970,
+        "us": [
+          0
+        ]
+      },
+      "ie": 6172452
+    },
+    {
+      "app": {
+        "arg": 249657,
+        "fn": 6172452
+      },
+      "ie": 6172453
+    },
+    {
+      "app": {
+        "arg": 3155166,
+        "fn": 6172453
+      },
+      "ie": 6172454
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 6172454
+      },
+      "ie": 6172455
+    },
+    {
+      "const": {
+        "name": 1040730,
+        "us": [
+          0
+        ]
+      },
+      "ie": 44561959
+    },
+    {
+      "app": {
+        "arg": 249657,
+        "fn": 44561959
+      },
+      "ie": 44561960
+    },
+    {
+      "app": {
+        "arg": 3155166,
+        "fn": 44561960
+      },
+      "ie": 44561961
+    },
+    {
+      "app": {
+        "arg": 13,
+        "fn": 44561961
+      },
+      "ie": 44561962
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 44561962
+      },
+      "ie": 44561963
+    },
+    {
+      "const": {
+        "name": 1425877,
+        "us": []
+      },
+      "ie": 80683961
+    },
+    {
+      "const": {
+        "name": 1425876,
+        "us": []
+      },
+      "ie": 80683962
+    },
+    {
+      "app": {
+        "arg": 25,
+        "fn": 80683962
+      },
+      "ie": 80683963
+    },
+    {
+      "app": {
+        "arg": 13,
+        "fn": 80683963
+      },
+      "ie": 80683964
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 80683964
+      },
+      "ie": 80683965
+    },
+    {
+      "ie": 80683966,
+      "lam": {
+        "binderInfo": "default",
+        "body": 80683965,
+        "name": 1425888,
+        "type": 44561963
+      }
+    },
+    {
+      "ie": 80683967,
+      "lam": {
+        "binderInfo": "default",
+        "body": 80683966,
+        "name": 301815,
+        "type": 6172455
+      }
+    },
+    {
+      "ie": 80683968,
+      "lam": {
+        "binderInfo": "default",
+        "body": 80683967,
+        "name": 1425887,
+        "type": 5512053
+      }
+    },
+    {
+      "ie": 80683969,
+      "lam": {
+        "binderInfo": "default",
+        "body": 80683968,
+        "name": 4863,
+        "type": 224
+      }
+    }
+  ],
+  "names": [
+    {
+      "in": 53,
+      "str": {
+        "pre": 0,
+        "str": "Nat"
+      }
+    },
+    {
+      "in": 61,
+      "str": {
+        "pre": 0,
+        "str": "x"
+      }
+    },
+    {
+      "in": 62,
+      "str": {
+        "pre": 61,
+        "str": "_@"
+      }
+    },
+    {
+      "in": 3960,
+      "str": {
+        "pre": 0,
+        "str": "Field"
+      }
+    },
+    {
+      "in": 4114,
+      "str": {
+        "pre": 0,
+        "str": "MulZeroClass"
+      }
+    },
+    {
+      "in": 4118,
+      "str": {
+        "pre": 4114,
+        "str": "toZero"
+      }
+    },
+    {
+      "in": 4222,
+      "str": {
+        "pre": 0,
+        "str": "Semifield"
+      }
+    },
+    {
+      "in": 4229,
+      "str": {
+        "pre": 3960,
+        "str": "toSemifield"
+      }
+    },
+    {
+      "in": 4789,
+      "str": {
+        "pre": 0,
+        "str": "NeZero"
+      }
+    },
+    {
+      "in": 4863,
+      "str": {
+        "pre": 0,
+        "str": "N"
+      }
+    },
+    {
+      "in": 11902,
+      "str": {
+        "pre": 53,
+        "str": "instMulZeroClass"
+      }
+    },
+    {
+      "in": 21433,
+      "str": {
+        "pre": 0,
+        "str": "CommGroupWithZero"
+      }
+    },
+    {
+      "in": 21697,
+      "str": {
+        "pre": 21433,
+        "str": "toCommMonoidWithZero"
+      }
+    },
+    {
+      "in": 23796,
+      "str": {
+        "pre": 0,
+        "str": "Complex"
+      }
+    },
+    {
+      "in": 28870,
+      "str": {
+        "pre": 4222,
+        "str": "toCommGroupWithZero"
+      }
+    },
+    {
+      "in": 62926,
+      "str": {
+        "pre": 23796,
+        "str": "instField"
+      }
+    },
+    {
+      "in": 301815,
+      "str": {
+        "pre": 0,
+        "str": "χ"
+      }
+    },
+    {
+      "in": 328970,
+      "str": {
+        "pre": 0,
+        "str": "DirichletCharacter"
+      }
+    },
+    {
+      "in": 1040730,
+      "str": {
+        "pre": 328970,
+        "str": "IsPrimitive"
+      }
+    },
+    {
+      "in": 1425876,
+      "str": {
+        "pre": 0,
+        "str": "LFunction_eq_zero_re"
+      }
+    },
+    {
+      "in": 1425877,
+      "str": {
+        "pre": 0,
+        "str": "PrimitiveDirichletLZerosOnLine"
+      }
+    },
+    {
+      "in": 1425882,
+      "str": {
+        "pre": 0,
+        "str": "LFunction_eq_zero_re_of_isPrimitive"
+      }
+    },
+    {
+      "in": 1425883,
+      "str": {
+        "pre": 62,
+        "str": "Main"
+      }
+    },
+    {
+      "in": 1425884,
+      "num": {
+        "i": 1798862802,
+        "pre": 1425883
+      }
+    },
+    {
+      "in": 1425885,
+      "str": {
+        "pre": 1425884,
+        "str": "_hygCtx"
+      }
+    },
+    {
+      "in": 1425886,
+      "str": {
+        "pre": 1425885,
+        "str": "_hyg"
+      }
+    },
+    {
+      "in": 1425887,
+      "num": {
+        "i": 6,
+        "pre": 1425886
+      }
+    },
+    {
+      "in": 1425888,
+      "num": {
+        "i": 9,
+        "pre": 1425886
+      }
+    }
+  ],
+  "levels": [],
+  "constant_dependencies": [
+    {
+      "id": 53,
+      "name": "Nat",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 4118,
+      "name": "MulZeroClass.toZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 4229,
+      "name": "Field.toSemifield",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 4789,
+      "name": "NeZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 11902,
+      "name": "Nat.instMulZeroClass",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 21697,
+      "name": "CommGroupWithZero.toCommMonoidWithZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 23796,
+      "name": "Complex",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 28870,
+      "name": "Semifield.toCommGroupWithZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 62926,
+      "name": "Complex.instField",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 328970,
+      "name": "DirichletCharacter",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1040730,
+      "name": "DirichletCharacter.IsPrimitive",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1425876,
+      "name": "LFunction_eq_zero_re",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1425877,
+      "name": "PrimitiveDirichletLZerosOnLine",
+      "body_in_this_bundle": false
+    }
+  ],
+  "internal_constants": [],
+  "external_constants": [
+    {
+      "id": 53,
+      "name": "Nat"
+    },
+    {
+      "id": 4118,
+      "name": "MulZeroClass.toZero"
+    },
+    {
+      "id": 4229,
+      "name": "Field.toSemifield"
+    },
+    {
+      "id": 4789,
+      "name": "NeZero"
+    },
+    {
+      "id": 11902,
+      "name": "Nat.instMulZeroClass"
+    },
+    {
+      "id": 21697,
+      "name": "CommGroupWithZero.toCommMonoidWithZero"
+    },
+    {
+      "id": 23796,
+      "name": "Complex"
+    },
+    {
+      "id": 28870,
+      "name": "Semifield.toCommGroupWithZero"
+    },
+    {
+      "id": 62926,
+      "name": "Complex.instField"
+    },
+    {
+      "id": 328970,
+      "name": "DirichletCharacter"
+    },
+    {
+      "id": 1040730,
+      "name": "DirichletCharacter.IsPrimitive"
+    },
+    {
+      "id": 1425876,
+      "name": "LFunction_eq_zero_re"
+    },
+    {
+      "id": 1425877,
+      "name": "PrimitiveDirichletLZerosOnLine"
+    }
+  ],
+  "declaration": {
+    "thm": {
+      "all": [
+        1425882
+      ],
+      "levelParams": [],
+      "name": 1425882,
+      "type": 80683961,
+      "value": 80683969
+    }
+  }
+}

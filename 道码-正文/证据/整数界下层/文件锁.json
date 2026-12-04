@@ -1,0 +1,129 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4453,
+      "sha256": "54318bdea8c300a5945012a7030c1095a00d949e839c196f7fff852226e588b2"
+    },
+    {
+      "path": "上下原项并账.json",
+      "bytes": 456,
+      "sha256": "9385fca0f59df2928c85edd10959bd1eae570db7e3934319c191d8188c821d13"
+    },
+    {
+      "path": "二十五图原编号合并.json",
+      "bytes": 7598098,
+      "sha256": "921dac42a646a257d77774436a802a82ae93777a3acffb00bcbed783316fc9dd"
+    },
+    {
+      "path": "原流提取回单.json",
+      "bytes": 44036,
+      "sha256": "3aa9b9cbf7e2b4413989574a97e4c6d5f4b4e0b01e9febea7e7c73a48cc23750"
+    },
+    {
+      "path": "原项/余项绝对差界.json",
+      "bytes": 379929,
+      "sha256": "32aaec19f9ed6563a48dc3c09fb862dc49906d0f13a89d158796a5a03b2a2710"
+    },
+    {
+      "path": "原项/原数据存在.json",
+      "bytes": 555451,
+      "sha256": "5a5ffb8313b81022b3dc2d77f45acfbc381193122fd6be105c7b16563b9dc66a"
+    },
+    {
+      "path": "原项/地点计数系数.json",
+      "bytes": 15156,
+      "sha256": "4b0e55a0cf46492359bbe7436a1ddd10e51cc7a5820fe3419f93235a7738cde8"
+    },
+    {
+      "path": "原项/尺度存在匹配定义.json",
+      "bytes": 256285,
+      "sha256": "ea873993d0c853941ebc364e8439e78acb4b74f182910090b2897803e233ba3a"
+    },
+    {
+      "path": "原项/总余项等式.json",
+      "bytes": 87044,
+      "sha256": "49edbbbace76842ec9b9c6ff52d809ba767c304c6275942bd3cdac395de1ab72"
+    },
+    {
+      "path": "原项/星号不等式.json",
+      "bytes": 2909329,
+      "sha256": "27af1eaf76e0f1083b583879ef3e24f17cc3e83e941bcbf03543c285533d48a0"
+    },
+    {
+      "path": "原项/素数余项对数幂界.json",
+      "bytes": 180487,
+      "sha256": "bf562aaf44ccf31631a2baa38c034c566a084e42f6538e2326760957af85d2e8"
+    },
+    {
+      "path": "合订.stdout.json",
+      "bytes": 2426285,
+      "sha256": "2c9ee9bdb955d0937dac18efecba893f3ec49781c5ccc32a979caaaf413cace6"
+    },
+    {
+      "path": "合订复验配置.json",
+      "bytes": 8521,
+      "sha256": "58298df2b20e8a668ef7cdc9fef6c3380375401a6981577f0b90c2e9ff228006"
+    },
+    {
+      "path": "回单.json",
+      "bytes": 628690,
+      "sha256": "20538b7cfbb33b045e4d5f1b89d4f7d7f95d1a141801c6ae435f79c1a440ffe3"
+    },
+    {
+      "path": "待迁常量.json",
+      "bytes": 1299118,
+      "sha256": "6aacaff5b5a186e9fe63f3dbb3c91111303e4d0d29841db97c41896b97ed9445"
+    },
+    {
+      "path": "独立构图与原调用.json",
+      "bytes": 25511,
+      "sha256": "4b47c00e653f6b85de3055e347451d208c16efe1bf930b95a25776980341bb32"
+    },
+    {
+      "path": "编号/余项绝对差界.json",
+      "bytes": 39312,
+      "sha256": "4762c9b8c46c0dc057a5474e7e5b73f28d3dcd5218fb3506f0371d6b47f37e3c"
+    },
+    {
+      "path": "编号/原数据存在.json",
+      "bytes": 67071,
+      "sha256": "3af6aed2971cdab261e6fcc28b976b7e90391d14cfc0641b1fd9a4f86ad3fe12"
+    },
+    {
+      "path": "编号/地点计数系数.json",
+      "bytes": 1755,
+      "sha256": "57496767bae81a056dd3e3365b552b4b5ad932f33fd5336479de3a178cc2f7a1"
+    },
+    {
+      "path": "编号/尺度存在匹配定义.json",
+      "bytes": 31857,
+      "sha256": "37e836e23b56b934a3db4ad281fc414bd7c6f6e5c38fe049832667e9e47e8c10"
+    },
+    {
+      "path": "编号/总余项等式.json",
+      "bytes": 9138,
+      "sha256": "6c55cc6a637fd976e85ca93a50286daac193e58e187717afe99ea92378cbff1f"
+    },
+    {
+      "path": "编号/星号不等式.json",
+      "bytes": 366373,
+      "sha256": "f5dc534e1a3b206b150897297a3268d4d96a59b10c7d1542b91df60aef16f580"
+    },
+    {
+      "path": "编号/素数余项对数幂界.json",
+      "bytes": 17593,
+      "sha256": "f0e56ba66abd8342bd6f256b8ceb7b2be9345bcf4f0b23e83734b4776d9dd4a9"
+    },
+    {
+      "path": "编译前源锁.json",
+      "bytes": 4091,
+      "sha256": "343ac96811ef36fddbde2d78baf8ef5177a7d712af42e9678527ceb330fdf239"
+    },
+    {
+      "path": "编译回单.json",
+      "bytes": 1690,
+      "sha256": "981c12fbc27a8db6c8a460544cab100199a81d65b731c47b33bb0c70f39ecd13"
+    }
+  ]
+}

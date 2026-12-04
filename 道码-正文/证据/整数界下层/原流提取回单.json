@@ -1,0 +1,1953 @@
+{
+  "scope": "七条原声明精确闭包与二十五图合并",
+  "source_sha256_previously_frozen": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "full_sha_recomputed": false,
+  "target_records_verified": [
+    {
+      "name_id": 793829,
+      "name": "New.eventually_exists_data",
+      "kind": "thm",
+      "byte_offset": 1264633814,
+      "line": null,
+      "record_sha256": "d0e366a926e76fe30c075012f1459b4d1a58f2e665c15fc68cdb4831dfcd1378",
+      "metadata": {
+        "all": [
+          793829
+        ],
+        "levelParams": [],
+        "name": 793829,
+        "type": 22321573,
+        "value": 22324919
+      },
+      "original_record": {
+        "thm": {
+          "all": [
+            793829
+          ],
+          "levelParams": [],
+          "name": 793829,
+          "type": 22321573,
+          "value": 22324919
+        }
+      },
+      "member_field": null,
+      "member_index": null,
+      "body_in_extracted_bundle": false,
+      "internal_this_bundle": false,
+      "metadata_reused_from_previous_737": false,
+      "original_record_verified_at_byte_offset": true,
+      "dao_status": "外部声明未迁/待接核"
+    },
+    {
+      "name_id": 793850,
+      "name": "New.eventually_exists_data_scales.match_1_1",
+      "kind": "def",
+      "byte_offset": 1264714014,
+      "line": null,
+      "record_sha256": "6e8659e81ecc69f1e29e69b6d0316e40bc4d39c5c55be8d67be9a185a21227a1",
+      "metadata": {
+        "all": [
+          793850
+        ],
+        "hints": "abbrev",
+        "levelParams": [],
+        "name": 793850,
+        "safety": "safe",
+        "type": 22325265,
+        "value": 22326384
+      },
+      "original_record": {
+        "def": {
+          "all": [
+            793850
+          ],
+          "hints": "abbrev",
+          "levelParams": [],
+          "name": 793850,
+          "safety": "safe",
+          "type": 22325265,
+          "value": 22326384
+        }
+      },
+      "member_field": null,
+      "member_index": null,
+      "body_in_extracted_bundle": false,
+      "internal_this_bundle": false,
+      "metadata_reused_from_previous_737": false,
+      "original_record_verified_at_byte_offset": true,
+      "dao_status": "外部声明未迁/待接核"
+    },
+    {
+      "name_id": 464280,
+      "name": "New.eventually_abs_primeRemainder_le",
+      "kind": "thm",
+      "byte_offset": 554517791,
+      "line": null,
+      "record_sha256": "fdf8f33d423c9bfbf6b268113b898aea76b8824fb043d788ba65812c1894f02e",
+      "metadata": {
+        "all": [
+          464280
+        ],
+        "levelParams": [],
+        "name": 464280,
+        "type": 9772009,
+        "value": 9772405
+      },
+      "original_record": {
+        "thm": {
+          "all": [
+            464280
+          ],
+          "levelParams": [],
+          "name": 464280,
+          "type": 9772009,
+          "value": 9772405
+        }
+      },
+      "member_field": null,
+      "member_index": null,
+      "body_in_extracted_bundle": false,
+      "internal_this_bundle": false,
+      "metadata_reused_from_previous_737": false,
+      "original_record_verified_at_byte_offset": true,
+      "dao_status": "外部声明未迁/待接核"
+    },
+    {
+      "name_id": 1036923,
+      "name": "New.star_inequality",
+      "kind": "thm",
+      "byte_offset": 4477718831,
+      "line": null,
+      "record_sha256": "966465c16a4214986742027d102d967b9165607612768a593b2a608b17e720d3",
+      "metadata": {
+        "all": [
+          1036923
+        ],
+        "levelParams": [],
+        "name": 1036923,
+        "type": 80529793,
+        "value": 80536425
+      },
+      "original_record": {
+        "thm": {
+          "all": [
+            1036923
+          ],
+          "levelParams": [],
+          "name": 1036923,
+          "type": 80529793,
+          "value": 80536425
+        }
+      },
+      "member_field": null,
+      "member_index": null,
+      "body_in_extracted_bundle": false,
+      "internal_this_bundle": false,
+      "metadata_reused_from_previous_737": false,
+      "original_record_verified_at_byte_offset": true,
+      "dao_status": "外部声明未迁/待接核"
+    },
+    {
+      "name_id": 1424106,
+      "name": "New.Data.totalRemainder_eq",
+      "kind": "thm",
+      "byte_offset": 4478391638,
+      "line": null,
+      "record_sha256": "e9576345b3de8843be4a5b4ee4580c8c8c00fd3d86bb47c253dc8f2d9e1ce09e",
+      "metadata": {
+        "all": [
+          1424106
+        ],
+        "levelParams": [],
+        "name": 1424106,
+        "type": 80548696,
+        "value": 80548835
+      },
+      "original_record": {
+        "thm": {
+          "all": [
+            1424106
+          ],
+          "levelParams": [],
+          "name": 1424106,
+          "type": 80548696,
+          "value": 80548835
+        }
+      },
+      "member_field": null,
+      "member_index": null,
+      "body_in_extracted_bundle": false,
+      "internal_this_bundle": false,
+      "metadata_reused_from_previous_737": false,
+      "original_record_verified_at_byte_offset": true,
+      "dao_status": "外部声明未迁/待接核"
+    },
+    {
+      "name_id": 1424099,
+      "name": "New.Data.f_eq_card_aPlaces_mul",
+      "kind": "thm",
+      "byte_offset": 4478200135,
+      "line": null,
+      "record_sha256": "b2c00cae417c11ec315a086427b9278201b39fe4111d294ee00dd7d04081bc5f",
+      "metadata": {
+        "all": [
+          1424099
+        ],
+        "levelParams": [],
+        "name": 1424099,
+        "type": 80545210,
+        "value": 80545227
+      },
+      "original_record": {
+        "thm": {
+          "all": [
+            1424099
+          ],
+          "levelParams": [],
+          "name": 1424099,
+          "type": 80545210,
+          "value": 80545227
+        }
+      },
+      "member_field": null,
+      "member_index": null,
+      "body_in_extracted_bundle": false,
+      "internal_this_bundle": false,
+      "metadata_reused_from_previous_737": false,
+      "original_record_verified_at_byte_offset": true,
+      "dao_status": "外部声明未迁/待接核"
+    },
+    {
+      "name_id": 462330,
+      "name": "New.abs_primeRemainder_sub_le",
+      "kind": "thm",
+      "byte_offset": 548191676,
+      "line": null,
+      "record_sha256": "baced38e3172f404fd0a3a4ba2e9faa81c06a1b5e51fc104da32c01c52c4112e",
+      "metadata": {
+        "all": [
+          462330
+        ],
+        "levelParams": [],
+        "name": 462330,
+        "type": 9651089,
+        "value": 9652131
+      },
+      "original_record": {
+        "thm": {
+          "all": [
+            462330
+          ],
+          "levelParams": [],
+          "name": 462330,
+          "type": 9651089,
+          "value": 9652131
+        }
+      },
+      "member_field": null,
+      "member_index": null,
+      "original_record_verified_at_byte_offset": true,
+      "body_in_extracted_bundle": false,
+      "internal_this_bundle": false,
+      "metadata_reused_from_previous_737": true,
+      "dao_status": "外部声明未迁/待接核"
+    }
+  ],
+  "twentyfive": {
+    "declarations": 25,
+    "expressions": 67688,
+    "names": 1912,
+    "levels": 3,
+    "constant_dependencies": 1190,
+    "internal_constants": 24,
+    "external_constants": 1166
+  },
+  "previous": {
+    "declarations": 18,
+    "expressions": 35383,
+    "names": 1382,
+    "levels": 3,
+    "constant_dependencies": 860,
+    "internal_constants": 17,
+    "external_constants": 843
+  },
+  "new_direct_constants": [
+    {
+      "id": 10,
+      "name": "Eq.rec",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 118,
+      "name": "Fin",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 160,
+      "name": "Unit",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1773,
+      "name": "HSMul.hSMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1779,
+      "name": "instHSMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1785,
+      "name": "NSMul.toSMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 2032,
+      "name": "mul_assoc",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 2169,
+      "name": "Subtype",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 2173,
+      "name": "Rat",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 3160,
+      "name": "funext",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 4033,
+      "name": "Max.max",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 4871,
+      "name": "PosMulReflectLT",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5154,
+      "name": "Iff.of_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5610,
+      "name": "zero_lt_one",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 6515,
+      "name": "PosMulStrictMono.toPosMulMono",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 6664,
+      "name": "le_of_mul_le_mul_left",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 6766,
+      "name": "SubtractionMonoid.toSubNegMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 6833,
+      "name": "SubtractionCommMonoid.toAddCommMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 7801,
+      "name": "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 11472,
+      "name": "Units",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 11647,
+      "name": "AddMonoid.toNSMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 12631,
+      "name": "AddCommGroup.toAddCommMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 13564,
+      "name": "Pi.addCommMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 13648,
+      "name": "Pi.instOne",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 13758,
+      "name": "Pi.addCommGroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 21366,
+      "name": "Int.instMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 21856,
+      "name": "abs_of_nonneg",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 22096,
+      "name": "Rat.instField",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 23637,
+      "name": "abs_mul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 23700,
+      "name": "abs_of_pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 23870,
+      "name": "Set.range",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 23969,
+      "name": "Top.top",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 24040,
+      "name": "iSup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 26186,
+      "name": "Set.iUnion",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 29045,
+      "name": "Units.instOne",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 29376,
+      "name": "Units.instGroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 30708,
+      "name": "Complex.instAdd",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 30910,
+      "name": "nsmul_eq_mul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 31383,
+      "name": "add_sub_cancel_right",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 32016,
+      "name": "Complex.instCommSemiring",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 32118,
+      "name": "RingEquiv",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 38828,
+      "name": "sub_sub_sub_cancel_right",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 40929,
+      "name": "Real.instMax",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 42285,
+      "name": "Filter.Tendsto",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 44417,
+      "name": "Fintype.card",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 46154,
+      "name": "Fin.fintype",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 46816,
+      "name": "Norm.norm",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 47505,
+      "name": "add_nonneg",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 48868,
+      "name": "Set.Ioi",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 48920,
+      "name": "ConditionallyCompletePartialOrder.toConditionallyCompletePartialOrderSup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 48923,
+      "name": "ConditionallyCompleteLattice.toConditionallyCompletePartialOrder",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 48955,
+      "name": "CompleteLattice.toConditionallyCompleteLattice",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 49113,
+      "name": "Set.image",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 51631,
+      "name": "ConditionallyCompletePartialOrderSup.toSupSet",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 51821,
+      "name": "Set.Ioc",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 54704,
+      "name": "UniformSpace.toTopologicalSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 54705,
+      "name": "PseudoMetricSpace.toUniformSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 54706,
+      "name": "Real.pseudoMetricSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 56203,
+      "name": "instNoMaxOrderOfNontrivial",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 57449,
+      "name": "Nat.cast_pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 60122,
+      "name": "instOrderTopologyReal",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 60285,
+      "name": "IsTopologicalSemiring.toContinuousMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 60546,
+      "name": "IsTopologicalRing.toIsTopologicalSemiring",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 60547,
+      "name": "instSeparatelyContinuousMulOfContinuousMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 62186,
+      "name": "instIsTopologicalRingReal",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 62711,
+      "name": "Complex.instNontrivial",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 62906,
+      "name": "Real.instSemigroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 63597,
+      "name": "NormedAddCommGroup.toAddCommGroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 63598,
+      "name": "NormedAddCommGroup.toSeminormedAddCommGroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 67326,
+      "name": "Fintype.card_fin",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 79485,
+      "name": "Finset.sum_const",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 84038,
+      "name": "T5Space.toT1Space",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 84393,
+      "name": "iSup_congr_Prop",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 86290,
+      "name": "IsTopologicalAddGroup.to_continuousSub",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 86297,
+      "name": "instIsTopologicalAddGroupReal",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 86972,
+      "name": "RingHom.id",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 90964,
+      "name": "instCountableNat",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 94282,
+      "name": "Finset.Icc",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 94327,
+      "name": "Nat.instLocallyFiniteOrder",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 96131,
+      "name": "LinearMap",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 96382,
+      "name": "Matrix",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 97269,
+      "name": "Pi.Function.module",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 97377,
+      "name": "Semiring.toModule",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 97431,
+      "name": "MeasureTheory.Measure.restrict",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 97435,
+      "name": "LinearMap.instFunLike",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 99186,
+      "name": "Real.measurableSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 99350,
+      "name": "MeasureTheory.MeasureSpace.toMeasurableSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 99351,
+      "name": "MeasureTheory.MeasureSpace.volume",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 99374,
+      "name": "Real.norm",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 99632,
+      "name": "Real.metricSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 99635,
+      "name": "Real.norm_eq_abs",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 99636,
+      "name": "Real.normedAddCommGroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 99931,
+      "name": "Real.instRCLike",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 99982,
+      "name": "Submodule",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 100141,
+      "name": "Submodule.setLike",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 100252,
+      "name": "Submodule.span",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 100296,
+      "name": "Submodule.instTop",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 100338,
+      "name": "InnerProductSpace.toNormedSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 101147,
+      "name": "instDecidableEqFin",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 107052,
+      "name": "T6Space.toT5Space",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 107691,
+      "name": "instT6SpaceOfMetrizableSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 107728,
+      "name": "EMetricSpace.metrizableSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 107772,
+      "name": "MetricSpace.toEMetricSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 115002,
+      "name": "LinearIndependent",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 116238,
+      "name": "Submodule.completeLattice",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 116431,
+      "name": "Submodule.map",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 116499,
+      "name": "RingHomSurjective.ids",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 117026,
+      "name": "Finset.sum_sub_distrib",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 117040,
+      "name": "instDecidableEqSum",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 118308,
+      "name": "Submodule.addCommMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 118375,
+      "name": "Submodule.module",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 118410,
+      "name": "LinearMap.range",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 118746,
+      "name": "Submodule.map_top",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 119215,
+      "name": "Submodule.span_image",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 119897,
+      "name": "Module.finrank",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 119920,
+      "name": "Submodule.addCommGroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 120833,
+      "name": "Submodule.map.congr_simp",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 122100,
+      "name": "FiniteDimensional.finiteDimensional_submodule",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 146437,
+      "name": "commRing_strongRankCondition",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 148048,
+      "name": "PUnit.fintype",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 155915,
+      "name": "Complex.instRing",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 156397,
+      "name": "sub_le_sub_left",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 156537,
+      "name": "Complex.exp",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 159378,
+      "name": "pos_of_mul_pos_left",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 162689,
+      "name": "Real.exp_log",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 162839,
+      "name": "abs_div",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 165326,
+      "name": "Mathlib.Tactic.FieldSimp.NF.cons_pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 165810,
+      "name": "instNoTopOrderOfNoMaxOrder",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 171083,
+      "name": "RCLike.toInnerProductSpaceReal",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 171445,
+      "name": "DivisionRing.toRatAlgebra",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 171644,
+      "name": "Nat.abs_ofNat",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 174779,
+      "name": "Mathlib.Tactic.Ring.Common.inv_congr",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 174789,
+      "name": "Mathlib.Tactic.Ring.Common.inv_mul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 177463,
+      "name": "Real.borelSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 177464,
+      "name": "Real.measureSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 179913,
+      "name": "Filter.eventually_gt_atTop",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 180215,
+      "name": "Finset.countable",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 181614,
+      "name": "instSecondCountableTopologyReal",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 182012,
+      "name": "BorelSpace.opensMeasurable",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 184910,
+      "name": "measurable_id'",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 185402,
+      "name": "ContinuousSub.measurableSub₂",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 185558,
+      "name": "Measurable.fun_comp",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186104,
+      "name": "ContinuousMul.measurableMul₂",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186157,
+      "name": "ContinuousMul.measurableMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186219,
+      "name": "Measurable.fun_div",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186238,
+      "name": "measurableDiv₂_of_mul_inv",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186279,
+      "name": "ContinuousInv₀.measurableInv",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186289,
+      "name": "IsTopologicalDivisionRing.toContinuousInv₀",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186290,
+      "name": "instIsTopologicalDivisionRingReal",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186368,
+      "name": "Measurable.sub_const",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186379,
+      "name": "ContinuousSub.measurableSub",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 190719,
+      "name": "Nat.instMeasurableSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 195156,
+      "name": "MeasureTheory.integral",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 209408,
+      "name": "instInnerProductSpaceRealComplex",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 223288,
+      "name": "Measurable.pow_const",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 225779,
+      "name": "intervalIntegral",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 253169,
+      "name": "instFintypeSum",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 264631,
+      "name": "Matrix.semiring",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 267706,
+      "name": "instDecidableEqPUnit",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 275718,
+      "name": "Mathlib.Tactic.FieldSimp.le_eq_cancel_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 283467,
+      "name": "Set.uIoc",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 283497,
+      "name": "Set.uIoc_of_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 292503,
+      "name": "Measurable.exp",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 292507,
+      "name": "Monoid.measurablePow",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 304641,
+      "name": "Dvd.dvd.trans",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 308776,
+      "name": "intervalIntegral.norm_integral_le_of_norm_le_const",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 335440,
+      "name": "Real.tendsto_log_atTop",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 338807,
+      "name": "measurableDiv_of_mul_inv",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 344076,
+      "name": "Dvd.dvd.mul_right",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 349355,
+      "name": "Subgroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 349380,
+      "name": "Subgroup.instSetLike",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 349429,
+      "name": "Subgroup.toGroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 368111,
+      "name": "New.lambdaKResidueClass",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 368120,
+      "name": "New.lambdaKSum",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 369558,
+      "name": "New.logDerivMean",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 371347,
+      "name": "New.Parameters.dvd_q₀",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 371352,
+      "name": "New.Parameters.q₁",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 371446,
+      "name": "Mathlib.Meta.NormNum.isNat_dvd_true",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 386901,
+      "name": "IntermediateField",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 387190,
+      "name": "IntermediateField.instSetLike",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 387651,
+      "name": "IntermediateField.toField",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 449134,
+      "name": "intervalIntegral.integral_interval_sub_left",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 459019,
+      "name": "Measurable.nat_floor",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 459267,
+      "name": "Finset.instMeasurableSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 459283,
+      "name": "Measurable.of_discrete",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 459295,
+      "name": "MeasurableSingletonClass.toDiscreteMeasurableSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 459332,
+      "name": "Finset.instMeasurableSingletonClass",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 459341,
+      "name": "instDiscreteMeasurableSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 460255,
+      "name": "New.integral_primeRemainder",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 460684,
+      "name": "New.ofReal_re_logDerivMean_one",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 460739,
+      "name": "New.eventually_abs_le_inv_pow_of_transform",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 461122,
+      "name": "Measurable.fun_sub",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 461123,
+      "name": "Measurable.div_const",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 461124,
+      "name": "Measurable.log",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 461127,
+      "name": "New.countError",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 462189,
+      "name": "New.abs_countError_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 462205,
+      "name": "abs_pos_of_pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 462245,
+      "name": "New.primeRemainder_eq_integral_countError_sub",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 462295,
+      "name": "New.intervalIntegrable_countError_div_sq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 462342,
+      "name": "New.abs_primeRemainder_exp_sub_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 464266,
+      "name": "New.eventually_norm_logDerivMean_div_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 480528,
+      "name": "NumberField.RingOfIntegers",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 483427,
+      "name": "NumberField.to_charZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 483526,
+      "name": "New.Parameters.K",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 483527,
+      "name": "New.Parameters.E",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 483528,
+      "name": "New.Parameters.instFieldE",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 484121,
+      "name": "NumberField.InfinitePlace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 484268,
+      "name": "New.CMType.toNumberField",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 484269,
+      "name": "New.CMType.toIsCMField",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 498958,
+      "name": "Submodule.span_iUnion₂",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 509935,
+      "name": "NumberField.IsCMField.starRing",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 509953,
+      "name": "New.isIntegral_rat",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 520934,
+      "name": "Matrix.GeneralLinearGroup",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 567924,
+      "name": "LinearIndependent.fintype_card_le_finrank",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 570710,
+      "name": "New.QuadField.instNeZeroNat",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 570713,
+      "name": "New.QuadField.instFactEqNatHModOfNatOfPrimeSevenModEight",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 580188,
+      "name": "New.Parameters.instCMTypeE",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 587279,
+      "name": "CompleteLattice.toCompletePartialOrder",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 708443,
+      "name": "New.stdSpace",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 708621,
+      "name": "New.U",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 708678,
+      "name": "New.Gf",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 708805,
+      "name": "New.instGroupGf",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 718889,
+      "name": "New.Space.J",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 721008,
+      "name": "New.instTopologicalSpaceGf",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 723457,
+      "name": "New.instIsTopologicalGroupGf",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789711,
+      "name": "New.Parameters.numInfPlaces_E",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789757,
+      "name": "New.Parameters.constantBound",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789835,
+      "name": "New.Parameters.IsLargeScale",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789881,
+      "name": "New.Parameters.exists_eventually_isLargeScale",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789892,
+      "name": "New.Parameters.IsAdmissibleData",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789910,
+      "name": "New.Data.HasFields",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789922,
+      "name": "New.rpow_div_six_pow_six",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 790186,
+      "name": "New.Parameters.IsAdmissibleData.isLeast_b",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 790188,
+      "name": "New.Parameters.IsAdmissibleData.isLeast_r",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 790190,
+      "name": "New.Parameters.IsAdmissibleData.isLeast_m",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 790244,
+      "name": "New.eventually_exists_data_of_isAdmissibleData",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 790852,
+      "name": "New.exists_prime_modEq_one_log_mem",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 792061,
+      "name": "New.Parameters.IsLargeScale.exists_isAdmissibleData",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793823,
+      "name": "New.Data.HasFields.natX₁_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793824,
+      "name": "New.Data.HasFields.natX_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793825,
+      "name": "New.Data.HasFields.towerExp_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793826,
+      "name": "New.Data.HasFields.natB_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793827,
+      "name": "New.Data.HasFields.r_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793828,
+      "name": "New.Data.HasFields.m_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794044,
+      "name": "New.Data.instHasLogBoundExp",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794054,
+      "name": "New.Data.hasLogBound_mul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794083,
+      "name": "New.Data.instHasLogBoundOfNatRealIteEqBoolTrue",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794110,
+      "name": "New.Data.b",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794132,
+      "name": "New.Data.E",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794180,
+      "name": "New.Data.hasLogBound_add",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794226,
+      "name": "New.Data.instHasLogBoundHPowRealNatHMulCast",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794264,
+      "name": "New.Data.primeSum",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794266,
+      "name": "New.Data.mainPrimeSum",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794679,
+      "name": "New.Space.Form",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794701,
+      "name": "New.Data.t",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794702,
+      "name": "New.Data.n",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794703,
+      "name": "New.Data.InitIndex",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794704,
+      "name": "New.Data.X",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794706,
+      "name": "New.Data.RowIndex",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794707,
+      "name": "New.Data.instFintypeRowIndex",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794708,
+      "name": "New.Data.instDecidableEqRowIndex",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794729,
+      "name": "New.Data.Y",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794840,
+      "name": "New.Data.le_of_hasLogBound",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794846,
+      "name": "New.Data.instHasLogBoundHDivRealHAddOfInv",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794865,
+      "name": "New.Data.instHasLogLowerInvRealNegOfHasLogUpper",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794935,
+      "name": "New.Data.signsY",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794936,
+      "name": "New.instFintypeBlockIndex",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794960,
+      "name": "New.decEqBlockIndex",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 795072,
+      "name": "New.Data.spaceY",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 797155,
+      "name": "New.typeKernel",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 797166,
+      "name": "New.Data.paramW",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 797167,
+      "name": "New.Space.instAddCommGroupForm",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 797185,
+      "name": "New.Space.instModuleComplexForm",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 797217,
+      "name": "New.Data.principalForms",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 797332,
+      "name": "New.Data.chosenGL",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 798892,
+      "name": "New.Data.targetForms",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 798893,
+      "name": "New.Data.targetDim",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 798934,
+      "name": "New.WeylIndex",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 798942,
+      "name": "New.Data.columnCount",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 799030,
+      "name": "New.SmoothForm",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 799041,
+      "name": "New.Space.embFin",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 799049,
+      "name": "New.Space.weightRep",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 802686,
+      "name": "New.Data.lastEntry",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 802687,
+      "name": "New.Data.SourceForm",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 802791,
+      "name": "New.Data.ramifiedSourceForms",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 802908,
+      "name": "CompletePartialOrder.toSupSet",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 802915,
+      "name": "New.Data.normalizedPoincare",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 802974,
+      "name": "New.Data.errorUnit",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 803240,
+      "name": "New.Data.Twist.toTameChar",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 819620,
+      "name": "New.Data.columnsY",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 828159,
+      "name": "New.Data.hasLogBound_f",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 828202,
+      "name": "New.Data.instHasLogUpperAbsReal",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 828208,
+      "name": "New.Data.instHasLogUpperLogHAddRealMaxOfNatLogBHSubNegHMul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 831490,
+      "name": "New.Data.instHasLogBoundOfNatReal",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 831500,
+      "name": "New.Data.instHasLogUpperInvRealNegOfHasLogLower",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 896166,
+      "name": "New.Data.instFiniteComplexSubtypeFormERowIndexTypeKernelParamWMemSubmodulePrincipalForms",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 896520,
+      "name": "New.Data.hasGap_signsY_paramW",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 955165,
+      "name": "New.Data.levelPlaces",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033872,
+      "name": "New.Data.enough_forms",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033876,
+      "name": "New.Data.mainAmount",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033881,
+      "name": "New.Data.integralRamified",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033896,
+      "name": "New.LevelPlaces.LevelForm",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033909,
+      "name": "New.LevelPlaces.LevelForm.normSqAt",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033918,
+      "name": "New.Data.MFoldTwist",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033923,
+      "name": "New.Data.MFoldTwist.toTwist",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033924,
+      "name": "New.Data.instOneMFoldTwist",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033931,
+      "name": "New.Data.lastResidueLevel",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033973,
+      "name": "New.Data.lastLevelChar",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1033998,
+      "name": "New.LevelPlaces.instAddCommGroupLevelForm",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1034016,
+      "name": "New.LevelPlaces.instModuleComplexLevelForm",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1034024,
+      "name": "New.Data.Θ",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1036577,
+      "name": "New.Data.span_short_integralRamified_eq_top",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1036906,
+      "name": "Submodule.exists_fun_fin_finrank_span_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1036924,
+      "name": "New.star_inequality._simp_1_1",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1036925,
+      "name": "New.star_inequality._simp_1_2",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1036971,
+      "name": "New.TwistedLattice.CovolumeLe",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1037233,
+      "name": "New.Data.targetLattice",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1037410,
+      "name": "New.TwistedLattice.normSqAt",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1037472,
+      "name": "New.TwistedLattice.covolumeLe_of_normSqAt_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1037488,
+      "name": "New.Data.normSqAt_targetLattice",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1037517,
+      "name": "New.TwistedLattice.IndexLe",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1037526,
+      "name": "New.TwistedLattice.IndexLe.mono",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1037754,
+      "name": "New.Data.indexLe_normalizedPoincare",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1422358,
+      "name": "New.Data.integral_forms_long",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1423995,
+      "name": "New.Data.mainAmount_nonneg",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1423996,
+      "name": "New.star_inequality._proof_1_9",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1423997,
+      "name": "New.star_inequality._proof_1_14",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1424038,
+      "name": "New.Data.totalRemainder.eq_1",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1424063,
+      "name": "New.Data.sum_aPlaces_primeSum",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1424105,
+      "name": "New.Data.card_aPlaces_mul_mainPrimeSum",
+      "body_in_this_bundle": false
+    }
+  ],
+  "direct_declaration_records_verified": 1190,
+  "validation": [
+    {
+      "file": "新七图",
+      "original_records_verified": 36196,
+      "exact_reachable_closure": true,
+      "missing_edges": 0,
+      "extra_nodes": 0
+    },
+    {
+      "file": "twentyfive",
+      "original_records_verified": 69603,
+      "exact_reachable_closure": true,
+      "missing_edges": 0,
+      "extra_nodes": 0
+    }
+  ],
+  "seconds": 74.27634833403863,
+  "new_batch": {
+    "declarations": 7,
+    "expressions": 35010,
+    "names": 1185,
+    "levels": 1,
+    "constant_dependencies": 754,
+    "internal_constants": 0,
+    "external_constants": 754
+  }
+}

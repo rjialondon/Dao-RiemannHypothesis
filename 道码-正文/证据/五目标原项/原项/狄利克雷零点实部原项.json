@@ -1,0 +1,127 @@
+{
+  "source_path": "/private/tmp/diwan-rh-fullcheck-nnkmKW/readable-solution.ndjson",
+  "declarations": [
+    {
+      "thm": {
+        "all": [
+          1425876
+        ],
+        "levelParams": [],
+        "name": 1425876,
+        "type": 80683444,
+        "value": 80683949
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "const": {
+        "name": 360928,
+        "us": []
+      },
+      "ie": 80683115
+    },
+    {
+      "const": {
+        "name": 1425862,
+        "us": []
+      },
+      "ie": 80683444
+    },
+    {
+      "const": {
+        "name": 1425867,
+        "us": []
+      },
+      "ie": 80683948
+    },
+    {
+      "app": {
+        "arg": 80683115,
+        "fn": 80683948
+      },
+      "ie": 80683949
+    }
+  ],
+  "names": [
+    {
+      "in": 330747,
+      "str": {
+        "pre": 0,
+        "str": "New"
+      }
+    },
+    {
+      "in": 360928,
+      "str": {
+        "pre": 330747,
+        "str": "grh"
+      }
+    },
+    {
+      "in": 1425862,
+      "str": {
+        "pre": 0,
+        "str": "DirichletLZerosOnLine"
+      }
+    },
+    {
+      "in": 1425867,
+      "str": {
+        "pre": 330747,
+        "str": "zeros_on_line"
+      }
+    },
+    {
+      "in": 1425876,
+      "str": {
+        "pre": 0,
+        "str": "LFunction_eq_zero_re"
+      }
+    }
+  ],
+  "levels": [],
+  "constant_dependencies": [
+    {
+      "id": 360928,
+      "name": "New.grh",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1425862,
+      "name": "DirichletLZerosOnLine",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1425867,
+      "name": "New.zeros_on_line",
+      "body_in_this_bundle": false
+    }
+  ],
+  "internal_constants": [],
+  "external_constants": [
+    {
+      "id": 360928,
+      "name": "New.grh"
+    },
+    {
+      "id": 1425862,
+      "name": "DirichletLZerosOnLine"
+    },
+    {
+      "id": 1425867,
+      "name": "New.zeros_on_line"
+    }
+  ],
+  "declaration": {
+    "thm": {
+      "all": [
+        1425876
+      ],
+      "levelParams": [],
+      "name": 1425876,
+      "type": 80683444,
+      "value": 80683949
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "scope": "两次实际独件输出的完整声明名键联合账，New.grh共享一次",
+  "unique_declarations": 32,
+  "external_unique_names": 1198,
+  "shared_declaration": "New.grh",
+  "lower_stdout_sha256": "2c9ee9bdb955d0937dac18efecba893f3ec49781c5ccc32a979caaaf413cace6",
+  "top_stdout_sha256": "1cbb7164104c12b155814819826e79134996eff21bc5ba63b7968fccaa156c40",
+  "single_executable_from_this_union": false,
+  "complete_math_verified": false
+}

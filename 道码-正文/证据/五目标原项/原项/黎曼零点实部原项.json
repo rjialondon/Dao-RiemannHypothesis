@@ -1,0 +1,90 @@
+{
+  "source_path": "/private/tmp/diwan-rh-fullcheck-nnkmKW/readable-solution.ndjson",
+  "declarations": [
+    {
+      "thm": {
+        "all": [
+          1425860
+        ],
+        "levelParams": [],
+        "name": 1425860,
+        "type": 6352847,
+        "value": 80683117
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "const": {
+        "name": 328977,
+        "us": []
+      },
+      "ie": 6352847
+    },
+    {
+      "const": {
+        "name": 1425859,
+        "us": []
+      },
+      "ie": 80683117
+    }
+  ],
+  "names": [
+    {
+      "in": 328977,
+      "str": {
+        "pre": 0,
+        "str": "RiemannZetaZerosOnLine"
+      }
+    },
+    {
+      "in": 1425859,
+      "str": {
+        "pre": 0,
+        "str": "riemannHypothesis"
+      }
+    },
+    {
+      "in": 1425860,
+      "str": {
+        "pre": 0,
+        "str": "riemannZeta_eq_zero_re"
+      }
+    }
+  ],
+  "levels": [],
+  "constant_dependencies": [
+    {
+      "id": 328977,
+      "name": "RiemannZetaZerosOnLine",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1425859,
+      "name": "riemannHypothesis",
+      "body_in_this_bundle": false
+    }
+  ],
+  "internal_constants": [],
+  "external_constants": [
+    {
+      "id": 328977,
+      "name": "RiemannZetaZerosOnLine"
+    },
+    {
+      "id": 1425859,
+      "name": "riemannHypothesis"
+    }
+  ],
+  "declaration": {
+    "thm": {
+      "all": [
+        1425860
+      ],
+      "levelParams": [],
+      "name": 1425860,
+      "type": 6352847,
+      "value": 80683117
+    }
+  }
+}
