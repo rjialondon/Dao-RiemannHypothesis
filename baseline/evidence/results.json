@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "baseline_date": "2026-12-04",
+  "scope": "Two unchanged upstream checkers built locally, then five shared small inputs. No DaoCode checker or complete RH proof run.",
+  "host": {
+    "system": "macOS",
+    "version": "26.6.2",
+    "architecture": "arm64"
+  },
+  "original_receipts_not_published": {
+    "rust_sha256": "631c543b8076400d8e6dbf155e17e0ae529a900e9b997ebea7028587256caf74",
+    "lean_sha256": "4312447eecb3412bb1992b8a690bc08bfab0f7a15fa07fc453e40943c8471568"
+  },
+  "observations": [
+    {
+      "case": "identity-good",
+      "fixture_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "checkers": {
+        "rust": {
+          "exit_code": 0,
+          "expected_exit_code": 0,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:16:39.213976+00:00",
+          "elapsed_seconds": 0.005887,
+          "command": [
+            "<RUN_TMP>/rust/target/release/nanoda_bin",
+            "<RUN_TMP>/rust/configs/identity-good.json"
+          ],
+          "cwd": "<RUN_TMP>/rust/source",
+          "environment": {
+            "CARGO_HOME": "<RUN_TMP>/rust/cargo-home",
+            "CARGO_TARGET_DIR": "<RUN_TMP>/rust/target",
+            "CARGO_BUILD_JOBS": "2"
+          },
+          "stdout": "baseline/evidence/rust/identity-good.stdout.txt",
+          "stderr": "baseline/evidence/rust/identity-good.stderr.txt"
+        },
+        "lean": {
+          "exit_code": 0,
+          "expected_exit_code": 0,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:22:11.169721+00:00",
+          "elapsed_seconds": 0.008731,
+          "command": [
+            "<RUN_TMP>/lean/src/.lake/build/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<RUN_TMP>/lean/fixtures/identity-good.jsonl"
+          ],
+          "cwd": "<RUN_TMP>/lean/src",
+          "environment": {
+            "LEAN_NUM_THREADS": "1",
+            "TMPDIR": "<RUN_TMP>/lean"
+          },
+          "stdout": "baseline/evidence/lean/identity-good.stdout.txt",
+          "stderr": "baseline/evidence/lean/identity-good.stderr.txt"
+        }
+      }
+    },
+    {
+      "case": "identity-bad-proof",
+      "fixture_sha256": "bdc29fc60b14bcee37ad29404c91282769889ac3e7f95c8893549dd3655c30ab",
+      "checkers": {
+        "rust": {
+          "exit_code": 101,
+          "expected_exit_code": 101,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:16:39.220197+00:00",
+          "elapsed_seconds": 0.00564,
+          "command": [
+            "<RUN_TMP>/rust/target/release/nanoda_bin",
+            "<RUN_TMP>/rust/configs/identity-bad-proof.json"
+          ],
+          "cwd": "<RUN_TMP>/rust/source",
+          "environment": {
+            "CARGO_HOME": "<RUN_TMP>/rust/cargo-home",
+            "CARGO_TARGET_DIR": "<RUN_TMP>/rust/target",
+            "CARGO_BUILD_JOBS": "2"
+          },
+          "stdout": "baseline/evidence/rust/identity-bad-proof.stdout.txt",
+          "stderr": "baseline/evidence/rust/identity-bad-proof.stderr.txt"
+        },
+        "lean": {
+          "exit_code": 1,
+          "expected_exit_code": 1,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:22:11.179051+00:00",
+          "elapsed_seconds": 0.008404,
+          "command": [
+            "<RUN_TMP>/lean/src/.lake/build/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<RUN_TMP>/lean/fixtures/identity-bad-proof.jsonl"
+          ],
+          "cwd": "<RUN_TMP>/lean/src",
+          "environment": {
+            "LEAN_NUM_THREADS": "1",
+            "TMPDIR": "<RUN_TMP>/lean"
+          },
+          "stdout": "baseline/evidence/lean/identity-bad-proof.stdout.txt",
+          "stderr": "baseline/evidence/lean/identity-bad-proof.stderr.txt"
+        }
+      }
+    },
+    {
+      "case": "identity-unpermitted-axiom",
+      "fixture_sha256": "8bcdfe56717f90522515eaccf3cc4848dd756cb2b8f5c387b99c8e62913900ad",
+      "checkers": {
+        "rust": {
+          "exit_code": 1,
+          "expected_exit_code": 1,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:16:39.226117+00:00",
+          "elapsed_seconds": 0.005586,
+          "command": [
+            "<RUN_TMP>/rust/target/release/nanoda_bin",
+            "<RUN_TMP>/rust/configs/identity-unpermitted-axiom.json"
+          ],
+          "cwd": "<RUN_TMP>/rust/source",
+          "environment": {
+            "CARGO_HOME": "<RUN_TMP>/rust/cargo-home",
+            "CARGO_TARGET_DIR": "<RUN_TMP>/rust/target",
+            "CARGO_BUILD_JOBS": "2"
+          },
+          "stdout": "baseline/evidence/rust/identity-unpermitted-axiom.stdout.txt",
+          "stderr": "baseline/evidence/rust/identity-unpermitted-axiom.stderr.txt"
+        },
+        "lean": {
+          "exit_code": 2,
+          "expected_exit_code": 2,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:22:11.187956+00:00",
+          "elapsed_seconds": 0.007744,
+          "command": [
+            "<RUN_TMP>/lean/src/.lake/build/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<RUN_TMP>/lean/fixtures/identity-unpermitted-axiom.jsonl"
+          ],
+          "cwd": "<RUN_TMP>/lean/src",
+          "environment": {
+            "LEAN_NUM_THREADS": "1",
+            "TMPDIR": "<RUN_TMP>/lean"
+          },
+          "stdout": "baseline/evidence/lean/identity-unpermitted-axiom.stdout.txt",
+          "stderr": "baseline/evidence/lean/identity-unpermitted-axiom.stderr.txt"
+        }
+      }
+    },
+    {
+      "case": "upstream-punit-prefix",
+      "fixture_sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
+      "checkers": {
+        "rust": {
+          "exit_code": 0,
+          "expected_exit_code": 0,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:16:39.207229+00:00",
+          "elapsed_seconds": 0.006237,
+          "command": [
+            "<RUN_TMP>/rust/target/release/nanoda_bin",
+            "<RUN_TMP>/rust/configs/upstream-punit-prefix.json"
+          ],
+          "cwd": "<RUN_TMP>/rust/source",
+          "environment": {
+            "CARGO_HOME": "<RUN_TMP>/rust/cargo-home",
+            "CARGO_TARGET_DIR": "<RUN_TMP>/rust/target",
+            "CARGO_BUILD_JOBS": "2"
+          },
+          "stdout": "baseline/evidence/rust/upstream-punit-prefix.stdout.txt",
+          "stderr": "baseline/evidence/rust/upstream-punit-prefix.stderr.txt"
+        },
+        "lean": {
+          "exit_code": 0,
+          "expected_exit_code": 0,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:22:11.196231+00:00",
+          "elapsed_seconds": 0.007746,
+          "command": [
+            "<RUN_TMP>/lean/src/.lake/build/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<RUN_TMP>/lean/fixtures/upstream-punit-prefix.jsonl"
+          ],
+          "cwd": "<RUN_TMP>/lean/src",
+          "environment": {
+            "LEAN_NUM_THREADS": "1",
+            "TMPDIR": "<RUN_TMP>/lean"
+          },
+          "stdout": "baseline/evidence/lean/upstream-punit-prefix.stdout.txt",
+          "stderr": "baseline/evidence/lean/upstream-punit-prefix.stderr.txt"
+        }
+      }
+    },
+    {
+      "case": "upstream-proj-from-prop",
+      "fixture_sha256": "5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022",
+      "checkers": {
+        "rust": {
+          "exit_code": 101,
+          "expected_exit_code": 101,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:16:39.231970+00:00",
+          "elapsed_seconds": 0.005635,
+          "command": [
+            "<RUN_TMP>/rust/target/release/nanoda_bin",
+            "<RUN_TMP>/rust/configs/upstream-proj-from-prop.json"
+          ],
+          "cwd": "<RUN_TMP>/rust/source",
+          "environment": {
+            "CARGO_HOME": "<RUN_TMP>/rust/cargo-home",
+            "CARGO_TARGET_DIR": "<RUN_TMP>/rust/target",
+            "CARGO_BUILD_JOBS": "2"
+          },
+          "stdout": "baseline/evidence/rust/upstream-proj-from-prop.stdout.txt",
+          "stderr": "baseline/evidence/rust/upstream-proj-from-prop.stderr.txt"
+        },
+        "lean": {
+          "exit_code": 1,
+          "expected_exit_code": 1,
+          "timed_out": false,
+          "timeout_seconds": 30,
+          "started_utc": "2026-12-04T12:22:11.204635+00:00",
+          "elapsed_seconds": 0.00846,
+          "command": [
+            "<RUN_TMP>/lean/src/.lake/build/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<RUN_TMP>/lean/fixtures/upstream-proj-from-prop.jsonl"
+          ],
+          "cwd": "<RUN_TMP>/lean/src",
+          "environment": {
+            "LEAN_NUM_THREADS": "1",
+            "TMPDIR": "<RUN_TMP>/lean"
+          },
+          "stdout": "baseline/evidence/lean/upstream-proj-from-prop.stdout.txt",
+          "stderr": "baseline/evidence/lean/upstream-proj-from-prop.stderr.txt"
+        }
+      }
+    }
+  ]
+}

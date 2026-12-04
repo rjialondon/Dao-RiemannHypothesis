@@ -1,0 +1,3 @@
+con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s
+con-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.9%)
+con-leche: not implemented yet: non-standard axiom (unpermittedIdentity); con-leche does not support such axioms at the moment [at axiom unpermittedIdentity, fold position 12] (--verified) t=0.0s

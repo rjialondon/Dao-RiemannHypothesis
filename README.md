@@ -1,0 +1,48 @@
+# 道·黎曼猜想 · Dao-RiemannHypothesis
+
+逐步探索用道码（DaoCode）承接形式化证明核验：先核清一条小证明，固化源码、正反例和实测记录，再扩大规则与依赖。
+
+**当前基线：两份未改动的上游核验器已经在 macOS arm64 从源码构建，并检查了同一组五份小输入。道码核验器尚未实现，完整黎曼猜想证明尚未在本项目复跑。**
+
+This repository starts with a reproducible upstream-checker baseline for a future DaoCode implementation. It does not yet contain a DaoCode proof checker or a local verification of the complete Riemann Hypothesis proof.
+
+## Base：2026-12-04
+
+| 输入 | Rust / nanoda | Lean / con-leche |
+|---|---|---|
+| 正确恒等证明 `∀ p : Prop, p → p` | 接受，退出 0 | 接受，退出 0 |
+| 合法 PUnit 归纳族前缀 | 接受，退出 0 | 接受，退出 0 |
+| 只把恒等证明的 `value` 从 6 改为 0 | 类型不等，退出 101 | 类型不等，退出 1 |
+| 另加未许可公理 | 许可政策拒绝，退出 1 | 未支持，停止核验，退出 2 |
+| 上游非法 Prop 投影负例 | 拒绝，退出 101 | 拒绝，退出 1 |
+
+PUnit 的显示计数分别为 3 条常量声明和 1 个归纳声明块，不将计数口径混为一谈。Rust 的 101 是上游断言退出方式；Lean 的 2 表示不支持，不能解释为证明错误。
+
+两器是独立的证明检查器，**并非黎曼证明的 Rust／Lean 两种译本**：
+
+- [nanoda](https://github.com/ammkrn/nanoda_lib)，固定提交 `7aa17cf6d5aca6a298db935f5a317076db2d1e25`。
+- [con-leche](https://github.com/leanprover/con-leche)，固定提交 `f619b39396be03e2a51ee96aa9ff20f9df6f3b78`。
+
+## 查看与复跑
+
+- [五题定义与预期](baseline/cases.json)
+- [当次实测结果](baseline/evidence/results.json)
+- [日志来源与路径替换说明](baseline/evidence/provenance.json)
+- [构建、复跑与结果口径](docs/REPRODUCE.md)
+- [上游版本锁定](upstream/lock.json)
+- [分阶段路线](docs/ROADMAP.md)
+- [第三方归属](THIRD_PARTY.md)
+
+已准备好两份指定版本的可执行器时：
+
+```sh
+python3 tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-leche /path/to/con-leche
+```
+
+脚本检查输入 SHA256、实际退出码和关键诊断，保留完整新输出。它只编排运行；核验逻辑由 Rust／Lean 原器执行。
+
+公开仓保存小输入、日志、版本索引和复跑工具。原版源码快照、构建二进制、工具链、大缓存及含本机路径的原始回单保存在本地，不收入这份公开基线。
+
+## 成果怎么站稳
+
+每一步保留规则、源码、正确例、反例、实际输出、版本和未覆盖范围。数学对象按精确定义处理；近似数值相等不能充当证明中的相等。测试能发现错误，不自动构成核验器正确性的数学证明。

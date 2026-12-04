@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "rust": {
+    "repository": "https://github.com/ammkrn/nanoda_lib",
+    "commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+    "license": "Apache-2.0",
+    "cargo_version": "cargo 1.98.1 (797e8a9bc 2026-08-05) (Homebrew)",
+    "rustc_version": "rustc 1.98.1 (48a229cea 2026-09-01) (Homebrew)",
+    "build": [
+      "cargo",
+      "build",
+      "--release",
+      "--locked",
+      "--jobs",
+      "2"
+    ],
+    "binary_sha256_observed_macos_arm64": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "build_seconds_observed": 24.519557
+  },
+  "lean": {
+    "repository": "https://github.com/leanprover/con-leche",
+    "commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78",
+    "license": "Apache-2.0",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "official_macos_arm64_archive": "lean-4.36.0-darwin_aarch64.tar.zst",
+    "official_macos_arm64_archive_sha256": "49acada8749ad1343eff1224a3d2510ac61ed53363d37b5e738e8c587e7deabd",
+    "build": [
+      "lake",
+      "--no-cache",
+      "--no-ansi",
+      "--fail-fast",
+      "build",
+      "con-leche"
+    ],
+    "build_env": {
+      "LEAN_NUM_THREADS": "2"
+    },
+    "binary_sha256_observed_macos_arm64": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73",
+    "build_seconds_observed": 218.635723
+  },
+  "notes": "Binary hashes identify the observed local builds, not a promise of bit-reproducible builds on other paths or platforms. The two tools are independent checkers, not translations of the RH proof."
+}

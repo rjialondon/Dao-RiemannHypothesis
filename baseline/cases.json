@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "cases": [
+    {
+      "name": "identity-good",
+      "fixture": "baseline/fixtures/identity-good.jsonl",
+      "sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "expected": {
+        "rust": {
+          "exit_code": 0,
+          "stdout_contains": [
+            "Checked 1 declarations with no errors"
+          ]
+        },
+        "lean": {
+          "exit_code": 0,
+          "stdout_contains": [
+            "con-leche: accepted 1 declarations (--verified)"
+          ]
+        }
+      }
+    },
+    {
+      "name": "identity-bad-proof",
+      "fixture": "baseline/fixtures/identity-bad-proof.jsonl",
+      "sha256": "bdc29fc60b14bcee37ad29404c91282769889ac3e7f95c8893549dd3655c30ab",
+      "expected": {
+        "rust": {
+          "exit_code": 101,
+          "stderr_contains": [
+            "assertion failed: self.def_eq(u, v)"
+          ]
+        },
+        "lean": {
+          "exit_code": 1,
+          "stderr_contains": [
+            "con-leche: invalid: type mismatch in theorem identity"
+          ]
+        }
+      }
+    },
+    {
+      "name": "identity-unpermitted-axiom",
+      "fixture": "baseline/fixtures/identity-unpermitted-axiom.jsonl",
+      "sha256": "8bcdfe56717f90522515eaccf3cc4848dd756cb2b8f5c387b99c8e62913900ad",
+      "expected": {
+        "rust": {
+          "exit_code": 1,
+          "stderr_contains": [
+            "Error: export file declares unpermitted axiom \"unpermittedIdentity\""
+          ]
+        },
+        "lean": {
+          "exit_code": 2,
+          "stderr_contains": [
+            "con-leche: not implemented yet: non-standard axiom (unpermittedIdentity)"
+          ]
+        }
+      }
+    },
+    {
+      "name": "upstream-punit-prefix",
+      "fixture": "baseline/fixtures/upstream-punit-prefix.jsonl",
+      "sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
+      "expected": {
+        "rust": {
+          "exit_code": 0,
+          "stdout_contains": [
+            "Checked 3 declarations with no errors"
+          ]
+        },
+        "lean": {
+          "exit_code": 0,
+          "stdout_contains": [
+            "con-leche: accepted 1 declarations (--verified)"
+          ]
+        }
+      }
+    },
+    {
+      "name": "upstream-proj-from-prop",
+      "fixture": "baseline/fixtures/upstream-proj-from-prop.jsonl",
+      "sha256": "5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022",
+      "expected": {
+        "rust": {
+          "exit_code": 101,
+          "stderr_contains": [
+            "infer_proj prop"
+          ]
+        },
+        "lean": {
+          "exit_code": 1,
+          "stderr_contains": [
+            "con-leche: invalid: projection from a propositional structure must be a proposition"
+          ]
+        }
+      }
+    }
+  ]
+}

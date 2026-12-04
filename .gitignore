@@ -1,0 +1,18 @@
+# Public baseline is an explicit allowlist. Local source snapshots and archives stay local.
+/*
+!/.gitignore
+!/README.md
+!/THIRD_PARTY.md
+!/baseline/
+!/docs/
+!/upstream/
+!/tools/
+!/LICENSES/
+
+**/.DS_Store
+**/__pycache__/
+**/*.pyc
+**/.lake/
+**/target/
+**/bin/
+

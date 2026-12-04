@@ -1,0 +1,149 @@
+{
+  "policy": "Fixtures are byte-identical to the local baseline. Public logs only replace machine-specific absolute path prefixes; semantic output and exit codes are unchanged. Original receipts and raw logs remain local.",
+  "aliases": {
+    "<LOCAL_BASELINE>": "local baseline archive",
+    "<UPSTREAM_ROOT>": "local upstream source collection",
+    "<PROJECT_ROOT>": "local project root",
+    "<RUN_TMP>": "temporary build/test workspace"
+  },
+  "logs": [
+    {
+      "path": "baseline/evidence/rust/identity-good.stdout.txt",
+      "original_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+      "public_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/identity-good.stderr.txt",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/identity-good.stdout.txt",
+      "original_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+      "public_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/identity-good.stderr.txt",
+      "original_sha256": "2be34974fa1727a2be01b238c42fd7016535d4d4f101dd95cb55065af3553700",
+      "public_sha256": "2be34974fa1727a2be01b238c42fd7016535d4d4f101dd95cb55065af3553700",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/identity-bad-proof.stdout.txt",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/identity-bad-proof.stderr.txt",
+      "original_sha256": "972cab72638d000ad24fc47244adf0ccd622f12cf621937cbcb4bf36880ab097",
+      "public_sha256": "972cab72638d000ad24fc47244adf0ccd622f12cf621937cbcb4bf36880ab097",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/identity-bad-proof.stdout.txt",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/identity-bad-proof.stderr.txt",
+      "original_sha256": "9e8b4dca28bb0586c74183a392cc7d6b89edf27b179131b034a5de18e4ba0659",
+      "public_sha256": "9e8b4dca28bb0586c74183a392cc7d6b89edf27b179131b034a5de18e4ba0659",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/identity-unpermitted-axiom.stdout.txt",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/identity-unpermitted-axiom.stderr.txt",
+      "original_sha256": "9cc73d61bec8a736696a8d9b65ee9faae4ffca0e810e9d17841dba9ce685d75a",
+      "public_sha256": "9cc73d61bec8a736696a8d9b65ee9faae4ffca0e810e9d17841dba9ce685d75a",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/identity-unpermitted-axiom.stdout.txt",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/identity-unpermitted-axiom.stderr.txt",
+      "original_sha256": "2cad4341e961ff0ea3cd0c873558a54160d157ca9d467f3dd0bd462ad416f22d",
+      "public_sha256": "2cad4341e961ff0ea3cd0c873558a54160d157ca9d467f3dd0bd462ad416f22d",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/upstream-punit-prefix.stdout.txt",
+      "original_sha256": "2fe6c677aab8274d21226975713ebff19662a46804b68215add80326d915f742",
+      "public_sha256": "2fe6c677aab8274d21226975713ebff19662a46804b68215add80326d915f742",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/upstream-punit-prefix.stderr.txt",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/upstream-punit-prefix.stdout.txt",
+      "original_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+      "public_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/upstream-punit-prefix.stderr.txt",
+      "original_sha256": "bce5f96b987821041797030c1077965743a216621c60f7cae4456c4bea35e4cf",
+      "public_sha256": "bce5f96b987821041797030c1077965743a216621c60f7cae4456c4bea35e4cf",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/upstream-proj-from-prop.stdout.txt",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/upstream-proj-from-prop.stderr.txt",
+      "original_sha256": "0d06dd13c5968bb85d6c0b698976c27e36c9fb64a6d5480a7ffcc8008d16face",
+      "public_sha256": "0d06dd13c5968bb85d6c0b698976c27e36c9fb64a6d5480a7ffcc8008d16face",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/upstream-proj-from-prop.stdout.txt",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/lean/upstream-proj-from-prop.stderr.txt",
+      "original_sha256": "9da31f78ff4193c73f076fabad054605fd52ef96f7e8e2b20ca9d1c85a8c3ac8",
+      "public_sha256": "9da31f78ff4193c73f076fabad054605fd52ef96f7e8e2b20ca9d1c85a8c3ac8",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/build.stdout.txt",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "path_aliasing_applied": false
+    },
+    {
+      "path": "baseline/evidence/rust/build.stderr.txt",
+      "original_sha256": "b741b2ecc28447e0609919290e52f7ed1dc033f1ce2467b01bc4a8a2ac0cd681",
+      "public_sha256": "83085b0310d5c552ac295824d81d132fc57b68b318aed1be64d82d3b37618372",
+      "path_aliasing_applied": true
+    },
+    {
+      "path": "baseline/evidence/lean/build.combined.txt",
+      "original_sha256": "7a22d5285caef7220a01d0365ba38d992985435763ebeec259d16ab3b35c3ea4",
+      "public_sha256": "7a22d5285caef7220a01d0365ba38d992985435763ebeec259d16ab3b35c3ea4",
+      "path_aliasing_applied": false
+    }
+  ]
+}

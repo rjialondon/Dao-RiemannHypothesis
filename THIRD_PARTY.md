@@ -1,0 +1,34 @@
+# 第三方来源与归属
+
+两份原器的版本、许可证与构建环境见 [upstream/lock.json](upstream/lock.json)。本仓当前不再分发两器完整源码或二进制。
+
+## nanoda
+
+- 作者／项目：上游 `ammkrn/nanoda_lib` 项目及其贡献者。
+- 来源：https://github.com/ammkrn/nanoda_lib
+- 固定提交：`7aa17cf6d5aca6a298db935f5a317076db2d1e25`
+- 许可证：[该版本原始 Apache-2.0 文本](LICENSES/nanoda-Apache-2.0.txt)。该版本未附单独 `NOTICE` 文件。
+
+本仓使用的上游测试资料：
+
+| 本仓文件 | 原路径 | 处理 |
+|---|---|---|
+| `baseline/fixtures/upstream-proj-from-prop.jsonl` | `test_resources/ProjFromProp/export` | 原字节复制 |
+| `baseline/fixtures/upstream-punit-prefix.jsonl` | 同上 | **截取原文件前 26 行**，止于完整 PUnit 归纳族；是本项目制作的前缀样本，不冒称上游独立正例 |
+
+完整上游文件对应其 `src/tests/util.rs` 中的预期失败测试。本仓保留完整负例并单独记录前缀提取行为。
+
+## con-leche
+
+- 作者／项目：上游 `leanprover/con-leche` 项目及其贡献者。
+- 来源：https://github.com/leanprover/con-leche
+- 固定提交：`f619b39396be03e2a51ee96aa9ff20f9df6f3b78`
+- 许可证：[该版本原始 Apache-2.0 文本](LICENSES/con-leche-Apache-2.0.txt)。该版本未附单独 `NOTICE` 文件。
+
+本基线运行该器并记录结果；它使用与 nanoda 相同的五份输入。仓内没有复制其数学证明库或原生辅助实现。
+
+## 本次手写样本
+
+`identity-good.jsonl` 是本项目手写的序列化恒等证明；`identity-bad-proof.jsonl` 仅修改其证明值引用；`identity-unpermitted-axiom.jsonl` 在正例后增加一个未许可公理。三者的元数据明确标记手写身份。
+
+`identity-reference.lean` 仅解释恒等证明的含义，没有被用来导出这些 JSONL 文件。日志与复跑脚本属于本项目实验记录；第三方许可证不据此自动扩大到本仓所有自写内容。
