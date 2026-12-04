@@ -1,6 +1,7 @@
 # Public baseline is an explicit allowlist. Local source snapshots and archives stay local.
 /*
 !/.gitignore
+!/.github/
 !/README.md
 !/THIRD_PARTY.md
 !/baseline/

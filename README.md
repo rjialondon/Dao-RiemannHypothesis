@@ -1,5 +1,7 @@
 # 道·黎曼猜想 · Dao-RiemannHypothesis
 
+[![Upstream checker baseline](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-baseline.yml/badge.svg)](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-baseline.yml)
+
 逐步探索用道码（DaoCode）承接形式化证明核验：先核清一条小证明，固化源码、正反例和实测记录，再扩大规则与依赖。
 
 **当前基线：两份未改动的上游核验器已经在 macOS arm64 从源码构建，并检查了同一组五份小输入。道码核验器尚未实现，完整黎曼猜想证明尚未在本项目复跑。**
@@ -42,6 +44,12 @@ python3 tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-leche /path/
 脚本检查输入 SHA256、实际退出码和关键诊断，保留完整新输出。它只编排运行；核验逻辑由 Rust／Lean 原器执行。
 
 公开仓保存小输入、日志、版本索引和复跑工具。原版源码快照、构建二进制、工具链、大缓存及含本机路径的原始回单保存在本地，不收入这份公开基线。
+
+## 云端持续复验
+
+[GitHub Actions](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-baseline.yml) 在推送 `main`、提交 PR 或手动触发时，从锁定源码构建两器，再跑五题、十次检查。Ubuntu 24.04 x86_64 使用 Rust 1.98.1 与摘要核对过的 Lean 4.36.0；每轮保存构建日志、工具版本和测试回单，保留 14 天。
+
+云端结果单独保存，不覆盖 `base-2026-12-04` 的 Mac 实测。工作流绿色表示这十次退出码与诊断符合基线，未增加题目覆盖范围。
 
 ## 成果怎么站稳
 

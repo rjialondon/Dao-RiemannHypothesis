@@ -1,0 +1,162 @@
+name: Upstream checker baseline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checker-baseline-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  linux-baseline:
+    name: Build both checkers and replay five cases
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    env:
+      CI_EVIDENCE: ${{ github.workspace }}/ci-evidence
+      LEAN_NUM_THREADS: '2'
+      LAKE_CACHE_DIR: ''
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Read version locks and record the runner
+        run: |
+          set -euo pipefail
+          export CI_WORK="$RUNNER_TEMP/riemann-baseline"
+          printf 'CI_WORK=%s\n' "$CI_WORK" >> "$GITHUB_ENV"
+          mkdir -p "$CI_WORK" "$CI_EVIDENCE"
+          cp upstream/lock.json "$CI_EVIDENCE/upstream-lock.json"
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          lock = json.loads(Path('upstream/lock.json').read_text())
+          linux = lock['ci_linux_x86_64']
+          values = {
+              'RUST_TOOLCHAIN': linux['rust_toolchain'],
+              'LEAN_URL': linux['lean_archive_url'],
+              'LEAN_SHA256': linux['lean_archive_sha256'],
+              'LEAN_DIR': linux['lean_directory'],
+              'LEAN_TOOLCHAIN': lock['lean']['toolchain'],
+              'NANODA_REPOSITORY': lock['rust']['repository'],
+              'NANODA_COMMIT': lock['rust']['commit'],
+              'CON_LECHE_REPOSITORY': lock['lean']['repository'],
+              'CON_LECHE_COMMIT': lock['lean']['commit'],
+          }
+          with open(os.environ['GITHUB_ENV'], 'a') as env:
+              for key, value in values.items():
+                  if not isinstance(value, str) or '\n' in value or '\r' in value:
+                      raise ValueError(f'Invalid single-line lock: {key}')
+                  env.write(f'{key}={value}\n')
+          PY
+          {
+            date --utc --iso-8601=seconds
+            uname -a
+            cat /etc/os-release
+            git rev-parse HEAD
+            python3 --version
+            rustup --version
+            zstd --version
+            cc --version
+          } > "$CI_EVIDENCE/runner.txt" 2>&1
+
+      - name: Fetch and verify both pinned source commits
+        run: |
+          set -euo pipefail
+          fetch_source() {
+            local name="$1" repository="$2" commit="$3"
+            git init "$CI_WORK/$name"
+            git -C "$CI_WORK/$name" remote add origin "$repository.git"
+            git -C "$CI_WORK/$name" fetch --depth=1 origin "$commit"
+            git -C "$CI_WORK/$name" checkout --detach FETCH_HEAD
+            test "$(git -C "$CI_WORK/$name" rev-parse HEAD)" = "$commit"
+            printf '%s %s\n' "$name" "$commit" >> "$CI_EVIDENCE/source-commits.txt"
+          }
+          {
+            fetch_source nanoda "$NANODA_REPOSITORY" "$NANODA_COMMIT"
+            fetch_source con-leche "$CON_LECHE_REPOSITORY" "$CON_LECHE_COMMIT"
+            test "$(cat "$CI_WORK/con-leche/lean-toolchain")" = "$LEAN_TOOLCHAIN"
+          } 2>&1 | tee "$CI_EVIDENCE/fetch.log"
+
+      - name: Install fixed Rust and verified Lean toolchains
+        run: |
+          set -euo pipefail
+          {
+            rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --no-self-update
+            curl --fail --location --retry 3 --proto '=https' --tlsv1.2 \
+              "$LEAN_URL" -o "$CI_WORK/lean.tar.zst"
+            printf '%s  %s\n' "$LEAN_SHA256" "$CI_WORK/lean.tar.zst" \
+              > "$CI_EVIDENCE/lean-archive.sha256"
+            sha256sum --check "$CI_EVIDENCE/lean-archive.sha256"
+            tar --zstd -xf "$CI_WORK/lean.tar.zst" -C "$CI_WORK"
+          } 2>&1 | tee "$CI_EVIDENCE/toolchain-install.log"
+          {
+            rustup run "$RUST_TOOLCHAIN" rustc --version
+            rustup run "$RUST_TOOLCHAIN" cargo --version
+            "$CI_WORK/$LEAN_DIR/bin/lean" --version
+            "$CI_WORK/$LEAN_DIR/bin/lake" --version
+          } 2>&1 | tee "$CI_EVIDENCE/toolchain-versions.txt"
+
+      - name: Build original nanoda from source
+        run: |
+          set -euo pipefail
+          export CARGO_HOME="$CI_WORK/cargo-home"
+          export CARGO_TARGET_DIR="$CI_WORK/nanoda-target"
+          rustup run "$RUST_TOOLCHAIN" cargo build \
+            --manifest-path "$CI_WORK/nanoda/Cargo.toml" \
+            --release --locked --jobs 2 2>&1 | tee "$CI_EVIDENCE/build-rust.log"
+          test -z "$(git -C "$CI_WORK/nanoda" status --porcelain --untracked-files=no)"
+
+      - name: Build original con-leche from source
+        run: |
+          set -euo pipefail
+          cd "$CI_WORK/con-leche"
+          "$CI_WORK/$LEAN_DIR/bin/lake" --no-cache --no-ansi --fail-fast \
+            build con-leche 2>&1 | tee "$CI_EVIDENCE/build-lean.log"
+          test -z "$(git status --porcelain --untracked-files=no)"
+
+      - name: Replay five shared inputs through both fresh binaries
+        run: |
+          set -euo pipefail
+          python3 tools/replay_baseline.py \
+            --nanoda "$CI_WORK/nanoda-target/release/nanoda_bin" \
+            --con-leche "$CI_WORK/con-leche/.lake/build/bin/con-leche" \
+            --out "$CI_EVIDENCE/replay" 2>&1 | tee "$CI_EVIDENCE/replay.log"
+
+      - name: Summarize results, including partial failures
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          report = Path(os.environ['CI_EVIDENCE']) / 'replay/results.json'
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('## Upstream checker baseline\n\n')
+              if report.is_file():
+                  data = json.loads(report.read_text())
+                  matched = sum(r['matches_expected'] for r in data['results'])
+                  summary.write(f"Completed: {data['completed']}; expected results: {matched}/10.\n\n")
+                  summary.write(f"All expected: {data['all_expected']}.\n\n")
+              else:
+                  summary.write('Build/setup did not reach the replay. Inspect logs.\n\n')
+              summary.write('Five small inputs only; no full Riemann Hypothesis proof or DaoCode checker is tested.\n')
+          PY
+
+      - name: Preserve build logs and replay evidence
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: checker-baseline-linux-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ci-evidence/
+          if-no-files-found: error
+          retention-days: 14

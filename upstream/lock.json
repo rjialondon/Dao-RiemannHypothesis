@@ -38,5 +38,16 @@
     "binary_sha256_observed_macos_arm64": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73",
     "build_seconds_observed": 218.635723
   },
-  "notes": "Binary hashes identify the observed local builds, not a promise of bit-reproducible builds on other paths or platforms. The two tools are independent checkers, not translations of the RH proof."
+  "notes": "Binary hashes identify the observed local builds, not a promise of bit-reproducible builds on other paths or platforms. The two tools are independent checkers, not translations of the RH proof.",
+  "ci_linux_x86_64": {
+    "runner": "ubuntu-24.04",
+    "rust_toolchain": "1.98.1-x86_64-unknown-linux-gnu",
+    "lean_archive_url": "https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst",
+    "lean_archive_sha256": "2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb",
+    "lean_archive_bytes": 607649028,
+    "lean_directory": "lean-4.36.0-linux",
+    "lean_asset_metadata": "https://api.github.com/repos/leanprover/lean4/releases/assets/755416458",
+    "rust_release_manifest": "https://static.rust-lang.org/dist/channel-rust-1.98.1.toml",
+    "notes": "Linux CI rebuilds both pinned upstream commits from source. The original macOS observations above remain historical; runner OS/compiler patches can change and are recorded per run."
+  }
 }

@@ -1,6 +1,6 @@
 # 复现这份基线
 
-本轮实测平台为 macOS 26.6.2、arm64。以下构建方法供复现；其他平台尚未在本项目验过。命令从仓库根执行。
+首次本地基线平台为 macOS 26.6.2、arm64。下文保留其构建方法。新增的 Linux 云端运行按第 5 节记录，以对应 Actions 回单为准。命令从仓库根执行。
 
 ## 1. 取得固定源码
 
@@ -62,3 +62,19 @@ Rust 使用空公理许可表、`unsafe_permit_all_axioms=false`、`unpermitted_
 首次 Rust 运行曾因输出目的地未配置而出现打印公理的排版错误，随后只调整展示选项再跑；未改变证明输入、公理政策或源码。首次 Lean 解包使用了不兼容 macOS tar 的参数，修正解包方式后继续；官方压缩包摘要核对通过。原始设置失败现场保存在本地，本仓选录最终构建与五题核验的日志。
 
 本轮没有完整黎曼证明输入，没有全量内核测试，也没有核验器正确性的独立数学证明。上游两个实现的共同结果是这一批小样的对照依据，不是对所有输入的等价性证明。
+
+## 5. GitHub Actions 云端构建
+
+工作流为 [checker-baseline.yml](../.github/workflows/checker-baseline.yml)，支持 `main` 推送、PR 和手动触发。进入仓库 **Actions → Upstream checker baseline → Run workflow** 可手动复验。
+
+每轮在 Ubuntu 24.04 x86_64 的新环境中：
+
+1. 从 `upstream/lock.json` 读取两份源码提交，取回后核对 HEAD；核对 con-leche 的 `lean-toolchain`。
+2. 用 rustup 安装明确版本 `1.98.1-x86_64-unknown-linux-gnu`；下载官方 Lean 4.36.0 Linux 压缩包，核对 SHA256 后解包。
+3. 依次从源码编译 nanoda、con-leche，仅构建检查器目标，核对受版本管理的源码没有改动。不会把工具链内附的成品 con-leche 当成本次构建结果。
+4. 调用同一复跑器，输入摘要、严格配置、退出码、关键诊断均不放宽；总工作流限时 30 分钟，单案仍限时 30 秒。
+5. 无论成功失败，都尝试上传现有日志与回单，命名 `checker-baseline-linux-运行号-尝试号`，保留 14 天。未完成的构建不能算作十题通过。
+
+下载该轮 artifact 后查看 `replay/results.json`：要求 `completed=true`、`all_expected=true`、共 10 条结果。其余包括 `runner.txt`、`toolchain-versions.txt`、`source-commits.txt`、原版本锁、安装/构建日志、每题原始输出及可执行文件哈希。这里只上传小证据，不上传编译器、二进制、完整源码或缓存。
+
+源码提交、Rust 版本、Lean 资产摘要和 Actions 引用已固定；系统镜像的补丁、系统 C 编译器和 Python 版本仍可能变化，会逐轮记录。不同机器产物不要求二进制哈希相同。工作流使用只读仓库权限，无需配置自家令牌；第三方 Actions 固定完整提交号。Python 与 shell 只负责构建和验收编排，数学核验仍由上游两器完成。
