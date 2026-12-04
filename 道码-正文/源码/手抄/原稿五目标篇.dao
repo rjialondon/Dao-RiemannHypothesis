@@ -1,0 +1,109 @@
+震 篇首 展
+# Apache-2.0。照固定原稿 grh/src/Main.lean:5–22 手抄。
+# 常量项按原声明名及宇宙实参引用，应用按原实参次序落笔。
+
+益 "原稿常量" "名" {
+    小畜 "层实"
+    小畜 "果" "const" 名 层实
+}
+
+益 "原稿零层常量" "名" {
+    小畜 "层实" 0
+    小畜 "果" "const" 名 层实
+}
+
+益 "施用一次" "函数项" "实参" {
+    小畜 "果" "app" 函数项 实参
+}
+
+益 "依次施用" "函数项" "实参列" {
+    乾 "果" 函数项
+    巽 实参列 "实参" {
+        召 施用一次 果 实参 = "果"
+    }
+}
+
+益 "交原声明" "目标" "命题名" "证明项" {
+    召 原稿常量 命题名 = "命题"
+    坎籍 "果" "原声明" 目标
+    坎籍 "果" "命题" 命题
+    坎籍 "果" "证明" 证明项
+}
+
+# 5: New.zeta_zeros_on_line New.grh
+益 "手抄黎曼猜想" {
+    召 原稿常量 "New.zeta_zeros_on_line" = "临界线推导"
+    召 原稿常量 "New.grh" = "半平面不消失"
+    小畜 "证明" "app" 临界线推导 半平面不消失
+    召 交原声明 "riemannHypothesis" "RiemannHypothesis" 证明 = "果"
+}
+
+# 8: riemannHypothesis
+益 "手抄黎曼零点实部居中" {
+    召 原稿常量 "riemannHypothesis" = "证明"
+    召 交原声明 "riemannZeta_eq_zero_re" "RiemannZetaZerosOnLine" 证明 = "果"
+}
+
+# 13: New.grh
+益 "手抄狄利克雷半平面不消失" {
+    召 原稿常量 "New.grh" = "证明"
+    召 交原声明 "LFunction_ne_zero_of_half_lt_re" "DirichletLNonvanishingRightOfHalf" 证明 = "果"
+}
+
+# 17: New.zeros_on_line New.grh
+益 "手抄狄利克雷零点实部居中" {
+    召 原稿常量 "New.zeros_on_line" = "临界线推导"
+    召 原稿常量 "New.grh" = "半平面不消失"
+    小畜 "证明" "app" 临界线推导 半平面不消失
+    召 交原声明 "LFunction_eq_zero_re" "DirichletLZerosOnLine" 证明 = "果"
+}
+
+# 21–22: fun N _ χ _ ↦ LFunction_eq_zero_re N χ
+# 四层显式绑定的域保留原型，非零实例仍作为隐式实参传给第四目标。
+益 "手抄本原狄利克雷零点实部居中" {
+    召 原稿常量 "Nat" = "自然数"
+    召 原稿常量 "Nat.instMulZeroClass" = "自然数乘零实例"
+    召 原稿零层常量 "MulZeroClass.toZero" = "取零实例"
+    小畜 "取自然零实参" 自然数 自然数乘零实例
+    召 依次施用 取零实例 取自然零实参 = "自然数零实例"
+    召 原稿零层常量 "NeZero" = "非零条件"
+    小畜 "非零处模数" "var" 0
+    小畜 "非零实参" 自然数 自然数零实例 非零处模数
+    召 依次施用 非零条件 非零实参 = "模数非零域"
+
+    召 原稿常量 "Complex" = "复数"
+    召 原稿常量 "Complex.instField" = "复数域实例"
+    召 原稿零层常量 "Field.toSemifield" = "取半域实例"
+    小畜 "取半域实参" 复数 复数域实例
+    召 依次施用 取半域实例 取半域实参 = "复数半域实例"
+    召 原稿零层常量 "Semifield.toCommGroupWithZero" = "取带零交换群实例"
+    小畜 "取交换群实参" 复数 复数半域实例
+    召 依次施用 取带零交换群实例 取交换群实参 = "复数带零交换群实例"
+    召 原稿零层常量 "CommGroupWithZero.toCommMonoidWithZero" = "取带零交换幺半群实例"
+    小畜 "取幺半群实参" 复数 复数带零交换群实例
+    召 依次施用 取带零交换幺半群实例 取幺半群实参 = "复数带零交换幺半群实例"
+
+    召 原稿零层常量 "DirichletCharacter" = "狄利克雷特征"
+    小畜 "特征处模数" "var" 1
+    小畜 "特征实参" 复数 复数带零交换幺半群实例 特征处模数
+    召 依次施用 狄利克雷特征 特征实参 = "特征域"
+
+    召 原稿零层常量 "DirichletCharacter.IsPrimitive" = "特征本原条件"
+    小畜 "本原处模数" "var" 2
+    小畜 "本原处特征" "var" 0
+    小畜 "本原实参" 复数 复数带零交换幺半群实例 本原处模数 本原处特征
+    召 依次施用 特征本原条件 本原实参 = "本原域"
+
+    召 原稿常量 "LFunction_eq_zero_re" = "一般狄利克雷零点定理"
+    小畜 "模数" "var" 3
+    小畜 "非零实例" "var" 2
+    小畜 "特征" "var" 1
+    小畜 "定理实参" 模数 非零实例 特征
+    召 依次施用 一般狄利克雷零点定理 定理实参 = "正文"
+    小畜 "引入本原条件" "lam" 本原域 正文
+    小畜 "引入特征" "lam" 特征域 引入本原条件
+    小畜 "引入非零实例" "lam" 模数非零域 引入特征
+    小畜 "引入模数" "lam" 自然数 引入非零实例
+    召 交原声明 "LFunction_eq_zero_re_of_isPrimitive" "PrimitiveDirichletLZerosOnLine" 引入模数 = "果"
+}
+艮 篇终
