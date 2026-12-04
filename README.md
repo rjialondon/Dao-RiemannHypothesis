@@ -8,6 +8,8 @@
 
 This repository now includes a bounded DaoCode proof-checker fragment for Sort/BVar/Pi/Lambda/App/Let/Const with concrete universes and sequential checked declarations, alongside the frozen upstream-checker baseline. It does not implement the complete Lean kernel or claim a proof or verification of the Riemann Hypothesis.
 
+数学正文已另收在 [证明正文/](证明正文/README.md)：固定版 Lean 可读/紧凑源码，以及可读版完整证明导出和命题比对导出。原件与解压后摘要均已核对；这次收存不增加道码规则覆盖，也不代表本道码已验证全文。大实物只留本地，公开仓保存来源、摘要和核收工具。
+
 ## Base：2026-12-04
 
 固定对照保留在 [`baseline` 分支](https://github.com/rjialondon/Dao-RiemannHypothesis/tree/baseline)，`main` 用于后续开发。两者从同一基线分出，主支的新提交不会自动改变基线分支，后续不将主支日常改动合回基线。
@@ -39,6 +41,7 @@ PUnit 的显示计数分别为 3 条常量声明和 1 个归纳声明块，不�
 - [分阶段路线](docs/ROADMAP.md)
 - [道码改写任务与验收](docs/PORTING_PLAN.md)
 - [全量迁移覆盖清单](docs/FULL_PORT_COVERAGE.md)
+- [独立收存的数学证明正文](证明正文/README.md)
 - [道码源码、试卷与冻结香炉](道码版/README.md)
 - [第三方归属](THIRD_PARTY.md)
 

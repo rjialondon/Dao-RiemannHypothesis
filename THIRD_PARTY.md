@@ -1,5 +1,7 @@
 # 第三方来源与归属
 
+数学正文另有独立来源，见 [证明正文来源锁](证明正文/来源锁.json)。`lsernau/grh-lean` 固定提交 `72fead102f663d5c7a407964a13dc0cf9d977207` 的本地完整快照原样保留根及两版 LICENSE、NOTICE、ATTRIBUTION（Apache-2.0）。MIT 提供的导出、页面和日志只作本地收存；未把 MIT 域名解作 MIT 许可证，也不以源码一份许可覆盖所有依赖。公开仓本轮只增加我们编写的索引、摘要和核收工具，不分发这些完整实物。
+
 两份原器的版本、许可证与构建环境见 [upstream/lock.json](upstream/lock.json)。本仓当前不再分发两器完整源码或二进制。
 
 ## nanoda

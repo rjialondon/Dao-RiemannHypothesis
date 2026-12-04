@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "checked_utc": "2026-12-04T15:55:28.113928+00:00",
+  "scope": "file integrity only; no theorem verification",
+  "source_build_performed": false,
+  "proof_checked": false,
+  "daocode_full_proof_checked": false,
+  "files_checked": 1646,
+  "files_matched": 1646,
+  "failed_files": [],
+  "exports": [
+    {
+      "path": "校验正文/readable-solution.ndjson.zst",
+      "bytes": 4485867644,
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+      "newline_count": 82339540,
+      "zstd_exit_code": 0,
+      "first_line": "{\"meta\":{\"exporter\":{\"name\":\"lean4export\",\"version\":\"3.1.0\"},\"format\":{\"version\":\"3.1.0\"},\"lean\":{\"githash\":\"eb6cafb7290e8bd5f2937522d8d804f58f02bafc\",\"version\":\"4.35.0\"}}}",
+      "stderr": "",
+      "ok": true,
+      "representation": "uncompressed_ndjson"
+    },
+    {
+      "path": "校验正文/challenge.ndjson.zst",
+      "bytes": 354827875,
+      "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694",
+      "newline_count": 6568062,
+      "zstd_exit_code": 0,
+      "first_line": "{\"meta\":{\"exporter\":{\"name\":\"lean4export\",\"version\":\"3.1.0\"},\"format\":{\"version\":\"3.1.0\"},\"lean\":{\"githash\":\"eb6cafb7290e8bd5f2937522d8d804f58f02bafc\",\"version\":\"4.35.0\"}}}",
+      "stderr": "",
+      "ok": true,
+      "representation": "uncompressed_ndjson"
+    }
+  ],
+  "all_ok": true
+}
