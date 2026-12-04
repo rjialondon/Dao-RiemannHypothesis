@@ -1,0 +1,234 @@
+{
+  "New.eventually_primeRemainder_le_rpow": {
+    "declaration": {
+      "all": [
+        369725
+      ],
+      "levelParams": [],
+      "name": 369725,
+      "type": 80558020,
+      "value": 80561854
+    },
+    "outer_binders": 8,
+    "outer_type_value_signatures_equal": true,
+    "root_free_binder_requirement": {
+      "type": 0,
+      "value": 0
+    },
+    "no_target_self_const": true,
+    "expr_kinds": {
+      "bvar": 31,
+      "sort": 1,
+      "const": 342,
+      "natVal": 31,
+      "app": 7284,
+      "forallE": 20,
+      "lam": 86,
+      "letE": 10
+    },
+    "lets": [
+      {
+        "node": 80561819,
+        "name": "hy_pos",
+        "value": 80560554,
+        "body": 80561818,
+        "nondep": false
+      },
+      {
+        "node": 80561820,
+        "name": "hy_one",
+        "value": 80560553,
+        "body": 80561819,
+        "nondep": false
+      },
+      {
+        "node": 80561830,
+        "name": "h_large",
+        "value": 80560349,
+        "body": 80561829,
+        "nondep": false
+      },
+      {
+        "node": 80561831,
+        "name": "h_floor",
+        "value": 80560335,
+        "body": 80561830,
+        "nondep": false
+      },
+      {
+        "node": 80561832,
+        "name": "ht_le",
+        "value": 80560310,
+        "body": 80561831,
+        "nondep": false
+      },
+      {
+        "node": 80561833,
+        "name": "ht_ge",
+        "value": 80559681,
+        "body": 80561832,
+        "nondep": false
+      },
+      {
+        "node": 80561834,
+        "name": "ht",
+        "value": 3634129,
+        "body": 80561833,
+        "nondep": false
+      },
+      {
+        "node": 80561835,
+        "name": "t",
+        "value": 80552725,
+        "body": 80561834,
+        "nondep": false
+      },
+      {
+        "node": 80561836,
+        "name": "C",
+        "value": 80559003,
+        "body": 80561835,
+        "nondep": false
+      },
+      {
+        "node": 80561846,
+        "name": "P",
+        "value": 80558040,
+        "body": 80561845,
+        "nondep": false
+      }
+    ],
+    "direct_constants": 342,
+    "only_structural_semantic_correspondence_not_math_verification": true
+  },
+  "New.LFunction_ne_zero_of_primeRemainder_le": {
+    "declaration": {
+      "all": [
+        1425814
+      ],
+      "levelParams": [],
+      "name": 1425814,
+      "type": 80679737,
+      "value": 80681784
+    },
+    "outer_binders": 13,
+    "outer_type_value_signatures_equal": true,
+    "root_free_binder_requirement": {
+      "type": 0,
+      "value": 0
+    },
+    "no_target_self_const": true,
+    "expr_kinds": {
+      "bvar": 34,
+      "sort": 1,
+      "app": 4162,
+      "const": 387,
+      "natVal": 5,
+      "forallE": 58,
+      "lam": 106,
+      "letE": 14
+    },
+    "lets": [
+      {
+        "node": 80679797,
+        "name": "h_mod_eight",
+        "value": 80679769,
+        "body": 80679796,
+        "nondep": false
+      },
+      {
+        "node": 80680243,
+        "name": "h_twist_order",
+        "value": 80680076,
+        "body": 80680242,
+        "nondep": false
+      },
+      {
+        "node": 80680680,
+        "name": "h_denom",
+        "value": 80680664,
+        "body": 80680679,
+        "nondep": false
+      },
+      {
+        "node": 80680788,
+        "name": "hn",
+        "value": 80680734,
+        "body": 80680787,
+        "nondep": false
+      },
+      {
+        "node": 80680793,
+        "name": "h_real",
+        "value": 80680382,
+        "body": 80680792,
+        "nondep": false
+      },
+      {
+        "node": 80681748,
+        "name": "h_entire",
+        "value": 80681556,
+        "body": 80681747,
+        "nondep": false
+      },
+      {
+        "node": 80681749,
+        "name": "h_count",
+        "value": 80681494,
+        "body": 80681748,
+        "nondep": false
+      },
+      {
+        "node": 80681750,
+        "name": "hρ_ne_zero",
+        "value": 80681345,
+        "body": 80681749,
+        "nondep": false
+      },
+      {
+        "node": 80681751,
+        "name": "h_landau",
+        "value": 80681091,
+        "body": 80681750,
+        "nondep": false
+      },
+      {
+        "node": 80681752,
+        "name": "h_exp",
+        "value": 80680964,
+        "body": 80681751,
+        "nondep": false
+      },
+      {
+        "node": 80681753,
+        "name": "h_nonneg",
+        "value": 80680795,
+        "body": 80681752,
+        "nondep": false
+      },
+      {
+        "node": 80681760,
+        "name": "n",
+        "value": 80679928,
+        "body": 80681759,
+        "nondep": false
+      },
+      {
+        "node": 80681770,
+        "name": "h_class",
+        "value": 80679799,
+        "body": 80681769,
+        "nondep": false
+      },
+      {
+        "node": 80681771,
+        "name": "h_mod",
+        "value": 80679756,
+        "body": 80681770,
+        "nondep": false
+      }
+    ],
+    "direct_constants": 387,
+    "only_structural_semantic_correspondence_not_math_verification": true
+  }
+}

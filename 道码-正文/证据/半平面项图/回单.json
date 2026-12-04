@@ -1,0 +1,85 @@
+{
+  "scope": "New.grh本体表达迁写、构造运行和全字段对应；完整数学核验未做",
+  "source_sha256": {
+    "道码-正文/源码/新半平面项图篇.dao": "d81bf08e08ed52b867b90407f8f82e81c8ed91abde46a512c61e136165c6360e",
+    "道码-正文/源码/半平面项图卷.dao": "f7bc4993e83c00cd8ef82d262f2049b71c0d3a2fc22ab4759d4581b0b8a32fc7"
+  },
+  "sources_unchanged": true,
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "compile_exit": 0,
+  "compile_seconds": 12.603622334077954,
+  "binary_sha256": "b1287d701aa6e11fb3f2884e7e0ca65515ce4a5d5228fdfbe7614910db5e5371",
+  "binary_bytes": 3702752,
+  "run_exit": 0,
+  "run_seconds": 0.06132704182527959,
+  "stdout_bytes": 51496,
+  "stdout_sha256": "3597c7f44f0b73a8739f076294ddcb37975d1b0233937ee23ff2011edd84d59c",
+  "env": {
+    "PATH": "/nonexistent"
+  },
+  "directory_members": [
+    "半平面项图"
+  ],
+  "graph": {
+    "names": 467,
+    "levels": 2,
+    "expressions": 1936,
+    "direct_constants": 278,
+    "exact_source_correspondence": true,
+    "mutation_checks_rejected": [
+      "外层绑定身份改变",
+      "回指自己",
+      "漏一个待迁常量",
+      "自然数字面改变"
+    ]
+  },
+  "complete_math_verified": false,
+  "source_helpers_remaining": [
+    {
+      "id": 360929,
+      "name": "New.grh._proof_1_1"
+    },
+    {
+      "id": 360945,
+      "name": "New.grh._proof_1_2"
+    },
+    {
+      "id": 360948,
+      "name": "New.grh._proof_1_3"
+    },
+    {
+      "id": 369685,
+      "name": "New.grh._proof_1_4"
+    },
+    {
+      "id": 1425840,
+      "name": "New.grh._proof_1_5"
+    },
+    {
+      "id": 1425842,
+      "name": "New.grh._proof_1_6"
+    }
+  ],
+  "dynamic_libraries": "<TMP>/独件/半平面项图:\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n",
+  "recorded_at": "2026-12-04T19:58:22.057086+00:00",
+  "declaration_fields_compared": [
+    "kind",
+    "all",
+    "name",
+    "type",
+    "value",
+    "levelParams"
+  ],
+  "raw_export_check": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+    "matches_frozen_uncompressed_export": true,
+    "seconds": 1.5419564999174327
+  },
+  "source_reference_sha256": {
+    "原项闭包.json": "69fac87773c64a5b5aadaea0a53a9bd69811ee0f4a9a2338b82fdcf532fe0040",
+    "局部编号对照.json": "cca891321b44174c483018e1eaee3c6dc1e8410414bbd10f2931d7c4476f40a5",
+    "待迁常量.json": "4e4557d0075374edd3c0975b3b4ac59f4dee1018779d4a726b9617d87f0b2ca5"
+  }
+}

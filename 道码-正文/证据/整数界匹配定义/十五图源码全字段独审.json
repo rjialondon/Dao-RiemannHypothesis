@@ -1,0 +1,724 @@
+{
+  "scope": "独立解析十五条道码字面构造；完整逐字段对应原闭包；原字节流抽点逐条复读全部节点；未调用迁声明项图或项图对应",
+  "parser_sha256": "2824264a84cbcba9f5d999dbfab99db26bdfa5afb7efc7b00b3bcfe91495b882",
+  "audit_script_sha256": "c32feeaf8e10e63783381247af1d48ad89d387935f5ea9b9029af70de24ade7f",
+  "checks": [
+    {
+      "name": "New.grh",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/新半平面项图篇.dao",
+      "source_sha256": "d81bf08e08ed52b867b90407f8f82e81c8ed91abde46a512c61e136165c6360e",
+      "source_bytes": 254684,
+      "entry": "新半平面项图",
+      "functions": 28,
+      "called_functions": 28,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面项图/原项闭包.json",
+      "closure_sha256": "69fac87773c64a5b5aadaea0a53a9bd69811ee0f4a9a2338b82fdcf532fe0040",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面项图/局部编号对照.json",
+      "mapping_sha256": "cca891321b44174c483018e1eaee3c6dc1e8410414bbd10f2931d7c4476f40a5",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 1936,
+      "names_including_zero": 467,
+      "levels_including_zero": 2,
+      "constant_rows": 278,
+      "expression_kinds": {
+        "全称": 6,
+        "宇宙": 1,
+        "局部": 8,
+        "常量": 278,
+        "应用": 1566,
+        "抽象": 47,
+        "绑定": 21,
+        "自然字面": 9
+      },
+      "declaration_metadata": {
+        "all": [
+          360928
+        ],
+        "levelParams": [],
+        "name": 360928,
+        "type": 6352846,
+        "value": 80683112
+      },
+      "graph_canonical_sha256": "1c7d78ef9631ada7946d598c70fd9a8e66ab487cc1eb3a7d20aefe6aa32e8e09"
+    },
+    {
+      "name": "New.grh._proof_1_1",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面辅助/辅助一项图篇.dao",
+      "source_sha256": "bb1a83c05e54c0d5cf46d7d601c03c3ff120f873379c3731b231a949c904645f",
+      "source_bytes": 99012,
+      "entry": "辅助一项图",
+      "functions": 13,
+      "called_functions": 13,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/原项/辅助1.json",
+      "closure_sha256": "28ffab725d4a17483e47c7ee4e396bcb80166ab1c936502ef0542812bb371549",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/编号/辅助1.json",
+      "mapping_sha256": "676eae40a2a145543947e754f7491c912dc65272e27d50b8e969190645172070",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 845,
+      "names_including_zero": 120,
+      "levels_including_zero": 2,
+      "constant_rows": 84,
+      "expression_kinds": {
+        "全称": 3,
+        "常量": 84,
+        "应用": 739,
+        "抽象": 10,
+        "绑定": 5,
+        "自然字面": 4
+      },
+      "declaration_metadata": {
+        "all": [
+          360929
+        ],
+        "levelParams": [],
+        "name": 360929,
+        "type": 6919465,
+        "value": 6919941
+      },
+      "graph_canonical_sha256": "4bdeaebf6d5134a12de76eaf525f93506f3d8353e08cb42b955897d881b13483"
+    },
+    {
+      "name": "New.grh._proof_1_2",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面辅助/辅助二项图篇.dao",
+      "source_sha256": "ff879f9194b6f02764af4c76060f6b83ddbbf19fa16eecf103fada67f8cf98d6",
+      "source_bytes": 116238,
+      "entry": "辅助二项图",
+      "functions": 15,
+      "called_functions": 15,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/原项/辅助2.json",
+      "closure_sha256": "054764cf86f25feca95285b953042e621f26e6ddc4fd430b47f4d67f096f7962",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/编号/辅助2.json",
+      "mapping_sha256": "93ead34953090307074cb3631ff83352ea4e540988f1696a300406b374522211",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 1001,
+      "names_including_zero": 133,
+      "levels_including_zero": 2,
+      "constant_rows": 95,
+      "expression_kinds": {
+        "全称": 4,
+        "常量": 95,
+        "应用": 883,
+        "抽象": 8,
+        "绑定": 5,
+        "自然字面": 6
+      },
+      "declaration_metadata": {
+        "all": [
+          360945
+        ],
+        "levelParams": [],
+        "name": 360945,
+        "type": 6920128,
+        "value": 6920556
+      },
+      "graph_canonical_sha256": "4e5407047bca1a636e53066f024a95d29625c3c1aaaa6b971c8bd9b96b671f03"
+    },
+    {
+      "name": "New.grh._proof_1_3",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面辅助/辅助三项图篇.dao",
+      "source_sha256": "bb964b1661c529b5c12a060d02b3387f6a38aceefe8e9c6986368aac0ce825e2",
+      "source_bytes": 93506,
+      "entry": "辅助三项图",
+      "functions": 13,
+      "called_functions": 13,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/原项/辅助3.json",
+      "closure_sha256": "7dc9d4bf8a90e085ca4bdb56c20d362270a25d2da42176936eb4f30e50743da9",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/编号/辅助3.json",
+      "mapping_sha256": "7977858d33a9c4c33f37f6dfb6b7c502e14c41b16f562f308956376c67fb51f3",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 795,
+      "names_including_zero": 115,
+      "levels_including_zero": 2,
+      "constant_rows": 79,
+      "expression_kinds": {
+        "全称": 4,
+        "常量": 79,
+        "应用": 693,
+        "抽象": 8,
+        "绑定": 5,
+        "自然字面": 6
+      },
+      "declaration_metadata": {
+        "all": [
+          360948
+        ],
+        "levelParams": [],
+        "name": 360948,
+        "type": 6920569,
+        "value": 6920952
+      },
+      "graph_canonical_sha256": "233f2620beb13dd45d2bb0756fe44e205f36d14011ec8ed4564ca3b89c1ed593"
+    },
+    {
+      "name": "New.grh._proof_1_4",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面辅助/辅助四项图篇.dao",
+      "source_sha256": "d274cc3efe0d035989f641856d449e7f23cae04f09053fc15ce6185e7410de77",
+      "source_bytes": 155136,
+      "entry": "辅助四项图",
+      "functions": 19,
+      "called_functions": 19,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/原项/辅助4.json",
+      "closure_sha256": "5f1681598bc11a3551047923d06d2c030d8437be9be59f2c5175294ea11ac355",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/编号/辅助4.json",
+      "mapping_sha256": "e354dabd05724ab477e31b0f9a194a9ef073fe71a66ecc25463e120787d965e3",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 1369,
+      "names_including_zero": 139,
+      "levels_including_zero": 2,
+      "constant_rows": 101,
+      "expression_kinds": {
+        "全称": 4,
+        "常量": 101,
+        "应用": 1240,
+        "抽象": 11,
+        "绑定": 6,
+        "自然字面": 7
+      },
+      "declaration_metadata": {
+        "all": [
+          369685
+        ],
+        "levelParams": [],
+        "name": 369685,
+        "type": 7080192,
+        "value": 7080917
+      },
+      "graph_canonical_sha256": "95fe2717eef8bfd3a14794acd8ebfb67e14073f96ee2191cc5b5662b47f138d9"
+    },
+    {
+      "name": "New.grh._proof_1_5",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面辅助/辅助五项图篇.dao",
+      "source_sha256": "702b4796e14b072b170ee2e1a35debd9a70d1a623847a675d1132aaef42cce6c",
+      "source_bytes": 84406,
+      "entry": "辅助五项图",
+      "functions": 12,
+      "called_functions": 12,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/原项/辅助5.json",
+      "closure_sha256": "ecd8e95c74a439fbc5ab4bc51a6382c74577865655ead87dfbababa3dc6072d9",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/编号/辅助5.json",
+      "mapping_sha256": "5e64904749fd3b8ef674a22f41d6c31ad78363013779ff5a6cc5301a983f156d",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 693,
+      "names_including_zero": 120,
+      "levels_including_zero": 2,
+      "constant_rows": 85,
+      "expression_kinds": {
+        "全称": 3,
+        "常量": 85,
+        "应用": 590,
+        "抽象": 5,
+        "绑定": 3,
+        "自然字面": 7
+      },
+      "declaration_metadata": {
+        "all": [
+          1425840
+        ],
+        "levelParams": [],
+        "name": 1425840,
+        "type": 80681790,
+        "value": 80682106
+      },
+      "graph_canonical_sha256": "dd6c7cd6c52430c3c1bf24d1fda3a4341860a3518a5cf55c958db98c0d1ed0e5"
+    },
+    {
+      "name": "New.grh._proof_1_6",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面辅助/辅助六项图篇.dao",
+      "source_sha256": "12f516de36a83c768347d885dc3ad739aac870fb0c947e5babfab5649ce08ccc",
+      "source_bytes": 122982,
+      "entry": "辅助六项图",
+      "functions": 16,
+      "called_functions": 16,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/原项/辅助6.json",
+      "closure_sha256": "14ad27b9bf6e14ca1bfcc8d8e006beb3d2c379a22e679612e102a81770639ccd",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/编号/辅助6.json",
+      "mapping_sha256": "bd1ed4c8946793463eeb9616a6dc515e58df350435512ff3404f06c6b7c40aa3",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 1059,
+      "names_including_zero": 134,
+      "levels_including_zero": 2,
+      "constant_rows": 96,
+      "expression_kinds": {
+        "全称": 4,
+        "常量": 96,
+        "应用": 935,
+        "抽象": 8,
+        "绑定": 5,
+        "自然字面": 11
+      },
+      "declaration_metadata": {
+        "all": [
+          1425842
+        ],
+        "levelParams": [],
+        "name": 1425842,
+        "type": 80682111,
+        "value": 80682585
+      },
+      "graph_canonical_sha256": "5d7862e2388b0c376a5ffd09797a1834ca5e316684827dfc641d414dd79a0ac6"
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/最终单侧界项图篇.dao",
+      "source_sha256": "6aa4c0b238236b8813bf27ea3df85d82561d704a79247a7b46ff6b168545ba79",
+      "source_bytes": 877366,
+      "entry": "最终单侧界项图",
+      "functions": 90,
+      "called_functions": 90,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/单侧界与判据/原项/最终单侧界.json",
+      "closure_sha256": "e74a3025eec100c278d110deef55e25e395e91fab38dd9d1bc81630de930e32e",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/单侧界与判据/编号/最终单侧界.json",
+      "mapping_sha256": "f7de561e1a3f213d1ce6a7a6e571ec796f9059d2cf7d8952b16f68175dab8e3b",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 7805,
+      "names_including_zero": 495,
+      "levels_including_zero": 2,
+      "constant_rows": 342,
+      "expression_kinds": {
+        "全称": 20,
+        "宇宙": 1,
+        "局部": 10,
+        "常量": 342,
+        "应用": 7284,
+        "抽象": 86,
+        "绑定": 31,
+        "自然字面": 31
+      },
+      "declaration_metadata": {
+        "all": [
+          369725
+        ],
+        "levelParams": [],
+        "name": 369725,
+        "type": 80558020,
+        "value": 80561854
+      },
+      "graph_canonical_sha256": "5f7060376b910de110357bcb564634ac02dc781f6163dc061b3a71cbcc23b37b"
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/零点判据项图篇.dao",
+      "source_sha256": "0d4d595f13434d0d1e88da8994983d8ed4eed3287e40953a20275cca05c8a059",
+      "source_bytes": 571898,
+      "entry": "零点判据项图",
+      "functions": 59,
+      "called_functions": 59,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/单侧界与判据/原项/零点判据.json",
+      "closure_sha256": "0e79fba3d32cbed94f220fb241e680deffcff4006c0430afdb81c12fd42cc8b4",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/单侧界与判据/编号/零点判据.json",
+      "mapping_sha256": "e07516638e54ea0bbace85ddb212abc4f053d2288d7a15f73a9b271e57d693e8",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 4767,
+      "names_including_zero": 610,
+      "levels_including_zero": 2,
+      "constant_rows": 387,
+      "expression_kinds": {
+        "全称": 58,
+        "宇宙": 1,
+        "局部": 14,
+        "常量": 387,
+        "应用": 4162,
+        "抽象": 106,
+        "绑定": 34,
+        "自然字面": 5
+      },
+      "declaration_metadata": {
+        "all": [
+          1425814
+        ],
+        "levelParams": [],
+        "name": 1425814,
+        "type": 80679737,
+        "value": 80681784
+      },
+      "graph_canonical_sha256": "e721c71ab8fb0545cbf423ac72331b694d4b3aa5ff494a65c7f3469ac2f04a10"
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow._proof_1_1",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/辅助/二整除辅助项图篇.dao",
+      "source_sha256": "1474936c12c5c251f02caa9f2aa827be06ea49ef0da6f8286342334ba03c09f2",
+      "source_bytes": 95251,
+      "entry": "二整除辅助项图",
+      "functions": 13,
+      "called_functions": 13,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/两辅助与层参/原项/二整除辅助项图.json",
+      "closure_sha256": "abb59c7caabb08492fad4af894d16e64ebc9b856bfb344928f9536d0352a3a6c",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/两辅助与层参/编号/二整除辅助项图.json",
+      "mapping_sha256": "143d21b6bdc2981e43c70fc8ae265c6d71c0d66704ceb286a101843b6bb0df91",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 798,
+      "names_including_zero": 123,
+      "levels_including_zero": 2,
+      "constant_rows": 88,
+      "expression_kinds": {
+        "全称": 3,
+        "常量": 88,
+        "应用": 694,
+        "抽象": 5,
+        "绑定": 3,
+        "自然字面": 5
+      },
+      "declaration_metadata": {
+        "all": [
+          369726
+        ],
+        "levelParams": [],
+        "name": 369726,
+        "type": 7082400,
+        "value": 7082790
+      },
+      "graph_canonical_sha256": "f957f80419e87ae996bc4257a55956b4364e4be14bc321ef709c708af9724ab6"
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/辅助/非零化简辅助项图篇.dao",
+      "source_sha256": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2",
+      "source_bytes": 8897,
+      "entry": "非零化简辅助项图",
+      "functions": 4,
+      "called_functions": 4,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/两辅助与层参/原项/非零化简辅助项图.json",
+      "closure_sha256": "99c2bbff1a55d939bc48474b87240d3c34645d0ebea2ab8951d9302b0b01683c",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/两辅助与层参/编号/非零化简辅助项图.json",
+      "mapping_sha256": "616a257137f9cb453a95b0c13e28957a3afbf884db89ac63a91b334586b1bc72",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 45,
+      "names_including_zero": 26,
+      "levels_including_zero": 4,
+      "constant_rows": 9,
+      "expression_kinds": {
+        "全称": 4,
+        "宇宙": 2,
+        "常量": 9,
+        "应用": 21,
+        "抽象": 4,
+        "绑定": 4,
+        "自然字面": 1
+      },
+      "declaration_metadata": {
+        "all": [
+          1425815
+        ],
+        "levelParams": [
+          2
+        ],
+        "name": 1425815,
+        "type": 13051867,
+        "value": 13051877
+      },
+      "graph_canonical_sha256": "6924450d9c1242f81aa66dd0b90272df808510386a7b46ec4e8aecae07293b21"
+    },
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/整数与下取整/整数单侧界项图篇.dao",
+      "source_sha256": "8aea4506a164e5917c09ec48fbe1a34f1a85cbdd3a96ddfc9bf654d96ff30a6c",
+      "source_bytes": 811718,
+      "entry": "整数单侧界项图",
+      "functions": 83,
+      "called_functions": 83,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/整数界与下取整/原项/整数单侧界项图.json",
+      "closure_sha256": "5e7c0fc1d47ddd7fbf29afe93328d0c8497bc2e324c443e5c5557fd29981d0ec",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/整数界与下取整/编号/整数单侧界项图.json",
+      "mapping_sha256": "151e2f42269036a09cf10053fb7495638b848aadde7c7e2c7b42fb82f64dc82a",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 7187,
+      "names_including_zero": 487,
+      "levels_including_zero": 2,
+      "constant_rows": 341,
+      "expression_kinds": {
+        "全称": 33,
+        "宇宙": 1,
+        "局部": 6,
+        "常量": 341,
+        "应用": 6681,
+        "抽象": 79,
+        "绑定": 23,
+        "自然字面": 23
+      },
+      "declaration_metadata": {
+        "all": [
+          793902
+        ],
+        "levelParams": [],
+        "name": 793902,
+        "type": 80552679,
+        "value": 80556383
+      },
+      "graph_canonical_sha256": "5763c317e557d3599d6660b44c46ea2da8ba9fa8219552a96ba91d023f37c1bb"
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/整数与下取整/下取整差界项图篇.dao",
+      "source_sha256": "7051f0cf22053d34100d9da4c224c4da377a98e21decf632e1fbec5c9f25385c",
+      "source_bytes": 344058,
+      "entry": "下取整差界项图",
+      "functions": 37,
+      "called_functions": 37,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/整数界与下取整/原项/下取整差界项图.json",
+      "closure_sha256": "e17fbc4e0070d919f71a652f8f991e04e2907a0fe2e923f241ea3b9661d0617f",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/整数界与下取整/编号/下取整差界项图.json",
+      "mapping_sha256": "3330b780633c64cb94915e6acf741edae797d3c1249023addf3522c064ec35f5",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 2881,
+      "names_including_zero": 367,
+      "levels_including_zero": 2,
+      "constant_rows": 266,
+      "expression_kinds": {
+        "全称": 8,
+        "宇宙": 1,
+        "局部": 3,
+        "常量": 266,
+        "应用": 2568,
+        "抽象": 17,
+        "绑定": 9,
+        "自然字面": 9
+      },
+      "declaration_metadata": {
+        "all": [
+          1424115
+        ],
+        "levelParams": [],
+        "name": 1424115,
+        "type": 80556396,
+        "value": 80557421
+      },
+      "graph_canonical_sha256": "54b0f9183a718ac600823e5ddb2fb2cbc53040a674232fd183662d86603b9f4b"
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "literal_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/整数与下取整/下取整幂界项图篇.dao",
+      "source_sha256": "0327821388c4b3801584ff9e1528fecae7eab9103bc5b8a9b1e3ecb0268dc08f",
+      "source_bytes": 259660,
+      "entry": "下取整幂界项图",
+      "functions": 28,
+      "called_functions": 28,
+      "closure_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/整数界与下取整/原项/下取整幂界项图.json",
+      "closure_sha256": "d56d41639cd467e6ae7db1a81e66ff6540da82647f93ed99ed243b29a6bbbd38",
+      "mapping_path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/整数界与下取整/编号/下取整幂界项图.json",
+      "mapping_sha256": "ee46d7d7a62d3c3f9a73cf0d42ae68381e624d58033443fe61ff91020dac4b0f",
+      "previous_fourteen_actual_output_equal": true,
+      "all_fields_exact": true,
+      "declaration_kind": "thm",
+      "expressions": 2096,
+      "names_including_zero": 349,
+      "levels_including_zero": 2,
+      "constant_rows": 258,
+      "expression_kinds": {
+        "全称": 7,
+        "宇宙": 1,
+        "局部": 2,
+        "常量": 258,
+        "应用": 1806,
+        "抽象": 11,
+        "绑定": 8,
+        "自然字面": 3
+      },
+      "declaration_metadata": {
+        "all": [
+          1424122
+        ],
+        "levelParams": [],
+        "name": 1424122,
+        "type": 80557431,
+        "value": 80558001
+      },
+      "graph_canonical_sha256": "5f8dacefd800df7ec5ee81c48ef27771d0236a320567c4007134795a379aa016"
+    },
+    {
+      "name": "New.eventually_primeRemainder_natCast_le.match_1_1",
+      "literal_source": "/private/tmp/riemann-match-20261204/generated/整数界匹配定义项图篇.dao",
+      "source_sha256": "46ebb06d2c77af34d834459bd9523368cfee76df57dcff0d92be114b3f3d36d0",
+      "source_bytes": 73613,
+      "entry": "整数界匹配定义项图",
+      "functions": 11,
+      "called_functions": 11,
+      "closure_path": "/private/tmp/riemann-match-20261204/extract/New.eventually_primeRemainder_natCast_le.match_1_1.closure.json",
+      "closure_sha256": "c34806147553b36ad34f76c324dd6b66e72fda614283879845a1f7b6a68425b7",
+      "mapping_path": "/private/tmp/riemann-match-20261204/generated/局部编号对照.json",
+      "mapping_sha256": "f4658121d8476bfaee1c5759e30188ef8ba96cdf8c67d3c1c89a97ea44fcb495",
+      "all_fields_exact": true,
+      "declaration_kind": "def",
+      "expressions": 607,
+      "names_including_zero": 105,
+      "levels_including_zero": 2,
+      "constant_rows": 36,
+      "expression_kinds": {
+        "全称": 12,
+        "宇宙": 1,
+        "常量": 36,
+        "应用": 513,
+        "抽象": 25,
+        "绑定": 14,
+        "自然字面": 6
+      },
+      "declaration_metadata": {
+        "all": [
+          793903
+        ],
+        "hints": "abbrev",
+        "levelParams": [],
+        "name": 793903,
+        "safety": "safe",
+        "type": 22329807,
+        "value": 22330005
+      },
+      "graph_canonical_sha256": "4239251173a3e3e968a2e9d1b5ccd49416f2eb1044a2acb3b5dce5b95055ae8b",
+      "exact_type_and_value_reachability": true,
+      "names_excluding_zero": 104,
+      "levels_excluding_zero": 1
+    }
+  ],
+  "negative_tests": [
+    {
+      "mutation": "hints",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "safety",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "value_root",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "declaration_kind",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "proof_field_for_value",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "all_group",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "missing_hints",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "extra_metadata",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "numeric_Name_to_string_Name",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "Level_as_Name_reference",
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    }
+  ],
+  "literal_source_negative_tests": [
+    {
+      "mutation": "hints",
+      "literal_source": "/private/tmp/riemann-match-20261204/review/source-mutants/hints.dao",
+      "source_sha256": "1e5a1a9d1a0a921769e02d896eb7155a8f54ed307d74daa26ee5b7e3700f7529",
+      "source_bytes": 73613,
+      "entry": "整数界匹配定义项图",
+      "functions": 11,
+      "called_functions": 11,
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "safety",
+      "literal_source": "/private/tmp/riemann-match-20261204/review/source-mutants/safety.dao",
+      "source_sha256": "fa7cb4e62c5193c9273ee0ec9c4f68a67184076500189b799074b75d09a7732c",
+      "source_bytes": 73615,
+      "entry": "整数界匹配定义项图",
+      "functions": 11,
+      "called_functions": 11,
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "value_root",
+      "literal_source": "/private/tmp/riemann-match-20261204/review/source-mutants/value_root.dao",
+      "source_sha256": "08aca700e422de5512bd5d66016b7dbe1f68eb1a9fd159934243d28208861e77",
+      "source_bytes": 73613,
+      "entry": "整数界匹配定义项图",
+      "functions": 11,
+      "called_functions": 11,
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    },
+    {
+      "mutation": "declaration_kind",
+      "literal_source": "/private/tmp/riemann-match-20261204/review/source-mutants/declaration_kind.dao",
+      "source_sha256": "d82d905897306cb6412c720a6b798f31c0cefcce8e47be2f9b5bc0315930e069",
+      "source_bytes": 73613,
+      "entry": "整数界匹配定义项图",
+      "functions": 11,
+      "called_functions": 11,
+      "rejected": true,
+      "reason": "graph differs from complete original-field reconstruction"
+    }
+  ],
+  "original_stream_check": {
+    "source_path": "/private/tmp/diwan-rh-fullcheck-nnkmKW/readable-solution.ndjson",
+    "source_bytes": 4485867644,
+    "full_source_sha256_recomputed": false,
+    "offset_index_sha256": "1a4103358d4f52dfdcfa8f8526f62c50e8f1a524850208f090d79b12b0279cdf",
+    "records_read_directly_from_original": 25493,
+    "selected_record_bytes_including_newlines": 1301952,
+    "ordered_selected_records_sha256": "3142b3528b043fc3f0ceac5dede5b5ed4f93db7dfa88c88189be95e59f3a989b",
+    "target_record_sha256_excluding_newline": "3288923ba2c4320d2196b2bc8faf31da59cc26a84ffd9438b0de42ac8036a2c7",
+    "target_record_byte_offset": 1264909032,
+    "target_record": {
+      "def": {
+        "all": [
+          793903
+        ],
+        "hints": "abbrev",
+        "levelParams": [],
+        "name": 793903,
+        "safety": "safe",
+        "type": 22329807,
+        "value": 22330005
+      }
+    }
+  },
+  "source_reconstruction_passed": true,
+  "old_fourteen_preserved": true,
+  "new_def_machine_output_verified": false,
+  "math_verified": false,
+  "universe_substitution_performed": false
+}

@@ -1,0 +1,122 @@
+{
+  "scope": "固定非零辅助的独件输出及严格类型对照，数学核验在另份两原器回单",
+  "binary": "道码-正文/本地产物/非零辅助独件-20261204/非零见证",
+  "binary_sha256": "a741d1422b39a9e4eb17b4c3d3b6c4a30d8f4fe2455b441c9bedb44040fb0598",
+  "binary_bytes": 9004896,
+  "source_lock_sha256": "b5c56af88bca2b45feac14d6d6e708ccc94a8bd190cd8282380a7cb41ad4c635",
+  "sources": {
+    "道码-正文/源码/非零见证导出卷.dao": "778db9445cd050b81409a7131f5c68761f491486836952d6b8ca176d0da547ae",
+    "道码-正文/源码/非零见证/冻结依赖原值篇.dao": "420650afa7ad19c233981ebe8f39fbdfd865ba26405fab00ce618217f1d7b536",
+    "道码-正文/源码/非零见证/局部导出篇.dao": "a3dc4ddf38016abe80f54334aa892ad93e8787091ce0bf37433f944e94ba1070",
+    "道码-正文/源码/半平面要件/辅助/非零化简辅助项图篇.dao": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2"
+  },
+  "standalone": {
+    "cwd_contains_only_binary": true,
+    "env": {
+      "PATH": "/nonexistent"
+    },
+    "runtime_data_files": []
+  },
+  "cases": [
+    {
+      "case": "positive",
+      "arguments": [],
+      "exit": 0,
+      "seconds": 0.5596596249379218,
+      "stdout_bytes": 236964,
+      "stdout_sha256": "accc240030a45db49b618c92d91f2152a3f1a3c2b984ea272f8bbae2f7b41142",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_exporter": {
+        "name": "frozen-dependency-cone-plus-daocode-native-graph",
+        "version": "0.1.0"
+      },
+      "reference_exporter": {
+        "name": "frozen-dependency-cone-plus-daocode-graph-probe",
+        "version": "0.1.0"
+      },
+      "strict_typed_rows_equal": 5284,
+      "metadata_exception": "only exporter identity",
+      "target_declaration": {
+        "thm": {
+          "all": [
+            4857
+          ],
+          "levelParams": [
+            2
+          ],
+          "name": 4857,
+          "type": 356,
+          "value": 366
+        }
+      },
+      "mathematical_check_done_here": false
+    },
+    {
+      "case": "negative",
+      "arguments": [
+        "bad"
+      ],
+      "exit": 0,
+      "seconds": 0.1828785000834614,
+      "stdout_bytes": 236924,
+      "stdout_sha256": "333a39a2affa9a3f254bcc77219c4a0a2b51283d4a774afa0d9316011201a36c",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "actual_exporter": {
+        "name": "frozen-dependency-cone-plus-daocode-native-graph",
+        "version": "0.1.0"
+      },
+      "reference_exporter": {
+        "name": "frozen-dependency-cone-plus-daocode-graph-probe",
+        "version": "0.1.0"
+      },
+      "strict_typed_rows_equal": 5283,
+      "metadata_exception": "only exporter identity",
+      "target_declaration": {
+        "thm": {
+          "all": [
+            4857
+          ],
+          "levelParams": [
+            2
+          ],
+          "name": 4857,
+          "type": 356,
+          "value": 365
+        }
+      },
+      "mathematical_check_done_here": false
+    },
+    {
+      "case": "invalid",
+      "arguments": [
+        "wrong"
+      ],
+      "exit": 1,
+      "seconds": 0.0023358329199254513,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 295,
+      "stderr_sha256": "ff87138fd8c3c9515a072adf88990ddf0b6a7c3ed53417822aeface8c571b3b8",
+      "invalid_input_produced_no_witness": true
+    },
+    {
+      "case": "extra",
+      "arguments": [
+        "bad",
+        "extra"
+      ],
+      "exit": 1,
+      "seconds": 0.0018459579441696405,
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 295,
+      "stderr_sha256": "50a87175c4d8735b5645b2c8511b464c17ea3e9ca6802950bf4cb8fb576285f8",
+      "invalid_input_produced_no_witness": true
+    }
+  ],
+  "sources_unchanged": true,
+  "binary_unchanged": true,
+  "complete_math_verified": false
+}

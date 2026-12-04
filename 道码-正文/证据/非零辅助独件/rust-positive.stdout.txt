@@ -1,0 +1,8 @@
+theorem New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1.{u_1} :
+  forall {R : Type u_1} [inst._@.Init.Data.NeZero.3355334771._hygCtx._hyg.3 : Zero R] (n : R) [h : NeZero n],
+  Eq (Eq n (OfNat.ofNat 0)) False :=
+  _
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+Checked 33 declarations with no errors

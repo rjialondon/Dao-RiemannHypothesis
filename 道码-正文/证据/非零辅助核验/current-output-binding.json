@@ -1,0 +1,8 @@
+{
+  "old_stdout_sha256": "43f942e4325c97270ec0e650ddf49f57eb4852362b09d5d020eb97f43a7f45f2",
+  "current_stdout_sha256": "9a2030af93d316ec37cfa9b7fa4e4889203d1971c2dd81063adcf35d611bba86",
+  "current_graph_count": 14,
+  "graph_index": 10,
+  "graph_10_exactly_equal": true,
+  "note": "Historical comparison only. Export bridge reads only current-daocode.stdout.json and the frozen dependency cone, never this receipt or original-helper.json."
+}

@@ -1,0 +1,72 @@
+{
+  "recorded_at": "2026-12-04T19:24:35.859322+00:00",
+  "upstream": {
+    "repository": "lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "main": "grh/src/Main.lean",
+    "statements": "grh/src/Statements.lean"
+  },
+  "scope": "五目标真实调用落字与第五目标四层绑定构造；不是完整黎曼证明通过",
+  "sources": {
+    "道码-正文/源码/主卷.dao": "5aa646d0056c77ad0b359520ed8d08f7aefe4dec129332ad94e15764d8078bcd",
+    "道码-正文/源码/主干篇.dao": "f6a62f4d60b2ff305ecf7093629d89960e90e3a1ee3543e3504d5102c29ded01",
+    "道码-正文/源码/本原特化篇.dao": "2a07c5cf39373680ba5aedb3d14b31b1fd771845f56be02d2d0025b79b285151",
+    "道码-正文/试卷/本原特化.dao": "922666007b6e2e6d4837ceb43370e08e57ba34058143b558c432baa60d1065b2",
+    "道码-验器/源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729"
+  },
+  "sources_after_run": {
+    "道码-正文/源码/主卷.dao": "5aa646d0056c77ad0b359520ed8d08f7aefe4dec129332ad94e15764d8078bcd",
+    "道码-正文/源码/主干篇.dao": "f6a62f4d60b2ff305ecf7093629d89960e90e3a1ee3543e3504d5102c29ded01",
+    "道码-正文/源码/本原特化篇.dao": "2a07c5cf39373680ba5aedb3d14b31b1fd771845f56be02d2d0025b79b285151",
+    "道码-正文/试卷/本原特化.dao": "922666007b6e2e6d4837ceb43370e08e57ba34058143b558c432baa60d1065b2",
+    "道码-验器/源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729"
+  },
+  "sources_unchanged": true,
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "main_compile": {
+    "exit_code": 4,
+    "seconds": 0.02821916714310646,
+    "timed_out": false,
+    "binary_sha256": null
+  },
+  "main_status": "缺未迁依赖；未运行，数学核验未做",
+  "first_missing": {
+    "dao_name": "新半平面不消失",
+    "original_symbol": "New.grh",
+    "source": "grh/src/New/Reduction/OneSidedBound.lean:239–267"
+  },
+  "main_diagnostic": "\n[召·第12行] 「新半平面不消失」无其益——召益必有其益（家人所载之卷 <PROJECT_ROOT>/道码-正文/源码/主干篇.dao 中看不到此益）\n  11 │ 召 黎曼猜想\n\u001b[1;31m  12 │ 召 黎曼零点实部居中\u001b[0m\n  13 │ 召 狄利克雷半平面不消失\n",
+  "binding_compile": {
+    "exit_code": 0,
+    "seconds": 1.5492359169293195,
+    "timed_out": false,
+    "binary_sha256": "39ad783946c056e949e6f005b5ccf5970312ba317286fae50a8675ddae272236"
+  },
+  "binding_model": {
+    "source_model": "lambda A:Prop. lambda h:A. lambda B:Prop. h",
+    "expected_type": "forall A:Prop, A -> forall B:Prop, B -> A",
+    "cases": [
+      "正确构造",
+      "错位变量",
+      "漏传非零参数",
+      "漏第四绑定"
+    ],
+    "expected_kernel_codes": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "exit_code": 0,
+    "stdout": "结构：四层lambda与三次app，精确序列化相符\n[0,[\"pi\",[\"sort\",0],[\"pi\",[\"var\",0],[\"pi\",[\"sort\",0],[\"pi\",[\"var\",0],[\"var\",3]]]]],\"已核此六形片段\"]\n[1,0,\"应用实参类型不合\"]\n[1,0,\"应用实参类型不合\"]\n[1,[\"pi\",[\"sort\",0],[\"pi\",[\"var\",0],[\"pi\",[\"sort\",0],[\"var\",2]]]],\"证明的推得型不等于声明型\"]\n本原四层特化：结构与四项核验检查通过\n",
+    "stderr": "",
+    "exact_output_matches": true,
+    "status": "仅此通用模型及精确项结构；真实第五目标的四域与第四目标证明仍缺"
+  },
+  "actual_five_targets": {
+    "constructed": false,
+    "verified": false
+  },
+  "publication": "仅源码、文本回单与摘要；四方实物和机器产物留本地忽略目录"
+}

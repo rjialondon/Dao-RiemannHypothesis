@@ -1,0 +1,214 @@
+{
+  "scope": "真实match定义的来源语义；展示式只省略显式实例参数，原图完整保留",
+  "source_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "source_file": "grh/src/New/Reduction/OneSidedBound.lean",
+  "source_lines": "125–155；filter_upwards在131–132解包D及四证；74–89给出相同存在命题",
+  "record_kind": "def",
+  "root_metadata": {
+    "all": [
+      793903
+    ],
+    "hints": "abbrev",
+    "levelParams": [],
+    "name": 793903,
+    "safety": "safe",
+    "type": 22329807,
+    "value": 22330005
+  },
+  "B_of_D": "D.x = (x : ℝ) ∧ D.logB ≤ 2 * (x : ℝ)^ε ∧ (x : ℝ)^(1/2 : ℝ) ≤ (D.m : ℝ) ∧ (x : ℝ)^(ε/12) ≤ D.logX₁",
+  "existential_H": "∃ D : New.Data P, B(D)",
+  "six_arguments": [
+    "P : New.Parameters",
+    "{ε : Real}（implicit）",
+    "x : Nat",
+    "motive : H → Prop",
+    "h : H",
+    "h_1 : ∀ D hx_eq h_logB hm h_logX₁, motive (Exists.intro D (And.intro hx_eq (And.intro h_logB (And.intro hm h_logX₁))))"
+  ],
+  "result": "motive h",
+  "motive_note": "第4个普通值参数。type/value分别以forallE/lam绑定name12；不是levelParams；原声明levelParams=[]。",
+  "value_body": "六个lam后，22329999调用Exists.casesOn拆出D及B(D)之证；22329996、22329993、22329990依次And.casesOn拆出hx_eq、h_logB、hm、h_logX₁；末510594仅把五个实参按序交h_1。各case motive用Exists.intro与And.intro重建已拆形以保持motive h的依赖类型。",
+  "value_eliminators": {
+    "Exists.casesOn": {
+      "const": 13611,
+      "full_app": 22329999,
+      "us": [
+        12
+      ]
+    },
+    "And.casesOn": {
+      "const": 5042,
+      "full_apps": [
+        22329996,
+        22329993,
+        22329990
+      ],
+      "us": [
+        0
+      ]
+    },
+    "continuation_app": 510594
+  },
+  "parent_call": {
+    "const": 80552948,
+    "full_app": 80556372,
+    "name": 793903,
+    "us": [],
+    "arguments": [
+      349,
+      26,
+      2,
+      80552992,
+      1,
+      80556371
+    ],
+    "context": [
+      "P",
+      "ε",
+      "hε",
+      "hε_lt",
+      "x",
+      "h"
+    ],
+    "decoded_arguments": [
+      "P",
+      "ε",
+      "x",
+      "motive@80552992",
+      "h",
+      "continuation@80556371"
+    ],
+    "motive": "λ h : H, (∀ l : ℝ, (x : ℝ)^(ε/12) ≤ l → |R_q₀(exp l)| ≤ (x : ℝ)^(-2 : ℝ) ∧ |R_1(exp l)| ≤ (x : ℝ)^(-2 : ℝ)) → 1 ≤ x → R_q₀(x) ≤ (64*φ(q₀)+3)*(x : ℝ)^(-1/2+6*ε)",
+    "motive_depends_on_h": false,
+    "continuation": "λ D hx_eq h_logB hm h_logX₁ h_at_x₁ hx_one, 原整数单侧界的估计体；前5参数用于本匹配，后2参数形成motive的结论"
+  },
+  "counts": {
+    "single": {
+      "declarations": 1,
+      "expressions": 607,
+      "names": 104,
+      "levels": 1,
+      "constant_dependencies": 36,
+      "internal_constants": 0,
+      "external_constants": 36,
+      "expression_kinds": {
+        "bvar": 14,
+        "sort": 1,
+        "const": 36,
+        "app": 513,
+        "natVal": 6,
+        "lam": 25,
+        "forallE": 12
+      },
+      "level_kinds": {
+        "succ": 1
+      }
+    },
+    "fifteen": {
+      "declarations": 15,
+      "expressions": 24305,
+      "names": 1185,
+      "levels": 3,
+      "constant_dependencies": 737,
+      "internal_constants": 14,
+      "external_constants": 723,
+      "expression_kinds": {
+        "bvar": 34,
+        "sort": 2,
+        "app": 22872,
+        "const": 742,
+        "natVal": 47,
+        "forallE": 162,
+        "lam": 403,
+        "letE": 43
+      },
+      "level_kinds": {
+        "param": 1,
+        "succ": 2
+      }
+    },
+    "added": {
+      "expressions": 416,
+      "names": 29,
+      "levels": 0,
+      "constant_dependencies": 0,
+      "internal_constants": 1,
+      "external_constants": -1
+    }
+  },
+  "new_expression_kinds": [],
+  "new_level_kinds": [],
+  "declaration_kind_new_to_bundle": "def",
+  "one_levels": [
+    {
+      "il": 12,
+      "succ": 0
+    }
+  ],
+  "next_dependency": {
+    "name": "New.eventually_exists_data_scales",
+    "source": "OneSidedBound.lean:74–89",
+    "kind": "thm",
+    "metadata": {
+      "all": [
+        793849
+      ],
+      "levelParams": [],
+      "name": 793849,
+      "type": 22326447,
+      "value": 22329688
+    },
+    "status": "仍为十五图外部声明，仅有完整原metadata；type/value体尚未迁入此闭包"
+  },
+  "other_pending_main_dependencies": [
+    {
+      "name": "New.eventually_abs_primeRemainder_exp_le",
+      "name_id": 464288,
+      "kind": "thm",
+      "metadata": {
+        "all": [
+          464288
+        ],
+        "levelParams": [],
+        "name": 464288,
+        "type": 9772489,
+        "value": 9774404
+      },
+      "byte_offset": 554620388,
+      "record_sha256": "b9e383dc74985297e2190001d32c31bd6d9c735e5a5576f093debc1c759fb601"
+    },
+    {
+      "name": "New.Data.primeRemainder_le",
+      "name_id": 1424107,
+      "kind": "thm",
+      "metadata": {
+        "all": [
+          1424107
+        ],
+        "levelParams": [],
+        "name": 1424107,
+        "type": 80548851,
+        "value": 80552658
+      },
+      "byte_offset": 4478593198,
+      "record_sha256": "2c8fcd8c997c893ca39eb8922cbd82c6bcb7ea807956fbce0158419471491438"
+    },
+    {
+      "name": "New.abs_primeRemainder_sub_le",
+      "name_id": 462330,
+      "kind": "thm",
+      "metadata": {
+        "all": [
+          462330
+        ],
+        "levelParams": [],
+        "name": 462330,
+        "type": 9651089,
+        "value": 9652131
+      },
+      "byte_offset": 548191676,
+      "record_sha256": "baced38e3172f404fd0a3a4ba2e9faa81c06a1b5e51fc104da32c01c52c4112e"
+    }
+  ],
+  "boundary": "表达闭包、声明原字段、原偏移与const层参数量已复核；未递归展开36个直接常量的声明体，十五图仍有723外部声明；不宣称完整传递环境、Lean内核核验或道码数学核验已闭合。"
+}

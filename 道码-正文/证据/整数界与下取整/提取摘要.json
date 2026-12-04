@@ -1,0 +1,823 @@
+{
+  "source": "<已核原导出解压目录>/readable-solution.ndjson",
+  "source_bytes": 4485867644,
+  "source_expected_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "source_sha256_scope": "沿用已有固定摘要；本轮未重扫4.5GB文件计算整档摘要；三目标原声明按原偏移逐字及record_sha256复核",
+  "scope": "仅十四目标type/value的Expr/Name/Level闭包；const只记名，不递归展开被调声明体",
+  "index_seconds": 0.0061664581298828125,
+  "seconds": 1.0667953330557793,
+  "single": [
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "file": "<本轮临时区>/extract/New.eventually_primeRemainder_natCast_le.closure.json",
+      "bytes": 862225,
+      "sha256": "5e7c0fc1d47ddd7fbf29afe93328d0c8497bc2e324c443e5c5557fd29981d0ec",
+      "expressions": 7187,
+      "names": 486,
+      "levels": 1,
+      "kinds": {
+        "bvar": 23,
+        "sort": 1,
+        "const": 341,
+        "natVal": 23,
+        "app": 6681,
+        "forallE": 33,
+        "lam": 79,
+        "letE": 6
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 341,
+      "external_constants": 341,
+      "internal_constants": []
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "file": "<本轮临时区>/extract/New.primeRemainder_sub_primeRemainder_floor_le.closure.json",
+      "bytes": 385088,
+      "sha256": "e17fbc4e0070d919f71a652f8f991e04e2907a0fe2e923f241ea3b9661d0617f",
+      "expressions": 2881,
+      "names": 366,
+      "levels": 1,
+      "kinds": {
+        "bvar": 9,
+        "sort": 1,
+        "const": 266,
+        "natVal": 9,
+        "app": 2568,
+        "forallE": 8,
+        "lam": 17,
+        "letE": 3
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 266,
+      "external_constants": 266,
+      "internal_constants": []
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "file": "<本轮临时区>/extract/New.natFloor_rpow_le_two_mul_rpow.closure.json",
+      "bytes": 300230,
+      "sha256": "d56d41639cd467e6ae7db1a81e66ff6540da82647f93ed99ed243b29a6bbbd38",
+      "expressions": 2096,
+      "names": 348,
+      "levels": 1,
+      "kinds": {
+        "bvar": 8,
+        "sort": 1,
+        "const": 258,
+        "natVal": 3,
+        "app": 1806,
+        "forallE": 7,
+        "lam": 11,
+        "letE": 2
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 258,
+      "external_constants": 258,
+      "internal_constants": []
+    }
+  ],
+  "three": {
+    "file": "<本轮临时区>/extract/three.union.json",
+    "bytes": 1174475,
+    "sha256": "5e9e4ae08553bbfbca79b1d43149d3dc7a344339bd575cd109674a04d3d36287",
+    "expressions": 9936,
+    "names": 589,
+    "levels": 1,
+    "kinds": {
+      "bvar": 23,
+      "sort": 1,
+      "const": 414,
+      "natVal": 27,
+      "app": 9313,
+      "forallE": 44,
+      "lam": 103,
+      "letE": 11
+    },
+    "level_kinds": {
+      "succ": 1
+    },
+    "direct_constants": 414,
+    "external_constants": 414,
+    "internal_constants": []
+  },
+  "fourteen": {
+    "file": "<本轮临时区>/extract/fourteen.union.json",
+    "bytes": 2758306,
+    "sha256": "eb8a379345818f979db5199320c9f488642776e8099629625c1709aeb62ac99d",
+    "expressions": 23889,
+    "names": 1156,
+    "levels": 3,
+    "kinds": {
+      "bvar": 34,
+      "sort": 2,
+      "app": 22493,
+      "const": 742,
+      "natVal": 47,
+      "forallE": 150,
+      "lam": 378,
+      "letE": 43
+    },
+    "level_kinds": {
+      "param": 1,
+      "succ": 2
+    },
+    "direct_constants": 737,
+    "external_constants": 724,
+    "internal_constants": [
+      {
+        "id": 360929,
+        "name": "New.grh._proof_1_1"
+      },
+      {
+        "id": 360945,
+        "name": "New.grh._proof_1_2"
+      },
+      {
+        "id": 360948,
+        "name": "New.grh._proof_1_3"
+      },
+      {
+        "id": 369685,
+        "name": "New.grh._proof_1_4"
+      },
+      {
+        "id": 369725,
+        "name": "New.eventually_primeRemainder_le_rpow"
+      },
+      {
+        "id": 369726,
+        "name": "New.eventually_primeRemainder_le_rpow._proof_1_1"
+      },
+      {
+        "id": 793902,
+        "name": "New.eventually_primeRemainder_natCast_le"
+      },
+      {
+        "id": 1424115,
+        "name": "New.primeRemainder_sub_primeRemainder_floor_le"
+      },
+      {
+        "id": 1424122,
+        "name": "New.natFloor_rpow_le_two_mul_rpow"
+      },
+      {
+        "id": 1425814,
+        "name": "New.LFunction_ne_zero_of_primeRemainder_le"
+      },
+      {
+        "id": 1425815,
+        "name": "New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1"
+      },
+      {
+        "id": 1425840,
+        "name": "New.grh._proof_1_5"
+      },
+      {
+        "id": 1425842,
+        "name": "New.grh._proof_1_6"
+      }
+    ]
+  },
+  "previous_eleven_counts": {
+    "expressions": 16455,
+    "names": 999,
+    "levels": 3,
+    "constant_dependencies": 627,
+    "internal_constants": 10,
+    "external_constants": 617
+  },
+  "new_expression_kinds_relative_to_eleven": [],
+  "added_to_eleven": {
+    "expressions": 7434,
+    "names": 157,
+    "levels": 0,
+    "constant_dependencies": 110
+  },
+  "new_level_kinds_relative_to_eleven": [],
+  "added_level_records": [],
+  "target_record_checks": [
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "byte_offset": 4478790534,
+      "record_sha256": "808d7a07d18fdcf6eb8652ba5f69fba2f2875eee7eb36d5027752e32e22a9320",
+      "verified": true
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "byte_offset": 4478845704,
+      "record_sha256": "ed89d308d94873b9f5afd93577249f6f69d7a5d22a6f22a2771ad38717971c50",
+      "verified": true
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "byte_offset": 4478876537,
+      "record_sha256": "e159bcbc73f3ac2a34451132997fb56aa22a4bc766c9a187fe9727ad163fcec2",
+      "verified": true
+    }
+  ],
+  "status": "闭包提取与原编号合并；道码迁写、编译运行及数学核验由主施工者分别登记，不从本次提取推定通过",
+  "added_expression_kind_counts": {
+    "const": 110,
+    "app": 7165,
+    "natVal": 9,
+    "forallE": 41,
+    "lam": 98,
+    "letE": 11
+  },
+  "new_direct_constants": [
+    {
+      "id": 164,
+      "name": "Nat.pow",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 753,
+      "name": "cast",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1997,
+      "name": "add_zero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 2033,
+      "name": "one_mul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 2034,
+      "name": "mul_one",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 4908,
+      "name": "MonoidWithZero.toMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 4910,
+      "name": "GroupWithZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5001,
+      "name": "mul_pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5291,
+      "name": "instTransEq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5357,
+      "name": "NeZero.one",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5371,
+      "name": "GroupWithZero.toNontrivial",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5416,
+      "name": "one_ne_zero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5481,
+      "name": "ne_of_gt",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5696,
+      "name": "IsStrictOrderedRing.toZeroLEOneClass",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 5908,
+      "name": "congr_arg",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 6558,
+      "name": "IsStrictOrderedRing.toMulPosStrictMono",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 6585,
+      "name": "half_pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 7352,
+      "name": "Semiring.toMonoidWithZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 11950,
+      "name": "CommMonoid.toMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 12091,
+      "name": "Nat.instAddMonoidWithOne",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 12154,
+      "name": "Nat.instNontrivial",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 17134,
+      "name": "Prod",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 17135,
+      "name": "Prod.mk",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 17137,
+      "name": "Prod.fst",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 17263,
+      "name": "Prod.snd",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 21433,
+      "name": "CommGroupWithZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 22712,
+      "name": "CommGroupWithZero.toGroupWithZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 23759,
+      "name": "le_abs_self",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 28330,
+      "name": "pow_one",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 28776,
+      "name": "InvOneClass.toOne",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 28851,
+      "name": "DivisionCommMonoid.toDivisionMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 28852,
+      "name": "CommGroupWithZero.toDivisionCommMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 29674,
+      "name": "IsCancelMulZero.toIsLeftCancelMulZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 29711,
+      "name": "instIsCancelMulZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 29850,
+      "name": "MulPosReflectLE.toMulPosReflectLT",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 29861,
+      "name": "MulPosStrictMono.toMulPosReflectLE",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 47670,
+      "name": "div_one",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 48059,
+      "name": "Real.instMonoidWithZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 48132,
+      "name": "pow_le_pow_left₀",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 48240,
+      "name": "Real.instMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 54736,
+      "name": "two_pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 57136,
+      "name": "mul_div_assoc",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 57423,
+      "name": "Nat.cast_pos'",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 59814,
+      "name": "congr_arg₂",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 62140,
+      "name": "Mathlib.Meta.NormNum.IsNat.to_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 63547,
+      "name": "mul_pow",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 73506,
+      "name": "Nat.cast_le._simp_1",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 86243,
+      "name": "Mathlib.Meta.NormNum.isNat_eq_false",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 86629,
+      "name": "zero_le_two",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 88516,
+      "name": "pow_pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 112784,
+      "name": "Mathlib.Tactic.FieldSimp.eq_eq_cancel_eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 112800,
+      "name": "Mathlib.Tactic.FieldSimp.NF.eval",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 112822,
+      "name": "Mathlib.Tactic.FieldSimp.zpow'",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 112833,
+      "name": "Mathlib.Tactic.FieldSimp.NF.cons",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 112834,
+      "name": "Mathlib.Tactic.FieldSimp.eq_mul_of_eq_eq_eq_mul",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 112839,
+      "name": "Mathlib.Tactic.FieldSimp.NF.mul_eq_eval",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 112992,
+      "name": "Mathlib.Tactic.FieldSimp.NF.inv_eq_eval",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 113004,
+      "name": "Mathlib.Tactic.FieldSimp.zpow'_one",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 113009,
+      "name": "Mathlib.Tactic.FieldSimp.NF.atom_eq_eval",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 113245,
+      "name": "Mathlib.Tactic.FieldSimp.NF.eval_cons",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 113251,
+      "name": "Mathlib.Tactic.FieldSimp.NF.mul_eq_eval₁",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 113256,
+      "name": "Mathlib.Tactic.FieldSimp.NF.mul_eq_eval₃",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 113318,
+      "name": "Mathlib.Tactic.FieldSimp.NF.eval_cons_mul_eval",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 113323,
+      "name": "Mathlib.Tactic.FieldSimp.NF.eval_mul_eval_cons",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 113344,
+      "name": "Mathlib.Tactic.FieldSimp.eq_div_of_eq_one_of_subst",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 113398,
+      "name": "Mathlib.Tactic.FieldSimp.NF.cons_ne_zero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 156365,
+      "name": "div_le_div_of_nonneg_right",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 156494,
+      "name": "div_le_div₀",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 157029,
+      "name": "Mathlib.Meta.NormNum.isNat_pow",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 157315,
+      "name": "Mathlib.Tactic.RingNF.add_assoc_rev",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 157321,
+      "name": "Mathlib.Tactic.RingNF.nat_rawCast_1",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 157331,
+      "name": "Mathlib.Meta.NormNum.isNat_natCast",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 159045,
+      "name": "Nat.instStarRing",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 159130,
+      "name": "Nat.instStarOrderedRing",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 160001,
+      "name": "Mathlib.Tactic.Linarith.add_nonpos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 160517,
+      "name": "Real.log",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 161106,
+      "name": "Mathlib.Tactic.FieldSimp.NF.cons_eq_div_of_eq_div",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 161407,
+      "name": "Mathlib.Meta.NormNum.IsNatPowT.run",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 161408,
+      "name": "Mathlib.Meta.NormNum.IsNatPowT.bit0",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 163067,
+      "name": "Mathlib.Tactic.FieldSimp.NF.one_eq_eval",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 163077,
+      "name": "Mathlib.Tactic.FieldSimp.NF.div_eq_eval",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 163082,
+      "name": "Mathlib.Tactic.FieldSimp.NF.div_eq_eval₃",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 163103,
+      "name": "Mathlib.Tactic.FieldSimp.NF.div_eq_eval₁",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 163108,
+      "name": "Mathlib.Tactic.FieldSimp.NF.one_div_eq_eval",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 163158,
+      "name": "Mathlib.Tactic.Ring.Common.atom_pf'",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 164143,
+      "name": "Real.div_rpow",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 164580,
+      "name": "Real.instCommMonoid",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 165397,
+      "name": "Mathlib.Tactic.RingNF.int_rawCast_neg",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 186745,
+      "name": "Real.rpow_sub",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 198995,
+      "name": "Nat.lt_floor_add_one",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 221714,
+      "name": "StarOrderedRing.toIsOrderedRing",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 328165,
+      "name": "Real.rpow_le_rpow_of_nonpos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 331259,
+      "name": "Nat.floor_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 347558,
+      "name": "Mathlib.Tactic.RingNF.rat_rawCast_neg",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 462125,
+      "name": "Mathlib.Meta.NormNum.IsNatPowT.trans",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 462126,
+      "name": "Mathlib.Meta.NormNum.IsNatPowT.bit1",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 462330,
+      "name": "New.abs_primeRemainder_sub_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 464287,
+      "name": "Real.rpow_mul_natCast",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 464288,
+      "name": "New.eventually_abs_primeRemainder_exp_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789785,
+      "name": "New.Data",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789825,
+      "name": "New.Data.x",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789826,
+      "name": "New.Data.logB",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789827,
+      "name": "New.Data.m",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789828,
+      "name": "New.Data.logX₁",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793849,
+      "name": "New.eventually_exists_data_scales",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793903,
+      "name": "New.eventually_primeRemainder_natCast_le.match_1_1",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793932,
+      "name": "New.Data.x₁",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793939,
+      "name": "New.Data.HasLogBound.pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794020,
+      "name": "New.Data.instHasLogBoundLogBLog",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1424107,
+      "name": "New.Data.primeRemainder_le",
+      "body_in_this_bundle": false
+    }
+  ],
+  "deduplication": {
+    "three_graph_overlap": {
+      "expressions": 2228,
+      "names": 611,
+      "levels": 2
+    },
+    "eleven_and_three_overlap": {
+      "expressions": 2502,
+      "names": 432,
+      "levels": 1,
+      "constant_dependencies": 304
+    }
+  },
+  "declared_universe_parameters": [
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "levelParams": [],
+      "all": [
+        793902
+      ]
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "levelParams": [],
+      "all": [
+        1424115
+      ]
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "levelParams": [],
+      "all": [
+        1424122
+      ]
+    }
+  ],
+  "level_parameter_names": []
+}

@@ -1,0 +1,108 @@
+{
+  "binary": "道码-正文/本地产物/整数界匹配定义-20261204/十五图合订",
+  "entry": "道码-正文/源码/整数界定义合订卷.dao",
+  "business_sources": [
+    "道码-正文/源码/新半平面项图篇.dao",
+    "道码-正文/源码/半平面辅助/辅助一项图篇.dao",
+    "道码-正文/源码/半平面辅助/辅助三项图篇.dao",
+    "道码-正文/源码/半平面辅助/辅助二项图篇.dao",
+    "道码-正文/源码/半平面辅助/辅助五项图篇.dao",
+    "道码-正文/源码/半平面辅助/辅助六项图篇.dao",
+    "道码-正文/源码/半平面辅助/辅助四项图篇.dao",
+    "道码-正文/源码/半平面要件/最终单侧界项图篇.dao",
+    "道码-正文/源码/半平面要件/辅助/二整除辅助项图篇.dao",
+    "道码-正文/源码/半平面要件/辅助/非零化简辅助项图篇.dao",
+    "道码-正文/源码/半平面要件/零点判据项图篇.dao",
+    "道码-正文/源码/半平面要件/整数与下取整/整数单侧界项图篇.dao",
+    "道码-正文/源码/半平面要件/整数与下取整/下取整差界项图篇.dao",
+    "道码-正文/源码/半平面要件/整数与下取整/下取整幂界项图篇.dao",
+    "道码-正文/源码/整数界定义合订卷.dao",
+    "道码-正文/源码/定义项图合订篇.dao",
+    "道码-正文/源码/半平面要件/整数与下取整/整数界匹配定义项图篇.dao"
+  ],
+  "build_source_lock": "道码-正文/证据/整数界匹配定义/编译前源锁.json",
+  "graphs": [
+    {
+      "name": "New.grh",
+      "source": "道码-正文/证据/半平面项图/原项闭包.json",
+      "mapping": "道码-正文/证据/半平面项图/局部编号对照.json"
+    },
+    {
+      "name": "New.grh._proof_1_1",
+      "source": "道码-正文/证据/半平面六辅/原项/辅助1.json",
+      "mapping": "道码-正文/证据/半平面六辅/编号/辅助1.json"
+    },
+    {
+      "name": "New.grh._proof_1_2",
+      "source": "道码-正文/证据/半平面六辅/原项/辅助2.json",
+      "mapping": "道码-正文/证据/半平面六辅/编号/辅助2.json"
+    },
+    {
+      "name": "New.grh._proof_1_3",
+      "source": "道码-正文/证据/半平面六辅/原项/辅助3.json",
+      "mapping": "道码-正文/证据/半平面六辅/编号/辅助3.json"
+    },
+    {
+      "name": "New.grh._proof_1_4",
+      "source": "道码-正文/证据/半平面六辅/原项/辅助4.json",
+      "mapping": "道码-正文/证据/半平面六辅/编号/辅助4.json"
+    },
+    {
+      "name": "New.grh._proof_1_5",
+      "source": "道码-正文/证据/半平面六辅/原项/辅助5.json",
+      "mapping": "道码-正文/证据/半平面六辅/编号/辅助5.json"
+    },
+    {
+      "name": "New.grh._proof_1_6",
+      "source": "道码-正文/证据/半平面六辅/原项/辅助6.json",
+      "mapping": "道码-正文/证据/半平面六辅/编号/辅助6.json"
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow",
+      "source": "道码-正文/证据/单侧界与判据/原项/最终单侧界.json",
+      "mapping": "道码-正文/证据/单侧界与判据/编号/最终单侧界.json"
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le",
+      "source": "道码-正文/证据/单侧界与判据/原项/零点判据.json",
+      "mapping": "道码-正文/证据/单侧界与判据/编号/零点判据.json"
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow._proof_1_1",
+      "source": "道码-正文/证据/两辅助与层参/原项/二整除辅助项图.json",
+      "mapping": "道码-正文/证据/两辅助与层参/编号/二整除辅助项图.json"
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1",
+      "source": "道码-正文/证据/两辅助与层参/原项/非零化简辅助项图.json",
+      "mapping": "道码-正文/证据/两辅助与层参/编号/非零化简辅助项图.json"
+    },
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "source": "道码-正文/证据/整数界与下取整/原项/整数单侧界项图.json",
+      "mapping": "道码-正文/证据/整数界与下取整/编号/整数单侧界项图.json"
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "source": "道码-正文/证据/整数界与下取整/原项/下取整差界项图.json",
+      "mapping": "道码-正文/证据/整数界与下取整/编号/下取整差界项图.json"
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "source": "道码-正文/证据/整数界与下取整/原项/下取整幂界项图.json",
+      "mapping": "道码-正文/证据/整数界与下取整/编号/下取整幂界项图.json"
+    },
+    {
+      "name": "New.eventually_primeRemainder_natCast_le.match_1_1",
+      "source": "道码-正文/证据/整数界匹配定义/原匹配定义.json",
+      "mapping": "道码-正文/证据/整数界匹配定义/局部编号对照.json"
+    }
+  ],
+  "ledger": "道码-正文/证据/整数界匹配定义/待迁常量.json",
+  "expected": {
+    "unique_source_expressions": 24305,
+    "materialized_graph_expressions": 33884,
+    "internal_links": 14,
+    "external_unique_names": 723
+  }
+}

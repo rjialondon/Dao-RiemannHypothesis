@@ -1,0 +1,14 @@
+{
+  "迁声明项图.py": {
+    "before": "161cd1de727400636630b37de582db1c6049d7995bf52b01697e4a1bc58bb6f6",
+    "after": "8e25bf215a4fbdfc2409bc5464185db8f362e1362b426f046d21e140b117d67c"
+  },
+  "项图对应.py": {
+    "before": "f41dda9e410c16b1217667c54511e08b238941479323be2fe3fe9a4bedb43581",
+    "after": "cda9948df114a7edfc702d34acbf182f82b527209e74d657572710d2ec0233e8"
+  },
+  "核正文合订.py": {
+    "before": "ac86f25d6535001ef6bc1552a8bf78cbe98fdbb536f01bec0e30083a4b83975a",
+    "after": "a93d636533eabfd70778e823b2d3de2d8c36cfeea32c94016dff9895353848e6"
+  }
+}

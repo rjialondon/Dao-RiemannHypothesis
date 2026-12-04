@@ -1,0 +1,78 @@
+{
+  "binary_sha256": "90c2e6799fb6baf26b046742d060fc071708699b05edcf84a6500e3e050ecc7d",
+  "source_sha256": {
+    "导出非零辅助卷.dao": "f6a9604edb78c8be5b926572cb7f96cb05757bfb6e67f1c2abd141d6d3630f0e",
+    "冻结依赖原值篇.dao": "420650afa7ad19c233981ebe8f39fbdfd865ba26405fab00ce618217f1d7b536",
+    "非零化简辅助项图篇.dao": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2",
+    "局部导出篇.dao": "a3dc4ddf38016abe80f54334aa892ad93e8787091ce0bf37433f944e94ba1070"
+  },
+  "source_unchanged_during_run": true,
+  "compile_receipt_sha256": "9143ba73d74e0b8545bcb61df442cdf2cc1ea2790a01e6c235680e2c15ddd40f",
+  "cases": [
+    {
+      "case": "positive",
+      "argv": [
+        "/private/tmp/riemann-integer-floor-20261204/dao-witness/导出非零辅助-final"
+      ],
+      "returncode": 0,
+      "seconds": 0.5496202919166535,
+      "runtime_cwd_initially_empty": true,
+      "runtime_environment": {},
+      "stdout_file": "actual-daocode.ndjson",
+      "stdout_sha256": "accc240030a45db49b618c92d91f2152a3f1a3c2b984ea272f8bbae2f7b41142",
+      "stdout_bytes": 236964,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "case": "negative",
+      "argv": [
+        "/private/tmp/riemann-integer-floor-20261204/dao-witness/导出非零辅助-final",
+        "bad"
+      ],
+      "returncode": 0,
+      "seconds": 0.16193975019268692,
+      "runtime_cwd_initially_empty": true,
+      "runtime_environment": {},
+      "stdout_file": "bad-proof.ndjson",
+      "stdout_sha256": "333a39a2affa9a3f254bcc77219c4a0a2b51283d4a774afa0d9316011201a36c",
+      "stdout_bytes": 236924,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_bytes": 0
+    },
+    {
+      "case": "unknown-arg",
+      "argv": [
+        "/private/tmp/riemann-integer-floor-20261204/dao-witness/导出非零辅助-final",
+        "no"
+      ],
+      "returncode": 1,
+      "seconds": 0.0022042919881641865,
+      "runtime_cwd_initially_empty": true,
+      "runtime_environment": {},
+      "stdout_file": "unknown-arg.stdout.txt",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 0,
+      "stderr_sha256": "23e35f0a028afb47128b39371aa76a2fbba54d17d0d5be6f9db4841c6739f281",
+      "stderr_bytes": 289
+    },
+    {
+      "case": "extra-args",
+      "argv": [
+        "/private/tmp/riemann-integer-floor-20261204/dao-witness/导出非零辅助-final",
+        "bad",
+        "x"
+      ],
+      "returncode": 1,
+      "seconds": 0.001955375075340271,
+      "runtime_cwd_initially_empty": true,
+      "runtime_environment": {},
+      "stdout_file": "extra-args.stdout.txt",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 0,
+      "stderr_sha256": "50a87175c4d8735b5645b2c8511b464c17ea3e9ca6802950bf4cb8fb576285f8",
+      "stderr_bytes": 295
+    }
+  ],
+  "runtime_data_inputs": "none; only optional bad CLI selector; no Python/Lean/export/graph file read by emitter"
+}

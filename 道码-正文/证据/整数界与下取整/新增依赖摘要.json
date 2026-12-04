@@ -1,0 +1,244 @@
+{
+  "scope": "三条原声明提取和十四图结构复查；未作数学核验",
+  "counts": {
+    "single_expressions": [
+      7187,
+      2881,
+      2096
+    ],
+    "three_expressions": 9936,
+    "fourteen_expressions": 23889,
+    "fourteen_names": 1156,
+    "fourteen_levels": 3,
+    "fourteen_direct_constants": 737,
+    "fourteen_internal_constants": 13,
+    "fourteen_external_constants": 724,
+    "new_direct_constants": 110
+  },
+  "new_expression_kinds": [],
+  "new_level_kinds": [],
+  "constant_arity_checks": 742,
+  "constant_arity_mismatches": [],
+  "new_dependency_branches": [
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "new_direct_constant_count": 58,
+      "new_New_namespace_dependencies": [
+        {
+          "name": "New.eventually_abs_primeRemainder_exp_le",
+          "name_id": 464288,
+          "kind": "thm",
+          "metadata": {
+            "all": [
+              464288
+            ],
+            "levelParams": [],
+            "name": 464288,
+            "type": 9772489,
+            "value": 9774404
+          }
+        },
+        {
+          "name": "New.Data",
+          "name_id": 789785,
+          "kind": "inductive.type",
+          "metadata": {
+            "all": [
+              789785
+            ],
+            "ctors": [
+              789786
+            ],
+            "isRec": false,
+            "isReflexive": false,
+            "isUnsafe": false,
+            "levelParams": [],
+            "name": 789785,
+            "numIndices": 0,
+            "numNested": 0,
+            "numParams": 1,
+            "type": 22064752
+          }
+        },
+        {
+          "name": "New.Data.x",
+          "name_id": 789825,
+          "kind": "def",
+          "metadata": {
+            "all": [
+              789825
+            ],
+            "hints": "abbrev",
+            "levelParams": [],
+            "name": 789825,
+            "safety": "safe",
+            "type": 22065995,
+            "value": 22066004
+          }
+        },
+        {
+          "name": "New.Data.logB",
+          "name_id": 789826,
+          "kind": "def",
+          "metadata": {
+            "all": [
+              789826
+            ],
+            "hints": "abbrev",
+            "levelParams": [],
+            "name": 789826,
+            "safety": "safe",
+            "type": 22065995,
+            "value": 22066007
+          }
+        },
+        {
+          "name": "New.Data.m",
+          "name_id": 789827,
+          "kind": "def",
+          "metadata": {
+            "all": [
+              789827
+            ],
+            "hints": "abbrev",
+            "levelParams": [],
+            "name": 789827,
+            "safety": "safe",
+            "type": 22066009,
+            "value": 22066012
+          }
+        },
+        {
+          "name": "New.Data.logX₁",
+          "name_id": 789828,
+          "kind": "def",
+          "metadata": {
+            "all": [
+              789828
+            ],
+            "hints": "abbrev",
+            "levelParams": [],
+            "name": 789828,
+            "safety": "safe",
+            "type": 22065995,
+            "value": 22066015
+          }
+        },
+        {
+          "name": "New.eventually_exists_data_scales",
+          "name_id": 793849,
+          "kind": "thm",
+          "metadata": {
+            "all": [
+              793849
+            ],
+            "levelParams": [],
+            "name": 793849,
+            "type": 22326447,
+            "value": 22329688
+          }
+        },
+        {
+          "name": "New.eventually_primeRemainder_natCast_le.match_1_1",
+          "name_id": 793903,
+          "kind": "def",
+          "metadata": {
+            "all": [
+              793903
+            ],
+            "hints": "abbrev",
+            "levelParams": [],
+            "name": 793903,
+            "safety": "safe",
+            "type": 22329807,
+            "value": 22330005
+          }
+        },
+        {
+          "name": "New.Data.x₁",
+          "name_id": 793932,
+          "kind": "def",
+          "metadata": {
+            "all": [
+              793932
+            ],
+            "hints": "abbrev",
+            "levelParams": [],
+            "name": 793932,
+            "safety": "safe",
+            "type": 22065995,
+            "value": 22330010
+          }
+        },
+        {
+          "name": "New.Data.HasLogBound.pos",
+          "name_id": 793939,
+          "kind": "thm",
+          "metadata": {
+            "all": [
+              793939
+            ],
+            "levelParams": [],
+            "name": 793939,
+            "type": 22330137,
+            "value": 22330161
+          }
+        },
+        {
+          "name": "New.Data.instHasLogBoundLogBLog",
+          "name_id": 794020,
+          "kind": "thm",
+          "metadata": {
+            "all": [
+              794020
+            ],
+            "levelParams": [],
+            "name": 794020,
+            "type": 22334731,
+            "value": 22336131
+          }
+        },
+        {
+          "name": "New.Data.primeRemainder_le",
+          "name_id": 1424107,
+          "kind": "thm",
+          "metadata": {
+            "all": [
+              1424107
+            ],
+            "levelParams": [],
+            "name": 1424107,
+            "type": 80548851,
+            "value": 80552658
+          }
+        }
+      ]
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "new_direct_constant_count": 49,
+      "new_New_namespace_dependencies": [
+        {
+          "name": "New.abs_primeRemainder_sub_le",
+          "name_id": 462330,
+          "kind": "thm",
+          "metadata": {
+            "all": [
+              462330
+            ],
+            "levelParams": [],
+            "name": 462330,
+            "type": 9651089,
+            "value": 9652131
+          }
+        }
+      ]
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "new_direct_constant_count": 41,
+      "new_New_namespace_dependencies": []
+    }
+  ],
+  "status": "精确闭包、原编号拓扑与逐条原流对应通过；数学未核"
+}

@@ -1,0 +1,93 @@
+{
+  "scope": "仅抽取结果的结构复查；未作Lean内核核验或道码数学核验",
+  "results": [
+    {
+      "file": "New.eventually_primeRemainder_natCast_le.closure.json",
+      "sha256": "5e7c0fc1d47ddd7fbf29afe93328d0c8497bc2e324c443e5c5557fd29981d0ec",
+      "expressions": 7187,
+      "names": 486,
+      "levels": 1,
+      "direct_constants": 341,
+      "roots": 1,
+      "topological_edges": {
+        "expressions": 13604,
+        "levels": 1,
+        "names": 486
+      },
+      "original_records_verified": 7674,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "New.natFloor_rpow_le_two_mul_rpow.closure.json",
+      "sha256": "d56d41639cd467e6ae7db1a81e66ff6540da82647f93ed99ed243b29a6bbbd38",
+      "expressions": 2096,
+      "names": 348,
+      "levels": 1,
+      "direct_constants": 258,
+      "roots": 1,
+      "topological_edges": {
+        "expressions": 3654,
+        "levels": 1,
+        "names": 348
+      },
+      "original_records_verified": 2445,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "New.primeRemainder_sub_primeRemainder_floor_le.closure.json",
+      "sha256": "e17fbc4e0070d919f71a652f8f991e04e2907a0fe2e923f241ea3b9661d0617f",
+      "expressions": 2881,
+      "names": 366,
+      "levels": 1,
+      "direct_constants": 266,
+      "roots": 1,
+      "topological_edges": {
+        "expressions": 5195,
+        "levels": 1,
+        "names": 366
+      },
+      "original_records_verified": 3248,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "three.union.json",
+      "sha256": "5e9e4ae08553bbfbca79b1d43149d3dc7a344339bd575cd109674a04d3d36287",
+      "expressions": 9936,
+      "names": 589,
+      "levels": 1,
+      "direct_constants": 414,
+      "roots": 3,
+      "topological_edges": {
+        "expressions": 18953,
+        "levels": 1,
+        "names": 589
+      },
+      "original_records_verified": 10526,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "fourteen.union.json",
+      "sha256": "eb8a379345818f979db5199320c9f488642776e8099629625c1709aeb62ac99d",
+      "expressions": 23889,
+      "names": 1156,
+      "levels": 3,
+      "direct_constants": 737,
+      "roots": 14,
+      "topological_edges": {
+        "expressions": 46171,
+        "levels": 2,
+        "names": 1156
+      },
+      "original_records_verified": 25048,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    }
+  ],
+  "deduplicated_original_records_verified": {
+    "ie": 23889,
+    "in": 1156,
+    "il": 3
+  },
+  "implicit_zero_level": true,
+  "param_encoding": "param的值为Name ID；声明levelParams保留Name ID列表，不映射为具体层数",
+  "direct_declaration_records_verified": 737
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "rust",
+  "case": "negative",
+  "argv": [
+    "/Users/john/Desktop/\u9053-\u9ece\u66fc\u731c\u60f3/\u9a8c\u5668-\u539f/\u8fd0\u884c\u8bb0\u5f55/2026-12-04-\u539f\u5668\u6700\u5c0f\u8d77\u8dd1/Rust-nanoda/bin/nanoda_bin",
+    "/private/tmp/riemann-integer-floor-20261204/kernel-installed-replay/negative-nanoda-config.json"
+  ],
+  "binary_sha256": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+  "binary_matches_lock": true,
+  "checker_source_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "lock_path": "\u9053\u7801-\u6b63\u6587/\u8bc1\u636e/\u975e\u96f6\u8f85\u52a9\u6838\u9a8c/checker-lock.json",
+  "lock_sha256": "a5ebe4b078b90d10639c6d1e63eed96d8837be45a71ab7644bac352929f5a264",
+  "input_sha256": "3fe1d86d621ccf89ac4f79fb7c2efacf359ad8008d68d9a520ea01733f39d2d7",
+  "elapsed_seconds": 0.0040645000990480185,
+  "returncode": 101,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "9c193d539c560b8030b79f061213b459009d7849574b3f8704e6d80913736629",
+  "expected_verdict_observed": true
+}

@@ -2,7 +2,7 @@
 
 **主目标：把证明本身道码化。** 从已固定的数学原文出发，逐段承接定义、命题、引理、依赖与推导见证，让道码表达并构造这份证明。
 
-原版验器和已有道码验器保留为核验、对照工具。验器新增规则与证明迁移分开记账；当前尚无已完成迁移的正文 `.dao`，不把原器全文通过或道码验器的试题数计作正文完成量。
+原版验器和已有道码验器保留为核验、对照工具。验器新增规则与证明迁移分开记账；五目标主干已落真实调用，依赖未齐，完整证明尚未迁完。本原四层绑定已有通用模型小验；不把它、原器全文通过或道码验器试题数计作五目标证明完成量。
 
 ## 四处材料
 
@@ -11,17 +11,21 @@
 | [验器-原](验器-原/README.md) | nanoda / con-leche 原版验器的来源锁、五题基线、复跑工具、许可；本机原源码与成品也在此组内，继续只留本地 | 两原器已完成本机与云端完整正文核验 |
 | [道码-验器](道码-验器/README.md) | 原 `道码版/`：已有道码校验片段、试卷、回单和冻结香炉包 | 七形项、具体宇宙层、前序简单声明及归约；200 文件场景、226 小尺已有两链记录，尚非完整 Lean 内核 |
 | [证明正文](证明正文/README.md) | 固定版上游数学原文、完整导出、许可、来源和原器核验回单 | 原件保持原字节，目录不改名 |
-| [道码-正文](道码-正文/README.md) | 证明本身的道码表达、推导、依赖映射和迁移证据 | 新立主线，先画准确依赖，再落第一份真实正文切片 |
+| [道码-正文](道码-正文/README.md) | 证明本身的道码表达、推导、依赖映射和迁移证据 | 五目标主卷仍缺件；New.grh本体、六辅助、单侧界与判据等十四个定理及一条匹配定义，共十五图已表达合订，完整数学核验未完成 |
 
-This project aims to port the mathematical proof itself into DaoCode. The original checkers and the existing partial DaoCode checker support that work. The upstream full proof export has passed both original checkers locally and in GitHub Actions; no completed DaoCode proof-body port is claimed yet.
+This project aims to port the mathematical proof itself into DaoCode. The five top-level calls have been written; the main program still has missing proof dependencies. A four-binder construction has passed a separate generic-model check, not verification of the actual Riemann targets. The upstream proof export has passed both original checkers locally and in GitHub Actions; the full DaoCode proof-body port remains incomplete.
 
 ## 从正文开始
 
 参照为 `lsernau/grh-lean` 的固定可读版，提交 `72fead102f663d5c7a407964a13dc0cf9d977207`。上游数学源码 1,627 件已入仓；完整压缩导出在[正文 Release](https://github.com/rjialondon/Dao-RiemannHypothesis/releases/tag/proof-corpus-2026-12-04)。来源、许可与依赖锁见[正文说明](证明正文/README.md)。
 
-下一步围绕 `Statements.lean`、`Main.lean` 和 `New/Main.lean` 理清五个数学目标及其证明依赖，再选真实正文中的一条小引理，迁完整前提与推导。逐段计划见[道码正文迁移计划](道码-正文/迁移计划.md)，项目主次见[路线图](docs/ROADMAP.md)。
+**正文主线使用四方鼎成品在本地编译。** 工具放 `道码-正文/本地工具/四方鼎成品/`，编译产物放 `道码-正文/本地产物/`；两夹整夹忽略，不进 GitHub。公开源码与核验记录按既定边界收录。
+
+施工先读[正文施工纸](道码-正文/施工纸.md)：从 `Main.lean` 五目标及 `Statements.lean` 的原命题写主干与真实调用，缺谁回原稿补谁，已齐分支再向上接回。依赖未齐可暂不能编译，不预建空文件或空益块；完整依赖图边迁边长，不把先学会独立证明黎曼作为开工条件。逐段安排见[道码正文迁移计划](道码-正文/迁移计划.md)，项目主次见[路线图](docs/ROADMAP.md)。
 
 每段留下原符号和版本、精确命题、道码源码、推导见证、依赖、公理及实际核验结果。中文改名、有限数值试算、复播原导出不能代替证明迁移。原器也不会直接读取任意 `.dao`；可核验见证的输出与源表达之间的对应关系需要实际建立。
+
+首轮实际源码、缺件和结果见[关系网](道码-正文/关系网.md)与[首轮回单](道码-正文/证据/首轮/README.md)。随后已把 `New.grh` 的正模数数值构造编成可直接运行的道码业务成品；[启动说明](道码-正文/运行说明.md)与[独立执行回单](道码-正文/证据/独立执行/README.md)另记。局部数值执行不表示完整证明已迁完。继续推进后，`New.grh` 的1,936项真实本体表达已用道码构造并逐字段对上原图；[本体项图回单](道码-正文/证据/半平面项图/README.md)单独留证，该首段278项声明环境当时待迁。随后[六辅助合订](道码-正文/证据/半平面六辅/README.md)已把六份真实证明体接进同一成品，当时348个外部声明仍缺。再续[单侧界与判据](道码-正文/证据/单侧界与判据/README.md)后，九图逐字段对应、单文件独立执行通过，617个外部声明仍待齐；尚未报数学核验通过。 最新[两辅助与层参](道码-正文/证据/两辅助与层参/README.md)已加入同一成品，十一图当时10内接；后续[整数界与下取整](道码-正文/证据/整数界与下取整/README.md)已扩到十四图13内接，724外部声明待齐。
 
 ## 已有核验工具怎样用
 
@@ -52,3 +56,11 @@ python3 验器-原/tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-l
 两份 Action 均只手动触发，日常提交不自动长跑。主支已更新入口路径，旧基线题目、预期、来源锁、历史输出与数学原文保持；[迁址对照](docs/目录归位·2026-12-04.md)说明旧路径怎样查。
 
 核验器支线的详细任务继续保存在[验器改写计划](docs/PORTING_PLAN.md)与[验器覆盖清单](docs/FULL_PORT_COVERAGE.md)，不再作为项目总主线。第三方归属见 [THIRD_PARTY.md](THIRD_PARTY.md)，施工和发布边界见 [AGENTS.md](AGENTS.md)。
+
+## 最近的片段核验
+
+[非零辅助](道码-正文/证据/非零辅助核验/README.md)已从实际道码生成图，经格式桥与冻结上游环境，取得两原器的接受；同命题坏证明被两边拒绝。这是第一条真实辅助的局部见证核验，不扩大到十四图整体或五个最终目标。
+
+同一辅助又已做成[道码直接导出见证的独件](道码-正文/证据/非零辅助独件/README.md)，运行时无需Python格式转换；源码、源锁、原器正反例及启动说明均已收存。四方鼎和机器成品继续只留本地。
+
+当前[整数界匹配定义](道码-正文/证据/整数界匹配定义/README.md)已按真实def身份接回：十五图、14条内接、723项外部声明待齐。旧十四图与既有非零辅助独件保持，下一段沿数据尺度存在继续迁写。

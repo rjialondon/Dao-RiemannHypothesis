@@ -1,0 +1,11 @@
+{
+  "scope": "候选改动；原仓与正式道观只读；结构夹具并非编译或数学核验",
+  "original_sha256": "ac86f25d6535001ef6bc1552a8bf78cbe98fdbb536f01bec0e30083a4b83975a",
+  "candidate_sha256": "a93d636533eabfd70778e823b2d3de2d8c36cfeea32c94016dff9895353848e6",
+  "synthetic_test_pass_count": 17,
+  "synthetic_subprocess_run_mocked": true,
+  "synthetic_compilation_receipt": true,
+  "native_library_inspection_mocked": true,
+  "native_or_math_verification_claimed": false,
+  "legacy_lock_policy": "旧合订篇与旧十四图源不变，旧源锁/回单原样保留；新定义合订篇只纳入新十五图入口及新源锁；不得以新源SHA回写旧bin编译锁"
+}

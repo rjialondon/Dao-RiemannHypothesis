@@ -1,0 +1,120 @@
+{
+  "scope": "one frozen New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1 helper, not a general Lean exporter",
+  "canonical_borrowed_declarations_type_strict_equal": true,
+  "canonical_target_equals_fixed_original_name_type_value_levelParams_all": true,
+  "negative_changes_only_target_value_canonically": true,
+  "positive_negative_json_bool_fields": 43,
+  "name_level_expr_structural_uniqueness": true,
+  "positive_counts": {
+    "records": 5284,
+    "names": 4857,
+    "levels": 40,
+    "expressions": 367,
+    "declaration_records": 19
+  },
+  "negative_counts": {
+    "records": 5283,
+    "expressions": 366
+  },
+  "canonical_target": {
+    "thm": {
+      "all": [
+        [
+          "anonymous",
+          [
+            "str",
+            "New"
+          ],
+          [
+            "str",
+            "LFunction_ne_zero_of_primeRemainder_le"
+          ],
+          [
+            "str",
+            "_simp_1_1"
+          ]
+        ]
+      ],
+      "levelParams": [
+        [
+          "anonymous",
+          [
+            "str",
+            "u_1"
+          ]
+        ]
+      ],
+      "name": [
+        "anonymous",
+        [
+          "str",
+          "New"
+        ],
+        [
+          "str",
+          "LFunction_ne_zero_of_primeRemainder_le"
+        ],
+        [
+          "str",
+          "_simp_1_1"
+        ]
+      ],
+      "type": "0857d16ab6b440f9d0ff03f5f19c2a175af656129cf051d7d73e03722099a672",
+      "value": "ef43f9aa70d819a6c449385aa2e4deb32dbc3e8472e27e9f7256f8129864c897"
+    }
+  },
+  "canonical_negative_target": {
+    "thm": {
+      "all": [
+        [
+          "anonymous",
+          [
+            "str",
+            "New"
+          ],
+          [
+            "str",
+            "LFunction_ne_zero_of_primeRemainder_le"
+          ],
+          [
+            "str",
+            "_simp_1_1"
+          ]
+        ]
+      ],
+      "levelParams": [
+        [
+          "anonymous",
+          [
+            "str",
+            "u_1"
+          ]
+        ]
+      ],
+      "name": [
+        "anonymous",
+        [
+          "str",
+          "New"
+        ],
+        [
+          "str",
+          "LFunction_ne_zero_of_primeRemainder_le"
+        ],
+        [
+          "str",
+          "_simp_1_1"
+        ]
+      ],
+      "type": "0857d16ab6b440f9d0ff03f5f19c2a175af656129cf051d7d73e03722099a672",
+      "value": "36606f7f1eae5e12e0d876df4314eae29cdafb1bbe4d13d299cd5b3e6b098234"
+    }
+  },
+  "files_sha256": {
+    "道码-正文/证据/非零辅助核验/upstream-dependencies.sparse.ndjson": "0aef575357ca1b487429579400f6b231fa7509ee357dfcdeaad648427571ff0c",
+    "道码-正文/证据/非零辅助核验/original-helper.json": "99c2bbff1a55d939bc48474b87240d3c34645d0ebea2ab8951d9302b0b01683c",
+    "/private/tmp/riemann-integer-floor-20261204/native-installed-replay/actual-daocode.ndjson": "accc240030a45db49b618c92d91f2152a3f1a3c2b984ea272f8bbae2f7b41142",
+    "/private/tmp/riemann-integer-floor-20261204/native-installed-replay/bad-proof.ndjson": "333a39a2affa9a3f254bcc77219c4a0a2b51283d4a774afa0d9316011201a36c",
+    "/Users/john/Desktop/道-黎曼猜想/道码-正文/工具/审非零见证独件.py": "e201f0c65dd017d6935c3e7aca2eb0fa89012221382fb5009883b98e03cd7506"
+  }
+}

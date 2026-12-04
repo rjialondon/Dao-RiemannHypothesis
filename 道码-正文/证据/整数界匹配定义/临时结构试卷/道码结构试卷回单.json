@@ -1,0 +1,54 @@
+[
+  {
+    "name": "定义项图合订",
+    "case_count": 22,
+    "exit_code": 0,
+    "seconds": 0.5551377080846578,
+    "binary_sha256": "56e243a5fcd45845d1555da2b8f3925e92d0c421886d169f4d876b169b433595",
+    "stdout_sha256": "44e00ef9f9a6c659f0abd123733370b0d2a15ae9f904a51908d770236f18f567",
+    "stdout": "正：旧thm无需hints、safety或值号，原图保持\n正：safe abbrev定义使用值号，原图保持\n正：thm内接def，图身份与字段原样保留\n正：def内接thm，图身份与字段原样保留\n拒：def缺hints\n拒：def缺safety\n拒：def缺值号\n拒：def仅有证号不能代替值号\n拒：unsafe定义\n拒：partial定义\n拒：本轮未支持的hints\n拒：hints非串\n拒：safety非串\n拒：值号非整\n拒：值号负数\n拒：值号等于项数\n拒：未知声明种\n拒：axiom不能进入合订\n拒：def自引仍受原循环门约束\n拒：thm与def之间循环\n拒：引用def的层实数量不合\n拒：def自身参数层未声明\n定义分流试卷：四正十八拒通过；仅结构，不是数学核验\n",
+    "stderr": "",
+    "scope": "仅结构，非数学核验"
+  },
+  {
+    "name": "项图合订",
+    "case_count": 9,
+    "exit_code": 0,
+    "seconds": 0.30385491717606783,
+    "binary_sha256": "8907e6151d32f251a72fbfc6fcedb2304a5d6149bfd299515a8a2dc64ace16ee",
+    "stdout_sha256": "2352251884cb9083ba5a4beb758e9786ddbe0d148c015329bb7c679311c31e70",
+    "stdout": "正常内接：局部图原样保留，尚未数学核验\n字名甲.乙不等于字名甲再乙，保留外缺\n数字段1不等于文字段1，保留外缺\n拒重复结构声明名\n拒实际常量漏登记\n拒待迁表多登记未引用名\n拒内部层实数量不合\n拒定理自引\n拒两定理循环引用\n项图合订：三项合订与六项拒绝通过；仅结构，不是数学证明\n",
+    "stderr": "",
+    "scope": "仅结构，非数学核验"
+  },
+  {
+    "name": "层参数",
+    "case_count": 13,
+    "exit_code": 0,
+    "seconds": 0.24466079100966454,
+    "binary_sha256": "daaff0e26744d1f60bc11de8fc1431f8b6c574eff4ffd9a9b28f5b2c553c2c9b",
+    "stdout_sha256": "068d59d6a1c1947fc2b8833daae7aa8b23767c20065b0e4f98cc8482afd0a01a",
+    "stdout": "正：u_1、succ(u_1)、succ(0)原样保留\n正：已声明未使用的层参合法\n拒：匿名层参\n拒：越界层参名号\n拒：非整数层参名号\n拒：不同局部名号具有相同层参结构名\n拒：层参名字自引\n拒：参数层引用未声明名字\n拒：后继层引用自身\n拒：首层不是零层\n拒：本轮没有实现的层形\n正：真实通用非零辅助可独立合订，保持未核\n拒：真实图删去层参后，合订入口也拒绝\n层参数试卷：三正十拒通过；仅结构，不是数学核验\n",
+    "stderr": "",
+    "scope": "仅结构，非数学核验"
+  },
+  {
+    "name": "真实定义接用",
+    "case_count": 4,
+    "exit_code": 0,
+    "seconds": 0.3908845840487629,
+    "binary_sha256": "5d2be1c5a13ed21d635a0b7279edbafaaa30cc1537c30c541e55fe49d1e67c30",
+    "stdout_sha256": "dd4654873b0e47cea83e2f3a0099bc2dde5be14128a7d1badad0534f6a89b606",
+    "stdout": "正：真实607项def本体原样合订，36项外部名仍待迁\n拒：旧合订入口仍拒def，历史门未改\n正：真实旧thm保持原字段，可进入新合订\n正：小thm按完整结构名内接真实def，仅结构接线\n真实定义接用试卷：三正一拒通过；完整项图原样保留，未作数学核验\n",
+    "stderr": "",
+    "scope": "真实def单图、真实thm单图及试题thm对实际def的结构接线；非数学核验",
+    "runtime_import_sources": {
+      "/private/tmp/riemann-match-20261204/bundle/试卷/真实定义接用.dao": "48d9f8f572c80d91ac88dbc347d024ff724bcfb826d59329bce4838972a948ae",
+      "/private/tmp/riemann-match-20261204/bundle/源码/定义项图合订篇.dao": "e694b09d024fb6998f54d1a31ffd1ee3b4486a668f71181f7277bbd1a2d8a201",
+      "/private/tmp/riemann-match-20261204/bundle/源码/整数界匹配定义项图篇.dao": "46ebb06d2c77af34d834459bd9523368cfee76df57dcff0d92be114b3f3d36d0",
+      "/private/tmp/riemann-match-20261204/bundle/历史/项图合订篇.dao": "14e92ee6bec6f9e8fb2b9015a27ab719d0d8b04c9315d96a317e95469b556151",
+      "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/辅助/非零化简辅助项图篇.dao": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2"
+    },
+    "runtime_sources_unchanged": true
+  }
+]

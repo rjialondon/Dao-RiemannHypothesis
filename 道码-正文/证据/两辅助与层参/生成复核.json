@@ -1,0 +1,77 @@
+{
+  "scope": "迁写工具保持旧输出且忠实保留新层参数；不是数学核验",
+  "regenerated": [
+    {
+      "name": "New.grh._proof_1_1",
+      "exact": true,
+      "sha256": "bb1a83c05e54c0d5cf46d7d601c03c3ff120f873379c3731b231a949c904645f"
+    },
+    {
+      "name": "New.grh._proof_1_2",
+      "exact": true,
+      "sha256": "ff879f9194b6f02764af4c76060f6b83ddbbf19fa16eecf103fada67f8cf98d6"
+    },
+    {
+      "name": "New.grh._proof_1_3",
+      "exact": true,
+      "sha256": "bb964b1661c529b5c12a060d02b3387f6a38aceefe8e9c6986368aac0ce825e2"
+    },
+    {
+      "name": "New.grh._proof_1_4",
+      "exact": true,
+      "sha256": "d274cc3efe0d035989f641856d449e7f23cae04f09053fc15ce6185e7410de77"
+    },
+    {
+      "name": "New.grh._proof_1_5",
+      "exact": true,
+      "sha256": "702b4796e14b072b170ee2e1a35debd9a70d1a623847a675d1132aaef42cce6c"
+    },
+    {
+      "name": "New.grh._proof_1_6",
+      "exact": true,
+      "sha256": "12f516de36a83c768347d885dc3ad739aac870fb0c947e5babfab5649ce08ccc"
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow",
+      "exact": true,
+      "sha256": "6aa4c0b238236b8813bf27ea3df85d82561d704a79247a7b46ff6b168545ba79"
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le",
+      "exact": true,
+      "sha256": "0d4d595f13434d0d1e88da8994983d8ed4eed3287e40953a20275cca05c8a059"
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow._proof_1_1",
+      "exact": true,
+      "sha256": "1474936c12c5c251f02caa9f2aa827be06ea49ef0da6f8286342334ba03c09f2"
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1",
+      "exact": true,
+      "sha256": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2"
+    }
+  ],
+  "rejected": [
+    {
+      "case": "漏声明参数",
+      "rejected": true,
+      "diagnostic": "ValueError: 层参数未列入本声明层参"
+    },
+    {
+      "case": "重复声明参数",
+      "rejected": true,
+      "diagnostic": "ValueError: 声明层参必须是不同的非匿名名字"
+    },
+    {
+      "case": "参数层换未声明名字",
+      "rejected": true,
+      "diagnostic": "ValueError: 层参数未列入本声明层参"
+    },
+    {
+      "case": "后继层自引",
+      "rejected": true,
+      "diagnostic": "ValueError: 后继层必须引用前序层"
+    }
+  ]
+}

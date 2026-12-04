@@ -1,0 +1,23 @@
+正：旧thm无需hints、safety或值号，原图保持
+正：safe abbrev定义使用值号，原图保持
+正：thm内接def，图身份与字段原样保留
+正：def内接thm，图身份与字段原样保留
+拒：def缺hints
+拒：def缺safety
+拒：def缺值号
+拒：def仅有证号不能代替值号
+拒：unsafe定义
+拒：partial定义
+拒：本轮未支持的hints
+拒：hints非串
+拒：safety非串
+拒：值号非整
+拒：值号负数
+拒：值号等于项数
+拒：未知声明种
+拒：axiom不能进入合订
+拒：def自引仍受原循环门约束
+拒：thm与def之间循环
+拒：引用def的层实数量不合
+拒：def自身参数层未声明
+定义分流试卷：四正十八拒通过；仅结构，不是数学核验

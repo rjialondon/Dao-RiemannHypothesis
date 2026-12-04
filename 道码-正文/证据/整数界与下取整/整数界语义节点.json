@@ -1,0 +1,784 @@
+{
+  "scope": "固定原稿与实际 Expr 语义对应读核；非数学核验。只读仓，报告仅落临时 review。",
+  "claim_boundary": {
+    "source_expression_correspondence": "reviewed",
+    "mathematical_kernel_check": "not_run",
+    "Lean_kernel": "not_run",
+    "Daocode_mathematical_checker": "not_run",
+    "four_ding_compilation": "not_run",
+    "numeric_samples_used_as_universal_proof": false,
+    "transitive_environment_complete": false
+  },
+  "source": {
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "path": "/Users/john/Desktop/道-黎曼猜想/证明正文/上游源码/grh-lean-72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/New/Reduction/OneSidedBound.lean",
+    "lines": [
+      125,
+      155
+    ],
+    "sha256": "125f8fca0ff5e6e10da9a61c4ce0ad00b8ab42d7ebbafb9853ab4e6c22ba1004"
+  },
+  "input": {
+    "path": "<本轮临时区>/extract/New.eventually_primeRemainder_natCast_le.closure.json",
+    "sha256": "5e7c0fc1d47ddd7fbf29afe93328d0c8497bc2e324c443e5c5557fd29981d0ec"
+  },
+  "declaration": {
+    "thm": {
+      "all": [
+        793902
+      ],
+      "levelParams": [],
+      "name": 793902,
+      "type": 80552679,
+      "value": 80556383
+    }
+  },
+  "counts": {
+    "declarations": 1,
+    "expressions": 7187,
+    "names": 486,
+    "levels": 1,
+    "constant_dependencies": 341,
+    "external_constants": 341,
+    "internal_constants": 0
+  },
+  "expression_kinds": {
+    "bvar": 23,
+    "sort": 1,
+    "const": 341,
+    "natVal": 23,
+    "app": 6681,
+    "forallE": 33,
+    "lam": 79,
+    "letE": 6
+  },
+  "type_binders": [
+    {
+      "node": 80552679,
+      "name": "P",
+      "type": 7080923,
+      "binderInfo": "default",
+      "domain": "New.Parameters"
+    },
+    {
+      "node": 80552678,
+      "name": "ε",
+      "type": 249644,
+      "binderInfo": "implicit",
+      "domain": "Real"
+    },
+    {
+      "node": 80552677,
+      "name": "hε",
+      "type": 650941,
+      "binderInfo": "default",
+      "domain": "(0 < ε)"
+    },
+    {
+      "node": 80552676,
+      "name": "hε_lt",
+      "type": 22066797,
+      "binderInfo": "default",
+      "domain": "(ε < (1 / 100))"
+    }
+  ],
+  "value_binders": [
+    {
+      "node": 80556383,
+      "name": "P",
+      "type": 7080923,
+      "binderInfo": "default",
+      "domain": "New.Parameters"
+    },
+    {
+      "node": 80556382,
+      "name": "ε",
+      "type": 249644,
+      "binderInfo": "implicit",
+      "domain": "Real"
+    },
+    {
+      "node": 80556381,
+      "name": "hε",
+      "type": 650941,
+      "binderInfo": "default",
+      "domain": "(0 < ε)"
+    },
+    {
+      "node": 80556380,
+      "name": "hε_lt",
+      "type": 22066797,
+      "binderInfo": "default",
+      "domain": "(ε < (1 / 100))"
+    }
+  ],
+  "type_value_binders_match": true,
+  "type_tail": {
+    "id": 80552675,
+    "readable": "(Filter.Eventually Nat (λ x : Nat, ((New.primeRemainder (New.Parameters.d P) (New.PrimeSevenModEight.toFact (New.Parameters.d P) (New.Parameters.instPrimeSevenModEight P)) (New.Parameters.q₀ P) (New.Parameters.instNeZeroNatQ₀ P) ↑x) ≤ (((64 * ↑(Nat.totient (New.Parameters.q₀ P))) + 3) * (↑x ^ ((-1 / 2) + (6 * ε)))))) (Filter.atTop Nat Nat.instPreorder))"
+  },
+  "quantifiers": {
+    "eventually_node": 80552675,
+    "domain": "Nat",
+    "filter": "Filter.atTop Nat Nat.instPreorder",
+    "point_lambda": 80552673,
+    "point_inequality": 80552672,
+    "fixed_before_threshold": [
+      "P",
+      "ε",
+      "hε",
+      "hε_lt"
+    ],
+    "threshold": "exists N:Nat, forall x>=N; N may depend on P and ε; no numeric N supplied",
+    "three_eventual_conditions": [
+      "eventually_exists_data_scales P ε hε hε_lt",
+      "eventually_abs_primeRemainder_exp_le P ε hε",
+      "eventually_ge_atTop 1"
+    ],
+    "data_witness": "D may depend on x; D.x=(x:Real)",
+    "remaining_quantifier": "forall l:Real, x^(ε/12)<=l -> two remainder bounds, after x is fixed"
+  },
+  "filter_nodes": {
+    "mp_mem": [
+      80556379,
+      80556378,
+      80556377
+    ],
+    "univ_mem": 80556376,
+    "eventually_ge_atTop": 9161556,
+    "eventually_abs_primeRemainder_exp_le": 80552742,
+    "eventually_exists_data_scales": 80552816
+  },
+  "lets": [
+    {
+      "node": 80556364,
+      "name": "hx_ge",
+      "type": 80553018,
+      "value": 80553032,
+      "body": 80556363,
+      "nondep": false,
+      "type_readable": "(1 ≤ ↑x)",
+      "value_head": [
+        "cast",
+        [
+          24982743,
+          80553018,
+          80553030,
+          1
+        ]
+      ],
+      "environment": [
+        "P",
+        "ε",
+        "hε",
+        "hε_lt",
+        "x",
+        "h._@.New.Reduction.OneSidedBound.1219966492._hygCtx._hyg.101",
+        "D",
+        "hx_eq",
+        "h_logB",
+        "hm",
+        "h_logX₁",
+        "h_at_x₁",
+        "hx_one"
+      ]
+    },
+    {
+      "node": 80556363,
+      "name": "hx_pos",
+      "type": 16400685,
+      "value": 80553035,
+      "body": 80556362,
+      "nondep": false,
+      "type_readable": "(0 < ↑x)",
+      "value_head": [
+        "LT.lt.trans_le",
+        [
+          249644,
+          483966,
+          307025,
+          335383,
+          697917,
+          1451172,
+          1
+        ]
+      ],
+      "environment": [
+        "P",
+        "ε",
+        "hε",
+        "hε_lt",
+        "x",
+        "h._@.New.Reduction.OneSidedBound.1219966492._hygCtx._hyg.101",
+        "D",
+        "hx_eq",
+        "h_logB",
+        "hm",
+        "h_logX₁",
+        "h_at_x₁",
+        "hx_one",
+        "hx_ge"
+      ]
+    },
+    {
+      "node": 80556359,
+      "name": "h_logB_pos",
+      "type": 80553079,
+      "value": 80553087,
+      "body": 80556358,
+      "nondep": false,
+      "type_readable": "(0 < (New.Data.logB P D))",
+      "value_head": [
+        "New.Data.HasLogBound.pos",
+        [
+          3433,
+          2921,
+          22326027,
+          80553082,
+          80553086
+        ]
+      ],
+      "environment": [
+        "P",
+        "ε",
+        "hε",
+        "hε_lt",
+        "x",
+        "h._@.New.Reduction.OneSidedBound.1219966492._hygCtx._hyg.101",
+        "D",
+        "hx_eq",
+        "h_logB",
+        "hm",
+        "h_logX₁",
+        "h_at_x₁",
+        "hx_one",
+        "hx_ge",
+        "hx_pos",
+        "h_rem_q₀",
+        "h_rem_one"
+      ]
+    },
+    {
+      "node": 80556358,
+      "name": "h_inv",
+      "type": 80553093,
+      "value": 80553642,
+      "body": 80556357,
+      "nondep": false,
+      "type_readable": "((↑x ^ -2) ≤ (↑x ^ ((-1 / 2) + (6 * ε))))",
+      "value_head": [
+        "Real.rpow_le_rpow_of_exponent_le",
+        [
+          2565580,
+          3519783,
+          80553091,
+          26,
+          80553641
+        ]
+      ],
+      "environment": [
+        "P",
+        "ε",
+        "hε",
+        "hε_lt",
+        "x",
+        "h._@.New.Reduction.OneSidedBound.1219966492._hygCtx._hyg.101",
+        "D",
+        "hx_eq",
+        "h_logB",
+        "hm",
+        "h_logX₁",
+        "h_at_x₁",
+        "hx_one",
+        "hx_ge",
+        "hx_pos",
+        "h_rem_q₀",
+        "h_rem_one",
+        "h_logB_pos"
+      ]
+    },
+    {
+      "node": 80556357,
+      "name": "h_mul",
+      "type": 80553649,
+      "value": 80554265,
+      "body": 80556356,
+      "nondep": false,
+      "type_readable": "(((↑x ^ ε) * (↑x ^ -2)) ≤ (↑x ^ ((-1 / 2) + (6 * ε))))",
+      "value_head": [
+        "Eq.mpr",
+        [
+          80553649,
+          80553654,
+          80553673,
+          80554264
+        ]
+      ],
+      "environment": [
+        "P",
+        "ε",
+        "hε",
+        "hε_lt",
+        "x",
+        "h._@.New.Reduction.OneSidedBound.1219966492._hygCtx._hyg.101",
+        "D",
+        "hx_eq",
+        "h_logB",
+        "hm",
+        "h_logX₁",
+        "h_at_x₁",
+        "hx_one",
+        "hx_ge",
+        "hx_pos",
+        "h_rem_q₀",
+        "h_rem_one",
+        "h_logB_pos",
+        "h_inv"
+      ]
+    },
+    {
+      "node": 80556356,
+      "name": "h_main",
+      "type": 80554272,
+      "value": 80554607,
+      "body": 80556355,
+      "nondep": false,
+      "type_readable": "((((↑x ^ ε) ^ 6) / (↑x ^ (1 / 2))) = (↑x ^ ((-1 / 2) + (6 * ε))))",
+      "value_head": [
+        "Eq.mpr",
+        [
+          80554272,
+          80554279,
+          80554304,
+          80554606
+        ]
+      ],
+      "environment": [
+        "P",
+        "ε",
+        "hε",
+        "hε_lt",
+        "x",
+        "h._@.New.Reduction.OneSidedBound.1219966492._hygCtx._hyg.101",
+        "D",
+        "hx_eq",
+        "h_logB",
+        "hm",
+        "h_logX₁",
+        "h_at_x₁",
+        "hx_one",
+        "hx_ge",
+        "hx_pos",
+        "h_rem_q₀",
+        "h_rem_one",
+        "h_logB_pos",
+        "h_inv",
+        "h_mul"
+      ]
+    }
+  ],
+  "remainder_pair": {
+    "application": 80553071,
+    "head": "h_at_x₁",
+    "arguments": [
+      22325888,
+      26
+    ],
+    "readable_arguments": [
+      "D.logX₁",
+      "h_logX₁"
+    ],
+    "destructor": 80556362,
+    "left_lambda": 80556361,
+    "right_lambda": 80556360
+  },
+  "three_terms": [
+    {
+      "term": "φ(q₀)*D.logB^6/D.m",
+      "upper": "64*φ(q₀)*x^(-1/2+6ε)",
+      "nodes": {
+        "pow_le": 80554795,
+        "multiply_phi": 80554798,
+        "divide_nonnegative": 80554801,
+        "denominator_monotone_hm": 80554882,
+        "denominator_positive": 80554880,
+        "h_main": 80556356,
+        "h_main_value": 80554607,
+        "rpow_mul_natCast": 80554301,
+        "rpow_sub": 80554326
+      }
+    },
+    {
+      "term": "|R_q₀(D.x₁)|",
+      "upper": "x^(-1/2+6ε)",
+      "nodes": {
+        "use_h_rem_q₀": 80554724,
+        "h_inv": 80556358,
+        "rpow_exponent_le": 80553642,
+        "exponent_comparison": 80553641
+      }
+    },
+    {
+      "term": "D.logB*|R₁(D.x₁)|",
+      "upper": "2*x^(-1/2+6ε)",
+      "nodes": {
+        "logB_positive": 80553087,
+        "use_h_rem_one": 80554751,
+        "use_h_logB": 80554825,
+        "h_mul": 80556357,
+        "h_mul_value": 80554265,
+        "rpow_add": 80553670,
+        "rpow_exponent_le": 80554264,
+        "exponent_comparison": 80554263
+      }
+    }
+  ],
+  "calc_chain": {
+    "lhs": 80554612,
+    "hx_eq_rewrite": 80554689,
+    "data_bound_call": 80554693,
+    "data_three_sum": 80554657,
+    "data_chain": 80554694,
+    "scale_upper_sum": 80554630,
+    "monotone_proof": 80554894,
+    "monotone_chain": 80554895,
+    "final_rewrite_proof": 80556354,
+    "mul_pow": 80554952,
+    "mul_div_assoc": [
+      80554985,
+      80555022
+    ],
+    "linarith_le_of_not_gt": 80556350,
+    "final_chain": 80556355,
+    "final_rhs": 80554636
+  },
+  "final_arithmetic_uses": [
+    {
+      "bound": "h_inv",
+      "parent": 80556052,
+      "edge": "arg",
+      "bvar_node": 25,
+      "index": 3
+    },
+    {
+      "bound": "h_mul",
+      "parent": 80556108,
+      "edge": "arg",
+      "bvar_node": 13,
+      "index": 2
+    }
+  ],
+  "generated_helper": {
+    "name": "New.eventually_primeRemainder_natCast_le.match_1_1",
+    "name_id": 793903,
+    "constant_node": 80552948,
+    "universe_arguments": [],
+    "call_node": 80556372,
+    "arguments": [
+      349,
+      26,
+      2,
+      80552992,
+      1,
+      80556371
+    ],
+    "argument_roles": [
+      "P",
+      "ε",
+      "x",
+      "motive",
+      "existential witness proof",
+      "continuation"
+    ],
+    "continuation_binders": [
+      80556371,
+      80556370,
+      80556369,
+      80556368,
+      80556367,
+      80556366,
+      80556365
+    ],
+    "body_in_bundle": false,
+    "status": "external_dependency; consumption checked; auxiliary body/type not independently extracted or kernel checked",
+    "declaration_metadata": {
+      "kind": "def",
+      "hints": "abbrev",
+      "safety": "safe",
+      "name": 793903,
+      "type": 22329807,
+      "value": 22330005,
+      "levelParams": []
+    },
+    "metadata_provenance": "Parent extraction result supplied 2026-12-04; auxiliary declaration body not part of independently read target closure.",
+    "universe_note": "Const us=[] and declaration levelParams=[]; motive is a value argument, not a declaration universe parameter."
+  },
+  "parent": {
+    "path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/单侧界与判据/原项/最终单侧界.json",
+    "sha256": "e74a3025eec100c278d110deef55e25e395e91fab38dd9d1bc81630de930e32e",
+    "root": 80561854,
+    "h_floor_let": 80561831,
+    "tendsto_eventually_node": 80560335,
+    "calls": [
+      {
+        "node": 80560334,
+        "head": "New.eventually_primeRemainder_natCast_le",
+        "arguments": [
+          {
+            "id": 3183,
+            "readable": "P"
+          },
+          {
+            "id": 2921,
+            "readable": "δ"
+          },
+          {
+            "id": 1529,
+            "readable": "hδ"
+          },
+          {
+            "id": 1307,
+            "readable": "hδ_lt"
+          }
+        ],
+        "environment": [
+          "q₀",
+          "inst._@.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.5",
+          "hq₀",
+          "d",
+          "hd_prime",
+          "hd",
+          "ε",
+          "hε",
+          "P",
+          "δ",
+          "h._@.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.256",
+          "hδ",
+          "right._@.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.257",
+          "hδ_lt",
+          "hδε",
+          "C",
+          "t",
+          "ht",
+          "ht_ge",
+          "ht_le"
+        ],
+        "path": [
+          [
+            80561854,
+            "lam.body"
+          ],
+          [
+            80561853,
+            "lam.body"
+          ],
+          [
+            80561852,
+            "lam.body"
+          ],
+          [
+            80561851,
+            "lam.body"
+          ],
+          [
+            80561850,
+            "lam.body"
+          ],
+          [
+            80561849,
+            "lam.body"
+          ],
+          [
+            80561848,
+            "lam.body"
+          ],
+          [
+            80561847,
+            "lam.body"
+          ],
+          [
+            80561846,
+            "letE.body"
+          ],
+          [
+            80561845,
+            "arg"
+          ],
+          [
+            80561844,
+            "lam.body"
+          ],
+          [
+            80561843,
+            "lam.body"
+          ],
+          [
+            80561842,
+            "arg"
+          ],
+          [
+            80561841,
+            "lam.body"
+          ],
+          [
+            80561840,
+            "lam.body"
+          ],
+          [
+            80561839,
+            "arg"
+          ],
+          [
+            80561838,
+            "lam.body"
+          ],
+          [
+            80561837,
+            "lam.body"
+          ],
+          [
+            80561836,
+            "letE.body"
+          ],
+          [
+            80561835,
+            "letE.body"
+          ],
+          [
+            80561834,
+            "letE.body"
+          ],
+          [
+            80561833,
+            "letE.body"
+          ],
+          [
+            80561832,
+            "letE.body"
+          ],
+          [
+            80561831,
+            "letE.value"
+          ],
+          [
+            80560335,
+            "arg"
+          ]
+        ]
+      }
+    ]
+  },
+  "local_structure": {
+    "external_binder_need": {
+      "type": 0,
+      "value": 0
+    },
+    "self_reference": false,
+    "levels": [
+      {
+        "il": 12,
+        "succ": 0
+      }
+    ],
+    "universe_parameters": [],
+    "let_nondep_all_false": true
+  },
+  "New_direct_dependencies": [
+    {
+      "id": 369678,
+      "name": "New.primeRemainder",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 369687,
+      "name": "New.Parameters",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 369897,
+      "name": "New.Parameters.d",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 369903,
+      "name": "New.PrimeSevenModEight.toFact",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 369906,
+      "name": "New.Parameters.instNeZeroNatQ₀",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 371224,
+      "name": "New.Parameters.instPrimeSevenModEight",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 371235,
+      "name": "New.Parameters.q₀",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 464288,
+      "name": "New.eventually_abs_primeRemainder_exp_le",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789785,
+      "name": "New.Data",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789825,
+      "name": "New.Data.x",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789826,
+      "name": "New.Data.logB",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789827,
+      "name": "New.Data.m",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 789828,
+      "name": "New.Data.logX₁",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793849,
+      "name": "New.eventually_exists_data_scales",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793903,
+      "name": "New.eventually_primeRemainder_natCast_le.match_1_1",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793932,
+      "name": "New.Data.x₁",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 793939,
+      "name": "New.Data.HasLogBound.pos",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 794020,
+      "name": "New.Data.instHasLogBoundLogBLog",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 1424107,
+      "name": "New.Data.primeRemainder_le",
+      "body_in_this_bundle": false
+    }
+  ],
+  "report": "integer-semantic-review.md"
+}

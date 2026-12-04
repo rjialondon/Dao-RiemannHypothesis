@@ -1,0 +1,106 @@
+{
+  "scope": "synthetic structural verification only; subprocess/compiler/native inspection mocked",
+  "passed": 17,
+  "cases": [
+    {
+      "case": "legacy thm graph shape remains accepted",
+      "result": "pass",
+      "expected": "accept"
+    },
+    {
+      "case": "thm calls safe abbrev def",
+      "result": "pass",
+      "expected": "accept"
+    },
+    {
+      "case": "def graph cannot claim thm",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 图声明种与原声明不同"
+    },
+    {
+      "case": "def graph cannot claim axiom",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 图声明种与原声明不同"
+    },
+    {
+      "case": "def mapping must carry kind",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 映射声明种不符"
+    },
+    {
+      "case": "def mapping cannot claim thm",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 映射声明种不符"
+    },
+    {
+      "case": "def ledger cannot claim thm",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "内部 ledger 声明种与目标原图不同"
+    },
+    {
+      "case": "def ledger cannot claim axiom",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "内部 ledger 声明种与目标原图不同"
+    },
+    {
+      "case": "def body uses value field",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "第 1 图声明或字段不符"
+    },
+    {
+      "case": "def value root must be an in-range index",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 局部索引越界或非整数：expressions / 1"
+    },
+    {
+      "case": "def graph hints are exact",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 定义 hints/safety 与原声明不同"
+    },
+    {
+      "case": "def graph safety is exact",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 定义 hints/safety 与原声明不同"
+    },
+    {
+      "case": "unencountered source hints rejected",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 本轮只核实际遇到的 abbrev/safe 定义"
+    },
+    {
+      "case": "unencountered source safety rejected",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 本轮只核实际遇到的 abbrev/safe 定义"
+    },
+    {
+      "case": "full mapping metadata checked",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 映射声明不符"
+    },
+    {
+      "case": "full ledger metadata checked",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "内部 ledger 声明 metadata 与目标原图不同"
+    },
+    {
+      "case": "axiom source not accepted as definition",
+      "result": "pass",
+      "expected": "reject",
+      "rejection": "B 本轮只核实际遇到的 thm/def 声明"
+    }
+  ]
+}

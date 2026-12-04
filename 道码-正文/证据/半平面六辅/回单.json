@@ -1,0 +1,162 @@
+{
+  "scope": "七份真实证明表达的构造与结构合订；不是完整数学核验",
+  "sources": {
+    "道码-正文/源码/新半平面项图篇.dao": "d81bf08e08ed52b867b90407f8f82e81c8ed91abde46a512c61e136165c6360e",
+    "道码-正文/源码/项图合订篇.dao": "6c1d1b3090dd1582c8a844ea56ef662d1b5e112ef8376aec7219fddb35118fa6",
+    "道码-正文/源码/半平面合订卷.dao": "e3348678f45bfde1c82e7bf3cf012d1afdf17c6874cc88b3ad5c584a4fc1f834",
+    "道码-正文/试卷/项图合订.dao": "5781df2973b16d3c133a0aed13f6b8a191eef1ac233e9adead60c4d9c5846b7e",
+    "道码-正文/源码/半平面辅助/辅助一项图篇.dao": "bb1a83c05e54c0d5cf46d7d601c03c3ff120f873379c3731b231a949c904645f",
+    "道码-正文/源码/半平面辅助/辅助三项图篇.dao": "bb964b1661c529b5c12a060d02b3387f6a38aceefe8e9c6986368aac0ce825e2",
+    "道码-正文/源码/半平面辅助/辅助二项图篇.dao": "ff879f9194b6f02764af4c76060f6b83ddbbf19fa16eecf103fada67f8cf98d6",
+    "道码-正文/源码/半平面辅助/辅助五项图篇.dao": "702b4796e14b072b170ee2e1a35debd9a70d1a623847a675d1132aaef42cce6c",
+    "道码-正文/源码/半平面辅助/辅助六项图篇.dao": "12f516de36a83c768347d885dc3ad739aac870fb0c947e5babfab5649ce08ccc",
+    "道码-正文/源码/半平面辅助/辅助四项图篇.dao": "d274cc3efe0d035989f641856d449e7f23cae04f09053fc15ce6185e7410de77"
+  },
+  "sources_unchanged": true,
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "compile_exit": 0,
+  "compile_seconds": 47.26143212500028,
+  "binary_sha256": "c4d34d730ae0e73ed6e376c5a36b0863d85fe3d9d330c61632ea683f6cc9e553",
+  "binary_bytes": 11680848,
+  "run_exit": 0,
+  "run_seconds": 0.7724225828424096,
+  "stdout_bytes": 260603,
+  "stdout_sha256": "a623900f95c25ecaa36d11e520aea1a354f26a22c6aa05a4a5b29c6573c9a236",
+  "standalone": {
+    "cwd": "<TMP>/独件",
+    "env": {
+      "PATH": "/nonexistent"
+    },
+    "members": [
+      "半平面合订"
+    ]
+  },
+  "individual_checks": [
+    {
+      "name": "New.grh",
+      "expressions": 1936,
+      "names": 467,
+      "levels": 2,
+      "constants": 278,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_1",
+      "expressions": 845,
+      "names": 120,
+      "levels": 2,
+      "constants": 84,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_2",
+      "expressions": 1001,
+      "names": 133,
+      "levels": 2,
+      "constants": 95,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_3",
+      "expressions": 795,
+      "names": 115,
+      "levels": 2,
+      "constants": 79,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_4",
+      "expressions": 1369,
+      "names": 139,
+      "levels": 2,
+      "constants": 101,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_5",
+      "expressions": 693,
+      "names": 120,
+      "levels": 2,
+      "constants": 85,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_6",
+      "expressions": 1059,
+      "names": 134,
+      "levels": 2,
+      "constants": 96,
+      "exact": true
+    }
+  ],
+  "unique_source_expressions": 5596,
+  "materialized_graph_expressions": 7698,
+  "internal_links": [
+    [
+      0,
+      417,
+      1
+    ],
+    [
+      0,
+      426,
+      2
+    ],
+    [
+      0,
+      429,
+      3
+    ],
+    [
+      0,
+      438,
+      4
+    ],
+    [
+      0,
+      448,
+      5
+    ],
+    [
+      0,
+      450,
+      6
+    ]
+  ],
+  "external_unique_names": 348,
+  "external_reference_rows": 812,
+  "topological_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+  ],
+  "structural_tests": {
+    "exit_code": 0,
+    "positive": 3,
+    "negative": 6,
+    "stdout": "正常内接：局部图原样保留，尚未数学核验\n字名甲.乙不等于字名甲再乙，保留外缺\n数字段1不等于文字段1，保留外缺\n拒重复结构声明名\n拒实际常量漏登记\n拒待迁表多登记未引用名\n拒内部层实数量不合\n拒定理自引\n拒两定理循环引用\n项图合订：三项合订与六项拒绝通过；仅结构，不是数学证明\n"
+  },
+  "complete_math_verified": false,
+  "dynamic_libraries": "<TMP>/独件/半平面合订:\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n",
+  "recorded_at": "2026-12-04T20:13:12.361272+00:00",
+  "references": {
+    "原项/辅助1.json": "28ffab725d4a17483e47c7ee4e396bcb80166ab1c936502ef0542812bb371549",
+    "原项/辅助2.json": "054764cf86f25feca95285b953042e621f26e6ddc4fd430b47f4d67f096f7962",
+    "原项/辅助3.json": "7dc9d4bf8a90e085ca4bdb56c20d362270a25d2da42176936eb4f30e50743da9",
+    "原项/辅助4.json": "5f1681598bc11a3551047923d06d2c030d8437be9be59f2c5175294ea11ac355",
+    "原项/辅助5.json": "ecd8e95c74a439fbc5ab4bc51a6382c74577865655ead87dfbababa3dc6072d9",
+    "原项/辅助6.json": "14ad27b9bf6e14ca1bfcc8d8e006beb3d2c379a22e679612e102a81770639ccd",
+    "编号/辅助1.json": "676eae40a2a145543947e754f7491c912dc65272e27d50b8e969190645172070",
+    "编号/辅助2.json": "93ead34953090307074cb3631ff83352ea4e540988f1696a300406b374522211",
+    "编号/辅助3.json": "7977858d33a9c4c33f37f6dfb6b7c502e14c41b16f562f308956376c67fb51f3",
+    "编号/辅助4.json": "e354dabd05724ab477e31b0f9a194a9ef073fe71a66ecc25463e120787d965e3",
+    "编号/辅助5.json": "5e64904749fd3b8ef674a22f41d6c31ad78363013779ff5a6cc5301a983f156d",
+    "编号/辅助6.json": "bd1ed4c8946793463eeb9616a6dc515e58df350435512ff3404f06c6b7c40aa3",
+    "待迁常量.json": "12ef1b475629255a4d1e0933ee5091001e3a14eee2c4e2d88e12d3a9da41f762"
+  }
+}

@@ -1,0 +1,1158 @@
+{
+  "scope": "独立读取两辅助 type/value 闭包与父体真实消费点；未运行 Lean 内核、道码数学核验器或四方编译器；未补齐传递依赖。",
+  "checks": [
+    {
+      "name": "New.eventually_primeRemainder_le_rpow._proof_1_1",
+      "declaration": {
+        "thm": {
+          "all": [
+            369726
+          ],
+          "levelParams": [],
+          "name": 369726,
+          "type": 7082400,
+          "value": 7082790
+        }
+      },
+      "input_file": "/private/tmp/riemann-two-aux-20261204/extract/New.eventually_primeRemainder_le_rpow._proof_1_1.closure.json",
+      "sha256": "abb59c7caabb08492fad4af894d16e64ebc9b856bfb344928f9536d0352a3a6c",
+      "metadata_equal_parent_record": true,
+      "metadata_parent_record_sha256": "e6f0e917f28165f6c3a05758b4b577b4c46ab991cd6854674aba7c6802ef778f",
+      "counts": {
+        "expressions": 798,
+        "names": 122,
+        "levels": 1,
+        "direct_constants": 88
+      },
+      "expression_kinds": {
+        "bvar": 3,
+        "const": 88,
+        "natVal": 5,
+        "app": 694,
+        "lam": 5,
+        "forallE": 3
+      },
+      "type_binders": [
+        {
+          "node": 7082400,
+          "name": "q₀",
+          "type": 224,
+          "binderInfo": "implicit",
+          "domain": "Nat"
+        },
+        {
+          "node": 7082399,
+          "name": "hq₀",
+          "type": 7082397,
+          "binderInfo": "default",
+          "domain": "(Dvd.dvd.{0} Nat Nat.instDvd (OfNat.ofNat.{0} Nat 18480 (instOfNatNat 18480)) q₀)"
+        },
+        {
+          "node": 7082398,
+          "name": "a._@._internal.0.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.112",
+          "type": 6920047,
+          "binderInfo": "default",
+          "domain": "(Not (Dvd.dvd.{0} Nat Nat.instDvd (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) q₀))"
+        }
+      ],
+      "value_binders": [
+        {
+          "node": 7082790,
+          "name": "q₀",
+          "type": 224,
+          "binderInfo": "implicit",
+          "domain": "Nat"
+        },
+        {
+          "node": 7082789,
+          "name": "hq₀",
+          "type": 7082397,
+          "binderInfo": "default",
+          "domain": "(Dvd.dvd.{0} Nat Nat.instDvd (OfNat.ofNat.{0} Nat 18480 (instOfNatNat 18480)) q₀)"
+        },
+        {
+          "node": 7082788,
+          "name": "a._@._internal.0.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.112",
+          "type": 6920047,
+          "binderInfo": "default",
+          "domain": "(Not (Dvd.dvd.{0} Nat Nat.instDvd (OfNat.ofNat.{0} Nat 2 (instOfNatNat 2)) q₀))"
+        }
+      ],
+      "binders_match": true,
+      "type_tail": {
+        "id": 2021,
+        "readable": "False"
+      },
+      "value_tail": {
+        "id": 7082787,
+        "head": "Lean.Omega.Constraint.not_sat'_of_isImpossible",
+        "args": [
+          152259,
+          174808,
+          7082401,
+          7082410,
+          7082786
+        ]
+      },
+      "roots_external_binder_need": {
+        "type": 0,
+        "value": 0
+      },
+      "self_reference": false,
+      "cross_aux_reference": false,
+      "universe_parameters": [],
+      "levels": [
+        {
+          "il": 12,
+          "succ": 0
+        }
+      ],
+      "parent": {
+        "name": "最终单侧界",
+        "root": 80561854,
+        "call_node": 80558035,
+        "constant_node": 80558032,
+        "us": [],
+        "arguments": [
+          {
+            "id": 1529,
+            "readable": "q₀"
+          },
+          {
+            "id": 1307,
+            "readable": "hq₀"
+          },
+          {
+            "id": 1,
+            "readable": "a._@._internal.0.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.112"
+          }
+        ],
+        "path_count": 1,
+        "path": [
+          {
+            "node": 80561854,
+            "via": "lam.body",
+            "binder": "q₀",
+            "domain": 224
+          },
+          {
+            "node": 80561853,
+            "via": "lam.body",
+            "binder": "inst._@.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.5",
+            "domain": 5512053
+          },
+          {
+            "node": 80561852,
+            "via": "lam.body",
+            "binder": "hq₀",
+            "domain": 7080919
+          },
+          {
+            "node": 80561851,
+            "via": "lam.body",
+            "binder": "d",
+            "domain": 224
+          },
+          {
+            "node": 80561850,
+            "via": "lam.body",
+            "binder": "hd_prime",
+            "domain": 7049376
+          },
+          {
+            "node": 80561849,
+            "via": "lam.body",
+            "binder": "hd",
+            "domain": 80558002
+          },
+          {
+            "node": 80561848,
+            "via": "lam.body",
+            "binder": "ε",
+            "domain": 249644
+          },
+          {
+            "node": 80561847,
+            "via": "lam.body",
+            "binder": "hε",
+            "domain": 650941
+          },
+          {
+            "node": 80561846,
+            "via": "letE.value",
+            "binder": "P",
+            "domain": 7080923
+          },
+          {
+            "node": 80558040,
+            "via": "arg"
+          },
+          {
+            "node": 80558039,
+            "via": "fn"
+          },
+          {
+            "node": 80558038,
+            "via": "arg"
+          },
+          {
+            "node": 80558037,
+            "via": "arg"
+          },
+          {
+            "node": 80558036,
+            "via": "lam.body",
+            "binder": "a._@._internal.0.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.112",
+            "domain": 80558031
+          }
+        ],
+        "binder_environment": [
+          "q₀",
+          "inst._@.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.5",
+          "hq₀",
+          "d",
+          "hd_prime",
+          "hd",
+          "ε",
+          "hε",
+          "a._@._internal.0.New.Reduction.OneSidedBound.1759586974._hygCtx._hyg.112"
+        ]
+      },
+      "direct_constants": [
+        {
+          "id": 1,
+          "name": "Eq",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 9,
+          "name": "Eq.refl",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 41,
+          "name": "HAdd.hAdd",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 44,
+          "name": "instHAdd",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 53,
+          "name": "Nat",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 72,
+          "name": "OfNat.ofNat",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 88,
+          "name": "List.nil",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 89,
+          "name": "List.cons",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 104,
+          "name": "LT.lt",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 161,
+          "name": "instOfNatNat",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 258,
+          "name": "Or",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 478,
+          "name": "Bool",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 480,
+          "name": "Bool.true",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 504,
+          "name": "False",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 506,
+          "name": "Not",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 515,
+          "name": "Decidable.decide",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 744,
+          "name": "Eq.symm",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 925,
+          "name": "HMod.hMod",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 931,
+          "name": "instHMod",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1002,
+          "name": "HSub.hSub",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1008,
+          "name": "instHSub",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1315,
+          "name": "Nat.instMod",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1422,
+          "name": "id",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1556,
+          "name": "HMul.hMul",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1562,
+          "name": "instHMul",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1668,
+          "name": "HDiv.hDiv",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1674,
+          "name": "instHDiv",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1809,
+          "name": "instDecidableOr",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 1977,
+          "name": "of_decide_eq_true",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2070,
+          "name": "Int",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2081,
+          "name": "Neg.neg",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2092,
+          "name": "instOfNat",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2095,
+          "name": "Nat.cast",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2101,
+          "name": "instNatCastInt",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2237,
+          "name": "instDecidableEqBool",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2470,
+          "name": "Int.instAdd",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2475,
+          "name": "Int.instNegInt",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2477,
+          "name": "Int.instSub",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2479,
+          "name": "Int.instLEInt",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2481,
+          "name": "Int.instLTInt",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2501,
+          "name": "Int.decLt",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2560,
+          "name": "Int.instDecidableEq",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2562,
+          "name": "Int.instMul",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2575,
+          "name": "Eq.trans",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2588,
+          "name": "Dvd.dvd",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2589,
+          "name": "Nat.instDvd",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 8291,
+          "name": "Option.none",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 8292,
+          "name": "Option.some",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 14122,
+          "name": "Nat.mod_eq_zero_of_dvd",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 15894,
+          "name": "Int.instDiv",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 15987,
+          "name": "Int.instMod",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 16096,
+          "name": "Int.natCast_emod",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 16110,
+          "name": "Int.emod_def",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 16920,
+          "name": "Lean.Omega.Constraint.mk",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 16925,
+          "name": "Lean.Omega.Constraint.isImpossible",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 17132,
+          "name": "Lean.Omega.Constraint.not_sat'_of_isImpossible",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 17133,
+          "name": "Lean.Omega.Coeffs.ofList",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 17933,
+          "name": "Int.sub_nonneg_of_le",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18054,
+          "name": "Lean.Omega.tidy_sat",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18423,
+          "name": "Lean.Omega.combo_sat'",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18466,
+          "name": "Lean.Omega.Constraint.addEquality_sat",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18467,
+          "name": "Lean.Omega.LinearCombo",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18468,
+          "name": "Lean.Omega.LinearCombo.mk",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18474,
+          "name": "Lean.Omega.LinearCombo.eval",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18480,
+          "name": "Lean.Omega.LinearCombo.instSub",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18482,
+          "name": "Lean.Omega.LinearCombo.instAdd",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18513,
+          "name": "Lean.Omega.LinearCombo.coordinate",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18514,
+          "name": "Lean.Omega.Int.sub_congr",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18515,
+          "name": "Lean.Omega.Int.add_congr",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18556,
+          "name": "Lean.Omega.LinearCombo.coordinate_eval_0",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18557,
+          "name": "Lean.Omega.LinearCombo.coordinate_eval_1",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18559,
+          "name": "Lean.Omega.LinearCombo.add_eval",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18620,
+          "name": "Lean.Omega.LinearCombo.sub_eval",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18621,
+          "name": "Int.sub_eq_zero_of_eq",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18622,
+          "name": "Lean.Omega.Int.ofNat_congr",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18624,
+          "name": "Lean.Omega.Constraint.addInequality_sat",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18625,
+          "name": "le_of_le_of_eq",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18638,
+          "name": "Int.add_one_le_of_lt",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18639,
+          "name": "Lean.Omega.Int.ofNat_lt_of_lt",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18825,
+          "name": "Lean.Omega.Constraint.combine_sat'",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18829,
+          "name": "Lean.Omega.LinearCombo.coordinate_eval_2",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18832,
+          "name": "Lean.Omega.LinearCombo.mul",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18833,
+          "name": "Lean.Omega.Int.mul_congr",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18834,
+          "name": "Lean.Omega.Coeffs.isZero",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18845,
+          "name": "Lean.Omega.LinearCombo.mul_eval",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 18847,
+          "name": "List.decidableBAll",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 19536,
+          "name": "Nat.emod_pos_of_not_dvd",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 92859,
+          "name": "Int.lt_mul_ediv_self_add",
+          "body_in_this_bundle": false
+        }
+      ]
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1",
+      "declaration": {
+        "thm": {
+          "all": [
+            1425815
+          ],
+          "levelParams": [
+            2
+          ],
+          "name": 1425815,
+          "type": 13051867,
+          "value": 13051877
+        }
+      },
+      "input_file": "/private/tmp/riemann-two-aux-20261204/extract/New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1.closure.json",
+      "sha256": "99c2bbff1a55d939bc48474b87240d3c34645d0ebea2ab8951d9302b0b01683c",
+      "metadata_equal_parent_record": true,
+      "metadata_parent_record_sha256": "1b01256650287eea31fc06898c9027e624d9dce2799a9357d351143008034682",
+      "counts": {
+        "expressions": 45,
+        "names": 25,
+        "levels": 3,
+        "direct_constants": 8
+      },
+      "expression_kinds": {
+        "bvar": 4,
+        "sort": 2,
+        "const": 9,
+        "app": 21,
+        "natVal": 1,
+        "forallE": 4,
+        "lam": 4
+      },
+      "type_binders": [
+        {
+          "node": 13051867,
+          "name": "R",
+          "type": 200,
+          "binderInfo": "implicit",
+          "domain": "Sort (u_1+1)"
+        },
+        {
+          "node": 13051866,
+          "name": "inst._@.Init.Data.NeZero.3355334771._hygCtx._hyg.3",
+          "type": 294,
+          "binderInfo": "instImplicit",
+          "domain": "(Zero.{u_1} R)"
+        },
+        {
+          "node": 13051865,
+          "name": "n",
+          "type": 2,
+          "binderInfo": "default",
+          "domain": "R"
+        },
+        {
+          "node": 13051864,
+          "name": "h",
+          "type": 35728,
+          "binderInfo": "instImplicit",
+          "domain": "(NeZero.{u_1} R inst._@.Init.Data.NeZero.3355334771._hygCtx._hyg.3 n)"
+        }
+      ],
+      "value_binders": [
+        {
+          "node": 13051877,
+          "name": "R",
+          "type": 200,
+          "binderInfo": "implicit",
+          "domain": "Sort (u_1+1)"
+        },
+        {
+          "node": 13051876,
+          "name": "inst._@.Init.Data.NeZero.3355334771._hygCtx._hyg.3",
+          "type": 294,
+          "binderInfo": "instImplicit",
+          "domain": "(Zero.{u_1} R)"
+        },
+        {
+          "node": 13051875,
+          "name": "n",
+          "type": 2,
+          "binderInfo": "default",
+          "domain": "R"
+        },
+        {
+          "node": 13051874,
+          "name": "h",
+          "type": 35728,
+          "binderInfo": "instImplicit",
+          "domain": "(NeZero.{u_1} R inst._@.Init.Data.NeZero.3355334771._hygCtx._hyg.3 n)"
+        }
+      ],
+      "binders_match": true,
+      "type_tail": {
+        "id": 13051863,
+        "readable": "(Eq.{(0+1)} Sort 0 (Eq.{(u_1+1)} R n (OfNat.ofNat.{u_1} R 0 (Zero.toOfNat0.{u_1} R inst._@.Init.Data.NeZero.3355334771._hygCtx._hyg.3))) False)"
+      },
+      "value_tail": {
+        "id": 13051873,
+        "head": "eq_false",
+        "args": [
+          13051861,
+          13051872
+        ]
+      },
+      "roots_external_binder_need": {
+        "type": 0,
+        "value": 0
+      },
+      "self_reference": false,
+      "cross_aux_reference": false,
+      "universe_parameters": [
+        {
+          "name_id": 2,
+          "name": "u_1"
+        }
+      ],
+      "levels": [
+        {
+          "il": 1,
+          "param": 2
+        },
+        {
+          "il": 11,
+          "succ": 1
+        },
+        {
+          "il": 12,
+          "succ": 0
+        }
+      ],
+      "parent": {
+        "name": "零点判据",
+        "root": 80681784,
+        "call_node": 80681426,
+        "constant_node": 80681416,
+        "us": [
+          0
+        ],
+        "arguments": [
+          {
+            "id": 249657,
+            "readable": "Complex"
+          },
+          {
+            "id": 2256219,
+            "readable": "(MulZeroClass.toZero.{0} Complex (MulZeroOneClass.toMulZeroClass.{0} Complex (MonoidWithZero.toMulZeroOneClass.{0} Complex (GroupWithZero.toMonoidWithZero.{0} Complex (DivisionSemiring.toGroupWithZero.{0} Complex (Semifield.toDivisionSemiring.{0} Complex (Field.toSemifield.{0} Complex Complex.instField)))))))"
+          },
+          {
+            "id": 80681350,
+            "readable": "(Nat.cast.{0} Complex Complex.instNatCast (Nat.totient q₀))"
+          },
+          {
+            "id": 80681425,
+            "readable": "(NeZero.charZero.{0} Complex (Nat.totient q₀) (Nat.neZero_totient q₀ inst._@.New.Reduction.Zeros.Criterion.4013233189._hygCtx._hyg.5) (AddGroupWithOne.toAddMonoidWithOne.{0} Complex Complex.addGroupWithOne) Complex.instCharZero)"
+          }
+        ],
+        "path_count": 1,
+        "path": [
+          {
+            "node": 80681784,
+            "via": "lam.body",
+            "binder": "q₀",
+            "domain": 224
+          },
+          {
+            "node": 80681783,
+            "via": "lam.body",
+            "binder": "inst._@.New.Reduction.Zeros.Criterion.4013233189._hygCtx._hyg.5",
+            "domain": 5512053
+          },
+          {
+            "node": 80681782,
+            "via": "lam.body",
+            "binder": "hq₀",
+            "domain": 80679706
+          },
+          {
+            "node": 80681781,
+            "via": "lam.body",
+            "binder": "d₀",
+            "domain": 224
+          },
+          {
+            "node": 80681780,
+            "via": "lam.body",
+            "binder": "hd₀_mod",
+            "domain": 22243057
+          },
+          {
+            "node": 80681779,
+            "via": "lam.body",
+            "binder": "hd₀_cop",
+            "domain": 15797057
+          },
+          {
+            "node": 80681778,
+            "via": "lam.body",
+            "binder": "β",
+            "domain": 249644
+          },
+          {
+            "node": 80681777,
+            "via": "lam.body",
+            "binder": "hβ",
+            "domain": 6702939
+          },
+          {
+            "node": 80681776,
+            "via": "lam.body",
+            "binder": "h_bound",
+            "domain": 80679719
+          },
+          {
+            "node": 80681775,
+            "via": "lam.body",
+            "binder": "ψ",
+            "domain": 6559284
+          },
+          {
+            "node": 80681774,
+            "via": "lam.body",
+            "binder": "ρ",
+            "domain": 249657
+          },
+          {
+            "node": 80681773,
+            "via": "lam.body",
+            "binder": "hρ_ne",
+            "domain": 6353095
+          },
+          {
+            "node": 80681772,
+            "via": "lam.body",
+            "binder": "hρ_re",
+            "domain": 80679720
+          },
+          {
+            "node": 80681771,
+            "via": "letE.body",
+            "binder": "h_mod",
+            "domain": 80679743
+          },
+          {
+            "node": 80681770,
+            "via": "letE.body",
+            "binder": "h_class",
+            "domain": 80679762
+          },
+          {
+            "node": 80681769,
+            "via": "arg"
+          },
+          {
+            "node": 80681768,
+            "via": "lam.body",
+            "binder": "d",
+            "domain": 6760792
+          },
+          {
+            "node": 80681767,
+            "via": "lam.body",
+            "binder": "h._@.New.Reduction.Zeros.Criterion.4013233189._hygCtx._hyg.350",
+            "domain": 80679823
+          },
+          {
+            "node": 80681766,
+            "via": "arg"
+          },
+          {
+            "node": 80681765,
+            "via": "lam.body",
+            "binder": "hd",
+            "domain": 80679854
+          },
+          {
+            "node": 80681764,
+            "via": "lam.body",
+            "binder": "h_twist",
+            "domain": 80679900
+          },
+          {
+            "node": 80681763,
+            "via": "arg"
+          },
+          {
+            "node": 80681762,
+            "via": "lam.body",
+            "binder": "hd_mod",
+            "domain": 80679904
+          },
+          {
+            "node": 80681761,
+            "via": "lam.body",
+            "binder": "hd_cop",
+            "domain": 80679917
+          },
+          {
+            "node": 80681760,
+            "via": "letE.body",
+            "binder": "n",
+            "domain": 80679918
+          },
+          {
+            "node": 80681759,
+            "via": "arg"
+          },
+          {
+            "node": 80681758,
+            "via": "lam.body",
+            "binder": "r",
+            "domain": 338113
+          },
+          {
+            "node": 80681757,
+            "via": "lam.body",
+            "binder": "h._@.New.Reduction.Zeros.Criterion.4013233189._hygCtx._hyg.545",
+            "domain": 80679949
+          },
+          {
+            "node": 80681756,
+            "via": "arg"
+          },
+          {
+            "node": 80681755,
+            "via": "lam.body",
+            "binder": "h_polar",
+            "domain": 80680257
+          },
+          {
+            "node": 80681754,
+            "via": "lam.body",
+            "binder": "hr",
+            "domain": 80680293
+          },
+          {
+            "node": 80681753,
+            "via": "letE.body",
+            "binder": "h_nonneg",
+            "domain": 80680296
+          },
+          {
+            "node": 80681752,
+            "via": "letE.body",
+            "binder": "h_exp",
+            "domain": 80680808
+          },
+          {
+            "node": 80681751,
+            "via": "letE.body",
+            "binder": "h_landau",
+            "domain": 80680966
+          },
+          {
+            "node": 80681750,
+            "via": "letE.body",
+            "binder": "hρ_ne_zero",
+            "domain": 80681093
+          },
+          {
+            "node": 80681749,
+            "via": "letE.value",
+            "binder": "h_count",
+            "domain": 80681347
+          },
+          {
+            "node": 80681494,
+            "via": "fn"
+          },
+          {
+            "node": 80681479,
+            "via": "arg"
+          },
+          {
+            "node": 80681478,
+            "via": "arg"
+          },
+          {
+            "node": 80681477,
+            "via": "fn"
+          },
+          {
+            "node": 80681476,
+            "via": "arg"
+          },
+          {
+            "node": 80681475,
+            "via": "fn"
+          },
+          {
+            "node": 80681433,
+            "via": "arg"
+          },
+          {
+            "node": 80681432,
+            "via": "arg"
+          },
+          {
+            "node": 80681431,
+            "via": "arg"
+          },
+          {
+            "node": 80681430,
+            "via": "fn"
+          },
+          {
+            "node": 80681428,
+            "via": "arg"
+          },
+          {
+            "node": 80681427,
+            "via": "arg"
+          }
+        ],
+        "binder_environment": [
+          "q₀",
+          "inst._@.New.Reduction.Zeros.Criterion.4013233189._hygCtx._hyg.5",
+          "hq₀",
+          "d₀",
+          "hd₀_mod",
+          "hd₀_cop",
+          "β",
+          "hβ",
+          "h_bound",
+          "ψ",
+          "ρ",
+          "hρ_ne",
+          "hρ_re",
+          "h_mod",
+          "h_class",
+          "d",
+          "h._@.New.Reduction.Zeros.Criterion.4013233189._hygCtx._hyg.350",
+          "hd",
+          "h_twist",
+          "hd_mod",
+          "hd_cop",
+          "n",
+          "r",
+          "h._@.New.Reduction.Zeros.Criterion.4013233189._hygCtx._hyg.545",
+          "h_polar",
+          "hr",
+          "h_nonneg",
+          "h_exp",
+          "h_landau",
+          "hρ_ne_zero"
+        ]
+      },
+      "direct_constants": [
+        {
+          "id": 1,
+          "name": "Eq",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 26,
+          "name": "Zero",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 72,
+          "name": "OfNat.ofNat",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 74,
+          "name": "Zero.toOfNat0",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 504,
+          "name": "False",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 2775,
+          "name": "eq_false",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 4789,
+          "name": "NeZero",
+          "body_in_this_bundle": false
+        },
+        {
+          "id": 4850,
+          "name": "NeZero.ne",
+          "body_in_this_bundle": false
+        }
+      ]
+    }
+  ],
+  "status": "接口、绑定、宇宙参数、消费链语义对应已核；数学核验未做。"
+}

@@ -1,0 +1,1385 @@
+{
+  "roots": [
+    "Eq",
+    "Zero",
+    "OfNat.ofNat",
+    "Zero.toOfNat0",
+    "False",
+    "eq_false",
+    "NeZero",
+    "NeZero.ne"
+  ],
+  "axioms": [
+    "propext"
+  ],
+  "declarations": [
+    {
+      "kind": "inductive",
+      "names": [
+        "Eq",
+        "Eq.refl",
+        "Eq.rec"
+      ],
+      "original_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 1,
+              "isUnsafe": false,
+              "levelParams": [
+                2
+              ],
+              "name": 9,
+              "numFields": 0,
+              "numParams": 2,
+              "type": 12
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                1
+              ],
+              "isUnsafe": false,
+              "k": true,
+              "levelParams": [
+                11,
+                2
+              ],
+              "name": 10,
+              "numIndices": 1,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 2,
+              "rules": [
+                {
+                  "ctor": 9,
+                  "nfields": 0,
+                  "rhs": 41
+                }
+              ],
+              "type": 37
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                1
+              ],
+              "ctors": [
+                9
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [
+                2
+              ],
+              "name": 1,
+              "numIndices": 1,
+              "numNested": 0,
+              "numParams": 2,
+              "type": 6
+            }
+          ]
+        }
+      },
+      "exported_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 1,
+              "isUnsafe": false,
+              "levelParams": [
+                2
+              ],
+              "name": 9,
+              "numFields": 0,
+              "numParams": 2,
+              "type": 12
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                1
+              ],
+              "isUnsafe": false,
+              "k": true,
+              "levelParams": [
+                11,
+                2
+              ],
+              "name": 10,
+              "numIndices": 1,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 2,
+              "rules": [
+                {
+                  "ctor": 9,
+                  "nfields": 0,
+                  "rhs": 41
+                }
+              ],
+              "type": 37
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                1
+              ],
+              "ctors": [
+                9
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [
+                2
+              ],
+              "name": 1,
+              "numIndices": 1,
+              "numNested": 0,
+              "numParams": 2,
+              "type": 6
+            }
+          ]
+        }
+      },
+      "original_record_canonical_json_sha256": "ac5003425b145fa5e1bef8633b8ecb18400f35743b34b8726c117298e16ac615",
+      "exported_record_canonical_json_sha256": "ac5003425b145fa5e1bef8633b8ecb18400f35743b34b8726c117298e16ac615",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "inductive",
+      "names": [
+        "Zero",
+        "Zero.mk",
+        "Zero.rec"
+      ],
+      "original_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 26,
+              "isUnsafe": false,
+              "levelParams": [
+                11
+              ],
+              "name": 27,
+              "numFields": 1,
+              "numParams": 1,
+              "type": 92
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                26
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                2,
+                11
+              ],
+              "name": 29,
+              "numIndices": 0,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 1,
+              "rules": [
+                {
+                  "ctor": 27,
+                  "nfields": 1,
+                  "rhs": 109
+                }
+              ],
+              "type": 104
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                26
+              ],
+              "ctors": [
+                27
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [
+                11
+              ],
+              "name": 26,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 1,
+              "type": 88
+            }
+          ]
+        }
+      },
+      "exported_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 26,
+              "isUnsafe": false,
+              "levelParams": [
+                11
+              ],
+              "name": 27,
+              "numFields": 1,
+              "numParams": 1,
+              "type": 49
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                26
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                2,
+                11
+              ],
+              "name": 29,
+              "numIndices": 0,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 1,
+              "rules": [
+                {
+                  "ctor": 27,
+                  "nfields": 1,
+                  "rhs": 66
+                }
+              ],
+              "type": 61
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                26
+              ],
+              "ctors": [
+                27
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [
+                11
+              ],
+              "name": 26,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 1,
+              "type": 45
+            }
+          ]
+        }
+      },
+      "original_record_canonical_json_sha256": "14b821fa06b0dceef91ef131d8b7560069ba7705a93df8f7893c72bf5e148067",
+      "exported_record_canonical_json_sha256": "1d5d8cacbac535b12ade06a03a36bec539dd0c2b6e7e7a9e9e35a1238da5a86b",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "inductive",
+      "names": [
+        "Nat",
+        "Nat.zero",
+        "Nat.succ",
+        "Nat.rec"
+      ],
+      "original_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 53,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 54,
+              "numFields": 0,
+              "numParams": 0,
+              "type": 224
+            },
+            {
+              "cidx": 1,
+              "induct": 53,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 55,
+              "numFields": 1,
+              "numParams": 0,
+              "type": 225
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                53
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                11
+              ],
+              "name": 57,
+              "numIndices": 0,
+              "numMinors": 2,
+              "numMotives": 1,
+              "numParams": 0,
+              "rules": [
+                {
+                  "ctor": 54,
+                  "nfields": 0,
+                  "rhs": 241
+                },
+                {
+                  "ctor": 55,
+                  "nfields": 1,
+                  "rhs": 251
+                }
+              ],
+              "type": 238
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                53
+              ],
+              "ctors": [
+                54,
+                55
+              ],
+              "isRec": true,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 53,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 0,
+              "type": 223
+            }
+          ]
+        }
+      },
+      "exported_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 53,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 54,
+              "numFields": 0,
+              "numParams": 0,
+              "type": 71
+            },
+            {
+              "cidx": 1,
+              "induct": 53,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 55,
+              "numFields": 1,
+              "numParams": 0,
+              "type": 72
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                53
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                11
+              ],
+              "name": 57,
+              "numIndices": 0,
+              "numMinors": 2,
+              "numMotives": 1,
+              "numParams": 0,
+              "rules": [
+                {
+                  "ctor": 54,
+                  "nfields": 0,
+                  "rhs": 88
+                },
+                {
+                  "ctor": 55,
+                  "nfields": 1,
+                  "rhs": 98
+                }
+              ],
+              "type": 85
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                53
+              ],
+              "ctors": [
+                54,
+                55
+              ],
+              "isRec": true,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 53,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 0,
+              "type": 70
+            }
+          ]
+        }
+      },
+      "original_record_canonical_json_sha256": "cbe4c1a4b01cb48331672e2bde40c1293a74e5364b95d3483fc354e6ad0d9848",
+      "exported_record_canonical_json_sha256": "9ea4a63ef58abbd9e3b5370233cd52803dc600e55e576cb6b870cafaf28c30d1",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "inductive",
+      "names": [
+        "OfNat",
+        "OfNat.mk",
+        "OfNat.rec"
+      ],
+      "original_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 60,
+              "isUnsafe": false,
+              "levelParams": [
+                11
+              ],
+              "name": 69,
+              "numFields": 1,
+              "numParams": 2,
+              "type": 259
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                60
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                2,
+                11
+              ],
+              "name": 71,
+              "numIndices": 0,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 2,
+              "rules": [
+                {
+                  "ctor": 69,
+                  "nfields": 1,
+                  "rhs": 280
+                }
+              ],
+              "type": 275
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                60
+              ],
+              "ctors": [
+                69
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [
+                11
+              ],
+              "name": 60,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 2,
+              "type": 253
+            }
+          ]
+        }
+      },
+      "exported_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 60,
+              "isUnsafe": false,
+              "levelParams": [
+                11
+              ],
+              "name": 69,
+              "numFields": 1,
+              "numParams": 2,
+              "type": 106
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                60
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                2,
+                11
+              ],
+              "name": 71,
+              "numIndices": 0,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 2,
+              "rules": [
+                {
+                  "ctor": 69,
+                  "nfields": 1,
+                  "rhs": 127
+                }
+              ],
+              "type": 122
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                60
+              ],
+              "ctors": [
+                69
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [
+                11
+              ],
+              "name": 60,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 2,
+              "type": 100
+            }
+          ]
+        }
+      },
+      "original_record_canonical_json_sha256": "5fbc8665101c285392d329031d83cc49e546a45ba32d4b2cc83bcd3b62f5acfd",
+      "exported_record_canonical_json_sha256": "0d577636e0a5e875351f743e4bdfe1a8c75999d28640e2f64f1b8ad60c76f3e4",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "def",
+      "names": [
+        "OfNat.ofNat"
+      ],
+      "original_record": {
+        "def": {
+          "all": [
+            72
+          ],
+          "hints": "abbrev",
+          "levelParams": [
+            11
+          ],
+          "name": 72,
+          "safety": "safe",
+          "type": 283,
+          "value": 287
+        }
+      },
+      "exported_record": {
+        "def": {
+          "all": [
+            72
+          ],
+          "hints": "abbrev",
+          "levelParams": [
+            11
+          ],
+          "name": 72,
+          "safety": "safe",
+          "type": 130,
+          "value": 134
+        }
+      },
+      "original_record_canonical_json_sha256": "003ce33938cfedb8e6e24f5cd1a2604d29491d2b1f46afa179d4b9f99884b279",
+      "exported_record_canonical_json_sha256": "9e29d98050503d9f4332f994accc4655052715eac9cd702fc3105a50d7ff1fbb",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "def",
+      "names": [
+        "Zero.zero"
+      ],
+      "original_record": {
+        "def": {
+          "all": [
+            73
+          ],
+          "hints": "abbrev",
+          "levelParams": [
+            11
+          ],
+          "name": 73,
+          "safety": "safe",
+          "type": 289,
+          "value": 292
+        }
+      },
+      "exported_record": {
+        "def": {
+          "all": [
+            73
+          ],
+          "hints": "abbrev",
+          "levelParams": [
+            11
+          ],
+          "name": 73,
+          "safety": "safe",
+          "type": 136,
+          "value": 139
+        }
+      },
+      "original_record_canonical_json_sha256": "ae16156848191fcc7606bf158eb2a6f0fbe826973ae2b32ee2500d66956b0a87",
+      "exported_record_canonical_json_sha256": "c6f2c6e46aba56782e670ba979dc01d74567e24e9b45df6207d11f08a2ad11f7",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "def",
+      "names": [
+        "Zero.toOfNat0"
+      ],
+      "original_record": {
+        "def": {
+          "all": [
+            74
+          ],
+          "hints": {
+            "regular": 1
+          },
+          "levelParams": [
+            2
+          ],
+          "name": 74,
+          "safety": "safe",
+          "type": 300,
+          "value": 309
+        }
+      },
+      "exported_record": {
+        "def": {
+          "all": [
+            74
+          ],
+          "hints": {
+            "regular": 1
+          },
+          "levelParams": [
+            2
+          ],
+          "name": 74,
+          "safety": "safe",
+          "type": 147,
+          "value": 156
+        }
+      },
+      "original_record_canonical_json_sha256": "17ad51180c26afaee2a52d2058745066d0764a0ca6d1f06395cd75faa1de6061",
+      "exported_record_canonical_json_sha256": "29458a064c43cbfde7885ac7d63df8e8c67fe979045ae7b1ee56df802b767ba3",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "inductive",
+      "names": [
+        "False",
+        "False.rec"
+      ],
+      "original_record": {
+        "inductive": {
+          "ctors": [],
+          "recs": [
+            {
+              "all": [
+                504
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                11
+              ],
+              "name": 505,
+              "numIndices": 0,
+              "numMinors": 0,
+              "numMotives": 1,
+              "numParams": 0,
+              "rules": [],
+              "type": 2024
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                504
+              ],
+              "ctors": [],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 504,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 0,
+              "type": 3
+            }
+          ]
+        }
+      },
+      "exported_record": {
+        "inductive": {
+          "ctors": [],
+          "recs": [
+            {
+              "all": [
+                504
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                11
+              ],
+              "name": 505,
+              "numIndices": 0,
+              "numMinors": 0,
+              "numMotives": 1,
+              "numParams": 0,
+              "rules": [],
+              "type": 169
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                504
+              ],
+              "ctors": [],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 504,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 0,
+              "type": 3
+            }
+          ]
+        }
+      },
+      "original_record_canonical_json_sha256": "cea247c5f73b2886b08649cb7a87196cedb51053892e38fc479fa472ec97d823",
+      "exported_record_canonical_json_sha256": "2f4645a74e2aaa091b782e30a2c609ad086275b1a1dec43d001185b1cf7ebd67",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "def",
+      "names": [
+        "Not"
+      ],
+      "original_record": {
+        "def": {
+          "all": [
+            506
+          ],
+          "hints": {
+            "regular": 1
+          },
+          "levelParams": [],
+          "name": 506,
+          "safety": "safe",
+          "type": 1099,
+          "value": 2026
+        }
+      },
+      "exported_record": {
+        "def": {
+          "all": [
+            506
+          ],
+          "hints": {
+            "regular": 1
+          },
+          "levelParams": [],
+          "name": 506,
+          "safety": "safe",
+          "type": 163,
+          "value": 171
+        }
+      },
+      "original_record_canonical_json_sha256": "231d7fb452c9b88a723ba9e52e0c055f18a2701a0a731b5aec8ddb49ec465f1f",
+      "exported_record_canonical_json_sha256": "b653cc2014fad33e90f138447293a20c8a610b9b29658fcc4d1139091e94a329",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "def",
+      "names": [
+        "False.elim"
+      ],
+      "original_record": {
+        "def": {
+          "all": [
+            573
+          ],
+          "hints": {
+            "regular": 1
+          },
+          "levelParams": [
+            11
+          ],
+          "name": 573,
+          "safety": "safe",
+          "type": 2271,
+          "value": 2277
+        }
+      },
+      "exported_record": {
+        "def": {
+          "all": [
+            573
+          ],
+          "hints": {
+            "regular": 1
+          },
+          "levelParams": [
+            11
+          ],
+          "name": 573,
+          "safety": "safe",
+          "type": 177,
+          "value": 183
+        }
+      },
+      "original_record_canonical_json_sha256": "a03b63c9d7561691668d0d4fbf6c584e2dd7db1690dd1406ea663b62bacf133a",
+      "exported_record_canonical_json_sha256": "2a180ac33693ddf56744f0d5a0521f6bf6c9168ee1b21bedf10b2e47f3e2cbf5",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "def",
+      "names": [
+        "absurd"
+      ],
+      "original_record": {
+        "def": {
+          "all": [
+            830
+          ],
+          "hints": {
+            "regular": 2
+          },
+          "levelParams": [
+            19
+          ],
+          "name": 830,
+          "safety": "safe",
+          "type": 3752,
+          "value": 3760
+        }
+      },
+      "exported_record": {
+        "def": {
+          "all": [
+            830
+          ],
+          "hints": {
+            "regular": 2
+          },
+          "levelParams": [
+            19
+          ],
+          "name": 830,
+          "safety": "safe",
+          "type": 192,
+          "value": 200
+        }
+      },
+      "original_record_canonical_json_sha256": "56225fb68eef2d48c77c1d48ad4faf8c641b37a8c90ddbbb2313f95f3f4dddd0",
+      "exported_record_canonical_json_sha256": "8498c0d158c1a976b9a9d8ebbd0b243e44fd8a5b4417aed6bc017582a9a9c79c",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "def",
+      "names": [
+        "Ne"
+      ],
+      "original_record": {
+        "def": {
+          "all": [
+            2163
+          ],
+          "hints": {
+            "regular": 2
+          },
+          "levelParams": [
+            11
+          ],
+          "name": 2163,
+          "safety": "safe",
+          "type": 11345,
+          "value": 11349
+        }
+      },
+      "exported_record": {
+        "def": {
+          "all": [
+            2163
+          ],
+          "hints": {
+            "regular": 2
+          },
+          "levelParams": [
+            11
+          ],
+          "name": 2163,
+          "safety": "safe",
+          "type": 202,
+          "value": 206
+        }
+      },
+      "original_record_canonical_json_sha256": "3bca32cfca2ab8e63503f161cb4c124da67c596f3cdb68c18db65fe87b90ce9c",
+      "exported_record_canonical_json_sha256": "5fdf5269dba695b9f8ecb7b94f8a53e355d152ecdf64a357127828d04ce21dfe",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "inductive",
+      "names": [
+        "Iff",
+        "Iff.intro",
+        "Iff.rec"
+      ],
+      "original_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 2769,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 2770,
+              "numFields": 2,
+              "numParams": 2,
+              "type": 14055
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                2769
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                11
+              ],
+              "name": 2773,
+              "numIndices": 0,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 2,
+              "rules": [
+                {
+                  "ctor": 2770,
+                  "nfields": 2,
+                  "rhs": 14077
+                }
+              ],
+              "type": 14071
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                2769
+              ],
+              "ctors": [
+                2770
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 2769,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 2,
+              "type": 1100
+            }
+          ]
+        }
+      },
+      "exported_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 2769,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 2770,
+              "numFields": 2,
+              "numParams": 2,
+              "type": 216
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                2769
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                11
+              ],
+              "name": 2773,
+              "numIndices": 0,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 2,
+              "rules": [
+                {
+                  "ctor": 2770,
+                  "nfields": 2,
+                  "rhs": 238
+                }
+              ],
+              "type": 232
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                2769
+              ],
+              "ctors": [
+                2770
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [],
+              "name": 2769,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 2,
+              "type": 164
+            }
+          ]
+        }
+      },
+      "original_record_canonical_json_sha256": "a5780169bb1b17e72ce179f4d63f93c4b62a8512b253389477ded21fb68448ea",
+      "exported_record_canonical_json_sha256": "66d4525c43bdec7898cd74f9fe1c014b2f3c00381accd5a98c709be3d5b9384b",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "axiom",
+      "names": [
+        "propext"
+      ],
+      "original_record": {
+        "axiom": {
+          "isUnsafe": false,
+          "levelParams": [],
+          "name": 2774,
+          "type": 14083
+        }
+      },
+      "exported_record": {
+        "axiom": {
+          "isUnsafe": false,
+          "levelParams": [],
+          "name": 2774,
+          "type": 244
+        }
+      },
+      "original_record_canonical_json_sha256": "fb71be7970ea186ae042d195189f361415bb4d0748d41296620154b439186f6a",
+      "exported_record_canonical_json_sha256": "c8e5887a6395239b28ac6ded9ead335e572b1a08b362d88c728abfab4d620df3",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "thm",
+      "names": [
+        "eq_false"
+      ],
+      "original_record": {
+        "thm": {
+          "all": [
+            2775
+          ],
+          "levelParams": [],
+          "name": 2775,
+          "type": 14087,
+          "value": 14102
+        }
+      },
+      "exported_record": {
+        "thm": {
+          "all": [
+            2775
+          ],
+          "levelParams": [],
+          "name": 2775,
+          "type": 248,
+          "value": 263
+        }
+      },
+      "original_record_canonical_json_sha256": "d3d39e1773cd473b40f22e71ddc1b59301528cc0a5e16d957ee7db653912fa4f",
+      "exported_record_canonical_json_sha256": "547c14005e1e04cd2733cc3405003d34fe5191240db42613a3f550abb1fda5ca",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "inductive",
+      "names": [
+        "NeZero",
+        "NeZero.mk",
+        "NeZero.rec"
+      ],
+      "original_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 4789,
+              "isUnsafe": false,
+              "levelParams": [
+                2
+              ],
+              "name": 4795,
+              "numFields": 1,
+              "numParams": 3,
+              "type": 35725
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                4789
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                11,
+                2
+              ],
+              "name": 4797,
+              "numIndices": 0,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 3,
+              "rules": [
+                {
+                  "ctor": 4795,
+                  "nfields": 1,
+                  "rhs": 35764
+                }
+              ],
+              "type": 35753
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                4789
+              ],
+              "ctors": [
+                4795
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [
+                2
+              ],
+              "name": 4789,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 3,
+              "type": 35708
+            }
+          ]
+        }
+      },
+      "exported_record": {
+        "inductive": {
+          "ctors": [
+            {
+              "cidx": 0,
+              "induct": 4789,
+              "isUnsafe": false,
+              "levelParams": [
+                2
+              ],
+              "name": 4795,
+              "numFields": 1,
+              "numParams": 3,
+              "type": 287
+            }
+          ],
+          "recs": [
+            {
+              "all": [
+                4789
+              ],
+              "isUnsafe": false,
+              "k": false,
+              "levelParams": [
+                11,
+                2
+              ],
+              "name": 4797,
+              "numIndices": 0,
+              "numMinors": 1,
+              "numMotives": 1,
+              "numParams": 3,
+              "rules": [
+                {
+                  "ctor": 4795,
+                  "nfields": 1,
+                  "rhs": 326
+                }
+              ],
+              "type": 315
+            }
+          ],
+          "types": [
+            {
+              "all": [
+                4789
+              ],
+              "ctors": [
+                4795
+              ],
+              "isRec": false,
+              "isReflexive": false,
+              "isUnsafe": false,
+              "levelParams": [
+                2
+              ],
+              "name": 4789,
+              "numIndices": 0,
+              "numNested": 0,
+              "numParams": 3,
+              "type": 270
+            }
+          ]
+        }
+      },
+      "original_record_canonical_json_sha256": "3a91fbd0a5b1d2808985810f70dc66bc7fd5e81cedb4966abdd1f9b3af53c39a",
+      "exported_record_canonical_json_sha256": "c141916d07f0f4ca8f34d5280600062b4a0e4f2bd2a680bc2d7b0531c9469f0f",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "thm",
+      "names": [
+        "NeZero.out"
+      ],
+      "original_record": {
+        "thm": {
+          "all": [
+            4849
+          ],
+          "levelParams": [
+            2
+          ],
+          "name": 4849,
+          "type": 36031,
+          "value": 36036
+        }
+      },
+      "exported_record": {
+        "thm": {
+          "all": [
+            4849
+          ],
+          "levelParams": [
+            2
+          ],
+          "name": 4849,
+          "type": 330,
+          "value": 335
+        }
+      },
+      "original_record_canonical_json_sha256": "6ac46c1ba9f3eb68959fa75d39e11880dbca05653eca90a2787815920ad907e3",
+      "exported_record_canonical_json_sha256": "01e465472f42561a2b29f96b0af95db78ae946a670899e3e2712b206bd22fdef",
+      "full_canonical_declaration_equality_verified": true
+    },
+    {
+      "kind": "thm",
+      "names": [
+        "NeZero.ne"
+      ],
+      "original_record": {
+        "thm": {
+          "all": [
+            4850
+          ],
+          "levelParams": [
+            2
+          ],
+          "name": 4850,
+          "type": 36031,
+          "value": 36045
+        }
+      },
+      "exported_record": {
+        "thm": {
+          "all": [
+            4850
+          ],
+          "levelParams": [
+            2
+          ],
+          "name": 4850,
+          "type": 330,
+          "value": 344
+        }
+      },
+      "original_record_canonical_json_sha256": "0fd4a2955710eb41eb149163d7140a3dcefd76ef960ca9abc2aaf409edb59d22",
+      "exported_record_canonical_json_sha256": "174319d327a852959625a01f1b85e3a5b0286959c7267369fdf826e77903d3cc",
+      "full_canonical_declaration_equality_verified": true
+    }
+  ],
+  "target_original_declaration_installed": false,
+  "canonical_comparison_receipt": "audit-provenance.json"
+}

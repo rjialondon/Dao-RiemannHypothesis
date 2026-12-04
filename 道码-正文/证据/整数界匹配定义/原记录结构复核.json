@@ -1,0 +1,33 @@
+{
+  "scope": "闭包、原记录与声明层参数量独立复核；非Lean内核或数学核验",
+  "graphs": [
+    {
+      "name": "single",
+      "exact_reachable_closure": true,
+      "original_node_records_verified": 712,
+      "topological_expression_edges": 1100,
+      "constant_universe_arities_verified": 36,
+      "declaration_kinds": {
+        "def": 1
+      }
+    },
+    {
+      "name": "fifteen",
+      "exact_reachable_closure": true,
+      "original_node_records_verified": 25493,
+      "topological_expression_edges": 47003,
+      "constant_universe_arities_verified": 742,
+      "declaration_kinds": {
+        "thm": 14,
+        "def": 1
+      }
+    }
+  ],
+  "deduplicated_node_records_verified": 25493,
+  "direct_declaration_records_verified": 737,
+  "root_declaration_records_verified": 15,
+  "implicit_zero_level": true,
+  "level_parameter_encoding": "param值和levelParams元素均为Name编号；motive值参数不入levelParams",
+  "target_def_fields_preserved": true,
+  "target_in_fifteen_internal": true
+}

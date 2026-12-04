@@ -1,0 +1,217 @@
+{
+  "source": "<FROZEN_EXPORT>/readable-solution.ndjson",
+  "source_bytes": 4485867644,
+  "source_expected_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "seconds": 8.391326957847923,
+  "single": [
+    {
+      "name": "New.grh._proof_1_1",
+      "file": "<TMP>/extract/New.grh._proof_1_1.closure.json",
+      "bytes": 111793,
+      "sha256": "fa47612fe02e4e5fd31611b453a309ba6b4ba725912ac984becfe6268be3f035",
+      "expressions": 845,
+      "names": 119,
+      "levels": 1,
+      "kinds": {
+        "bvar": 5,
+        "const": 84,
+        "natVal": 4,
+        "app": 739,
+        "lam": 10,
+        "forallE": 3
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 84,
+      "external_constants": 84,
+      "internal_constants": []
+    },
+    {
+      "name": "New.grh._proof_1_2",
+      "file": "<TMP>/extract/New.grh._proof_1_2.closure.json",
+      "bytes": 130705,
+      "sha256": "95de5da059be7d8bb522dc6788ad118b60699955a745eff1222a5d8422e0b8ee",
+      "expressions": 1001,
+      "names": 132,
+      "levels": 1,
+      "kinds": {
+        "bvar": 5,
+        "const": 95,
+        "natVal": 6,
+        "app": 883,
+        "lam": 8,
+        "forallE": 4
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 95,
+      "external_constants": 95,
+      "internal_constants": []
+    },
+    {
+      "name": "New.grh._proof_1_3",
+      "file": "<TMP>/extract/New.grh._proof_1_3.closure.json",
+      "bytes": 105390,
+      "sha256": "1495c5fcbffb4d6fc8db543ce7a2253d66db33a2fa74f69e331556cdb3a340ad",
+      "expressions": 795,
+      "names": 114,
+      "levels": 1,
+      "kinds": {
+        "bvar": 5,
+        "const": 79,
+        "natVal": 6,
+        "app": 693,
+        "lam": 8,
+        "forallE": 4
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 79,
+      "external_constants": 79,
+      "internal_constants": []
+    },
+    {
+      "name": "New.grh._proof_1_4",
+      "file": "<TMP>/extract/New.grh._proof_1_4.closure.json",
+      "bytes": 169645,
+      "sha256": "4df66702c2a68ca43780f2b08ae8c6471c7a4596e9b4ae6ac50143c9d0ad0859",
+      "expressions": 1369,
+      "names": 138,
+      "levels": 1,
+      "kinds": {
+        "bvar": 6,
+        "const": 101,
+        "natVal": 7,
+        "app": 1240,
+        "lam": 11,
+        "forallE": 4
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 101,
+      "external_constants": 101,
+      "internal_constants": []
+    },
+    {
+      "name": "New.grh._proof_1_5",
+      "file": "<TMP>/extract/New.grh._proof_1_5.closure.json",
+      "bytes": 97249,
+      "sha256": "8e59b78b8a0865ddb8ad71c1dcd9505f3921e95f86c5d5640ec4aa37534480ca",
+      "expressions": 693,
+      "names": 119,
+      "levels": 1,
+      "kinds": {
+        "bvar": 3,
+        "const": 85,
+        "natVal": 7,
+        "app": 590,
+        "lam": 5,
+        "forallE": 3
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 85,
+      "external_constants": 85,
+      "internal_constants": []
+    },
+    {
+      "name": "New.grh._proof_1_6",
+      "file": "<TMP>/extract/New.grh._proof_1_6.closure.json",
+      "bytes": 137908,
+      "sha256": "b4cd35ba18240ac18e74f6f532200e3a66b7c4bb2bf76480629d41c869460e1b",
+      "expressions": 1059,
+      "names": 133,
+      "levels": 1,
+      "kinds": {
+        "bvar": 5,
+        "const": 96,
+        "natVal": 11,
+        "app": 935,
+        "lam": 8,
+        "forallE": 4
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 96,
+      "external_constants": 96,
+      "internal_constants": []
+    }
+  ],
+  "six": {
+    "file": "<TMP>/extract/six-helpers.union.json",
+    "bytes": 425538,
+    "sha256": "12aa5deadd14cb1e12fbc2502891de6d12b38beb0f2943c419246f805029194d",
+    "expressions": 3788,
+    "names": 161,
+    "levels": 1,
+    "kinds": {
+      "bvar": 6,
+      "const": 111,
+      "natVal": 14,
+      "app": 3595,
+      "lam": 40,
+      "forallE": 22
+    },
+    "level_kinds": {
+      "succ": 1
+    },
+    "direct_constants": 111,
+    "external_constants": 111,
+    "internal_constants": []
+  },
+  "seven": {
+    "file": "<TMP>/extract/New.grh-and-six.union.json",
+    "bytes": 698598,
+    "sha256": "72bad398078d29febe37643a3c9b8d7ee12fc751d15aa040c5fc0d504e1c7c92",
+    "expressions": 5596,
+    "names": 552,
+    "levels": 1,
+    "kinds": {
+      "bvar": 21,
+      "sort": 1,
+      "const": 354,
+      "natVal": 15,
+      "app": 5082,
+      "lam": 87,
+      "forallE": 28,
+      "letE": 8
+    },
+    "level_kinds": {
+      "succ": 1
+    },
+    "direct_constants": 354,
+    "external_constants": 348,
+    "internal_constants": [
+      {
+        "id": 360929,
+        "name": "New.grh._proof_1_1"
+      },
+      {
+        "id": 360945,
+        "name": "New.grh._proof_1_2"
+      },
+      {
+        "id": 360948,
+        "name": "New.grh._proof_1_3"
+      },
+      {
+        "id": 369685,
+        "name": "New.grh._proof_1_4"
+      },
+      {
+        "id": 1425840,
+        "name": "New.grh._proof_1_5"
+      },
+      {
+        "id": 1425842,
+        "name": "New.grh._proof_1_6"
+      }
+    ]
+  }
+}

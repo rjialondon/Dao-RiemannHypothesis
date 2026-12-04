@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "<entry>": "a67ec2dfd3e9a4691581e00e6dce5bc3df028d8413fec7b0621c78418e050072"
+  },
+  "sources_after": {
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "<entry>": "a67ec2dfd3e9a4691581e00e6dce5bc3df028d8413fec7b0621c78418e050072"
+  },
+  "sources_unchanged": true,
+  "source_scope": "project source tree plus explicit entry; arbitrary external imports not enumerated",
+  "source_sha256": "a67ec2dfd3e9a4691581e00e6dce5bc3df028d8413fec7b0621c78418e050072",
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "exit_code": 0,
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "seconds": 1.1731276251375675,
+  "stdout": "编器：/opt/homebrew/Cellar/llvm@22/22.1.8/bin/clang-22\n",
+  "stderr": "",
+  "binary_sha256": "56e243a5fcd45845d1555da2b8f3925e92d0c421886d169f4d876b169b433595"
+}

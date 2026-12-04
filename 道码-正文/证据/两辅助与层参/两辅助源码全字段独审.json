@@ -1,0 +1,37 @@
+{
+  "scope": "按源码实际构造、分段调用与拼接次序独立解析；尚非机器成品运行结果；未导入现有生成器或项图对应工具。",
+  "checks": [
+    {
+      "source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/辅助/二整除辅助项图篇.dao",
+      "source_closure_sha256": "abb59c7caabb08492fad4af894d16e64ebc9b856bfb344928f9536d0352a3a6c",
+      "mapping_sha256": "143d21b6bdc2981e43c70fc8ae265c6d71c0d66704ceb286a101843b6bb0df91",
+      "functions": 13,
+      "called_functions": 13,
+      "entry": "二整除辅助项图",
+      "source_sha256": "1474936c12c5c251f02caa9f2aa827be06ea49ef0da6f8286342334ba03c09f2",
+      "all_fields_exact": true,
+      "expressions": 798,
+      "names_including_zero": 123,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/辅助/非零化简辅助项图篇.dao",
+      "source_closure_sha256": "99c2bbff1a55d939bc48474b87240d3c34645d0ebea2ab8951d9302b0b01683c",
+      "mapping_sha256": "616a257137f9cb453a95b0c13e28957a3afbf884db89ac63a91b334586b1bc72",
+      "functions": 4,
+      "called_functions": 4,
+      "entry": "非零化简辅助项图",
+      "source_sha256": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2",
+      "all_fields_exact": true,
+      "expressions": 45,
+      "names_including_zero": 26,
+      "levels_including_zero": 4,
+      "declaration_levelParams_original": [
+        2
+      ]
+    }
+  ],
+  "math_verified": false,
+  "universe_substitution_performed": false
+}

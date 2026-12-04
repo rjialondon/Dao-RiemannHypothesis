@@ -1,0 +1,36 @@
+{
+  "scope": "安装后实际四方编译和道码结构检查，不是数学核验",
+  "tests": [
+    {
+      "name": "定义项图合订",
+      "cases": 22,
+      "compile_exit": 0,
+      "run_exit": 0,
+      "seconds": 0.30803758301772177,
+      "stdout_sha256": "44e00ef9f9a6c659f0abd123733370b0d2a15ae9f904a51908d770236f18f567",
+      "sources": {
+        "道码-正文/试卷/定义项图合订.dao": "a67ec2dfd3e9a4691581e00e6dce5bc3df028d8413fec7b0621c78418e050072",
+        "道码-正文/源码/定义项图合订篇.dao": "e694b09d024fb6998f54d1a31ffd1ee3b4486a668f71181f7277bbd1a2d8a201"
+      },
+      "sources_unchanged": true,
+      "binary_sha256": "56e243a5fcd45845d1555da2b8f3925e92d0c421886d169f4d876b169b433595"
+    },
+    {
+      "name": "真实定义接用",
+      "cases": 4,
+      "compile_exit": 0,
+      "run_exit": 0,
+      "seconds": 0.2667089160531759,
+      "stdout_sha256": "dd4654873b0e47cea83e2f3a0099bc2dde5be14128a7d1badad0534f6a89b606",
+      "sources": {
+        "道码-正文/试卷/真实定义接用.dao": "f85aac3931b07fcf50fc70abd7e83fe6e9f1f39794fbfaf22f9571b7805031bf",
+        "道码-正文/源码/定义项图合订篇.dao": "e694b09d024fb6998f54d1a31ffd1ee3b4486a668f71181f7277bbd1a2d8a201",
+        "道码-正文/源码/项图合订篇.dao": "14e92ee6bec6f9e8fb2b9015a27ab719d0d8b04c9315d96a317e95469b556151",
+        "道码-正文/源码/半平面要件/辅助/非零化简辅助项图篇.dao": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2",
+        "道码-正文/源码/半平面要件/整数与下取整/整数界匹配定义项图篇.dao": "46ebb06d2c77af34d834459bd9523368cfee76df57dcff0d92be114b3f3d36d0"
+      },
+      "sources_unchanged": true,
+      "binary_sha256": "8062b7fff0de64537a68e0be224db693f9a3a3e01de10dc3807ab4f62f3ac6fd"
+    }
+  ]
+}

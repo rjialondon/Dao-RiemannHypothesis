@@ -1,0 +1,151 @@
+{
+  "scope": "真实def的type/value精确闭包和十五图去重合并；未作数学核验",
+  "source": {
+    "path": "/private/tmp/diwan-rh-fullcheck-nnkmKW/readable-solution.ndjson",
+    "bytes": 4485867644,
+    "frozen_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+    "full_hash_recomputed_this_round": false
+  },
+  "one": {
+    "declarations": 1,
+    "expressions": 607,
+    "names": 104,
+    "levels": 1,
+    "constant_dependencies": 36,
+    "internal_constants": 0,
+    "external_constants": 36,
+    "expression_kinds": {
+      "bvar": 14,
+      "sort": 1,
+      "const": 36,
+      "app": 513,
+      "natVal": 6,
+      "lam": 25,
+      "forallE": 12
+    },
+    "level_kinds": {
+      "succ": 1
+    }
+  },
+  "fifteen": {
+    "declarations": 15,
+    "expressions": 24305,
+    "names": 1185,
+    "levels": 3,
+    "constant_dependencies": 737,
+    "internal_constants": 14,
+    "external_constants": 723,
+    "expression_kinds": {
+      "bvar": 34,
+      "sort": 2,
+      "app": 22872,
+      "const": 742,
+      "natVal": 47,
+      "forallE": 162,
+      "lam": 403,
+      "letE": 43
+    },
+    "level_kinds": {
+      "param": 1,
+      "succ": 2
+    }
+  },
+  "previous_fourteen": {
+    "declarations": 14,
+    "expressions": 23889,
+    "names": 1156,
+    "levels": 3,
+    "constant_dependencies": 737,
+    "internal_constants": 13,
+    "external_constants": 724,
+    "expression_kinds": {
+      "bvar": 34,
+      "sort": 2,
+      "app": 22493,
+      "const": 742,
+      "natVal": 47,
+      "forallE": 150,
+      "lam": 378,
+      "letE": 43
+    },
+    "level_kinds": {
+      "param": 1,
+      "succ": 2
+    }
+  },
+  "added": {
+    "expressions": 416,
+    "names": 29,
+    "levels": 0,
+    "constant_dependencies": 0,
+    "internal_constants": 1,
+    "external_constants": -1
+  },
+  "added_expression_kind_counts": {
+    "app": 379,
+    "lam": 25,
+    "forallE": 12
+  },
+  "new_expression_kinds": [],
+  "new_level_kinds": [],
+  "new_direct_constants": [],
+  "new_direct_declarations": [],
+  "target": {
+    "name_id": 793903,
+    "name": "New.eventually_primeRemainder_natCast_le.match_1_1",
+    "kind": "def",
+    "byte_offset": 1264909032,
+    "line": null,
+    "record_sha256": "3288923ba2c4320d2196b2bc8faf31da59cc26a84ffd9438b0de42ac8036a2c7",
+    "metadata": {
+      "all": [
+        793903
+      ],
+      "hints": "abbrev",
+      "levelParams": [],
+      "name": 793903,
+      "safety": "safe",
+      "type": 22329807,
+      "value": 22330005
+    },
+    "original_record": {
+      "def": {
+        "all": [
+          793903
+        ],
+        "hints": "abbrev",
+        "levelParams": [],
+        "name": 793903,
+        "safety": "safe",
+        "type": 22329807,
+        "value": 22330005
+      }
+    },
+    "member_field": null,
+    "member_index": null,
+    "status": "实际定义原体已提取，候道码构造/复验；未作数学核验",
+    "body_in_extracted_bundle": true,
+    "metadata_reused_from_previous_627": false,
+    "original_record_verified_at_byte_offset": true,
+    "internal_this_bundle": true,
+    "dao_status": "实际定义原体已提取，候道码构造/复验；未作数学核验"
+  },
+  "validation": [
+    {
+      "file": "one",
+      "original_records_verified": 712,
+      "exact_reachable_closure": true,
+      "missing_edges": 0,
+      "extra_nodes": 0
+    },
+    {
+      "file": "fifteen",
+      "original_records_verified": 25493,
+      "exact_reachable_closure": true,
+      "missing_edges": 0,
+      "extra_nodes": 0
+    }
+  ],
+  "direct_declaration_records_verified": 737,
+  "seconds": 2.373456417117268
+}

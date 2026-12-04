@@ -1,0 +1,237 @@
+{
+  "source": "<已核原导出解压目录>/readable-solution.ndjson",
+  "source_bytes": 4485867644,
+  "source_expected_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "source_sha256_scope": "沿用已有固定摘要；本轮未重扫4.5GB文件计算整档摘要；两目标原声明按原偏移逐字及record_sha256复核",
+  "scope": "仅九目标type/value的Expr/Name/Level闭包；const只记名，不递归展开被调声明体",
+  "index_seconds": 7.227893417002633,
+  "seconds": 8.233589999843389,
+  "single": [
+    {
+      "name": "New.eventually_primeRemainder_le_rpow",
+      "file": "<本轮临时区>/extract/New.eventually_primeRemainder_le_rpow.closure.json",
+      "bytes": 926388,
+      "sha256": "e74a3025eec100c278d110deef55e25e395e91fab38dd9d1bc81630de930e32e",
+      "expressions": 7805,
+      "names": 494,
+      "levels": 1,
+      "kinds": {
+        "bvar": 31,
+        "sort": 1,
+        "const": 342,
+        "natVal": 31,
+        "app": 7284,
+        "forallE": 20,
+        "lam": 86,
+        "letE": 10
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 342,
+      "external_constants": 342,
+      "internal_constants": []
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le",
+      "file": "<本轮临时区>/extract/New.LFunction_ne_zero_of_primeRemainder_le.closure.json",
+      "bytes": 631973,
+      "sha256": "0e79fba3d32cbed94f220fb241e680deffcff4006c0430afdb81c12fd42cc8b4",
+      "expressions": 4767,
+      "names": 609,
+      "levels": 1,
+      "kinds": {
+        "bvar": 34,
+        "sort": 1,
+        "app": 4162,
+        "const": 387,
+        "natVal": 5,
+        "forallE": 58,
+        "lam": 106,
+        "letE": 14
+      },
+      "level_kinds": {
+        "succ": 1
+      },
+      "direct_constants": 387,
+      "external_constants": 387,
+      "internal_constants": []
+    }
+  ],
+  "two": {
+    "file": "<本轮临时区>/extract/two.union.json",
+    "bytes": 1361808,
+    "sha256": "130b0a77462f0292994cb0bdea416868886d4aa568c1865fe744092e63ea4ffd",
+    "expressions": 11356,
+    "names": 785,
+    "levels": 1,
+    "kinds": {
+      "bvar": 34,
+      "sort": 1,
+      "app": 10498,
+      "const": 502,
+      "natVal": 32,
+      "forallE": 76,
+      "lam": 189,
+      "letE": 24
+    },
+    "level_kinds": {
+      "succ": 1
+    },
+    "direct_constants": 502,
+    "external_constants": 502,
+    "internal_constants": []
+  },
+  "nine": {
+    "file": "<本轮临时区>/extract/nine.union.json",
+    "bytes": 1888021,
+    "sha256": "66fcf2213ad5d25c9307cf6e7aaa9f8a34697669aafaed74812c4f601e669aab",
+    "expressions": 15994,
+    "names": 988,
+    "levels": 1,
+    "kinds": {
+      "bvar": 34,
+      "sort": 1,
+      "app": 14889,
+      "const": 625,
+      "natVal": 38,
+      "forallE": 102,
+      "lam": 273,
+      "letE": 32
+    },
+    "level_kinds": {
+      "succ": 1
+    },
+    "direct_constants": 625,
+    "external_constants": 617,
+    "internal_constants": [
+      {
+        "id": 360929,
+        "name": "New.grh._proof_1_1"
+      },
+      {
+        "id": 360945,
+        "name": "New.grh._proof_1_2"
+      },
+      {
+        "id": 360948,
+        "name": "New.grh._proof_1_3"
+      },
+      {
+        "id": 369685,
+        "name": "New.grh._proof_1_4"
+      },
+      {
+        "id": 369725,
+        "name": "New.eventually_primeRemainder_le_rpow"
+      },
+      {
+        "id": 1425814,
+        "name": "New.LFunction_ne_zero_of_primeRemainder_le"
+      },
+      {
+        "id": 1425840,
+        "name": "New.grh._proof_1_5"
+      },
+      {
+        "id": 1425842,
+        "name": "New.grh._proof_1_6"
+      }
+    ]
+  },
+  "previous_seven_counts": {
+    "expressions": 5596,
+    "names": 552,
+    "levels": 1,
+    "constant_dependencies": 354,
+    "internal_constants": 6,
+    "external_constants": 348
+  },
+  "new_expression_kinds_relative_to_seven": [],
+  "added_to_seven": {
+    "expressions": 10398,
+    "names": 436,
+    "levels": 0,
+    "constant_dependencies": 271
+  },
+  "status": "闭包提取与原编号合并；道码迁写、编译运行及数学核验由主施工者分别登记，不从本次提取推定通过",
+  "direct_declaration_metadata": {
+    "source": "<已核原导出解压目录>/readable-solution.ndjson",
+    "source_bytes": 4485867644,
+    "root": "New.grh与六辅助证明及界限、判准两定理",
+    "scope": "仅目标type/value表达闭包直接const的原声明metadata，不递归展开声明体",
+    "found_count": 625,
+    "missing_count": 0,
+    "kinds": {
+      "inductive.type": 23,
+      "inductive.ctor": 13,
+      "def": 299,
+      "thm": 290
+    },
+    "internal_count": 8,
+    "external_count": 617,
+    "transitive_axioms": "未闭合传递依赖；不从直接声明推断全图公理情况",
+    "seconds": 13.3607014589943,
+    "declaration_records_scanned": 216571,
+    "metadata_reused": 354,
+    "metadata_new": 271,
+    "duplicates": [],
+    "file": "<本轮临时区>/extract/nine.direct-declarations.json",
+    "sha256": "80a57229551f3e87aa90b3bf791fd080056841ec90e2be60ca58f41b42b9ebe2"
+  },
+  "structural_validation": {
+    "scope": "仅抽取结果的结构复查；未作Lean内核核验或道码数学核验",
+    "results": [
+      {
+        "file": "New.LFunction_ne_zero_of_primeRemainder_le.closure.json",
+        "sha256": "0e79fba3d32cbed94f220fb241e680deffcff4006c0430afdb81c12fd42cc8b4",
+        "expressions": 4767,
+        "names": 609,
+        "levels": 1,
+        "direct_constants": 387,
+        "roots": 1,
+        "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+      },
+      {
+        "file": "New.eventually_primeRemainder_le_rpow.closure.json",
+        "sha256": "e74a3025eec100c278d110deef55e25e395e91fab38dd9d1bc81630de930e32e",
+        "expressions": 7805,
+        "names": 494,
+        "levels": 1,
+        "direct_constants": 342,
+        "roots": 1,
+        "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+      },
+      {
+        "file": "two.union.json",
+        "sha256": "130b0a77462f0292994cb0bdea416868886d4aa568c1865fe744092e63ea4ffd",
+        "expressions": 11356,
+        "names": 785,
+        "levels": 1,
+        "direct_constants": 502,
+        "roots": 2,
+        "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+      },
+      {
+        "file": "nine.union.json",
+        "sha256": "66fcf2213ad5d25c9307cf6e7aaa9f8a34697669aafaed74812c4f601e669aab",
+        "expressions": 15994,
+        "names": 988,
+        "levels": 1,
+        "direct_constants": 625,
+        "roots": 9,
+        "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/七图原编号合并.json",
+      "sha256": "ea722812f2efdb1e86935a5b065fb0728544d9df81f98753c280b84f4e62f2f0"
+    },
+    {
+      "path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/半平面六辅/待迁常量.json",
+      "sha256": "12ef1b475629255a4d1e0933ee5091001e3a14eee2c4e2d88e12d3a9da41f762"
+    }
+  ]
+}

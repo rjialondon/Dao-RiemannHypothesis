@@ -1,0 +1,35 @@
+{
+  "scope": "local one-helper native DaoCode emitter; exact frozen dependency environment",
+  "source_lock_sha256": "c56b40e041a44c8a8f4158cb3e69c373fda3cf4d08c4e0e9e9a93585ad490a7a",
+  "sources": {
+    "冻结依赖原值篇.dao": {
+      "sha256": "420650afa7ad19c233981ebe8f39fbdfd865ba26405fab00ce618217f1d7b536",
+      "bytes": 431473
+    },
+    "导出非零辅助卷.dao": {
+      "sha256": "f6a9604edb78c8be5b926572cb7f96cb05757bfb6e67f1c2abd141d6d3630f0e",
+      "bytes": 692
+    },
+    "局部导出篇.dao": {
+      "sha256": "a3dc4ddf38016abe80f54334aa892ad93e8787091ce0bf37433f944e94ba1070",
+      "bytes": 10825
+    },
+    "非零化简辅助项图篇.dao": {
+      "sha256": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2",
+      "bytes": 8897
+    }
+  },
+  "tools": {
+    "generate_environment.py": "407bb5f982d88bbd271b01c0492e842551828e126b35bb1a8a824ce873ff7ab6",
+    "audit_native_witness.py": "533089c012ddd4b617c884fc20039de5dcc5897177761f0fe58981dae7accece"
+  },
+  "binary": {
+    "name": "导出非零辅助-final",
+    "sha256": "90c2e6799fb6baf26b046742d060fc071708699b05edcf84a6500e3e050ecc7d",
+    "compile_receipt": "导出非零辅助-final.编译.json",
+    "compile_receipt_sha256": "9143ba73d74e0b8545bcb61df442cdf2cc1ea2790a01e6c235680e2c15ddd40f"
+  },
+  "run_binding_sha256": "18697b2a98dac12a9ec7dfaf66a4f2102b070dad3e11dc40b1751925d7f0d410",
+  "kernel_results_sha256": "a99a90333dd03eb32ece7deba7e3ea359ec547c1511d1cbfa61667156b7ec4fe",
+  "canonical_audit_sha256": "44f26858464207368074dd7332a35a51f9489403ee3d2ffe3e51e0825228fc74"
+}

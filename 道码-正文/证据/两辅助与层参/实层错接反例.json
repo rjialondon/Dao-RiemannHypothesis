@@ -1,0 +1,21 @@
+{
+  "scope": "只复核现役逐字段对应对实层错接有区分力；不作层代或数学核验",
+  "parent_original_const": 80681416,
+  "parent_local_const": 4398,
+  "original_us": [
+    0
+  ],
+  "mutated_us": [
+    1
+  ],
+  "mutated_level_exists": true,
+  "mutated_arity_still_matches": true,
+  "original_correspondence": {
+    "expressions": 4767,
+    "names": 610,
+    "levels": 2,
+    "constants": 387,
+    "exact": true
+  },
+  "mutation_rejected_by_exact_correspondence": true
+}

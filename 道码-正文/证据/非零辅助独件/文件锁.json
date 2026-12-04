@@ -1,0 +1,195 @@
+{
+  "scope": "本夹文本证据锁；不含本锁自身，机器实物本地另存",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6070,
+      "sha256": "77db5a5bf710a471f0f1f6d96db8c5803008797a7904fb7c96195d094e0bbe5e"
+    },
+    {
+      "path": "actual-daocode.ndjson",
+      "bytes": 236964,
+      "sha256": "accc240030a45db49b618c92d91f2152a3f1a3c2b984ea272f8bbae2f7b41142"
+    },
+    {
+      "path": "bad-proof.ndjson",
+      "bytes": 236924,
+      "sha256": "333a39a2affa9a3f254bcc77219c4a0a2b51283d4a774afa0d9316011201a36c"
+    },
+    {
+      "path": "extra.stderr.txt",
+      "bytes": 295,
+      "sha256": "50a87175c4d8735b5645b2c8511b464c17ea3e9ca6802950bf4cb8fb576285f8"
+    },
+    {
+      "path": "extra.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "invalid.stderr.txt",
+      "bytes": 295,
+      "sha256": "ff87138fd8c3c9515a072adf88990ddf0b6a7c3ed53417822aeface8c571b3b8"
+    },
+    {
+      "path": "invalid.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "kernel-results.json",
+      "bytes": 4567,
+      "sha256": "f13932010f68ec2b6c2deef27586d06d23cc16f8b1bba31f819c271211e5765f"
+    },
+    {
+      "path": "lean-negative.json",
+      "bytes": 1110,
+      "sha256": "17e400e6552a3ce263dc27a9ca517cba10d276f6f2d6ebd15a7e6f5a24648611"
+    },
+    {
+      "path": "lean-negative.stderr.txt",
+      "bytes": 357,
+      "sha256": "b10cea499dd7925b02e39e338b1c03670718acb807ec7c4f0d7912ba829240d3"
+    },
+    {
+      "path": "lean-negative.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "lean-positive.json",
+      "bytes": 1116,
+      "sha256": "ce2f72ea9907611590d2e07d7b7cf6d5fd1903723e7a42c0a7f6a5f446067985"
+    },
+    {
+      "path": "lean-positive.stderr.txt",
+      "bytes": 155,
+      "sha256": "0cf6daf11883895e707fe4957c31fb3644fb308f66723c7b5c9b92faae1d768c"
+    },
+    {
+      "path": "lean-positive.stdout.txt",
+      "bytes": 49,
+      "sha256": "a5dc02267236ea14e4d7a3d2e7818128c17c139dfcf950aa59af5bd5b8a99d59"
+    },
+    {
+      "path": "native-audit.json",
+      "bytes": 3204,
+      "sha256": "c76f173ee4f7e4e276cf8b4543d97d2c37df894b6d0caf29572beba0961f852c"
+    },
+    {
+      "path": "negative-nanoda-config.json",
+      "bytes": 495,
+      "sha256": "aeb8b00be4bb542bcdb20d8632ee7c69ebba39f5f7e07145da252aff78b2475b"
+    },
+    {
+      "path": "negative.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "positive-nanoda-config.json",
+      "bytes": 500,
+      "sha256": "98b86528ea289534e538c224b2a8abb757e8bc1e4014d3e37aa6f400bb4c5768"
+    },
+    {
+      "path": "positive.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "rust-negative.json",
+      "bytes": 1088,
+      "sha256": "e6a0cb6ce8b534e92e593bb508e738af9247fe08c8de86b42bd75ea4d5b7673f"
+    },
+    {
+      "path": "rust-negative.stderr.txt",
+      "bytes": 176,
+      "sha256": "11354eececac1ba0a59ec59167317ba2ef3162ef6bf16ea46e12d935c5bf68f7"
+    },
+    {
+      "path": "rust-negative.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "rust-positive.json",
+      "bytes": 1086,
+      "sha256": "56326f498feb8388f9faa801c9066ee3c496e238e8710f166b2d66b98f1b249d"
+    },
+    {
+      "path": "rust-positive.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "rust-positive.stdout.txt",
+      "bytes": 309,
+      "sha256": "84d04d0a3587ab638bdb253d16ea7500f9a2a7d6ccf524b3beadc4488d1be66f"
+    },
+    {
+      "path": "动态依赖.txt",
+      "bytes": 190,
+      "sha256": "56eb7a97dc0cd301f85537d4907c2bc9e230948fbe829f32c7bc508371c794b6"
+    },
+    {
+      "path": "本地编译回单.json",
+      "bytes": 1690,
+      "sha256": "abfe4cabc1c3e1b7e07d884c1b72f4a02349fd3abf8401fbe1cabf3cffb87345"
+    },
+    {
+      "path": "独件回单.json",
+      "bytes": 4070,
+      "sha256": "ef2270046f48ca4f2e2df098ee1c81e7f24dfbd68edc132fae06a1d7186f4c7b"
+    },
+    {
+      "path": "编译前源锁.json",
+      "bytes": 863,
+      "sha256": "b5c56af88bca2b45feac14d6d6e708ccc94a8bd190cd8282380a7cb41ad4c635"
+    },
+    {
+      "path": "试作最终源锁.json",
+      "bytes": 1590,
+      "sha256": "27568c9c1d51ac16f7e3c7cdb648279f2039b616d35a1443a5c9f4903cd3f4d2"
+    },
+    {
+      "path": "试作独审.json",
+      "bytes": 3243,
+      "sha256": "44f26858464207368074dd7332a35a51f9489403ee3d2ffe3e51e0825228fc74"
+    },
+    {
+      "path": "试作环境源锁.json",
+      "bytes": 1051,
+      "sha256": "c56b40e041a44c8a8f4158cb3e69c373fda3cf4d08c4e0e9e9a93585ad490a7a"
+    },
+    {
+      "path": "试作编译回单.json",
+      "bytes": 1690,
+      "sha256": "9143ba73d74e0b8545bcb61df442cdf2cc1ea2790a01e6c235680e2c15ddd40f"
+    },
+    {
+      "path": "试作运行回单.json",
+      "bytes": 3136,
+      "sha256": "18697b2a98dac12a9ec7dfaf66a4f2102b070dad3e11dc40b1751925d7f0d410"
+    },
+    {
+      "path": "试作首编诊断.json",
+      "bytes": 1817,
+      "sha256": "27dc226a25a4fe656c3c00ace93acd2c935c7541399d819bba1eb234646d9929"
+    },
+    {
+      "path": "重生与工具检查.json",
+      "bytes": 175,
+      "sha256": "75df0d5b5ed0d0ca8fb72e776eea20a2dc6bfd045d7c1cca6276fddb0a1d71a7"
+    },
+    {
+      "path": "重生源锁.json",
+      "bytes": 1021,
+      "sha256": "083640dc6daac3d2af63b214ad9c4366def8f140dd000754aafb24792bb0c5c9"
+    },
+    {
+      "path": "静态独审.md",
+      "bytes": 5306,
+      "sha256": "5a92e359e63ce4764880d32284ee583d45f2828f0aa00f9a2c925ae6bd8d1b08"
+    }
+  ]
+}

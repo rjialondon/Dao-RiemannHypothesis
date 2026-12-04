@@ -1,0 +1,23 @@
+{
+  "scope": "三新篇与编号表按固定原项重生，非数学核验",
+  "items": [
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "source_exact": true,
+      "mapping_exact": true,
+      "sha256": "8aea4506a164e5917c09ec48fbe1a34f1a85cbdd3a96ddfc9bf654d96ff30a6c"
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "source_exact": true,
+      "mapping_exact": true,
+      "sha256": "7051f0cf22053d34100d9da4c224c4da377a98e21decf632e1fbec5c9f25385c"
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "source_exact": true,
+      "mapping_exact": true,
+      "sha256": "0327821388c4b3801584ff9e1528fecae7eab9103bc5b8a9b1e3ecb0268dc08f"
+    }
+  ]
+}

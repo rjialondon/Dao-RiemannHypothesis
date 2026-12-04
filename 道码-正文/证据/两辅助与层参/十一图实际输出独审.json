@@ -1,0 +1,210 @@
+{
+  "scope": "独立复制成品到新空目录实际运行；使用独立源码解析/图期待值构造和连接遍历。未调用仓中复验器。",
+  "binary_original": "/Users/john/Desktop/道-黎曼猜想/道码-正文/本地产物/两辅助与层参-20261204/十一图合订",
+  "binary_executed": "<本轮临时区>/review/standalone-independent/十一图合订",
+  "binary_sha256": "e686185466cc03c12a941e7ee8c36ecc80de27ec4a8254bb156beeb1b6de8173",
+  "binary_bytes": 30476016,
+  "run_cwd": "<本轮临时区>/review/standalone-independent",
+  "directory_members": [
+    "十一图合订"
+  ],
+  "environment": {
+    "PATH": "/nonexistent"
+  },
+  "run_exit_code": 0,
+  "stderr_bytes": 0,
+  "run_seconds": 0.7768353330902755,
+  "stdout_file": "<本轮临时区>/review/十一图实际独跑.stdout.json",
+  "stdout_bytes": 646191,
+  "stdout_sha256": "43f942e4325c97270ec0e650ddf49f57eb4852362b09d5d020eb97f43a7f45f2",
+  "source_hashes_match_build_lock": true,
+  "business_sources_count": 13,
+  "individual_checks": [
+    {
+      "name": "New.grh",
+      "all_fields_exact": true,
+      "expressions": 1936,
+      "names_including_zero": 467,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.grh._proof_1_1",
+      "all_fields_exact": true,
+      "expressions": 845,
+      "names_including_zero": 120,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.grh._proof_1_2",
+      "all_fields_exact": true,
+      "expressions": 1001,
+      "names_including_zero": 133,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.grh._proof_1_3",
+      "all_fields_exact": true,
+      "expressions": 795,
+      "names_including_zero": 115,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.grh._proof_1_4",
+      "all_fields_exact": true,
+      "expressions": 1369,
+      "names_including_zero": 139,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.grh._proof_1_5",
+      "all_fields_exact": true,
+      "expressions": 693,
+      "names_including_zero": 120,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.grh._proof_1_6",
+      "all_fields_exact": true,
+      "expressions": 1059,
+      "names_including_zero": 134,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow",
+      "all_fields_exact": true,
+      "expressions": 7805,
+      "names_including_zero": 495,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le",
+      "all_fields_exact": true,
+      "expressions": 4767,
+      "names_including_zero": 610,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow._proof_1_1",
+      "all_fields_exact": true,
+      "expressions": 798,
+      "names_including_zero": 123,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": [],
+      "source_parser_equal_actual_output": true
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1",
+      "all_fields_exact": true,
+      "expressions": 45,
+      "names_including_zero": 26,
+      "levels_including_zero": 4,
+      "declaration_levelParams_original": [
+        2
+      ],
+      "source_parser_equal_actual_output": true
+    }
+  ],
+  "graphs_count": 11,
+  "unique_source_expressions": 16455,
+  "materialized_expressions": 21113,
+  "constant_expression_rows": 1644,
+  "unique_direct_constants": 627,
+  "internal_links": [
+    [
+      0,
+      417,
+      1
+    ],
+    [
+      0,
+      426,
+      2
+    ],
+    [
+      0,
+      429,
+      3
+    ],
+    [
+      0,
+      438,
+      4
+    ],
+    [
+      0,
+      442,
+      7
+    ],
+    [
+      0,
+      446,
+      8
+    ],
+    [
+      0,
+      448,
+      5
+    ],
+    [
+      0,
+      450,
+      6
+    ],
+    [
+      7,
+      449,
+      9
+    ],
+    [
+      8,
+      585,
+      10
+    ]
+  ],
+  "external_reference_rows": 1633,
+  "external_unique_names": 617,
+  "topological_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    7,
+    8,
+    0
+  ],
+  "cycle_detected": false,
+  "specific_universe_link": {
+    "caller_graph": 8,
+    "callee_graph": 10,
+    "caller_const_original_expr": 80681416,
+    "caller_const_local_expr": 4398,
+    "caller_const_local_name": 585,
+    "callee_name_original": 1425815,
+    "caller_us_original": [
+      0
+    ],
+    "caller_application_original_expr": 80681426,
+    "caller_application_tag": "应用",
+    "callee_levelParams_original": [
+      2
+    ],
+    "param_name": "u_1",
+    "observed_instantiation": "u_1 <- 0",
+    "universe_substitution_executed_by_bundler": false
+  },
+  "math_verified": false,
+  "limitations": "结构对应和运行结果成立；合订不作宇宙层代、推型、归约或独立数学核验；617为本次计算的外部直接名数，传递依赖未闭合。"
+}

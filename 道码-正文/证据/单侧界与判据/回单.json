@@ -1,0 +1,192 @@
+{
+  "scope": "九份真实证明表达的道码构造与结构合订；不是完整数学核验",
+  "sources": {
+    "道码-正文/源码/新半平面项图篇.dao": "d81bf08e08ed52b867b90407f8f82e81c8ed91abde46a512c61e136165c6360e",
+    "道码-正文/源码/项图合订篇.dao": "6c1d1b3090dd1582c8a844ea56ef662d1b5e112ef8376aec7219fddb35118fa6",
+    "道码-正文/源码/单侧界判据合订卷.dao": "8feb9ed84a40d2100d28cc1606682cab6ac7c898735d62ca6a0664d365df16bd",
+    "道码-正文/源码/半平面辅助/辅助一项图篇.dao": "bb1a83c05e54c0d5cf46d7d601c03c3ff120f873379c3731b231a949c904645f",
+    "道码-正文/源码/半平面辅助/辅助三项图篇.dao": "bb964b1661c529b5c12a060d02b3387f6a38aceefe8e9c6986368aac0ce825e2",
+    "道码-正文/源码/半平面辅助/辅助二项图篇.dao": "ff879f9194b6f02764af4c76060f6b83ddbbf19fa16eecf103fada67f8cf98d6",
+    "道码-正文/源码/半平面辅助/辅助五项图篇.dao": "702b4796e14b072b170ee2e1a35debd9a70d1a623847a675d1132aaef42cce6c",
+    "道码-正文/源码/半平面辅助/辅助六项图篇.dao": "12f516de36a83c768347d885dc3ad739aac870fb0c947e5babfab5649ce08ccc",
+    "道码-正文/源码/半平面辅助/辅助四项图篇.dao": "d274cc3efe0d035989f641856d449e7f23cae04f09053fc15ce6185e7410de77",
+    "道码-正文/源码/半平面要件/最终单侧界项图篇.dao": "6aa4c0b238236b8813bf27ea3df85d82561d704a79247a7b46ff6b168545ba79",
+    "道码-正文/源码/半平面要件/零点判据项图篇.dao": "0d4d595f13434d0d1e88da8994983d8ed4eed3287e40953a20275cca05c8a059"
+  },
+  "sources_unchanged": true,
+  "correspondence_inputs": {
+    "道码-正文/证据/半平面项图/原项闭包.json": "69fac87773c64a5b5aadaea0a53a9bd69811ee0f4a9a2338b82fdcf532fe0040",
+    "道码-正文/证据/半平面六辅/原项/辅助1.json": "28ffab725d4a17483e47c7ee4e396bcb80166ab1c936502ef0542812bb371549",
+    "道码-正文/证据/半平面六辅/原项/辅助2.json": "054764cf86f25feca95285b953042e621f26e6ddc4fd430b47f4d67f096f7962",
+    "道码-正文/证据/半平面六辅/原项/辅助3.json": "7dc9d4bf8a90e085ca4bdb56c20d362270a25d2da42176936eb4f30e50743da9",
+    "道码-正文/证据/半平面六辅/原项/辅助4.json": "5f1681598bc11a3551047923d06d2c030d8437be9be59f2c5175294ea11ac355",
+    "道码-正文/证据/半平面六辅/原项/辅助5.json": "ecd8e95c74a439fbc5ab4bc51a6382c74577865655ead87dfbababa3dc6072d9",
+    "道码-正文/证据/半平面六辅/原项/辅助6.json": "14ad27b9bf6e14ca1bfcc8d8e006beb3d2c379a22e679612e102a81770639ccd",
+    "道码-正文/证据/单侧界与判据/原项/最终单侧界.json": "e74a3025eec100c278d110deef55e25e395e91fab38dd9d1bc81630de930e32e",
+    "道码-正文/证据/单侧界与判据/原项/零点判据.json": "0e79fba3d32cbed94f220fb241e680deffcff4006c0430afdb81c12fd42cc8b4",
+    "道码-正文/证据/半平面项图/局部编号对照.json": "cca891321b44174c483018e1eaee3c6dc1e8410414bbd10f2931d7c4476f40a5",
+    "道码-正文/证据/半平面六辅/编号/辅助1.json": "676eae40a2a145543947e754f7491c912dc65272e27d50b8e969190645172070",
+    "道码-正文/证据/半平面六辅/编号/辅助2.json": "93ead34953090307074cb3631ff83352ea4e540988f1696a300406b374522211",
+    "道码-正文/证据/半平面六辅/编号/辅助3.json": "7977858d33a9c4c33f37f6dfb6b7c502e14c41b16f562f308956376c67fb51f3",
+    "道码-正文/证据/半平面六辅/编号/辅助4.json": "e354dabd05724ab477e31b0f9a194a9ef073fe71a66ecc25463e120787d965e3",
+    "道码-正文/证据/半平面六辅/编号/辅助5.json": "5e64904749fd3b8ef674a22f41d6c31ad78363013779ff5a6cc5301a983f156d",
+    "道码-正文/证据/半平面六辅/编号/辅助6.json": "bd1ed4c8946793463eeb9616a6dc515e58df350435512ff3404f06c6b7c40aa3",
+    "道码-正文/证据/单侧界与判据/编号/最终单侧界.json": "f7de561e1a3f213d1ce6a7a6e571ec796f9059d2cf7d8952b16f68175dab8e3b",
+    "道码-正文/证据/单侧界与判据/编号/零点判据.json": "e07516638e54ea0bbace85ddb212abc4f053d2288d7a15f73a9b271e57d693e8",
+    "道码-正文/证据/单侧界与判据/待迁常量.json": "c4a05161c531edb923a7c4a6cd58d1d58b0ed53b6626c82ca8acd5fbe48b6c7a"
+  },
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "compile_exit": 0,
+  "compile_seconds": 118.5951877089683,
+  "compile_timeout_seconds": 240,
+  "binary_sha256": "7ab346f95d551096fe6da8110d8ff184412f70ad0d81bc65b616aea94cbe6451",
+  "binary_bytes": 29237152,
+  "run_exit": 0,
+  "run_seconds": 1.02075345790945,
+  "stdout_bytes": 619630,
+  "stdout_sha256": "57d98375671cf6ee406ad2418db76c9582e24eb840f0c87c34bf54b5c46c03ee",
+  "standalone": {
+    "cwd": "<TMP>/独件",
+    "env": {
+      "PATH": "/nonexistent"
+    },
+    "members": [
+      "九图合订"
+    ]
+  },
+  "individual_checks": [
+    {
+      "name": "New.grh",
+      "expressions": 1936,
+      "names": 467,
+      "levels": 2,
+      "constants": 278,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_1",
+      "expressions": 845,
+      "names": 120,
+      "levels": 2,
+      "constants": 84,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_2",
+      "expressions": 1001,
+      "names": 133,
+      "levels": 2,
+      "constants": 95,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_3",
+      "expressions": 795,
+      "names": 115,
+      "levels": 2,
+      "constants": 79,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_4",
+      "expressions": 1369,
+      "names": 139,
+      "levels": 2,
+      "constants": 101,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_5",
+      "expressions": 693,
+      "names": 120,
+      "levels": 2,
+      "constants": 85,
+      "exact": true
+    },
+    {
+      "name": "New.grh._proof_1_6",
+      "expressions": 1059,
+      "names": 134,
+      "levels": 2,
+      "constants": 96,
+      "exact": true
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow",
+      "expressions": 7805,
+      "names": 495,
+      "levels": 2,
+      "constants": 342,
+      "exact": true
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le",
+      "expressions": 4767,
+      "names": 610,
+      "levels": 2,
+      "constants": 387,
+      "exact": true
+    }
+  ],
+  "unique_source_expressions": 15994,
+  "materialized_graph_expressions": 20270,
+  "internal_links": [
+    [
+      0,
+      417,
+      1
+    ],
+    [
+      0,
+      426,
+      2
+    ],
+    [
+      0,
+      429,
+      3
+    ],
+    [
+      0,
+      438,
+      4
+    ],
+    [
+      0,
+      442,
+      7
+    ],
+    [
+      0,
+      446,
+      8
+    ],
+    [
+      0,
+      448,
+      5
+    ],
+    [
+      0,
+      450,
+      6
+    ]
+  ],
+  "external_unique_names": 617,
+  "external_reference_rows": 1539,
+  "topological_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    0
+  ],
+  "structural_tests": "合订实现未改；沿用半平面六辅/结构试卷.stdout.txt的3正6拒，不重写旧成绩",
+  "complete_math_verified": false,
+  "dynamic_libraries": "<TMP>/独件/九图合订:\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n"
+}

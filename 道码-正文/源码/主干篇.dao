@@ -1,0 +1,51 @@
+震 篇首 展
+# Apache-2.0。改写自 lsernau/grh-lean，提交 72fead102f663d5c7a407964a13dc0cf9d977207。
+# 原作者、LICENSE/NOTICE/ATTRIBUTION 随固定原稿保存；见 ../关系网.md。
+# 本篇迁写 Main.lean 的五个实际证明接向，不以原符号字符串代替被调证明。
+# 下方尚未定义之益照实待迁；编译拦在缺件不表示原命题为假。
+家人 "特化" "本原特化篇.dao"
+离 "本原四层特化" 特化 "本原四层特化"
+
+# Main.lean:5　riemannHypothesis : RiemannHypothesis
+# New.zeta_zeros_on_line New.grh；果保留 s、零点证、非平凡证、非极点证的全称绑定。
+益 "黎曼猜想" {
+    召 新半平面不消失 = "半平面证"
+    召 新黎曼零点居中线 半平面证 = "果"
+}
+
+# Main.lean:8　riemannZeta_eq_zero_re : RiemannZetaZerosOnLine
+# 原文直接引用前一目标，不另加一个数学推导。
+益 "黎曼零点实部居中" {
+    召 黎曼猜想 = "果"
+}
+
+# Main.lean:13　LFunction_ne_zero_of_half_lt_re : DirichletLNonvanishingRightOfHalf
+# 条件为 χ≠1 或 s≠1；完整全称证明由 New.grh 交来，不取某一个数值样本。
+益 "狄利克雷半平面不消失" {
+    召 新半平面不消失 = "果"
+}
+
+# Main.lean:17　LFunction_eq_zero_re : DirichletLZerosOnLine
+益 "狄利克雷零点实部居中" {
+    召 新半平面不消失 = "半平面证"
+    召 新狄利克雷零点居中线 半平面证 = "果"
+}
+
+# Main.lean:21–22　LFunction_eq_zero_re_of_isPrimitive : PrimitiveDirichletLZerosOnLine
+# 原体：fun N _ χ _ ↦ LFunction_eq_zero_re N χ。
+# 四层绑定为 N、NeZero N、χ、χ.IsPrimitive；本原证未用，但绑定不能丢。
+# 每个域在自己的绑定进入之前构造，故 N 在三处依次为 var0、var1、var2。
+# 下列类型构造依赖尚未迁入；不以随手写出的字符串或假类型补位。
+益 "本原狄利克雷零点实部居中" {
+    召 自然数型 = "模数域"
+    小畜 "非零处模数" "var" 0
+    召 自然非零型 非零处模数 = "非零域"
+    小畜 "特征处模数" "var" 1
+    召 复数狄利克雷特征型 特征处模数 = "特征域"
+    小畜 "本原处模数" "var" 2
+    小畜 "本原处特征" "var" 0
+    召 狄利克雷本原型 本原处模数 本原处特征 = "本原域"
+    召 狄利克雷零点实部居中 = "全称证"
+    召 本原四层特化 全称证 模数域 非零域 特征域 本原域 = "果"
+}
+艮 篇终

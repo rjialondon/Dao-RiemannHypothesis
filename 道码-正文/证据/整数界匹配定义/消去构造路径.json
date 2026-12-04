@@ -1,0 +1,178 @@
+{
+  "cases": [
+    {
+      "application": 22329999,
+      "constant": 13611,
+      "name": "Exists.casesOn",
+      "args": [
+        22321574,
+        22329827,
+        22329830,
+        2,
+        22329998
+      ],
+      "context": [
+        "P",
+        "ε",
+        "x",
+        "motive",
+        "h",
+        "h_1"
+      ],
+      "motive": "(λ x_6 : (Exists{12} (New.Data P) (λ D_6 : (New.Data P), ((D_6.x = ↑x) ∧ ((D_6.logB ≤ (2 * (↑x ^ ε))) ∧ (((↑x ^ (1 / 2)) ≤ ↑D_6.m) ∧ ((↑x ^ (ε / 12)) ≤ D_6.logX₁)))))), (motive x_6))",
+      "major": "h",
+      "branch_binders": [
+        {
+          "id": 22329998,
+          "name": "w_6",
+          "type_id": 22321574,
+          "type": "(New.Data P)"
+        },
+        {
+          "id": 22329997,
+          "name": "h_7",
+          "type_id": 22329826,
+          "type": "((w_6.x = ↑x) ∧ ((w_6.logB ≤ (2 * (↑x ^ ε))) ∧ (((↑x ^ (1 / 2)) ≤ ↑w_6.m) ∧ ((↑x ^ (ε / 12)) ≤ w_6.logX₁))))"
+        }
+      ],
+      "branch_terminal": 22329996
+    },
+    {
+      "application": 22329996,
+      "constant": 5042,
+      "name": "And.casesOn",
+      "args": [
+        22329835,
+        22329848,
+        22329867,
+        1,
+        22329995
+      ],
+      "context": [
+        "P",
+        "ε",
+        "x",
+        "motive",
+        "h",
+        "h_1",
+        "w_6",
+        "h_7"
+      ],
+      "motive": "(λ x_8 : ((w_6.x = ↑x) ∧ ((w_6.logB ≤ (2 * (↑x ^ ε))) ∧ (((↑x ^ (1 / 2)) ≤ ↑w_6.m) ∧ ((↑x ^ (ε / 12)) ≤ w_6.logX₁)))), (motive Exists.intro w_6 x_8))",
+      "major": "h_7",
+      "branch_binders": [
+        {
+          "id": 22329995,
+          "name": "left_8",
+          "type_id": 22329835,
+          "type": "(w_6.x = ↑x)"
+        },
+        {
+          "id": 22329994,
+          "name": "right_9",
+          "type_id": 22329881,
+          "type": "((w_6.logB ≤ (2 * (↑x ^ ε))) ∧ (((↑x ^ (1 / 2)) ≤ ↑w_6.m) ∧ ((↑x ^ (ε / 12)) ≤ w_6.logX₁)))"
+        }
+      ],
+      "branch_terminal": 22329993
+    },
+    {
+      "application": 22329993,
+      "constant": 5042,
+      "name": "And.casesOn",
+      "args": [
+        22329883,
+        22329889,
+        22329929,
+        1,
+        22329992
+      ],
+      "context": [
+        "P",
+        "ε",
+        "x",
+        "motive",
+        "h",
+        "h_1",
+        "w_6",
+        "h_7",
+        "left_8",
+        "right_9"
+      ],
+      "motive": "(λ x_10 : ((w_6.logB ≤ (2 * (↑x ^ ε))) ∧ (((↑x ^ (1 / 2)) ≤ ↑w_6.m) ∧ ((↑x ^ (ε / 12)) ≤ w_6.logX₁))), (motive Exists.intro w_6 ⟨left_8, x_10⟩))",
+      "major": "right_9",
+      "branch_binders": [
+        {
+          "id": 22329992,
+          "name": "left_10",
+          "type_id": 22329883,
+          "type": "(w_6.logB ≤ (2 * (↑x ^ ε)))"
+        },
+        {
+          "id": 22329991,
+          "name": "right_11",
+          "type_id": 22329922,
+          "type": "(((↑x ^ (1 / 2)) ≤ ↑w_6.m) ∧ ((↑x ^ (ε / 12)) ≤ w_6.logX₁))"
+        }
+      ],
+      "branch_terminal": 22329990
+    },
+    {
+      "application": 22329990,
+      "constant": 5042,
+      "name": "And.casesOn",
+      "args": [
+        22329933,
+        22329935,
+        22329985,
+        1,
+        22329989
+      ],
+      "context": [
+        "P",
+        "ε",
+        "x",
+        "motive",
+        "h",
+        "h_1",
+        "w_6",
+        "h_7",
+        "left_8",
+        "right_9",
+        "left_10",
+        "right_11"
+      ],
+      "motive": "(λ x_12 : (((↑x ^ (1 / 2)) ≤ ↑w_6.m) ∧ ((↑x ^ (ε / 12)) ≤ w_6.logX₁)), (motive Exists.intro w_6 ⟨left_8, ⟨left_10, x_12⟩⟩))",
+      "major": "right_11",
+      "branch_binders": [
+        {
+          "id": 22329989,
+          "name": "left_12",
+          "type_id": 22329933,
+          "type": "((↑x ^ (1 / 2)) ≤ ↑w_6.m)"
+        },
+        {
+          "id": 22329988,
+          "name": "right_13",
+          "type_id": 22329973,
+          "type": "((↑x ^ (ε / 12)) ≤ w_6.logX₁)"
+        }
+      ],
+      "branch_terminal": 510594
+    }
+  ],
+  "terminal": {
+    "expression_id": 510594,
+    "head_and_args": [
+      1529,
+      [
+        1462,
+        349,
+        25,
+        2,
+        1
+      ]
+    ],
+    "text": "(h_1 w_6 left_8 left_10 left_12 right_13)"
+  }
+}

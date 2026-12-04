@@ -1,0 +1,22 @@
+{
+  "environment": {
+    "path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/证据/非零辅助核验/upstream-dependencies.sparse.ndjson",
+    "sha256": "0aef575357ca1b487429579400f6b231fa7509ee357dfcdeaad648427571ff0c",
+    "rows": 5258,
+    "meaning": "real upstream dependency records, original sparse Expr ids; no target body"
+  },
+  "target_graph_source": {
+    "path": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/半平面要件/辅助/非零化简辅助项图篇.dao",
+    "sha256": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2",
+    "copied_to": null
+  },
+  "generated_environment": {
+    "path": "冻结依赖原值篇.dao",
+    "sha256": "420650afa7ad19c233981ebe8f39fbdfd865ba26405fab00ce618217f1d7b536"
+  },
+  "generator": {
+    "path": "造非零环境.py",
+    "sha256": "6b4af3c3940f281ed9776e493411beaac615b5aea88e71476b3e93b04da209f5"
+  },
+  "runtime_inputs": "optional bad flag only; no files/JSON input; source graph constructed by original DaoCode 益"
+}

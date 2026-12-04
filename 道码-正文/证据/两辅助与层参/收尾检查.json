@@ -1,0 +1,9 @@
+{
+  "scope": "本轮工作区收尾边界检查，不含数学核验或远端审计",
+  "public_candidates": 119,
+  "candidate_machine_artifacts": 0,
+  "private_files_all_ignored": true,
+  "baseline_unchanged": true,
+  "originals_unchanged": true,
+  "staging_empty": true
+}

@@ -1,0 +1,135 @@
+{
+  "scope": "本夹文本证据锁；不含本锁自身，工具与机器实物另按原回单",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 5708,
+      "sha256": "942137f423ea2f0cfc077f5d4a578641c9866d22740d78acdcf168653b72530c"
+    },
+    {
+      "path": "三推导源码全字段独审.json",
+      "bytes": 3109,
+      "sha256": "bbde7ffa90ce97bd761788e9a052dd48a18e3cc6273e512cfe74b28fe8b13457"
+    },
+    {
+      "path": "下取整双界节点.txt",
+      "bytes": 16201,
+      "sha256": "bd0b8b90f101c2cae7fe430007094fd9a81f0117e53500e7b103cd12bbbbcc81"
+    },
+    {
+      "path": "下取整双界语义复核.md",
+      "bytes": 10247,
+      "sha256": "bde85b1ee5fbc8ec2f0fa29f74fcc5f148e3a23c2c82ab31dd80984cdc2179b1"
+    },
+    {
+      "path": "十四图原编号合并.json",
+      "bytes": 2758306,
+      "sha256": "eb8a379345818f979db5199320c9f488642776e8099629625c1709aeb62ac99d"
+    },
+    {
+      "path": "十四图实际输出独审.json",
+      "bytes": 6132,
+      "sha256": "a544ed78da4b2e155f0f900b596ac385ba9f90cb9e9e7cb5944f69ab0bc290a0"
+    },
+    {
+      "path": "十四图实际输出独审.md",
+      "bytes": 3027,
+      "sha256": "985876811852a1b7eeb5f65cc5b956cd7a658b362d4ab53a7e2fa680022045da"
+    },
+    {
+      "path": "原项/下取整差界项图.json",
+      "bytes": 385088,
+      "sha256": "e17fbc4e0070d919f71a652f8f991e04e2907a0fe2e923f241ea3b9661d0617f"
+    },
+    {
+      "path": "原项/下取整幂界项图.json",
+      "bytes": 300230,
+      "sha256": "d56d41639cd467e6ae7db1a81e66ff6540da82647f93ed99ed243b29a6bbbd38"
+    },
+    {
+      "path": "原项/整数单侧界项图.json",
+      "bytes": 862225,
+      "sha256": "5e7c0fc1d47ddd7fbf29afe93328d0c8497bc2e324c443e5c5557fd29981d0ec"
+    },
+    {
+      "path": "合订.stdout.json",
+      "bytes": 1003142,
+      "sha256": "9a2030af93d316ec37cfa9b7fa4e4889203d1971c2dd81063adcf35d611bba86"
+    },
+    {
+      "path": "合订复验配置.json",
+      "bytes": 4873,
+      "sha256": "eb21c0fa78576df4601edd3d91185e1284b3ff1afbf4cb8b5534331f3a51bdb8"
+    },
+    {
+      "path": "回单.json",
+      "bytes": 339015,
+      "sha256": "cbe9c5a077ce864ecb1c935cb50512b5da2c719cc1550312aafa525fd871a0e1"
+    },
+    {
+      "path": "待迁常量.json",
+      "bytes": 1014982,
+      "sha256": "f43bae2997cd2d470edb6aa8272b53c4005721f34bdac382f0119efac5fef550"
+    },
+    {
+      "path": "提取摘要.json",
+      "bytes": 19149,
+      "sha256": "0f9049bd32a3a1b7ae9176830de2791340c031d7fef1787f0bef33c0ecaa552c"
+    },
+    {
+      "path": "提取结构复核.json",
+      "bytes": 3069,
+      "sha256": "888b5523d977e41e8a750e7e3ebff9250a1dbc46b477ac79bb20ff7f48300bb1"
+    },
+    {
+      "path": "整数界语义复核.md",
+      "bytes": 10103,
+      "sha256": "2ac94e53108e83b19af1abb40ce635fabb3fe1d28a4ab712071f67842591c991"
+    },
+    {
+      "path": "整数界语义节点.json",
+      "bytes": 17647,
+      "sha256": "dd69a4247e7b6ec5d45b2cb38bf3a244caef7dc0a909665a11455917f464ea96"
+    },
+    {
+      "path": "新增依赖摘要.json",
+      "bytes": 6059,
+      "sha256": "96df7d9057978c83b620d124563e6a9e6d69317cc377bdbf5d5b5efb08ac9448"
+    },
+    {
+      "path": "独件边界复核.md",
+      "bytes": 3974,
+      "sha256": "9fd77ac7af87c41e22e4855f67a27e10bd28d6b0866f9b822dde797373fe21ba"
+    },
+    {
+      "path": "编号/下取整差界项图.json",
+      "bytes": 41741,
+      "sha256": "3330b780633c64cb94915e6acf741edae797d3c1249023addf3522c064ec35f5"
+    },
+    {
+      "path": "编号/下取整幂界项图.json",
+      "bytes": 30914,
+      "sha256": "ee46d7d7a62d3c3f9a73cf0d42ae68381e624d58033443fe61ff91020dac4b0f"
+    },
+    {
+      "path": "编号/整数单侧界项图.json",
+      "bytes": 102388,
+      "sha256": "151e2f42269036a09cf10053fb7495638b848aadde7c7e2c7b42fb82f64dc82a"
+    },
+    {
+      "path": "编译前源锁.json",
+      "bytes": 2327,
+      "sha256": "8cb468fc3d6d6f45a81f9b4416926ffe1f1ead35b60f7520ef592cf3c4df02c5"
+    },
+    {
+      "path": "编译回单.json",
+      "bytes": 1690,
+      "sha256": "7191fc4a5e9282193dd3ca7cd46de9bfa0ee86b85cecd3e89e7e9621236c527f"
+    },
+    {
+      "path": "重生对照.json",
+      "bytes": 727,
+      "sha256": "46f149312e8ef9f4d7aa75b7546a6bc32608bddedd2b6394437ccb545f8358e2"
+    }
+  ]
+}

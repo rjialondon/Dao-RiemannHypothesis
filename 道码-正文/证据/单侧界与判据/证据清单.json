@@ -1,0 +1,85 @@
+{
+  "scope": "本轮文字与图数据证据，不含机器实物；不是数学核验通过单",
+  "files": {
+    "README.md": {
+      "bytes": 5572,
+      "sha256": "0baa66309e7e2484adefa6bdcf9352280761a855dc51454f0e31d994b1016f7e"
+    },
+    "closure-semantic-checks.json": {
+      "bytes": 4900,
+      "sha256": "675f6cfa5e72a71c57cf1d3b458ff719111ce9f0edc477693e8546c94818efca"
+    },
+    "两定理语义复核.md": {
+      "bytes": 11579,
+      "sha256": "18d64750c77e4b83ffc5d9be4c55d81de792883f8a6b5bdb961e760dd63e7acd"
+    },
+    "九图原编号合并.json": {
+      "bytes": 1888021,
+      "sha256": "66fcf2213ad5d25c9307cf6e7aaa9f8a34697669aafaed74812c4f601e669aab"
+    },
+    "九图实际输出独审.md": {
+      "bytes": 5282,
+      "sha256": "eabaae2340286716aed9c9e4445ff39848cf42d6671af6f4a1bc159a66604d8e"
+    },
+    "原项/最终单侧界.json": {
+      "bytes": 926388,
+      "sha256": "e74a3025eec100c278d110deef55e25e395e91fab38dd9d1bc81630de930e32e"
+    },
+    "原项/零点判据.json": {
+      "bytes": 631973,
+      "sha256": "0e79fba3d32cbed94f220fb241e680deffcff4006c0430afdb81c12fd42cc8b4"
+    },
+    "发布边界复核.md": {
+      "bytes": 8686,
+      "sha256": "45826ac6cb0e6369e50d51cd92fe8fc5f38a9d5ffd8d93f671ab22c1856c1ca9"
+    },
+    "合订.stdout.json": {
+      "bytes": 619630,
+      "sha256": "57d98375671cf6ee406ad2418db76c9582e24eb840f0c87c34bf54b5c46c03ee"
+    },
+    "回单.json": {
+      "bytes": 7252,
+      "sha256": "4d8359a9081cbfb1e28ddc01af951f6a6ad074d6cb367d9266f32887ed296225"
+    },
+    "完整业务源锁.json": {
+      "bytes": 3076,
+      "sha256": "df48f3a757f1f415527c919817cb06fb94fcc7ede93180e127580364d6e6b39b"
+    },
+    "待迁常量.json": {
+      "bytes": 718713,
+      "sha256": "c4a05161c531edb923a7c4a6cd58d1d58b0ed53b6626c82ca8acd5fbe48b6c7a"
+    },
+    "提取摘要.json": {
+      "bytes": 7272,
+      "sha256": "af29e4c869accccb040a6257092c1958e50d318298d06a5081d55808254e2efc"
+    },
+    "提取结构复核.json": {
+      "bytes": 1625,
+      "sha256": "e8deb595288fe452d161c795d8137aa72a5749cfb659342bf408a5b7e678afca"
+    },
+    "独审图对照回单.json": {
+      "bytes": 3376,
+      "sha256": "13d2fc8df7833710a7081bcf7ff62c3aa882e27927f1df45d92897c38b3b2751"
+    },
+    "独审旧成品运行回单.json": {
+      "bytes": 915,
+      "sha256": "50a96ea1b4fa0e7513cd6560705e6b7da9df2bc98c2320e761df409b7c7f077b"
+    },
+    "编号/最终单侧界.json": {
+      "bytes": 110848,
+      "sha256": "f7de561e1a3f213d1ce6a7a6e571ec796f9059d2cf7d8952b16f68175dab8e3b"
+    },
+    "编号/零点判据.json": {
+      "bytes": 69965,
+      "sha256": "e07516638e54ea0bbace85ddb212abc4f053d2288d7a15f73a9b271e57d693e8"
+    },
+    "编译回单.json": {
+      "bytes": 1690,
+      "sha256": "49e37c65958061b6cb6f55f723200e16f11fd3f55423a05f05ee0205748b2787"
+    },
+    "道码执行边界读核.json": {
+      "bytes": 4170,
+      "sha256": "879fde99b344f709a99fbeed022b0e78058caf6128d79a1172ce86288719701a"
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "scope": "本夹文本证据锁，不含本锁自身；不收机器实物",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6968,
+      "sha256": "a3be6be229f74458f2511c183af744885de8adf0d638b5eb61e9653c8ba9d593"
+    },
+    {
+      "path": "临时结构试卷/交回.json",
+      "bytes": 4570,
+      "sha256": "4f93b436aee42db5885343d24ec6f069841c1caaa418e29688d4aeecfa495915"
+    },
+    {
+      "path": "临时结构试卷/定义项图合订.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "临时结构试卷/定义项图合订.stdout.txt",
+      "bytes": 744,
+      "sha256": "44e00ef9f9a6c659f0abd123733370b0d2a15ae9f904a51908d770236f18f567"
+    },
+    {
+      "path": "临时结构试卷/定义项图合订.编译.json",
+      "bytes": 1691,
+      "sha256": "b40e5a70dcfc0bb73cc96e36fa73a7f2b44a340cd016b1a990d2cb6fa4c41294"
+    },
+    {
+      "path": "临时结构试卷/层参数.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "临时结构试卷/层参数.stdout.txt",
+      "bytes": 543,
+      "sha256": "068d59d6a1c1947fc2b8833daae7aa8b23767c20065b0e4f98cc8482afd0a01a"
+    },
+    {
+      "path": "临时结构试卷/层参数.编译.json",
+      "bytes": 1691,
+      "sha256": "a79d2499513bcc289411ffabbed4b4042861eaee6496da4086576d4a785afe6a"
+    },
+    {
+      "path": "临时结构试卷/源摘要.json",
+      "bytes": 468,
+      "sha256": "cac0bae8674723329dd30aa825b59864a966529ef2021763eb46322a4a9072cd"
+    },
+    {
+      "path": "临时结构试卷/真实定义接用.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "临时结构试卷/真实定义接用.stdout.txt",
+      "bytes": 328,
+      "sha256": "dd4654873b0e47cea83e2f3a0099bc2dde5be14128a7d1badad0534f6a89b606"
+    },
+    {
+      "path": "临时结构试卷/真实定义接用.编译.json",
+      "bytes": 1726,
+      "sha256": "17262c048100d443537ce7cc2a02088b71109c3edea05847fbbf5c878ddb85dd"
+    },
+    {
+      "path": "临时结构试卷/道码结构试卷回单.json",
+      "bytes": 4496,
+      "sha256": "a7bebf0c040b9a1df1fd8862cd78c4d0239f8c9e25b194e5ed7939e0d69d725e"
+    },
+    {
+      "path": "临时结构试卷/项图合订.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "临时结构试卷/项图合订.stdout.txt",
+      "bytes": 391,
+      "sha256": "2352251884cb9083ba5a4beb758e9786ddbe0d148c015329bb7c679311c31e70"
+    },
+    {
+      "path": "临时结构试卷/项图合订.编译.json",
+      "bytes": 1691,
+      "sha256": "5c83aa883b45e64a8cdc676923fa7cbbcc27d44a535e762f86e28da39e25c7b8"
+    },
+    {
+      "path": "仓内身份试卷/声明身份.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "仓内身份试卷/声明身份.stderr.txt.首跑",
+      "bytes": 742,
+      "sha256": "04ea53b1bd2f64b3706db2b3b0d2b4f3e10fb654f0702f0a060fb36bcd3631fc"
+    },
+    {
+      "path": "仓内身份试卷/声明身份.stdout.json",
+      "bytes": 2954,
+      "sha256": "d05c3c4e7bc3eec48c1bcfc709fcb96fddf79707fff10e717a39b72ceb01221d"
+    },
+    {
+      "path": "仓内身份试卷/声明身份.stdout.json.首跑",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "仓内道码试卷/回单.json",
+      "bytes": 1831,
+      "sha256": "1fda484d818b8c695c329d0137bc13c98698a7331e96d643b538d31cb7c7dd52"
+    },
+    {
+      "path": "仓内道码试卷/定义项图合订.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "仓内道码试卷/定义项图合订.stdout.txt",
+      "bytes": 744,
+      "sha256": "44e00ef9f9a6c659f0abd123733370b0d2a15ae9f904a51908d770236f18f567"
+    },
+    {
+      "path": "仓内道码试卷/定义项图合订.编排.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "仓内道码试卷/定义项图合订.编排.stdout.txt",
+      "bytes": 193,
+      "sha256": "74e0a6a113ecb486cac639b00f89d974c5ce211646f1551aa3e951b07b5e5f14"
+    },
+    {
+      "path": "仓内道码试卷/定义项图合订.编译.json",
+      "bytes": 1691,
+      "sha256": "665cff6622c58058df2a3f656486d576f4e40d4a6f47250a9825777f879951c8"
+    },
+    {
+      "path": "仓内道码试卷/真实定义接用.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "仓内道码试卷/真实定义接用.stdout.txt",
+      "bytes": 328,
+      "sha256": "dd4654873b0e47cea83e2f3a0099bc2dde5be14128a7d1badad0534f6a89b606"
+    },
+    {
+      "path": "仓内道码试卷/真实定义接用.编排.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "仓内道码试卷/真实定义接用.编排.stdout.txt",
+      "bytes": 193,
+      "sha256": "7910336f05eb6865b33bc0aaea436a29e790e8fae4a2ddb231e0683925c8ce81"
+    },
+    {
+      "path": "仓内道码试卷/真实定义接用.编译.json",
+      "bytes": 1725,
+      "sha256": "65edaaa9b178f8d1b3a7a2452112537664d06dc8fa908c64adafcc547a46273a"
+    },
+    {
+      "path": "六参数与父调用.json",
+      "bytes": 8688,
+      "sha256": "1497eab4dc41e8f9fdbc29102745fd2bbf886935da83f4d5d786c54d16cc2a36"
+    },
+    {
+      "path": "十五图原编号合并.json",
+      "bytes": 2806576,
+      "sha256": "a491ee2d874c383542814666c6f4bba50cd7753734cd2d6e9117b58547f03442"
+    },
+    {
+      "path": "十五图实际输出全字段独审.json",
+      "bytes": 24109,
+      "sha256": "028edafcb41fc9342732ab49d12bc50be25f96a0914c758c0cf96da57e3df541"
+    },
+    {
+      "path": "十五图源码全字段独审.json",
+      "bytes": 28453,
+      "sha256": "be59edaa1455dbbb598af741b2abf2ce53ec58ab378ea428cc34022805d6b7f9"
+    },
+    {
+      "path": "原匹配定义.json",
+      "bytes": 80083,
+      "sha256": "c34806147553b36ad34f76c324dd6b66e72fda614283879845a1f7b6a68425b7"
+    },
+    {
+      "path": "原文语义.json",
+      "bytes": 5897,
+      "sha256": "362e3d3a927182ec8d951f669b5751685a4db3b13c4b0c5f2fe2230b07f51398"
+    },
+    {
+      "path": "原记录结构复核.json",
+      "bytes": 1033,
+      "sha256": "25c0e30f501fef35c05acfd56a8df6dcadbec4824805f320add12e8230b673bd"
+    },
+    {
+      "path": "原记录逐项偏移.json",
+      "bytes": 4200941,
+      "sha256": "1a4103358d4f52dfdcfa8f8526f62c50e8f1a524850208f090d79b12b0279cdf"
+    },
+    {
+      "path": "合订.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "合订.stdout.json",
+      "bytes": 1019209,
+      "sha256": "26770de1fcbacf3f55ae8b4eb56e4ce54e03608cccbcd62e4e17f979f73c59f3"
+    },
+    {
+      "path": "合订复验配置.json",
+      "bytes": 5239,
+      "sha256": "56d0d55b0994976fca7eccc9dea90c8f113976514bb108bf99c54dfbb48b5416"
+    },
+    {
+      "path": "回单.json",
+      "bytes": 343618,
+      "sha256": "08c60be4412fa3eacdbfeeac0d24fe4d07e4380ebe1b5ca05ceeefb3c6a6147d"
+    },
+    {
+      "path": "复验器身份试卷说明.json",
+      "bytes": 689,
+      "sha256": "e4afe4822a54e044ca82386dd4ca5d27ece1a113a1ee450ed914c9699e3d3640"
+    },
+    {
+      "path": "局部编号对照.json",
+      "bytes": 9685,
+      "sha256": "f4658121d8476bfaee1c5759e30188ef8ba96cdf8c67d3c1c89a97ea44fcb495"
+    },
+    {
+      "path": "工具修订签.json",
+      "bytes": 579,
+      "sha256": "ea24b2a37ef562ae6385154ecc4c93c53ff2c5c395b7e0c8213fc3a7136d018a"
+    },
+    {
+      "path": "工具前身/核正文合订.py.txt",
+      "bytes": 21029,
+      "sha256": "ac86f25d6535001ef6bc1552a8bf78cbe98fdbb536f01bec0e30083a4b83975a"
+    },
+    {
+      "path": "工具前身/迁声明项图.py.txt",
+      "bytes": 7648,
+      "sha256": "161cd1de727400636630b37de582db1c6049d7995bf52b01697e4a1bc58bb6f6"
+    },
+    {
+      "path": "工具前身/项图对应.py.txt",
+      "bytes": 3842,
+      "sha256": "f41dda9e410c16b1217667c54511e08b238941479323be2fe3fe9a4bedb43581"
+    },
+    {
+      "path": "待迁常量.json",
+      "bytes": 808425,
+      "sha256": "79b92b1f332c5526a99acc466cc8a7af5e1421a92038eb5887a4ff75ddeb6f4e"
+    },
+    {
+      "path": "提取摘要.json",
+      "bytes": 3595,
+      "sha256": "863a1b2c6c464cdab335c48a309b3baab6a8364ab37e6cb0efba5c6ad4827c31"
+    },
+    {
+      "path": "旧生成兼容与定义拒错.json",
+      "bytes": 2711,
+      "sha256": "9a81d11883f001c47af6c61771f6e08bf86aa3a20ee41e63b1e1fb0f1696b679"
+    },
+    {
+      "path": "根声明偏移.json",
+      "bytes": 5674,
+      "sha256": "dbd7f3cd8ebe7f3d8310cfb4777082fac0a84d7de5e1b2bcc2666fdb19f69073"
+    },
+    {
+      "path": "消去构造路径.json",
+      "bytes": 4331,
+      "sha256": "a6b5b62ff7d9c82a2c7c991d64b18f0e9accd0f2bd7afb891a7d99de426bf674"
+    },
+    {
+      "path": "编译前源锁.json",
+      "bytes": 2519,
+      "sha256": "a62b1bc253f0b60001d62595df5ed6b83ee43830a8d3b2cf846b779299a24953"
+    },
+    {
+      "path": "编译回单.json",
+      "bytes": 1691,
+      "sha256": "c2ae91817e8386995ae7c48979d06b43ef178496ea25384df8dfda21ee3ff68e"
+    }
+  ]
+}

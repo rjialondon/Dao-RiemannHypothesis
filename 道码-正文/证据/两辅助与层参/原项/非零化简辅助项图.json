@@ -1,0 +1,625 @@
+{
+  "source_path": "/private/tmp/diwan-rh-fullcheck-nnkmKW/readable-solution.ndjson",
+  "declarations": [
+    {
+      "thm": {
+        "all": [
+          1425815
+        ],
+        "levelParams": [
+          2
+        ],
+        "name": 1425815,
+        "type": 13051867,
+        "value": 13051877
+      }
+    }
+  ],
+  "expressions": [
+    {
+      "bvar": 0,
+      "ie": 1
+    },
+    {
+      "bvar": 1,
+      "ie": 2
+    },
+    {
+      "ie": 3,
+      "sort": 0
+    },
+    {
+      "bvar": 2,
+      "ie": 13
+    },
+    {
+      "bvar": 3,
+      "ie": 25
+    },
+    {
+      "ie": 200,
+      "sort": 11
+    },
+    {
+      "const": {
+        "name": 26,
+        "us": [
+          1
+        ]
+      },
+      "ie": 293
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 293
+      },
+      "ie": 294
+    },
+    {
+      "ie": 297,
+      "natVal": "0"
+    },
+    {
+      "const": {
+        "name": 504,
+        "us": []
+      },
+      "ie": 2021
+    },
+    {
+      "const": {
+        "name": 1,
+        "us": [
+          12
+        ]
+      },
+      "ie": 2238
+    },
+    {
+      "app": {
+        "arg": 3,
+        "fn": 2238
+      },
+      "ie": 14078
+    },
+    {
+      "const": {
+        "name": 2775,
+        "us": []
+      },
+      "ie": 14106
+    },
+    {
+      "const": {
+        "name": 1,
+        "us": [
+          11
+        ]
+      },
+      "ie": 25102
+    },
+    {
+      "const": {
+        "name": 72,
+        "us": [
+          1
+        ]
+      },
+      "ie": 27155
+    },
+    {
+      "const": {
+        "name": 74,
+        "us": [
+          1
+        ]
+      },
+      "ie": 27158
+    },
+    {
+      "app": {
+        "arg": 25,
+        "fn": 25102
+      },
+      "ie": 28604
+    },
+    {
+      "const": {
+        "name": 4789,
+        "us": [
+          1
+        ]
+      },
+      "ie": 35718
+    },
+    {
+      "app": {
+        "arg": 13,
+        "fn": 35718
+      },
+      "ie": 35726
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 35726
+      },
+      "ie": 35727
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 35727
+      },
+      "ie": 35728
+    },
+    {
+      "app": {
+        "arg": 25,
+        "fn": 27155
+      },
+      "ie": 35732
+    },
+    {
+      "app": {
+        "arg": 297,
+        "fn": 35732
+      },
+      "ie": 35733
+    },
+    {
+      "app": {
+        "arg": 25,
+        "fn": 27158
+      },
+      "ie": 35734
+    },
+    {
+      "app": {
+        "arg": 13,
+        "fn": 35734
+      },
+      "ie": 35735
+    },
+    {
+      "app": {
+        "arg": 35735,
+        "fn": 35733
+      },
+      "ie": 35736
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 28604
+      },
+      "ie": 39531
+    },
+    {
+      "const": {
+        "name": 4850,
+        "us": [
+          1
+        ]
+      },
+      "ie": 1292353
+    },
+    {
+      "app": {
+        "arg": 35736,
+        "fn": 39531
+      },
+      "ie": 13051861
+    },
+    {
+      "app": {
+        "arg": 13051861,
+        "fn": 14078
+      },
+      "ie": 13051862
+    },
+    {
+      "app": {
+        "arg": 2021,
+        "fn": 13051862
+      },
+      "ie": 13051863
+    },
+    {
+      "forallE": {
+        "binderInfo": "instImplicit",
+        "body": 13051863,
+        "name": 261,
+        "type": 35728
+      },
+      "ie": 13051864
+    },
+    {
+      "forallE": {
+        "binderInfo": "default",
+        "body": 13051864,
+        "name": 56,
+        "type": 2
+      },
+      "ie": 13051865
+    },
+    {
+      "forallE": {
+        "binderInfo": "instImplicit",
+        "body": 13051865,
+        "name": 4854,
+        "type": 294
+      },
+      "ie": 13051866
+    },
+    {
+      "forallE": {
+        "binderInfo": "implicit",
+        "body": 13051866,
+        "name": 2044,
+        "type": 200
+      },
+      "ie": 13051867
+    },
+    {
+      "app": {
+        "arg": 13051861,
+        "fn": 14106
+      },
+      "ie": 13051868
+    },
+    {
+      "app": {
+        "arg": 25,
+        "fn": 1292353
+      },
+      "ie": 13051869
+    },
+    {
+      "app": {
+        "arg": 13,
+        "fn": 13051869
+      },
+      "ie": 13051870
+    },
+    {
+      "app": {
+        "arg": 2,
+        "fn": 13051870
+      },
+      "ie": 13051871
+    },
+    {
+      "app": {
+        "arg": 1,
+        "fn": 13051871
+      },
+      "ie": 13051872
+    },
+    {
+      "app": {
+        "arg": 13051872,
+        "fn": 13051868
+      },
+      "ie": 13051873
+    },
+    {
+      "ie": 13051874,
+      "lam": {
+        "binderInfo": "instImplicit",
+        "body": 13051873,
+        "name": 261,
+        "type": 35728
+      }
+    },
+    {
+      "ie": 13051875,
+      "lam": {
+        "binderInfo": "default",
+        "body": 13051874,
+        "name": 56,
+        "type": 2
+      }
+    },
+    {
+      "ie": 13051876,
+      "lam": {
+        "binderInfo": "instImplicit",
+        "body": 13051875,
+        "name": 4854,
+        "type": 294
+      }
+    },
+    {
+      "ie": 13051877,
+      "lam": {
+        "binderInfo": "implicit",
+        "body": 13051876,
+        "name": 2044,
+        "type": 200
+      }
+    }
+  ],
+  "levels": [
+    {
+      "il": 1,
+      "param": 2
+    },
+    {
+      "il": 11,
+      "succ": 1
+    },
+    {
+      "il": 12,
+      "succ": 0
+    }
+  ],
+  "names": [
+    {
+      "in": 1,
+      "str": {
+        "pre": 0,
+        "str": "Eq"
+      }
+    },
+    {
+      "in": 2,
+      "str": {
+        "pre": 0,
+        "str": "u_1"
+      }
+    },
+    {
+      "in": 26,
+      "str": {
+        "pre": 0,
+        "str": "Zero"
+      }
+    },
+    {
+      "in": 45,
+      "str": {
+        "pre": 0,
+        "str": "inst"
+      }
+    },
+    {
+      "in": 46,
+      "str": {
+        "pre": 45,
+        "str": "_@"
+      }
+    },
+    {
+      "in": 47,
+      "str": {
+        "pre": 46,
+        "str": "Init"
+      }
+    },
+    {
+      "in": 56,
+      "str": {
+        "pre": 0,
+        "str": "n"
+      }
+    },
+    {
+      "in": 60,
+      "str": {
+        "pre": 0,
+        "str": "OfNat"
+      }
+    },
+    {
+      "in": 72,
+      "str": {
+        "pre": 60,
+        "str": "ofNat"
+      }
+    },
+    {
+      "in": 74,
+      "str": {
+        "pre": 26,
+        "str": "toOfNat0"
+      }
+    },
+    {
+      "in": 75,
+      "str": {
+        "pre": 47,
+        "str": "Data"
+      }
+    },
+    {
+      "in": 261,
+      "str": {
+        "pre": 0,
+        "str": "h"
+      }
+    },
+    {
+      "in": 504,
+      "str": {
+        "pre": 0,
+        "str": "False"
+      }
+    },
+    {
+      "in": 2044,
+      "str": {
+        "pre": 0,
+        "str": "R"
+      }
+    },
+    {
+      "in": 2775,
+      "str": {
+        "pre": 0,
+        "str": "eq_false"
+      }
+    },
+    {
+      "in": 4789,
+      "str": {
+        "pre": 0,
+        "str": "NeZero"
+      }
+    },
+    {
+      "in": 4790,
+      "str": {
+        "pre": 75,
+        "str": "NeZero"
+      }
+    },
+    {
+      "in": 4850,
+      "str": {
+        "pre": 4789,
+        "str": "ne"
+      }
+    },
+    {
+      "in": 4851,
+      "num": {
+        "i": 3355334771,
+        "pre": 4790
+      }
+    },
+    {
+      "in": 4852,
+      "str": {
+        "pre": 4851,
+        "str": "_hygCtx"
+      }
+    },
+    {
+      "in": 4853,
+      "str": {
+        "pre": 4852,
+        "str": "_hyg"
+      }
+    },
+    {
+      "in": 4854,
+      "num": {
+        "i": 3,
+        "pre": 4853
+      }
+    },
+    {
+      "in": 330747,
+      "str": {
+        "pre": 0,
+        "str": "New"
+      }
+    },
+    {
+      "in": 1425814,
+      "str": {
+        "pre": 330747,
+        "str": "LFunction_ne_zero_of_primeRemainder_le"
+      }
+    },
+    {
+      "in": 1425815,
+      "str": {
+        "pre": 1425814,
+        "str": "_simp_1_1"
+      }
+    }
+  ],
+  "constant_dependencies": [
+    {
+      "id": 1,
+      "name": "Eq",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 26,
+      "name": "Zero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 72,
+      "name": "OfNat.ofNat",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 74,
+      "name": "Zero.toOfNat0",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 504,
+      "name": "False",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 2775,
+      "name": "eq_false",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 4789,
+      "name": "NeZero",
+      "body_in_this_bundle": false
+    },
+    {
+      "id": 4850,
+      "name": "NeZero.ne",
+      "body_in_this_bundle": false
+    }
+  ],
+  "external_constants": [
+    {
+      "id": 1,
+      "name": "Eq"
+    },
+    {
+      "id": 26,
+      "name": "Zero"
+    },
+    {
+      "id": 72,
+      "name": "OfNat.ofNat"
+    },
+    {
+      "id": 74,
+      "name": "Zero.toOfNat0"
+    },
+    {
+      "id": 504,
+      "name": "False"
+    },
+    {
+      "id": 2775,
+      "name": "eq_false"
+    },
+    {
+      "id": 4789,
+      "name": "NeZero"
+    },
+    {
+      "id": 4850,
+      "name": "NeZero.ne"
+    }
+  ],
+  "internal_constants": [],
+  "declaration": {
+    "thm": {
+      "all": [
+        1425815
+      ],
+      "levelParams": [
+        2
+      ],
+      "name": 1425815,
+      "type": 13051867,
+      "value": 13051877
+    }
+  }
+}

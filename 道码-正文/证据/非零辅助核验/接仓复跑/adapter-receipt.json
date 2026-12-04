@@ -1,0 +1,480 @@
+{
+  "source_graph_path": "道码-正文/证据/非零辅助核验/current-daocode.stdout.json",
+  "source_graph_sha256": "9a2030af93d316ec37cfa9b7fa4e4889203d1971c2dd81063adcf35d611bba86",
+  "graph_index": 10,
+  "dependency_path": "道码-正文/证据/非零辅助核验/upstream-dependencies.sparse.ndjson",
+  "dependency_sha256": "0aef575357ca1b487429579400f6b231fa7509ee357dfcdeaad648427571ff0c",
+  "positive": {
+    "input": "/private/tmp/riemann-integer-floor-20261204/kernel-installed-replay/actual-daocode.ndjson",
+    "sha256": "431829810ea2cc15f14b9b853e7349b2aec8ae079b3ba79c2b9a452385589446",
+    "bytes": 236963,
+    "environment_declarations": [
+      {
+        "kind": "inductive",
+        "names": [
+          "Eq",
+          "Eq.refl",
+          "Eq.rec"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "Zero",
+          "Zero.mk",
+          "Zero.rec"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "Nat",
+          "Nat.zero",
+          "Nat.succ",
+          "Nat.rec"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "OfNat",
+          "OfNat.mk",
+          "OfNat.rec"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "OfNat.ofNat"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "Zero.zero"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "Zero.toOfNat0"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "False",
+          "False.rec"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "Not"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "False.elim"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "absurd"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "Ne"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "Iff",
+          "Iff.intro",
+          "Iff.rec"
+        ]
+      },
+      {
+        "kind": "axiom",
+        "names": [
+          "propext"
+        ]
+      },
+      {
+        "kind": "thm",
+        "names": [
+          "eq_false"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "NeZero",
+          "NeZero.mk",
+          "NeZero.rec"
+        ]
+      },
+      {
+        "kind": "thm",
+        "names": [
+          "NeZero.out"
+        ]
+      },
+      {
+        "kind": "thm",
+        "names": [
+          "NeZero.ne"
+        ]
+      }
+    ],
+    "counts": {
+      "upstream_declaration_records": 18,
+      "target_declaration_records": 1,
+      "name_records": 4857,
+      "level_records": 40,
+      "expression_records": 367
+    },
+    "target": {
+      "name": 4857,
+      "type": 356,
+      "value": 366,
+      "levelParams": [
+        2
+      ],
+      "all": [
+        4857
+      ]
+    },
+    "graph_to_export": {
+      "names": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 26,
+        "4": 45,
+        "5": 46,
+        "6": 47,
+        "7": 56,
+        "8": 60,
+        "9": 72,
+        "10": 74,
+        "11": 75,
+        "12": 261,
+        "13": 504,
+        "14": 2044,
+        "15": 2775,
+        "16": 4789,
+        "17": 4790,
+        "18": 4850,
+        "19": 4851,
+        "20": 4852,
+        "21": 4853,
+        "22": 4854,
+        "23": 4855,
+        "24": 4856,
+        "25": 4857
+      },
+      "levels": {
+        "0": 0,
+        "1": 1,
+        "2": 11,
+        "3": 12
+      },
+      "expressions": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 13,
+        "4": 25,
+        "5": 69,
+        "6": 140,
+        "7": 141,
+        "8": 144,
+        "9": 166,
+        "10": 175,
+        "11": 239,
+        "12": 345,
+        "13": 346,
+        "14": 264,
+        "15": 267,
+        "16": 347,
+        "17": 280,
+        "18": 288,
+        "19": 289,
+        "20": 290,
+        "21": 294,
+        "22": 295,
+        "23": 296,
+        "24": 297,
+        "25": 298,
+        "26": 348,
+        "27": 349,
+        "28": 350,
+        "29": 351,
+        "30": 352,
+        "31": 353,
+        "32": 354,
+        "33": 355,
+        "34": 356,
+        "35": 357,
+        "36": 358,
+        "37": 359,
+        "38": 360,
+        "39": 361,
+        "40": 362,
+        "41": 363,
+        "42": 364,
+        "43": 365,
+        "44": 366
+      }
+    },
+    "mutation": null
+  },
+  "negative": {
+    "input": "/private/tmp/riemann-integer-floor-20261204/kernel-installed-replay/bad-proof.ndjson",
+    "sha256": "3fe1d86d621ccf89ac4f79fb7c2efacf359ad8008d68d9a520ea01733f39d2d7",
+    "bytes": 236923,
+    "environment_declarations": [
+      {
+        "kind": "inductive",
+        "names": [
+          "Eq",
+          "Eq.refl",
+          "Eq.rec"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "Zero",
+          "Zero.mk",
+          "Zero.rec"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "Nat",
+          "Nat.zero",
+          "Nat.succ",
+          "Nat.rec"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "OfNat",
+          "OfNat.mk",
+          "OfNat.rec"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "OfNat.ofNat"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "Zero.zero"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "Zero.toOfNat0"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "False",
+          "False.rec"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "Not"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "False.elim"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "absurd"
+        ]
+      },
+      {
+        "kind": "def",
+        "names": [
+          "Ne"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "Iff",
+          "Iff.intro",
+          "Iff.rec"
+        ]
+      },
+      {
+        "kind": "axiom",
+        "names": [
+          "propext"
+        ]
+      },
+      {
+        "kind": "thm",
+        "names": [
+          "eq_false"
+        ]
+      },
+      {
+        "kind": "inductive",
+        "names": [
+          "NeZero",
+          "NeZero.mk",
+          "NeZero.rec"
+        ]
+      },
+      {
+        "kind": "thm",
+        "names": [
+          "NeZero.out"
+        ]
+      },
+      {
+        "kind": "thm",
+        "names": [
+          "NeZero.ne"
+        ]
+      }
+    ],
+    "counts": {
+      "upstream_declaration_records": 18,
+      "target_declaration_records": 1,
+      "name_records": 4857,
+      "level_records": 40,
+      "expression_records": 366
+    },
+    "target": {
+      "name": 4857,
+      "type": 356,
+      "value": 365,
+      "levelParams": [
+        2
+      ],
+      "all": [
+        4857
+      ]
+    },
+    "graph_to_export": {
+      "names": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 26,
+        "4": 45,
+        "5": 46,
+        "6": 47,
+        "7": 56,
+        "8": 60,
+        "9": 72,
+        "10": 74,
+        "11": 75,
+        "12": 261,
+        "13": 504,
+        "14": 2044,
+        "15": 2775,
+        "16": 4789,
+        "17": 4790,
+        "18": 4850,
+        "19": 4851,
+        "20": 4852,
+        "21": 4853,
+        "22": 4854,
+        "23": 4855,
+        "24": 4856,
+        "25": 4857
+      },
+      "levels": {
+        "0": 0,
+        "1": 1,
+        "2": 11,
+        "3": 12
+      },
+      "expressions": {
+        "0": 1,
+        "1": 2,
+        "2": 3,
+        "3": 13,
+        "4": 25,
+        "5": 69,
+        "6": 140,
+        "7": 141,
+        "8": 144,
+        "9": 166,
+        "10": 175,
+        "11": 239,
+        "12": 345,
+        "13": 346,
+        "14": 264,
+        "15": 267,
+        "16": 347,
+        "17": 280,
+        "18": 288,
+        "19": 289,
+        "20": 290,
+        "21": 294,
+        "22": 295,
+        "23": 296,
+        "24": 297,
+        "25": 298,
+        "26": 348,
+        "27": 349,
+        "28": 350,
+        "29": 351,
+        "30": 352,
+        "31": 353,
+        "32": 354,
+        "33": 355,
+        "34": 356,
+        "35": 357,
+        "36": 358,
+        "37": 359,
+        "38": 360,
+        "39": 361,
+        "40": 1,
+        "41": 362,
+        "42": 363,
+        "43": 364,
+        "44": 365
+      }
+    },
+    "mutation": {
+      "graph_row": 40,
+      "before": [
+        "应用",
+        35,
+        39
+      ],
+      "after": [
+        "绑定",
+        0
+      ]
+    }
+  }
+}

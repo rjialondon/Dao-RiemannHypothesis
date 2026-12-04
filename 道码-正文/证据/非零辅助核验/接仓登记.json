@@ -1,0 +1,15 @@
+{
+  "package_manifest_sha256": "c56313a15f04e8492044e72ffed7365a67c62fcb54633f95b0679f7fd5f4dc08",
+  "tools_renamed": {
+    "bridge_nonzero_helper.py": "导非零辅助.py",
+    "run_nonzero_helper.py": "跑非零辅助原器.py",
+    "audit_nonzero_helper.py": "审非零辅助.py"
+  },
+  "installation_changes": [
+    "工具拒绝 Python 优化模式",
+    "格式桥输出只允许新目录",
+    "README 使用仓内路径"
+  ],
+  "private_binaries_copied": false,
+  "committed_or_pushed": false
+}

@@ -1,0 +1,60 @@
+{
+  "scope": "独立严格解析实际道码构造、分段调用及拼接次序，重建完整声明图并与原闭包/map逐字段相等；未导入本仓生成器或项图对应函数。",
+  "checks": [
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "source": "<本轮临时区>/generated/整数单侧界项图/整数单侧界项图篇.dao",
+      "source_closure": "<本轮临时区>/extract/New.eventually_primeRemainder_natCast_le.closure.json",
+      "source_closure_sha256": "5e7c0fc1d47ddd7fbf29afe93328d0c8497bc2e324c443e5c5557fd29981d0ec",
+      "mapping": "<本轮临时区>/generated/整数单侧界项图/局部编号对照.json",
+      "mapping_sha256": "151e2f42269036a09cf10053fb7495638b848aadde7c7e2c7b42fb82f64dc82a",
+      "functions": 83,
+      "called_functions": 83,
+      "entry": "整数单侧界项图",
+      "source_sha256": "8aea4506a164e5917c09ec48fbe1a34f1a85cbdd3a96ddfc9bf654d96ff30a6c",
+      "all_fields_exact": true,
+      "expressions": 7187,
+      "names_including_zero": 487,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "source": "<本轮临时区>/generated/下取整差界项图/下取整差界项图篇.dao",
+      "source_closure": "<本轮临时区>/extract/New.primeRemainder_sub_primeRemainder_floor_le.closure.json",
+      "source_closure_sha256": "e17fbc4e0070d919f71a652f8f991e04e2907a0fe2e923f241ea3b9661d0617f",
+      "mapping": "<本轮临时区>/generated/下取整差界项图/局部编号对照.json",
+      "mapping_sha256": "3330b780633c64cb94915e6acf741edae797d3c1249023addf3522c064ec35f5",
+      "functions": 37,
+      "called_functions": 37,
+      "entry": "下取整差界项图",
+      "source_sha256": "7051f0cf22053d34100d9da4c224c4da377a98e21decf632e1fbec5c9f25385c",
+      "all_fields_exact": true,
+      "expressions": 2881,
+      "names_including_zero": 367,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "source": "<本轮临时区>/generated/下取整幂界项图/下取整幂界项图篇.dao",
+      "source_closure": "<本轮临时区>/extract/New.natFloor_rpow_le_two_mul_rpow.closure.json",
+      "source_closure_sha256": "d56d41639cd467e6ae7db1a81e66ff6540da82647f93ed99ed243b29a6bbbd38",
+      "mapping": "<本轮临时区>/generated/下取整幂界项图/局部编号对照.json",
+      "mapping_sha256": "ee46d7d7a62d3c3f9a73cf0d42ae68381e624d58033443fe61ff91020dac4b0f",
+      "functions": 28,
+      "called_functions": 28,
+      "entry": "下取整幂界项图",
+      "source_sha256": "0327821388c4b3801584ff9e1528fecae7eab9103bc5b8a9b1e3ecb0268dc08f",
+      "all_fields_exact": true,
+      "expressions": 2096,
+      "names_including_zero": 349,
+      "levels_including_zero": 2,
+      "declaration_levelParams_original": []
+    }
+  ],
+  "source_reconstruction_passed": true,
+  "machine_output_verified": false,
+  "math_verified": false,
+  "universe_substitution_performed": false
+}

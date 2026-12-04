@@ -1,0 +1,2 @@
+/Users/john/Desktop/道-黎曼猜想/道码-正文/本地产物/非零辅助独件-20261204/非零见证:
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)

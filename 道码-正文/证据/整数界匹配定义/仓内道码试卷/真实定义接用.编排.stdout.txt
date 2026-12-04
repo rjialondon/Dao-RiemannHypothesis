@@ -1,0 +1,1 @@
+{"exit_code": 0, "output": "/private/tmp/riemann-match-20261204/installed-native-tests/真实定义接用", "binary_sha256": "8062b7fff0de64537a68e0be224db693f9a3a3e01de10dc3807ab4f62f3ac6fd"}

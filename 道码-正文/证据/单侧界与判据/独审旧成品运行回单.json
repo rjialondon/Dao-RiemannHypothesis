@@ -1,0 +1,22 @@
+{
+  "binary": "<本轮临时区>/review/九图独件-m7spqz7w/独件/九图合订",
+  "binary_sha256": "6d814868f72042a9a9d36081e1c79753e8fd16fad1d6a901352c8e8051d00395",
+  "binary_bytes": 29237152,
+  "cwd": "<本轮临时区>/review/九图独件-m7spqz7w/空现场",
+  "env": {
+    "PATH": "/nonexistent"
+  },
+  "cwd_members_before": [],
+  "cwd_members_after": [],
+  "binary_directory_members": [
+    "九图合订"
+  ],
+  "run_exit": 0,
+  "run_seconds": 0.7627354171127081,
+  "stdout": "<本轮临时区>/review/九图独件-m7spqz7w/九图合订.stdout.json",
+  "stdout_sha256": "57d98375671cf6ee406ad2418db76c9582e24eb840f0c87c34bf54b5c46c03ee",
+  "stdout_bytes": 619630,
+  "stderr_bytes": 0,
+  "dynamic_libraries": "<本轮临时区>/review/九图独件-m7spqz7w/独件/九图合订:\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)\n",
+  "complete_math_verified": false
+}

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/Users/john/Desktop/道-黎曼猜想/道码-正文/工具/试卷/声明身份.py", line 136, in <module>
+    main()
+    ~~~~^^
+  File "/Users/john/Desktop/道-黎曼猜想/道码-正文/工具/试卷/声明身份.py", line 109, in main
+    results = [run_case('legacy thm graph shape remains accepted', fixture('thm')),
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/john/Desktop/道-黎曼猜想/道码-正文/工具/试卷/声明身份.py", line 100, in run_case
+    assert caught is None, (label, caught)
+           ^^^^^^^^^^^^^^
+AssertionError: ('legacy thm graph shape remains accepted', ValueError('项目路径越出仓根：fixture-bin'))

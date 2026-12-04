@@ -1,0 +1,62 @@
+{
+  "scope": "候选与试卷全部在临时独占目录；项目及正式道观未改，未提交；仅结构非数学核验",
+  "candidate": "/private/tmp/riemann-match-20261204/bundle/源码/定义项图合订篇.dao",
+  "candidate_sha256": "e694b09d024fb6998f54d1a31ffd1ee3b4486a668f71181f7277bbd1a2d8a201",
+  "old_source": "/Users/john/Desktop/道-黎曼猜想/道码-正文/源码/项图合订篇.dao",
+  "old_source_sha256": "14e92ee6bec6f9e8fb2b9015a27ab719d0d8b04c9315d96a317e95469b556151",
+  "old_source_unchanged": true,
+  "change": "新增定义项图合订篇，保持道码证明项图/1；thm原门不变，def仅abbrev/safe且值号是合法项表整索引；依赖、层参、循环算法沿用原篇",
+  "tests": [
+    {
+      "name": "定义项图合订",
+      "case_count": 22,
+      "exit_code": 0,
+      "stdout_sha256": "44e00ef9f9a6c659f0abd123733370b0d2a15ae9f904a51908d770236f18f567"
+    },
+    {
+      "name": "项图合订",
+      "case_count": 9,
+      "exit_code": 0,
+      "stdout_sha256": "2352251884cb9083ba5a4beb758e9786ddbe0d148c015329bb7c679311c31e70"
+    },
+    {
+      "name": "层参数",
+      "case_count": 13,
+      "exit_code": 0,
+      "stdout_sha256": "068d59d6a1c1947fc2b8833daae7aa8b23767c20065b0e4f98cc8482afd0a01a"
+    },
+    {
+      "name": "真实定义接用",
+      "case_count": 4,
+      "exit_code": 0,
+      "stdout_sha256": "dd4654873b0e47cea83e2f3a0099bc2dde5be14128a7d1badad0534f6a89b606"
+    }
+  ],
+  "total_cases": 48,
+  "old_9_and_13_stdout_byte_identical": true,
+  "machine_artifacts_private": "/private/tmp/riemann-match-20261204/bundle/产物",
+  "derivation_diff": "/private/tmp/riemann-match-20261204/bundle/定义项图合订篇.patch",
+  "new_file_patch": "/private/tmp/riemann-match-20261204/bundle/定义项图合订篇新增.patch",
+  "integration_notes": [
+    "正式接入请新增定义项图合订篇；不要把派生差异patch覆盖旧项图合订篇。",
+    "新22案只依赖新候选篇；旧9案与旧13案是临时回归副本，不必回写原试卷。",
+    "真实定义接用试卷目前导入临时实def副本、历史原篇副本与绝对路径真实thm；正式收入时仅调整家人路径并重新编运行。",
+    "真实小卷中的thm→def是明确标为结构接线题的模型；实际父整数单侧界→def由主施工十五图入口验。",
+    "两处原诊断仍称定理项图自引/定理项图之间形成循环；为保持旧代码路径一致未改消息，其门对def同样生效。"
+  ],
+  "compile_commands": [
+    "python3 道码-验器/工具/编四方.py --toolchain 道码-正文/本地工具/四方鼎成品 --clang /opt/homebrew/opt/llvm/bin/clang --timeout-seconds 180 --source /private/tmp/riemann-match-20261204/bundle/试卷/定义项图合订.dao --output /private/tmp/riemann-match-20261204/bundle/产物/定义项图合订",
+    "python3 道码-验器/工具/编四方.py --toolchain 道码-正文/本地工具/四方鼎成品 --clang /opt/homebrew/opt/llvm/bin/clang --timeout-seconds 180 --source /private/tmp/riemann-match-20261204/bundle/试卷/项图合订.dao --output /private/tmp/riemann-match-20261204/bundle/产物/项图合订",
+    "python3 道码-验器/工具/编四方.py --toolchain 道码-正文/本地工具/四方鼎成品 --clang /opt/homebrew/opt/llvm/bin/clang --timeout-seconds 180 --source /private/tmp/riemann-match-20261204/bundle/试卷/层参数.dao --output /private/tmp/riemann-match-20261204/bundle/产物/层参数",
+    "python3 道码-验器/工具/编四方.py --toolchain 道码-正文/本地工具/四方鼎成品 --clang /opt/homebrew/opt/llvm/bin/clang --timeout-seconds 180 --source /private/tmp/riemann-match-20261204/bundle/试卷/真实定义接用.dao --output /private/tmp/riemann-match-20261204/bundle/产物/真实定义接用"
+  ],
+  "source_files": {
+    "历史/项图合订篇.dao": "14e92ee6bec6f9e8fb2b9015a27ab719d0d8b04c9315d96a317e95469b556151",
+    "源码/定义项图合订篇.dao": "e694b09d024fb6998f54d1a31ffd1ee3b4486a668f71181f7277bbd1a2d8a201",
+    "源码/整数界匹配定义项图篇.dao": "46ebb06d2c77af34d834459bd9523368cfee76df57dcff0d92be114b3f3d36d0",
+    "试卷/定义项图合订.dao": "a67ec2dfd3e9a4691581e00e6dce5bc3df028d8413fec7b0621c78418e050072",
+    "试卷/层参数.dao": "64189ea3a067a415086af4270f3a073ecfd86bbe0304977cfe27d0ab46326579",
+    "试卷/真实定义接用.dao": "48d9f8f572c80d91ac88dbc347d024ff724bcfb826d59329bce4838972a948ae",
+    "试卷/项图合订.dao": "39dba4fd9cfd8f12a899f2a2087fa7d62aa799cc9e6cfce1710d0f6d7d5c2532"
+  }
+}

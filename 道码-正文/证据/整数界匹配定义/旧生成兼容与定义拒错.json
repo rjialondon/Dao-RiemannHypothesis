@@ -1,0 +1,96 @@
+{
+  "scope": "迁写器兼容与拒错，不是数学核验",
+  "old_generator_sha256": "161cd1de727400636630b37de582db1c6049d7995bf52b01697e4a1bc58bb6f6",
+  "new_generator_sha256": "8e25bf215a4fbdfc2409bc5464185db8f362e1362b426f046d21e140b117d67c",
+  "thm_regenerated_unchanged": [
+    {
+      "name": "New.grh",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.grh._proof_1_1",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.grh._proof_1_2",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.grh._proof_1_3",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.grh._proof_1_4",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.grh._proof_1_5",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.grh._proof_1_6",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow._proof_1_1",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "old_new_generated_bytes_equal": true
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "old_new_generated_bytes_equal": true
+    }
+  ],
+  "def_rejections": [
+    {
+      "case": "missing_hints",
+      "exit": 1,
+      "diagnostic": "当前定义只承接实际遇到的abbrev/safe形，其他定义仍待按原稿补接"
+    },
+    {
+      "case": "unsafe",
+      "exit": 1,
+      "diagnostic": "当前定义只承接实际遇到的abbrev/safe形，其他定义仍待按原稿补接"
+    },
+    {
+      "case": "other_hints",
+      "exit": 1,
+      "diagnostic": "当前定义只承接实际遇到的abbrev/safe形，其他定义仍待按原稿补接"
+    },
+    {
+      "case": "unknown_metadata",
+      "exit": 1,
+      "diagnostic": "原声明字段未完整承接或多出未知字段"
+    },
+    {
+      "case": "unknown_kind",
+      "exit": 1,
+      "diagnostic": "当前仅迁已遇到的thm与def声明，不把其他身份改作定理"
+    },
+    {
+      "case": "wrong_name",
+      "exit": 1,
+      "diagnostic": "原声明名字不合"
+    }
+  ],
+  "optimization_mode_rejected": true
+}

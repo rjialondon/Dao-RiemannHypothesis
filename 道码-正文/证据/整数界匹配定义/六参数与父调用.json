@@ -1,0 +1,270 @@
+{
+  "type": {
+    "binders": [
+      {
+        "id": 22329807,
+        "kind": "forallE",
+        "name_id": 905,
+        "name": "P",
+        "short_name": "P_0",
+        "type": 7080923,
+        "type_text": "New.Parameters",
+        "body": 22329806,
+        "binderInfo": "default"
+      },
+      {
+        "id": 22329806,
+        "kind": "forallE",
+        "name_id": 4648,
+        "name": "ε",
+        "short_name": "ε_1",
+        "type": 249644,
+        "type_text": "Real",
+        "body": 22329805,
+        "binderInfo": "implicit"
+      },
+      {
+        "id": 22329805,
+        "kind": "forallE",
+        "name_id": 61,
+        "name": "x",
+        "short_name": "x_2",
+        "type": 224,
+        "type_text": "Nat",
+        "body": 22329804,
+        "binderInfo": "default"
+      },
+      {
+        "id": 22329804,
+        "kind": "forallE",
+        "name_id": 12,
+        "name": "motive",
+        "short_name": "motive_3",
+        "type": 22329709,
+        "type_text": "(∀ h_3 : (Exists{12} (New.Data P_0) (λ D_3 : (New.Data P_0), ((D_3.x = ↑x_2) ∧ ((D_3.logB ≤ (2 * (↑x_2 ^ ε_1))) ∧ (((↑x_2 ^ (1 / 2)) ≤ ↑D_3.m) ∧ ((↑x_2 ^ (ε_1 / 12)) ≤ D_3.logX₁)))))), Sort[0])",
+        "body": 22329803,
+        "binderInfo": "default"
+      },
+      {
+        "id": 22329803,
+        "kind": "forallE",
+        "name_id": 793913,
+        "name": "h._@.New.Reduction.OneSidedBound.1219966492._hygCtx.101.New.Reduction.OneSidedBound.1219966492._hygCtx._hyg.114",
+        "short_name": "h_4",
+        "type": 22329731,
+        "type_text": "(Exists{12} (New.Data P_0) (λ D_4 : (New.Data P_0), ((D_4.x = ↑x_2) ∧ ((D_4.logB ≤ (2 * (↑x_2 ^ ε_1))) ∧ (((↑x_2 ^ (1 / 2)) ≤ ↑D_4.m) ∧ ((↑x_2 ^ (ε_1 / 12)) ≤ D_4.logX₁))))))",
+        "body": 22329802,
+        "binderInfo": "default"
+      },
+      {
+        "id": 22329802,
+        "kind": "forallE",
+        "name_id": 175,
+        "name": "h_1",
+        "short_name": "h_1_5",
+        "type": 22329801,
+        "type_text": "(∀ D_5 : (New.Data P_0), (∀ hx_eq_6 : (D_5.x = ↑x_2), (∀ h_logB_7 : (D_5.logB ≤ (2 * (↑x_2 ^ ε_1))), (∀ hm_8 : ((↑x_2 ^ (1 / 2)) ≤ ↑D_5.m), (∀ h_logX₁_9 : ((↑x_2 ^ (ε_1 / 12)) ≤ D_5.logX₁), (motive_3 Exists.intro D_5 ⟨hx_eq_6, ⟨h_logB_7, ⟨hm_8, h_logX₁_9⟩⟩⟩))))))",
+        "body": 367,
+        "binderInfo": "default"
+      }
+    ],
+    "terminal_id": 367,
+    "terminal_text": "(motive_3 h_4)"
+  },
+  "parent_call": {
+    "expression_id": 80556372,
+    "head_and_args": [
+      80552948,
+      [
+        349,
+        26,
+        2,
+        80552992,
+        1,
+        80556371
+      ]
+    ],
+    "head_record": {
+      "const": {
+        "name": 793903,
+        "us": []
+      },
+      "ie": 80552948
+    },
+    "argument_records": [
+      {
+        "bvar": 5,
+        "ie": 349
+      },
+      {
+        "bvar": 4,
+        "ie": 26
+      },
+      {
+        "bvar": 1,
+        "ie": 2
+      },
+      {
+        "ie": 80552992,
+        "lam": {
+          "binderInfo": "default",
+          "body": 80552991,
+          "name": 793913,
+          "type": 80552966
+        }
+      },
+      {
+        "bvar": 0,
+        "ie": 1
+      },
+      {
+        "ie": 80556371,
+        "lam": {
+          "binderInfo": "default",
+          "body": 80556370,
+          "name": 94957,
+          "type": 22321574
+        }
+      }
+    ],
+    "path_from_parent_value": [
+      80556383,
+      80556382,
+      80556381,
+      80556380,
+      80556379,
+      80556378,
+      80556377,
+      80556376,
+      80556375,
+      80556374,
+      80556373
+    ],
+    "context": [
+      "P_0",
+      "ε_1",
+      "hε_2",
+      "hε_lt_3",
+      "x_4",
+      "h_5"
+    ],
+    "motive": {
+      "binders": [
+        {
+          "id": 80552992,
+          "kind": "lam",
+          "name_id": 793913,
+          "name": "h._@.New.Reduction.OneSidedBound.1219966492._hygCtx.101.New.Reduction.OneSidedBound.1219966492._hygCtx._hyg.114",
+          "short_name": "h_6",
+          "type": 80552966,
+          "type_text": "(Exists{12} (New.Data P_0) (λ D_6 : (New.Data P_0), ((D_6.x = ↑x_4) ∧ ((D_6.logB ≤ (2 * (↑x_4 ^ ε_1))) ∧ (((↑x_4 ^ (1 / 2)) ≤ ↑D_6.m) ∧ ((↑x_4 ^ (ε_1 / 12)) ≤ D_6.logX₁))))))",
+          "body": 80552991,
+          "binderInfo": "default"
+        },
+        {
+          "id": 80552991,
+          "kind": "forallE",
+          "name_id": 8,
+          "name": "a._@._internal._hyg.0",
+          "short_name": "a_7",
+          "type": 80552976,
+          "type_text": "(∀ l_7 : Real, (∀ a_8 : ((↑x_4 ^ (ε_1 / 12)) ≤ l_7), (((abs{0} Real Real.lattice Real.instAddGroup (New.primeRemainder (New.Parameters.d P_0) (New.PrimeSevenModEight.toFact (New.Parameters.d P_0) (New.Parameters.instPrimeSevenModEight P_0)) (New.Parameters.q₀ P_0) (New.Parameters.instNeZeroNatQ₀ P_0) (Real.exp l_7))) ≤ (↑x_4 ^ (Neg.neg{0} Real Real.instNeg 2))) ∧ ((abs{0} Real Real.lattice Real.instAddGroup (New.primeRemainder (New.Parameters.d P_0) (New.PrimeSevenModEight.toFact (New.Parameters.d P_0) (New.Parameters.instPrimeSevenModEight P_0)) 1 (Nat.instNeZeroSucc 0) (Real.exp l_7))) ≤ (↑x_4 ^ (Neg.neg{0} Real Real.instNeg 2))))))",
+          "body": 80552990,
+          "binderInfo": "default"
+        },
+        {
+          "id": 80552990,
+          "kind": "forallE",
+          "name_id": 8,
+          "name": "a._@._internal._hyg.0",
+          "short_name": "a_8",
+          "type": 9614704,
+          "type_text": "(1 ≤ x_4)",
+          "body": 80552989,
+          "binderInfo": "default"
+        }
+      ],
+      "terminal_id": 80552989,
+      "terminal_text": "((New.primeRemainder (New.Parameters.d P_0) (New.PrimeSevenModEight.toFact (New.Parameters.d P_0) (New.Parameters.instPrimeSevenModEight P_0)) (New.Parameters.q₀ P_0) (New.Parameters.instNeZeroNatQ₀ P_0) ↑x_4) ≤ (((64 * ↑(Nat.totient (New.Parameters.q₀ P_0))) + 3) * (↑x_4 ^ (((Neg.neg{0} Real Real.instNeg 1) / 2) + (6 * ε_1)))))"
+    },
+    "continuation_binders": [
+      {
+        "id": 80556371,
+        "kind": "lam",
+        "name_id": 94957,
+        "name": "D",
+        "short_name": "D_6",
+        "type": 22321574,
+        "type_text": "(New.Data P_0)",
+        "body": 80556370,
+        "binderInfo": "default"
+      },
+      {
+        "id": 80556370,
+        "kind": "lam",
+        "name_id": 703196,
+        "name": "hx_eq",
+        "short_name": "hx_eq_7",
+        "type": 80552952,
+        "type_text": "(D_6.x = ↑x_4)",
+        "body": 80556369,
+        "binderInfo": "default"
+      },
+      {
+        "id": 80556369,
+        "kind": "lam",
+        "name_id": 793847,
+        "name": "h_logB",
+        "short_name": "h_logB_8",
+        "type": 80552996,
+        "type_text": "(D_6.logB ≤ (2 * (↑x_4 ^ ε_1)))",
+        "body": 80556368,
+        "binderInfo": "default"
+      },
+      {
+        "id": 80556368,
+        "kind": "lam",
+        "name_id": 1172,
+        "name": "hm",
+        "short_name": "hm_9",
+        "type": 80552997,
+        "type_text": "((↑x_4 ^ (1 / 2)) ≤ ↑D_6.m)",
+        "body": 80556367,
+        "binderInfo": "default"
+      },
+      {
+        "id": 80556367,
+        "kind": "lam",
+        "name_id": 793846,
+        "name": "h_logX₁",
+        "short_name": "h_logX₁_10",
+        "type": 80553000,
+        "type_text": "((↑x_4 ^ (ε_1 / 12)) ≤ D_6.logX₁)",
+        "body": 80556366,
+        "binderInfo": "default"
+      },
+      {
+        "id": 80556366,
+        "kind": "lam",
+        "name_id": 1424112,
+        "name": "h_at_x₁",
+        "short_name": "h_at_x₁_11",
+        "type": 80553017,
+        "type_text": "(∀ l_11 : Real, (∀ a_12 : ((↑x_4 ^ (ε_1 / 12)) ≤ l_11), (((abs{0} Real Real.lattice Real.instAddGroup (New.primeRemainder (New.Parameters.d P_0) (New.PrimeSevenModEight.toFact (New.Parameters.d P_0) (New.Parameters.instPrimeSevenModEight P_0)) (New.Parameters.q₀ P_0) (New.Parameters.instNeZeroNatQ₀ P_0) (Real.exp l_11))) ≤ (↑x_4 ^ (Neg.neg{0} Real Real.instNeg 2))) ∧ ((abs{0} Real Real.lattice Real.instAddGroup (New.primeRemainder (New.Parameters.d P_0) (New.PrimeSevenModEight.toFact (New.Parameters.d P_0) (New.Parameters.instPrimeSevenModEight P_0)) 1 (Nat.instNeZeroSucc 0) (Real.exp l_11))) ≤ (↑x_4 ^ (Neg.neg{0} Real Real.instNeg 2))))))",
+        "body": 80556365,
+        "binderInfo": "default"
+      },
+      {
+        "id": 80556365,
+        "kind": "lam",
+        "name_id": 464291,
+        "name": "hx_one",
+        "short_name": "hx_one_12",
+        "type": 70585296,
+        "type_text": "(1 ≤ x_4)",
+        "body": 80556364,
+        "binderInfo": "default"
+      }
+    ]
+  }
+}

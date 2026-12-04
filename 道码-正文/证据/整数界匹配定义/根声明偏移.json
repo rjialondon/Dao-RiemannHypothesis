@@ -1,0 +1,261 @@
+[
+  {
+    "kind": "thm",
+    "name_id": 360929,
+    "byte_offset": 396205431,
+    "record_sha256": "d52afc486780a9fad1e74a38fb7e839d897bde94fe1236e83654e49a6649e951",
+    "original_record": {
+      "thm": {
+        "all": [
+          360929
+        ],
+        "levelParams": [],
+        "name": 360929,
+        "type": 6919465,
+        "value": 6919941
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 360945,
+    "byte_offset": 396237709,
+    "record_sha256": "8b81baf5c5d812d6292eb44a79a1a542f4dffc4883248768bc72ce1fe633766f",
+    "original_record": {
+      "thm": {
+        "all": [
+          360945
+        ],
+        "levelParams": [],
+        "name": 360945,
+        "type": 6920128,
+        "value": 6920556
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 360948,
+    "byte_offset": 396257784,
+    "record_sha256": "1faa0d310a84f6659b778307ded3d3dd30709a11793dc1570d503f6f35e5c012",
+    "original_record": {
+      "thm": {
+        "all": [
+          360948
+        ],
+        "levelParams": [],
+        "name": 360948,
+        "type": 6920569,
+        "value": 6920952
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 369685,
+    "byte_offset": 405453685,
+    "record_sha256": "7fbf5d6a69f95ef6649956b347daeacff6167204ed8650ddb2f890704b5d2e1d",
+    "original_record": {
+      "thm": {
+        "all": [
+          369685
+        ],
+        "levelParams": [],
+        "name": 369685,
+        "type": 7080192,
+        "value": 7080917
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 1425840,
+    "byte_offset": 4485760365,
+    "record_sha256": "2d9d51647b67f992350df191b0f7a69fa319b5fbd2ab51faeb656cdec7a9f9eb",
+    "original_record": {
+      "thm": {
+        "all": [
+          1425840
+        ],
+        "levelParams": [],
+        "name": 1425840,
+        "type": 80681790,
+        "value": 80682106
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 1425842,
+    "byte_offset": 4485785768,
+    "record_sha256": "0dd808b82ef92131855dbb8529548142b055e8da96c66f0253fe87fd03cee86b",
+    "original_record": {
+      "thm": {
+        "all": [
+          1425842
+        ],
+        "levelParams": [],
+        "name": 1425842,
+        "type": 80682111,
+        "value": 80682585
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 360928,
+    "byte_offset": 4485815549,
+    "record_sha256": "606cd9cf584fffbed9a421e99089049575014b816bf6e9afc41c6f9b7894d608",
+    "original_record": {
+      "thm": {
+        "all": [
+          360928
+        ],
+        "levelParams": [],
+        "name": 360928,
+        "type": 6352846,
+        "value": 80683112
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 369725,
+    "byte_offset": 4479080962,
+    "record_sha256": "ec9f59ad6c1b061eda4f742336a38c79836c83c8072ede363826517674b49568",
+    "original_record": {
+      "thm": {
+        "all": [
+          369725
+        ],
+        "levelParams": [],
+        "name": 369725,
+        "type": 80558020,
+        "value": 80561854
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 1425814,
+    "byte_offset": 4485743300,
+    "record_sha256": "36020494544d4baeba788643f2cb0bbb7a6575f1659e26c8b48cb68dda0cab38",
+    "original_record": {
+      "thm": {
+        "all": [
+          1425814
+        ],
+        "levelParams": [],
+        "name": 1425814,
+        "type": 80679737,
+        "value": 80681784
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 369726,
+    "byte_offset": 405553411,
+    "record_sha256": "e6f0e917f28165f6c3a05758b4b577b4c46ab991cd6854674aba7c6802ef778f",
+    "original_record": {
+      "thm": {
+        "all": [
+          369726
+        ],
+        "levelParams": [],
+        "name": 369726,
+        "type": 7082400,
+        "value": 7082790
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 1425815,
+    "byte_offset": 4485628733,
+    "record_sha256": "1b01256650287eea31fc06898c9027e624d9dce2799a9357d351143008034682",
+    "original_record": {
+      "thm": {
+        "all": [
+          1425815
+        ],
+        "levelParams": [
+          2
+        ],
+        "name": 1425815,
+        "type": 13051867,
+        "value": 13051877
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 793902,
+    "byte_offset": 4478790534,
+    "record_sha256": "808d7a07d18fdcf6eb8652ba5f69fba2f2875eee7eb36d5027752e32e22a9320",
+    "original_record": {
+      "thm": {
+        "all": [
+          793902
+        ],
+        "levelParams": [],
+        "name": 793902,
+        "type": 80552679,
+        "value": 80556383
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 1424115,
+    "byte_offset": 4478845704,
+    "record_sha256": "ed89d308d94873b9f5afd93577249f6f69d7a5d22a6f22a2771ad38717971c50",
+    "original_record": {
+      "thm": {
+        "all": [
+          1424115
+        ],
+        "levelParams": [],
+        "name": 1424115,
+        "type": 80556396,
+        "value": 80557421
+      }
+    }
+  },
+  {
+    "kind": "thm",
+    "name_id": 1424122,
+    "byte_offset": 4478876537,
+    "record_sha256": "e159bcbc73f3ac2a34451132997fb56aa22a4bc766c9a187fe9727ad163fcec2",
+    "original_record": {
+      "thm": {
+        "all": [
+          1424122
+        ],
+        "levelParams": [],
+        "name": 1424122,
+        "type": 80557431,
+        "value": 80558001
+      }
+    }
+  },
+  {
+    "kind": "def",
+    "name_id": 793903,
+    "byte_offset": 1264909032,
+    "record_sha256": "3288923ba2c4320d2196b2bc8faf31da59cc26a84ffd9438b0de42ac8036a2c7",
+    "original_record": {
+      "def": {
+        "all": [
+          793903
+        ],
+        "hints": "abbrev",
+        "levelParams": [],
+        "name": 793903,
+        "safety": "safe",
+        "type": 22329807,
+        "value": 22330005
+      }
+    }
+  }
+]

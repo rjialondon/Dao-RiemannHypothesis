@@ -1,0 +1,76 @@
+{
+  "scope": "仅抽取结果的结构复查；未作Lean内核核验或道码数学核验",
+  "results": [
+    {
+      "file": "New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1.closure.json",
+      "sha256": "99c2bbff1a55d939bc48474b87240d3c34645d0ebea2ab8951d9302b0b01683c",
+      "expressions": 45,
+      "names": 25,
+      "levels": 3,
+      "direct_constants": 8,
+      "roots": 1,
+      "topological_edges": {
+        "expressions": 58,
+        "levels": 2,
+        "names": 25
+      },
+      "original_records_verified": 73,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "New.eventually_primeRemainder_le_rpow._proof_1_1.closure.json",
+      "sha256": "abb59c7caabb08492fad4af894d16e64ebc9b856bfb344928f9536d0352a3a6c",
+      "expressions": 798,
+      "names": 122,
+      "levels": 1,
+      "direct_constants": 88,
+      "roots": 1,
+      "topological_edges": {
+        "expressions": 1404,
+        "levels": 1,
+        "names": 122
+      },
+      "original_records_verified": 921,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "two.union.json",
+      "sha256": "e856963ad170ca822fa4f03cc62d952130b14329f6d0d59b37862ab1a9427409",
+      "expressions": 837,
+      "names": 142,
+      "levels": 3,
+      "direct_constants": 93,
+      "roots": 2,
+      "topological_edges": {
+        "expressions": 1462,
+        "levels": 2,
+        "names": 142
+      },
+      "original_records_verified": 982,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "eleven.union.json",
+      "sha256": "e7e4e0956f9eb4080d989f13a63b412be73bc4f2de4b0f84e1aa66ec3b6b2d55",
+      "expressions": 16455,
+      "names": 999,
+      "levels": 3,
+      "direct_constants": 627,
+      "roots": 11,
+      "topological_edges": {
+        "expressions": 31530,
+        "levels": 2,
+        "names": 999
+      },
+      "original_records_verified": 17457,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    }
+  ],
+  "deduplicated_original_records_verified": {
+    "ie": 16455,
+    "in": 999,
+    "il": 3
+  },
+  "implicit_zero_level": true,
+  "param_encoding": "param的值为Name ID；声明levelParams保留Name ID列表，不映射为具体层数"
+}

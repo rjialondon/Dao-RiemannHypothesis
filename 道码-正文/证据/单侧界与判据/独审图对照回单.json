@@ -1,0 +1,157 @@
+{
+  "scope": "独立读取实际道码输出，用自行编写的逆映射逐字段检查九图；接线按str/num结构名重新计算；不是数学核验",
+  "individual": [
+    {
+      "graph": 0,
+      "name": "New.grh",
+      "expr": 1936,
+      "names_with_anonymous": 467,
+      "levels_with_zero": 2,
+      "constant_names": 278,
+      "full_inverse_mapping_equal": true,
+      "declaration_full_fields_equal": true
+    },
+    {
+      "graph": 1,
+      "name": "New.grh._proof_1_1",
+      "expr": 845,
+      "names_with_anonymous": 120,
+      "levels_with_zero": 2,
+      "constant_names": 84,
+      "full_inverse_mapping_equal": true,
+      "declaration_full_fields_equal": true
+    },
+    {
+      "graph": 2,
+      "name": "New.grh._proof_1_2",
+      "expr": 1001,
+      "names_with_anonymous": 133,
+      "levels_with_zero": 2,
+      "constant_names": 95,
+      "full_inverse_mapping_equal": true,
+      "declaration_full_fields_equal": true
+    },
+    {
+      "graph": 3,
+      "name": "New.grh._proof_1_3",
+      "expr": 795,
+      "names_with_anonymous": 115,
+      "levels_with_zero": 2,
+      "constant_names": 79,
+      "full_inverse_mapping_equal": true,
+      "declaration_full_fields_equal": true
+    },
+    {
+      "graph": 4,
+      "name": "New.grh._proof_1_4",
+      "expr": 1369,
+      "names_with_anonymous": 139,
+      "levels_with_zero": 2,
+      "constant_names": 101,
+      "full_inverse_mapping_equal": true,
+      "declaration_full_fields_equal": true
+    },
+    {
+      "graph": 5,
+      "name": "New.grh._proof_1_5",
+      "expr": 693,
+      "names_with_anonymous": 120,
+      "levels_with_zero": 2,
+      "constant_names": 85,
+      "full_inverse_mapping_equal": true,
+      "declaration_full_fields_equal": true
+    },
+    {
+      "graph": 6,
+      "name": "New.grh._proof_1_6",
+      "expr": 1059,
+      "names_with_anonymous": 134,
+      "levels_with_zero": 2,
+      "constant_names": 96,
+      "full_inverse_mapping_equal": true,
+      "declaration_full_fields_equal": true
+    },
+    {
+      "graph": 7,
+      "name": "New.eventually_primeRemainder_le_rpow",
+      "expr": 7805,
+      "names_with_anonymous": 495,
+      "levels_with_zero": 2,
+      "constant_names": 342,
+      "full_inverse_mapping_equal": true,
+      "declaration_full_fields_equal": true
+    },
+    {
+      "graph": 8,
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le",
+      "expr": 4767,
+      "names_with_anonymous": 610,
+      "levels_with_zero": 2,
+      "constant_names": 387,
+      "full_inverse_mapping_equal": true,
+      "declaration_full_fields_equal": true
+    }
+  ],
+  "internal_links": [
+    [
+      0,
+      417,
+      1
+    ],
+    [
+      0,
+      426,
+      2
+    ],
+    [
+      0,
+      429,
+      3
+    ],
+    [
+      0,
+      438,
+      4
+    ],
+    [
+      0,
+      442,
+      7
+    ],
+    [
+      0,
+      446,
+      8
+    ],
+    [
+      0,
+      448,
+      5
+    ],
+    [
+      0,
+      450,
+      6
+    ]
+  ],
+  "internal_count": 8,
+  "external_rows": 1539,
+  "external_unique": 617,
+  "topological_order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    0
+  ],
+  "materialized_expressions": 20270,
+  "unique_original_expressions": 15994,
+  "unique_original_names_without_anonymous": 988,
+  "source_union_shared_records_identical": true,
+  "ledger_matches_actual_const_names": true,
+  "complete_math_verified": false
+}

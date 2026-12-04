@@ -1,0 +1,45 @@
+{
+  "scope": "仅抽取结果的结构复查；未作Lean内核核验或道码数学核验",
+  "results": [
+    {
+      "file": "New.LFunction_ne_zero_of_primeRemainder_le.closure.json",
+      "sha256": "0e79fba3d32cbed94f220fb241e680deffcff4006c0430afdb81c12fd42cc8b4",
+      "expressions": 4767,
+      "names": 609,
+      "levels": 1,
+      "direct_constants": 387,
+      "roots": 1,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "New.eventually_primeRemainder_le_rpow.closure.json",
+      "sha256": "e74a3025eec100c278d110deef55e25e395e91fab38dd9d1bc81630de930e32e",
+      "expressions": 7805,
+      "names": 494,
+      "levels": 1,
+      "direct_constants": 342,
+      "roots": 1,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "two.union.json",
+      "sha256": "130b0a77462f0292994cb0bdea416868886d4aa568c1865fe744092e63ea4ffd",
+      "expressions": 11356,
+      "names": 785,
+      "levels": 1,
+      "direct_constants": 502,
+      "roots": 2,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    },
+    {
+      "file": "nine.union.json",
+      "sha256": "66fcf2213ad5d25c9307cf6e7aaa9f8a34697669aafaed74812c4f601e669aab",
+      "expressions": 15994,
+      "names": 988,
+      "levels": 1,
+      "direct_constants": 625,
+      "roots": 9,
+      "result": "精确可达闭包：无缺边、无额外节点、原编号不重复；const内外划分一致"
+    }
+  ]
+}
