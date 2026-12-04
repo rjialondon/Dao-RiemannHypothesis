@@ -1,0 +1,8 @@
+模式 --verified --jobs=2
+退出码 0
+新增声明 Daocode_DirichletZeroReHalf_Handoff
+原语料 SHA256 baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1
+原器 SHA256 244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73
+送核增量 SHA256 9abbd2c807c1873031cc104c9d679d04b82ebbff9ac2adf7c00fc549db2469c0
+实跑用时 143.2 秒
+con-leche: accepted 216572 declarations (--verified)
