@@ -1,0 +1,151 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-12-04T16:25:35.080269+00:00",
+  "corpus_source_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "inputs": [
+    {
+      "file": "readable-solution.ndjson",
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+      "bytes": 4485867644,
+      "post_run_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+    },
+    {
+      "file": "challenge.ndjson",
+      "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694",
+      "bytes": 354827875,
+      "post_run_sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+    }
+  ],
+  "engines": {
+    "lean": {
+      "engine": "lean",
+      "started_utc": "2026-12-04T16:15:48.928449+00:00",
+      "command": [
+        "PROJECT_ROOT/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+        "--verified",
+        "--jobs=2",
+        "--progress=10s",
+        "--compare",
+        "challenge.ndjson",
+        "readable-solution.ndjson"
+      ],
+      "binary_sha256": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73",
+      "source_commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78",
+      "input_sha256": {
+        "readable-solution.ndjson": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+        "challenge.ndjson": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+      },
+      "timeout_seconds": 3600,
+      "rss_stop_bytes": 15032385536,
+      "env_overrides": {
+        "LEAN_NUM_THREADS": "2",
+        "TMPDIR": "RUN_DIRECTORY"
+      },
+      "core_dump_limit": 0,
+      "stopped_reason": null,
+      "process_group": 45899,
+      "exit_code": 0,
+      "finished_utc": "2026-12-04T16:18:33.934436+00:00",
+      "elapsed_seconds": 165.004,
+      "observed_peak_rss_bytes": 3984949248,
+      "success_predicate_matched": true,
+      "logs": {
+        "stdout.log": {
+          "bytes": 499,
+          "sha256": "a5fdb0f9333b11c31b180bbe9dc25554e2c83b05bee8793b9af386e3306e5980"
+        },
+        "stderr.log": {
+          "bytes": 2369,
+          "sha256": "13c4e9bec9231fd6bd996b76b73074ec211d1d026ed5aaf11d479c9f9e495ae9"
+        },
+        "resources.jsonl": {
+          "bytes": 6898,
+          "sha256": "5e58f6bfe5dc0f4afff62b9639cfaddc1528fef16db498caa5290de81552c658"
+        }
+      },
+      "time_peak_rss_bytes_macos": 3986653184,
+      "solution_declaration_records": 216571,
+      "challenge_declaration_records": 52173,
+      "consumed_inputs": [
+        "readable-solution.ndjson",
+        "challenge.ndjson"
+      ],
+      "independently_compared_targets": 5,
+      "scope": "complete solution check and challenge comparison"
+    },
+    "rust": {
+      "engine": "rust",
+      "started_utc": "2026-12-04T16:19:03.859922+00:00",
+      "command": [
+        "PROJECT_ROOT/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+        "nanoda-config.json"
+      ],
+      "binary_sha256": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+      "source_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+      "input_sha256": {
+        "readable-solution.ndjson": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+        "challenge.ndjson": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+      },
+      "timeout_seconds": 3600,
+      "rss_stop_bytes": 15032385536,
+      "env_overrides": {
+        "LEAN_NUM_THREADS": "2",
+        "TMPDIR": "RUN_DIRECTORY"
+      },
+      "core_dump_limit": 0,
+      "stopped_reason": null,
+      "process_group": 63950,
+      "exit_code": 0,
+      "finished_utc": "2026-12-04T16:24:43.128984+00:00",
+      "elapsed_seconds": 339.265,
+      "observed_peak_rss_bytes": 9606758400,
+      "success_predicate_matched": true,
+      "logs": {
+        "stdout.log": {
+          "bytes": 608,
+          "sha256": "91da8803dd8dc7e55644fd1eb84bef148999799e5e8ebae0ba1e1a686139012d"
+        },
+        "stderr.log": {
+          "bytes": 777,
+          "sha256": "1ef17358f691902e1a8c69c8b8bfc642d434a621d8612a789af7305d68fa14cc"
+        },
+        "resources.jsonl": {
+          "bytes": 14246,
+          "sha256": "02ae70460414690564cafb239c96028f6487bebbecb448b2b134efbe241bf2d8"
+        }
+      },
+      "time_peak_rss_bytes_macos": 9773678592,
+      "checked_environment_declarations": 222121,
+      "consumed_inputs": [
+        "readable-solution.ndjson"
+      ],
+      "prepared_but_not_read_by_this_engine": [
+        "challenge.ndjson"
+      ],
+      "target_names_present": 5,
+      "independently_compared_targets": 0,
+      "scope": "complete solution check; no native challenge comparison"
+    }
+  },
+  "all_reference_checks_passed": true,
+  "daocode_full_proof_checked": false,
+  "lean_source_rebuilt": false,
+  "policy": {
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true
+  },
+  "notes": [
+    "Two checkers ran sequentially with two workers each.",
+    "con-leche counts declaration records; nanoda counts expanded environment declarations. Counts need not match.",
+    "Frozen original binaries and source snapshots were not modified.",
+    "No DaoCode implementation or private Sifang artifacts were executed or distributed."
+  ]
+}

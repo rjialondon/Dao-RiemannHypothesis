@@ -1,0 +1,90 @@
+{
+  "reviewed_utc": "2026-12-04T16:20:12.683489+00:00",
+  "scope": "只读核对本机冻结 con-leche 完整实跑；未重跑核验器",
+  "passed": true,
+  "checks": [
+    {
+      "what": "binary",
+      "path": "PROJECT_ROOT/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+      "sha256": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73",
+      "ok": true
+    },
+    {
+      "what": "input",
+      "path": "readable-solution.ndjson",
+      "bytes": 4485867644,
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+      "ok": true
+    },
+    {
+      "what": "input",
+      "path": "challenge.ndjson",
+      "bytes": 354827875,
+      "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694",
+      "ok": true
+    },
+    {
+      "what": "log",
+      "path": "lean/stdout.log",
+      "bytes": 499,
+      "sha256": "a5fdb0f9333b11c31b180bbe9dc25554e2c83b05bee8793b9af386e3306e5980",
+      "ok": true
+    },
+    {
+      "what": "log",
+      "path": "lean/stderr.log",
+      "bytes": 2369,
+      "sha256": "13c4e9bec9231fd6bd996b76b73074ec211d1d026ed5aaf11d479c9f9e495ae9",
+      "ok": true
+    },
+    {
+      "what": "log",
+      "path": "lean/resources.jsonl",
+      "bytes": 6898,
+      "sha256": "5e58f6bfe5dc0f4afff62b9639cfaddc1528fef16db498caa5290de81552c658",
+      "ok": true
+    }
+  ],
+  "command_review": {
+    "verified_mode": true,
+    "jobs": 2,
+    "compare_order": [
+      "challenge.ndjson",
+      "readable-solution.ndjson"
+    ],
+    "both_inputs_complete": true,
+    "binary_is_frozen": true,
+    "arbitrary_axioms_not_enabled": true
+  },
+  "evidence": {
+    "source_commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78",
+    "exit_code": 0,
+    "solution_declarations": 216571,
+    "challenge_declarations": 52173,
+    "justified_goals": [
+      "riemannHypothesis",
+      "riemannZeta_eq_zero_re",
+      "LFunction_ne_zero_of_half_lt_re",
+      "LFunction_eq_zero_re",
+      "LFunction_eq_zero_re_of_isPrimitive"
+    ],
+    "wall_seconds_time": 164.94,
+    "wall_seconds_orchestrator": 165.004,
+    "peak_rss_bytes_time": 3986653184,
+    "peak_rss_bytes_periodic_sample": 3984949248,
+    "swaps_time": 0
+  },
+  "conclusion": "本机固定 con-leche 已在 --verified 下完整检查收存的可读版 solution，并完成 challenge 五目标的同型/相关定义一致性比对；退出 0。",
+  "boundaries": [
+    "未编译 Lean 证明源码；核验对象是锁定 SHA 的完整导出及其中依赖",
+    "本道码核验器没有参与本轮完整核验",
+    "不将上游建源结果混作本地编译成绩",
+    "Rust结果不由本回单裁定",
+    "运行时/硬件和程序模型前提仍适用；本回单不宣称无条件绝对正确"
+  ],
+  "notes": [
+    "prepare 逐块解压时算SHA；run 开始检查文件大小而非重复全SHA；本独审又对运行后实际完整两文件重新算SHA，仍一致",
+    "子进程由 /usr/bin/time -l 包裹，最终退出码及内容成功谓词齐核",
+    "stderr 中第二阶段 parse 157.5秒含前段经过时间，不应与第一阶段7.4秒叠加作为总解析耗时"
+  ]
+}

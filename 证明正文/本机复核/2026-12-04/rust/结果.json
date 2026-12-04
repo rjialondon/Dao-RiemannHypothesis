@@ -1,0 +1,53 @@
+{
+  "engine": "rust",
+  "started_utc": "2026-12-04T16:19:03.859922+00:00",
+  "command": [
+    "PROJECT_ROOT/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+    "nanoda-config.json"
+  ],
+  "binary_sha256": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+  "source_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+  "input_sha256": {
+    "readable-solution.ndjson": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+    "challenge.ndjson": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+  },
+  "timeout_seconds": 3600,
+  "rss_stop_bytes": 15032385536,
+  "env_overrides": {
+    "LEAN_NUM_THREADS": "2",
+    "TMPDIR": "RUN_DIRECTORY"
+  },
+  "core_dump_limit": 0,
+  "stopped_reason": null,
+  "process_group": 63950,
+  "exit_code": 0,
+  "finished_utc": "2026-12-04T16:24:43.128984+00:00",
+  "elapsed_seconds": 339.265,
+  "observed_peak_rss_bytes": 9606758400,
+  "success_predicate_matched": true,
+  "logs": {
+    "stdout.log": {
+      "bytes": 608,
+      "sha256": "91da8803dd8dc7e55644fd1eb84bef148999799e5e8ebae0ba1e1a686139012d"
+    },
+    "stderr.log": {
+      "bytes": 777,
+      "sha256": "1ef17358f691902e1a8c69c8b8bfc642d434a621d8612a789af7305d68fa14cc"
+    },
+    "resources.jsonl": {
+      "bytes": 14246,
+      "sha256": "02ae70460414690564cafb239c96028f6487bebbecb448b2b134efbe241bf2d8"
+    }
+  },
+  "time_peak_rss_bytes_macos": 9773678592,
+  "checked_environment_declarations": 222121,
+  "consumed_inputs": [
+    "readable-solution.ndjson"
+  ],
+  "prepared_but_not_read_by_this_engine": [
+    "challenge.ndjson"
+  ],
+  "target_names_present": 5,
+  "independently_compared_targets": 0,
+  "scope": "complete solution check; no native challenge comparison"
+}

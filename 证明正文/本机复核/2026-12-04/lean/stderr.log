@@ -1,0 +1,44 @@
+con-leche: reading challenge.ndjson
+con-leche: reading readable-solution.ndjson
+con-leche: checking: 216571 declarations on 2 workers t=7.4s
+con-leche: check 69211 (31%) t=17.4s busy=0/2
+con-leche: check 95590 (44%) t=27.4s busy=1/2
+con-leche: check 117969 (54%) t=37.4s busy=1/2
+con-leche: check 132603 (61%) t=47.4s busy=1/2
+con-leche: check 143340 (66%) t=57.6s busy=1/2
+con-leche: check 150753 (69%) t=67.6s busy=1/2
+con-leche: check 157569 (72%) t=77.6s busy=1/2
+con-leche: check 166117 (76%) t=87.6s busy=1/2
+con-leche: check 181129 (83%) t=97.6s busy=1/2
+con-leche: check 191332 (88%) t=107.6s busy=1/2
+con-leche: check 200019 (92%) t=117.6s busy=1/2
+con-leche: check 204694 (94%) t=127.6s busy=1/2
+con-leche: check 210204 (97%) t=137.6s busy=1/2
+con-leche: check 212953 (98%) t=147.7s busy=1/2
+con-leche: check done: 216571 declarations t=156.8s (check 149.3s)
+con-leche: done: parse 7.4s, check 149.3s, 2 workers t=156.8s
+con-leche: stats: phases: parse 7.4s (index 0.1s), check 149.3s
+con-leche: stats: check pool: 149.353s wall, 2 workers, 216571 records, busy 298.605s (99.9%); tail 0.007s after the last start, 2 busy then, 0.001s worker-time in it (7.0%)
+con-leche: checking: 52173 declarations on 2 workers t=157.5s
+con-leche: check done: 52173 declarations t=164.2s (check 6.7s)
+con-leche: done: parse 157.5s, check 6.7s, 2 workers t=164.2s
+con-leche: stats: phases: parse 157.5s (index 0.0s), check 6.7s
+con-leche: stats: check pool: 6.727s wall, 2 workers, 52173 records, busy 13.417s (99.7%); tail 0.017s after the last start, 2 busy then, 0.016s worker-time in it (45.2%)
+      164.94 real       325.46 user         2.59 sys
+          3986653184  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              281792  page reclaims
+                  69  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   5  voluntary context switches
+               42952  involuntary context switches
+       4707923837365  instructions retired
+       1307106647435  cycles elapsed
+          3967012200  peak memory footprint

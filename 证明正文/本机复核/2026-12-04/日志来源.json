@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "path": "lean/stdout.log",
+      "raw_sha256": "a5fdb0f9333b11c31b180bbe9dc25554e2c83b05bee8793b9af386e3306e5980",
+      "published_sha256": "a5fdb0f9333b11c31b180bbe9dc25554e2c83b05bee8793b9af386e3306e5980",
+      "bytes": 499,
+      "treatment": "only absolute run/project root replacements; otherwise original text"
+    },
+    {
+      "path": "lean/stderr.log",
+      "raw_sha256": "13c4e9bec9231fd6bd996b76b73074ec211d1d026ed5aaf11d479c9f9e495ae9",
+      "published_sha256": "13c4e9bec9231fd6bd996b76b73074ec211d1d026ed5aaf11d479c9f9e495ae9",
+      "bytes": 2369,
+      "treatment": "only absolute run/project root replacements; otherwise original text"
+    },
+    {
+      "path": "lean/resources.jsonl",
+      "raw_sha256": "5e58f6bfe5dc0f4afff62b9639cfaddc1528fef16db498caa5290de81552c658",
+      "published_sha256": "5e58f6bfe5dc0f4afff62b9639cfaddc1528fef16db498caa5290de81552c658",
+      "bytes": 6898,
+      "treatment": "only absolute run/project root replacements; otherwise original text"
+    },
+    {
+      "path": "rust/stdout.log",
+      "raw_sha256": "91da8803dd8dc7e55644fd1eb84bef148999799e5e8ebae0ba1e1a686139012d",
+      "published_sha256": "91da8803dd8dc7e55644fd1eb84bef148999799e5e8ebae0ba1e1a686139012d",
+      "bytes": 608,
+      "treatment": "only absolute run/project root replacements; otherwise original text"
+    },
+    {
+      "path": "rust/stderr.log",
+      "raw_sha256": "1ef17358f691902e1a8c69c8b8bfc642d434a621d8612a789af7305d68fa14cc",
+      "published_sha256": "1ef17358f691902e1a8c69c8b8bfc642d434a621d8612a789af7305d68fa14cc",
+      "bytes": 777,
+      "treatment": "only absolute run/project root replacements; otherwise original text"
+    },
+    {
+      "path": "rust/resources.jsonl",
+      "raw_sha256": "02ae70460414690564cafb239c96028f6487bebbecb448b2b134efbe241bf2d8",
+      "published_sha256": "02ae70460414690564cafb239c96028f6487bebbecb448b2b134efbe241bf2d8",
+      "bytes": 14246,
+      "treatment": "only absolute run/project root replacements; otherwise original text"
+    }
+  ],
+  "raw_local_archive": "运行记录/2026-12-04-正文原器全核",
+  "temporary_uncompressed_inputs": "RUN_ROOT; not copied to project or Git"
+}
