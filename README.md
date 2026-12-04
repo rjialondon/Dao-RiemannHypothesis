@@ -4,9 +4,9 @@
 
 逐步探索用道码（DaoCode）承接形式化证明核验：先核清一条小证明，固化源码、正反例和实测记录，再扩大规则与依赖。
 
-**当前进度：道码已能自行核验六形项（Sort/BVar/Pi/Lambda/App/Let）和无参数具体宇宙层。125 个文件场景在冻结香炉与四方鼎编译产物上均符合预期；原 Rust/Lean 基准保留不动。尚未实现完整 Lean 内核，本项目没有验证或证明黎曼猜想。**
+**当前进度：道码已能自行核验七形项（Sort/BVar/Pi/Lambda/App/Let/Const）、无参数具体宇宙层和前序定义/定理/不透明声明。200 个文件场景在冻结香炉与四方鼎编译产物上均符合预期；原 Rust/Lean 基准保留不动。尚未实现完整 Lean 内核，本项目没有验证或证明黎曼猜想。**
 
-This repository now includes a bounded DaoCode proof-checker fragment for Sort/BVar/Pi/Lambda/App/Let with concrete universes, alongside the frozen upstream-checker baseline. It does not implement the complete Lean kernel or claim a proof or verification of the Riemann Hypothesis.
+This repository now includes a bounded DaoCode proof-checker fragment for Sort/BVar/Pi/Lambda/App/Let/Const with concrete universes and sequential checked declarations, alongside the frozen upstream-checker baseline. It does not implement the complete Lean kernel or claim a proof or verification of the Riemann Hypothesis.
 
 ## Base：2026-12-04
 
@@ -38,6 +38,7 @@ PUnit 的显示计数分别为 3 条常量声明和 1 个归纳声明块，不�
 - [上游版本锁定](upstream/lock.json)
 - [分阶段路线](docs/ROADMAP.md)
 - [道码改写任务与验收](docs/PORTING_PLAN.md)
+- [全量迁移覆盖清单](docs/FULL_PORT_COVERAGE.md)
 - [道码源码、试卷与冻结香炉](道码版/README.md)
 - [第三方归属](THIRD_PARTY.md)
 
@@ -53,7 +54,7 @@ python3 tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-leche /path/
 
 ## 改写从哪里开始
 
-现计划以 nanoda 核验核心为第一主线、con-leche 为独立对照：香炉用于日常开发，四方鼎从小切片起同源试编、运行并分别记账。第一批目标是让道码自己核验原恒等证明正反两题；任务、依赖与验收见[改写计划](docs/PORTING_PLAN.md)。第二段已接函数应用、Let、避捕获代入、β/ζ归约、证明无关性与函数η；新增35份独立原器对照题。文件矩阵125例、单元小尺192项均两链符合预期。具体规则、旧题分类变化及未接能力见[二段说明](道码版/说明/二段.md)。
+现计划以 nanoda 核验核心为第一主线、con-leche 为独立对照：香炉用于日常开发，四方鼎从小切片起同源试编、运行并分别记账。第一批目标是让道码自己核验原恒等证明正反两题；任务、依赖与验收见[改写计划](docs/PORTING_PLAN.md)。第三段接常量、def/thm/opaque、前序声明可见性与δ展开，让后续证明引用已核定义；新增44份独立原器对照题。文件矩阵200例、单元小尺226项均两链符合预期。具体规则、旧题分类变化及未接能力见[三段说明](道码版/说明/三段.md)。
 
 ## 仓内道码入口
 
@@ -62,7 +63,7 @@ sh 道码版/运行.sh 道码版/源码/核验导出.dao baseline/fixtures/ident
 python3 道码版/工具/验首段.py
 ```
 
-从仓根执行，首条预期 JSON `status=accepted`。结论必须读 JSON，不能只看进程退出 0。源码放 `道码版/源码/`，试卷与[阶段证据](道码版/证据/二段/汇总.json)分放旁边；香炉原包在 `道码版/香炉成品/`。成品仅适用于 macOS arm64，使用原有独立许可。四方鼎只在隔离副本同源验证，仓内收其指纹和回单，不收编译器或产物。
+从仓根执行，首条预期 JSON `status=accepted`。结论必须读 JSON，不能只看进程退出 0。源码放 `道码版/源码/`，试卷与[阶段证据](道码版/证据/三段/汇总.json)分放旁边；香炉原包在 `道码版/香炉成品/`。成品仅适用于 macOS arm64，使用原有独立许可。四方鼎只在隔离副本同源验证，仓内收其指纹和回单，不收编译器或产物。
 
 ## 云端持续复验
 

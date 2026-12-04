@@ -1,0 +1,320 @@
+[
+  {
+    "name": "define-prop",
+    "code": 0,
+    "inferred": [
+      "sort",
+      1
+    ],
+    "arity": 3
+  },
+  {
+    "name": "define-identity-proposition",
+    "code": 0,
+    "inferred": [
+      "sort",
+      0
+    ],
+    "arity": 3
+  },
+  {
+    "name": "use-definition-type-alias",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        0
+      ],
+      [
+        "pi",
+        [
+          "var",
+          0
+        ],
+        [
+          "var",
+          1
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "use-theorem",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        0
+      ],
+      [
+        "pi",
+        [
+          "var",
+          0
+        ],
+        [
+          "var",
+          1
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "use-opaque-proof",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        0
+      ],
+      [
+        "pi",
+        [
+          "var",
+          0
+        ],
+        [
+          "var",
+          1
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "def-delta",
+    "code": 0,
+    "inferred": [
+      "sort",
+      0
+    ],
+    "arity": 4
+  },
+  {
+    "name": "thm-delta",
+    "code": 0,
+    "inferred": [
+      "lam",
+      [
+        "sort",
+        0
+      ],
+      [
+        "lam",
+        [
+          "var",
+          0
+        ],
+        [
+          "var",
+          0
+        ]
+      ]
+    ],
+    "arity": 4
+  },
+  {
+    "name": "opaque-stays",
+    "code": 0,
+    "inferred": [
+      "const",
+      "O",
+      []
+    ],
+    "arity": 4
+  },
+  {
+    "name": "opaque-type-not-definition",
+    "code": 0,
+    "inferred": 0,
+    "arity": 4
+  },
+  {
+    "name": "opaque-binding-domain",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "const",
+        "Z",
+        []
+      ],
+      [
+        "const",
+        "Z",
+        []
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "unknown-constant",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "self-not-in-environment",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "wrong-const-type",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "constant-shift",
+    "code": 0,
+    "inferred": [
+      "const",
+      "D",
+      []
+    ],
+    "arity": 4
+  },
+  {
+    "name": "constant-substitute",
+    "code": 0,
+    "inferred": [
+      "const",
+      "D",
+      []
+    ],
+    "arity": 4
+  },
+  {
+    "name": "delta-with-too-small-budget",
+    "code": 3,
+    "inferred": null,
+    "arity": 4
+  },
+  {
+    "name": "delta-exact-budget",
+    "code": 0,
+    "inferred": [
+      "sort",
+      0
+    ],
+    "arity": 4
+  },
+  {
+    "name": "opaque-equals-self",
+    "code": 0,
+    "inferred": 1,
+    "arity": 4
+  },
+  {
+    "name": "constant-empty-env-old-entry",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "unused-layer-args-shape",
+    "code": 0,
+    "inferred": 1,
+    "arity": 3
+  },
+  {
+    "name": "used-layer-args-infer",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "used-layer-args-delta",
+    "code": 1,
+    "inferred": null,
+    "arity": 4
+  },
+  {
+    "name": "bad-name-shape",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "bad-empty-name-shape",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "bad-layer-list-shape",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "bad-layer-element-shape",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "negative-layer-shape",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "layer-over-cap",
+    "code": 3,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "bad-const-arity",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "missing-in-discarded-arg",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "malformed-private-cycle-bounded",
+    "code": 3,
+    "inferred": null,
+    "arity": 4
+  },
+  {
+    "name": "theorem-not-prop",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "opaque-function-eta",
+    "code": 0,
+    "inferred": 1,
+    "arity": 4
+  },
+  {
+    "name": "delta-under-shadowing",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        1
+      ],
+      [
+        "sort",
+        1
+      ]
+    ],
+    "arity": 3
+  }
+]

@@ -1,0 +1,4 @@
+
+thread 'thread_0' (216513586) panicked at src/tc.rs:90:45:
+called `Result::unwrap()` on an `Err` value: "Theorem type for notProp must be `Prop` (sort 0); found type 2"
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

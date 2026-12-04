@@ -1,0 +1,5228 @@
+{
+  "schema": 2,
+  "source_binding": "observed source snapshot; binary binding requires the separate compilation receipt",
+  "created_utc": "2026-12-04T15:33:04.894517+00:00",
+  "backend": "sifang-compiled",
+  "system": "Darwin",
+  "machine": "arm64",
+  "engine_sha256": "28d3202ad93c316007dbcb786550c886c3c6d1eab8313e8d760fc44ca0690396",
+  "sources": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "manifest_sha256": "94f73247516552d5ac6f089e1b6df0730714d3cac631ac475b7a9368a388168c",
+  "timeout_seconds": 90,
+  "cases": [
+    {
+      "name": "01-frozen-identity-good",
+      "fixture": "试卷/首段/导出/fixtures/01-frozen-identity-good.jsonl",
+      "input_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/01-frozen-identity-good.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "01-frozen-identity-good.stdout",
+      "stderr": "01-frozen-identity-good.stderr",
+      "stdout_sha256": "ca9cbefabebee3c5642d03b62013ae6a3c60943f38fa0d0d1b4a9c773a88f76d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.261508,
+      "passed": true
+    },
+    {
+      "name": "02-frozen-identity-bad",
+      "fixture": "试卷/首段/导出/fixtures/02-frozen-identity-bad.jsonl",
+      "input_sha256": "bdc29fc60b14bcee37ad29404c91282769889ac3e7f95c8893549dd3655c30ab",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/02-frozen-identity-bad.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "02-frozen-identity-bad.stdout",
+      "stderr": "02-frozen-identity-bad.stderr",
+      "stdout_sha256": "b4872b0af3a9dfc6df58200c6f70fba273636fd247f5e9eba26cb60079ab1364",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005986,
+      "passed": true
+    },
+    {
+      "name": "03-中文改名恒等",
+      "fixture": "试卷/首段/导出/fixtures/03-中文改名恒等.jsonl",
+      "input_sha256": "4992ab5cd9d95d51a206f03790e13e018d0617d3aa39fcd46b1d79c5cd3799b9",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/03-中文改名恒等.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "03-中文改名恒等.stdout",
+      "stderr": "03-中文改名恒等.stderr",
+      "stdout_sha256": "ca9cbefabebee3c5642d03b62013ae6a3c60943f38fa0d0d1b4a9c773a88f76d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005832,
+      "passed": true
+    },
+    {
+      "name": "04-whitespace-key-order",
+      "fixture": "试卷/首段/导出/fixtures/04-whitespace-key-order.jsonl",
+      "input_sha256": "a32e66f8d671cf668b9015124ca91abda723558d8a999a0d7efce956a5debe05",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/04-whitespace-key-order.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "04-whitespace-key-order.stdout",
+      "stderr": "04-whitespace-key-order.stderr",
+      "stdout_sha256": "ca9cbefabebee3c5642d03b62013ae6a3c60943f38fa0d0d1b4a9c773a88f76d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006091,
+      "passed": true
+    },
+    {
+      "name": "05-shadowed-binder-names",
+      "fixture": "试卷/首段/导出/fixtures/05-shadowed-binder-names.jsonl",
+      "input_sha256": "46b01b5e0d0c9f301b16bd13a365de2c5aafbbb0d0a47defa56edd74e4e97477",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/05-shadowed-binder-names.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "05-shadowed-binder-names.stdout",
+      "stderr": "05-shadowed-binder-names.stderr",
+      "stdout_sha256": "5869f5e24ade998f69f06e59c6a5d74aa2e18188394717c13b53f0e800ca705d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005655,
+      "passed": true
+    },
+    {
+      "name": "06-two-hypotheses-outer",
+      "fixture": "试卷/首段/导出/fixtures/06-two-hypotheses-outer.jsonl",
+      "input_sha256": "7a814239968591e79b8d9a37a6f1fff218aa89259ba9bcd9e21e07590dd73946",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/06-two-hypotheses-outer.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "06-two-hypotheses-outer.stdout",
+      "stderr": "06-two-hypotheses-outer.stderr",
+      "stdout_sha256": "b4e48a5e984cfc51823383468fd00b3db9155e16a90a528a9b8e87cd05fca1b8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00649,
+      "passed": true
+    },
+    {
+      "name": "07-two-hypotheses-inner",
+      "fixture": "试卷/首段/导出/fixtures/07-two-hypotheses-inner.jsonl",
+      "input_sha256": "2b347e88df6e78df0d2bd0641b92f7eb576b45a5244489f0b1542076525b150d",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/07-two-hypotheses-inner.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "07-two-hypotheses-inner.stdout",
+      "stderr": "07-two-hypotheses-inner.stderr",
+      "stdout_sha256": "b4e48a5e984cfc51823383468fd00b3db9155e16a90a528a9b8e87cd05fca1b8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006605,
+      "passed": true
+    },
+    {
+      "name": "08-two-hypotheses-proposition",
+      "fixture": "试卷/首段/导出/fixtures/08-two-hypotheses-proposition.jsonl",
+      "input_sha256": "7d0201c7d33eec96d923528f1a36249d801321fc3efcff6ca155bc5ff2ebd5d0",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/08-two-hypotheses-proposition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "08-two-hypotheses-proposition.stdout",
+      "stderr": "08-two-hypotheses-proposition.stderr",
+      "stdout_sha256": "386c12b52f893c67adf83463e93d7c84a7596fa189b78f48ec2be53fae6cbb54",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 16,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006519,
+      "passed": true
+    },
+    {
+      "name": "09-three-hypotheses-outer",
+      "fixture": "试卷/首段/导出/fixtures/09-three-hypotheses-outer.jsonl",
+      "input_sha256": "c77cb28fd4d781f379e2a21b7a91bb996d08d0bb7be98774d6ba400938d448a2",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/09-three-hypotheses-outer.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "09-three-hypotheses-outer.stdout",
+      "stderr": "09-three-hypotheses-outer.stderr",
+      "stdout_sha256": "f0a0ad317b1274fad54cff32f63f1bcdd2cb3d03277aa3feb1ed456963d00ab0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007595,
+      "passed": true
+    },
+    {
+      "name": "10-three-hypotheses-middle",
+      "fixture": "试卷/首段/导出/fixtures/10-three-hypotheses-middle.jsonl",
+      "input_sha256": "fb3c696a513af4f9694891d07c3c216b715bf447bd853b343b7a7ced3c7529e8",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/10-three-hypotheses-middle.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "10-three-hypotheses-middle.stdout",
+      "stderr": "10-three-hypotheses-middle.stderr",
+      "stdout_sha256": "f0a0ad317b1274fad54cff32f63f1bcdd2cb3d03277aa3feb1ed456963d00ab0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007726,
+      "passed": true
+    },
+    {
+      "name": "11-three-hypotheses-inner",
+      "fixture": "试卷/首段/导出/fixtures/11-three-hypotheses-inner.jsonl",
+      "input_sha256": "464f038230a8d6fbd13416e97918c954058f1224388fd0cc7e727b2c127570cd",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/11-three-hypotheses-inner.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "11-three-hypotheses-inner.stdout",
+      "stderr": "11-three-hypotheses-inner.stderr",
+      "stdout_sha256": "f0a0ad317b1274fad54cff32f63f1bcdd2cb3d03277aa3feb1ed456963d00ab0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007643,
+      "passed": true
+    },
+    {
+      "name": "12-three-hypotheses-proposition",
+      "fixture": "试卷/首段/导出/fixtures/12-three-hypotheses-proposition.jsonl",
+      "input_sha256": "111d4bfbc0e6a6f61de7225b887d796843dde7332436719fb8b245f7619ed6ca",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/12-three-hypotheses-proposition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "12-three-hypotheses-proposition.stdout",
+      "stderr": "12-three-hypotheses-proposition.stderr",
+      "stdout_sha256": "baacdaf601dbe96bcc9a8dd1d6f3b4940223a57f54a6c933f297817c9033045a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 20,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007633,
+      "passed": true
+    },
+    {
+      "name": "13-mixed-propositions-return-p",
+      "fixture": "试卷/首段/导出/fixtures/13-mixed-propositions-return-p.jsonl",
+      "input_sha256": "16d5e8d29fdd8eea9c4f0f9be0a8bd4100541446e5dbe52264234a18a74e8cf4",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/13-mixed-propositions-return-p.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "13-mixed-propositions-return-p.stdout",
+      "stderr": "13-mixed-propositions-return-p.stderr",
+      "stdout_sha256": "e09278c21679e1782eefb7cbd1223a2b0f718d4085724dd136a964df143607e4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007265,
+      "passed": true
+    },
+    {
+      "name": "14-mixed-propositions-return-q",
+      "fixture": "试卷/首段/导出/fixtures/14-mixed-propositions-return-q.jsonl",
+      "input_sha256": "e8d728b5b9c128b8a4464026e07d47b9f97703f485fff3a7e34ec772d1a114c2",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/14-mixed-propositions-return-q.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "14-mixed-propositions-return-q.stdout",
+      "stderr": "14-mixed-propositions-return-q.stderr",
+      "stdout_sha256": "e4fb7597190d80829e28dabed06be8905f57d53bef613ed344d83ce519a7919c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007496,
+      "passed": true
+    },
+    {
+      "name": "15-mixed-propositions-wrong-target",
+      "fixture": "试卷/首段/导出/fixtures/15-mixed-propositions-wrong-target.jsonl",
+      "input_sha256": "c9aa318add8a42d05c172bfad2740e3f2a8b147b606b626335a61531fea6b228",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/15-mixed-propositions-wrong-target.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "15-mixed-propositions-wrong-target.stdout",
+      "stderr": "15-mixed-propositions-wrong-target.stderr",
+      "stdout_sha256": "51003e50306d280bc9768e62c565d1b76b6d149d7f096616e2c9f0ee769edfdc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 18,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007323,
+      "passed": true
+    },
+    {
+      "name": "16-unbound-proof-variable",
+      "fixture": "试卷/首段/导出/fixtures/16-unbound-proof-variable.jsonl",
+      "input_sha256": "0ab1bdb0cc689b43432e7cd618111ae3c166e7bae80fe22cc5d0963880f36856",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/16-unbound-proof-variable.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "16-unbound-proof-variable.stdout",
+      "stderr": "16-unbound-proof-variable.stderr",
+      "stdout_sha256": "d7b5f514485e6e1ffb95d9f642ec6108fbc1f040aae38a0ce88799a613f860e6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005229,
+      "passed": true
+    },
+    {
+      "name": "17-wrong-binder-type",
+      "fixture": "试卷/首段/导出/fixtures/17-wrong-binder-type.jsonl",
+      "input_sha256": "3d62537d7e0a0150f7ec6e6ea19a1dda946c0ac752d843506159b55dd0b3328d",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/17-wrong-binder-type.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "17-wrong-binder-type.stdout",
+      "stderr": "17-wrong-binder-type.stderr",
+      "stdout_sha256": "b4872b0af3a9dfc6df58200c6f70fba273636fd247f5e9eba26cb60079ab1364",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005698,
+      "passed": true
+    },
+    {
+      "name": "18-second-declaration-invalid",
+      "fixture": "试卷/首段/导出/fixtures/18-second-declaration-invalid.jsonl",
+      "input_sha256": "1d955211b811bbc384347361dcef92fd85e73790a00efc9fa521135d3381bb84",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/18-second-declaration-invalid.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "18-second-declaration-invalid.stdout",
+      "stderr": "18-second-declaration-invalid.stderr",
+      "stdout_sha256": "d0846378a87a13f8ec78cde0a8a7f18c0dde31f1acdd5a072b9659c00a7e7d03",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 14,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006171,
+      "passed": true
+    },
+    {
+      "name": "19-two-declarations-valid",
+      "fixture": "试卷/首段/导出/fixtures/19-two-declarations-valid.jsonl",
+      "input_sha256": "7e6ae8cf61cc7bd313a64edaad6389dd6eed77ea66ec781c6a3c4eec876b4dfc",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/19-two-declarations-valid.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "19-two-declarations-valid.stdout",
+      "stderr": "19-two-declarations-valid.stderr",
+      "stdout_sha256": "377738cadbc4fff3e180826b6772d44bce92bc2dcbe0448aa529147fd3643edb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007913,
+      "passed": true
+    },
+    {
+      "name": "20-unbound-statement-variable",
+      "fixture": "试卷/首段/导出/fixtures/20-unbound-statement-variable.jsonl",
+      "input_sha256": "79d7741245d7f934cf14a71bd4602b3fb5b7d8a7cd1d0022606d139f45b7686d",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/20-unbound-statement-variable.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "20-unbound-statement-variable.stdout",
+      "stderr": "20-unbound-statement-variable.stderr",
+      "stdout_sha256": "cff0788c6cdbda0eb773050871d28a2e21f98488eee5874e00d900de137fbfb5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 9,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005189,
+      "passed": true
+    },
+    {
+      "name": "21-theorem-non-proposition",
+      "fixture": "试卷/首段/导出/fixtures/21-theorem-non-proposition.jsonl",
+      "input_sha256": "0aaead206d9b9c8d4f3a7619f0be9944e8bc7b6a7f7be2518b33d46c81ada91c",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/导出/fixtures/21-theorem-non-proposition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "21-theorem-non-proposition.stdout",
+      "stderr": "21-theorem-non-proposition.stderr",
+      "stdout_sha256": "55ee145959f3b420fd840867cbc1b3109b8397b840c8a28daa2de8de57601945",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "定理声明必须是命题（Sort0）",
+        "line": 8,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004881,
+      "passed": true
+    },
+    {
+      "name": "bool-expression-id",
+      "fixture": "试卷/首段/边界/bool-expression-id.jsonl",
+      "input_sha256": "31b781025cd122bfef2af3760a955d0383e0810c2ef4e79b0d993e08ef8707ce",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/bool-expression-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "bool-expression-id.stdout",
+      "stderr": "bool-expression-id.stderr",
+      "stdout_sha256": "6e38cb0806ffa8703d5cde11d68b48d82c1548cd749e724192f6c0e382a9b66c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004115,
+      "passed": true
+    },
+    {
+      "name": "fraction-expression-id",
+      "fixture": "试卷/首段/边界/fraction-expression-id.jsonl",
+      "input_sha256": "61ae2326e2ff92eeaa7dd1391ef943daa226989489728110f696bd8449b85944",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/fraction-expression-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "fraction-expression-id.stdout",
+      "stderr": "fraction-expression-id.stderr",
+      "stdout_sha256": "6e38cb0806ffa8703d5cde11d68b48d82c1548cd749e724192f6c0e382a9b66c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003979,
+      "passed": true
+    },
+    {
+      "name": "negative-expression-id",
+      "fixture": "试卷/首段/边界/negative-expression-id.jsonl",
+      "input_sha256": "94347f902142e83d0286dcaccd41f8d04ef4897af71c876df8ff765724410bbb",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/negative-expression-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "negative-expression-id.stdout",
+      "stderr": "negative-expression-id.stderr",
+      "stdout_sha256": "6e38cb0806ffa8703d5cde11d68b48d82c1548cd749e724192f6c0e382a9b66c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004036,
+      "passed": true
+    },
+    {
+      "name": "huge-expression-id",
+      "fixture": "试卷/首段/边界/huge-expression-id.jsonl",
+      "input_sha256": "3e61bb13a4cd435ccb53935976dc57509916209f50cb07599272835c73dcde00",
+      "expected": "incomplete",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/huge-expression-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "huge-expression-id.stdout",
+      "stderr": "huge-expression-id.stderr",
+      "stdout_sha256": "57656563d602e5eb62d03fce7fc6a2044caf98ac06f19ffcfe49a3c706553488",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "自然数字面超首段限额",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00433,
+      "passed": true
+    },
+    {
+      "name": "missing-name-prefix",
+      "fixture": "试卷/首段/边界/missing-name-prefix.jsonl",
+      "input_sha256": "3d671fc96f34ee5233ec9175c337288128a90345ea58077d1e40088f007eceff",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/missing-name-prefix.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "missing-name-prefix.stdout",
+      "stderr": "missing-name-prefix.stderr",
+      "stdout_sha256": "b37d71a70c0f7e281d3e82b13e718b7f552cd76a45c1985ba717e8fe1306aecb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称前缀未定义",
+        "line": 2,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003708,
+      "passed": true
+    },
+    {
+      "name": "self-name-prefix",
+      "fixture": "试卷/首段/边界/self-name-prefix.jsonl",
+      "input_sha256": "3bd78c85213f6addde7400f2bf8294a098bb9fa9bd2d14a06aeba4ac685dc4b8",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/self-name-prefix.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "self-name-prefix.stdout",
+      "stderr": "self-name-prefix.stderr",
+      "stdout_sha256": "b37d71a70c0f7e281d3e82b13e718b7f552cd76a45c1985ba717e8fe1306aecb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称前缀未定义",
+        "line": 2,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003506,
+      "passed": true
+    },
+    {
+      "name": "extra-name-field",
+      "fixture": "试卷/首段/边界/extra-name-field.jsonl",
+      "input_sha256": "4409903a5873146dbc1f0c82dbd07b73af06528d8e73f1060bfd611ad1c84e2c",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/extra-name-field.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "extra-name-field.stdout",
+      "stderr": "extra-name-field.stderr",
+      "stdout_sha256": "774de618eeba25c39099d057da19f5a99e5cbaa58a85dd12efdf53b4b4f6d59c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称记录字段不合",
+        "line": 2,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003655,
+      "passed": true
+    },
+    {
+      "name": "wrong-expression-body",
+      "fixture": "试卷/首段/边界/wrong-expression-body.jsonl",
+      "input_sha256": "6e76815bd0cc92df8a3d9f4f73638eeb68935d9750d4169475e2b2fecef5ff52",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/wrong-expression-body.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "wrong-expression-body.stdout",
+      "stderr": "wrong-expression-body.stderr",
+      "stdout_sha256": "eb28a37bd0a5f72d0a97ce26f7caf5e67d07dade36d9b6f36ba613f7be46c5fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "绑定体引用未定义",
+        "line": 8,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004397,
+      "passed": true
+    },
+    {
+      "name": "self-expression-body",
+      "fixture": "试卷/首段/边界/self-expression-body.jsonl",
+      "input_sha256": "3c76a242b5b7db0b83553a929f1b20e27c67f93c4f1f8fd25f792e590e5fa859",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/self-expression-body.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "self-expression-body.stdout",
+      "stderr": "self-expression-body.stderr",
+      "stdout_sha256": "eb28a37bd0a5f72d0a97ce26f7caf5e67d07dade36d9b6f36ba613f7be46c5fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "绑定体引用未定义",
+        "line": 8,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004629,
+      "passed": true
+    },
+    {
+      "name": "nonzero-sort-level",
+      "fixture": "试卷/首段/边界/nonzero-sort-level.jsonl",
+      "input_sha256": "eaaaa74ad4cf67c383b2231dfbc2cf7d66b524ec180f60ee8e8d10824375dc01",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/nonzero-sort-level.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "nonzero-sort-level.stdout",
+      "stderr": "nonzero-sort-level.stderr",
+      "stdout_sha256": "7403055b9a9f4019bf2e077133bdfd682e638e0cb9401a7951ac8b12a60beb5d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003982,
+      "passed": true
+    },
+    {
+      "name": "unknown-binder-info",
+      "fixture": "试卷/首段/边界/unknown-binder-info.jsonl",
+      "input_sha256": "1d88704bd9f59fedb739e0dfe93ecb857c11520f0647cd02aaeffa2c8e0fb636",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/unknown-binder-info.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "unknown-binder-info.stdout",
+      "stderr": "unknown-binder-info.stderr",
+      "stdout_sha256": "1a8d43c0e9cfdb2155d67cb3cc0a1d280b56a5dfc1f5e67d06fae5890c344c5e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "首段仅接default绑定记",
+        "line": 8,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00431,
+      "passed": true
+    },
+    {
+      "name": "wrong-binder-field-kind",
+      "fixture": "试卷/首段/边界/wrong-binder-field-kind.jsonl",
+      "input_sha256": "af346bc868da7d321c8f8fe86a5caa9a512c70219b5789a464b61c75543f9d33",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/wrong-binder-field-kind.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "wrong-binder-field-kind.stdout",
+      "stderr": "wrong-binder-field-kind.stderr",
+      "stdout_sha256": "9d49c34b72c1c10c683cc2787f7cf56219a386a7e0be4aa9cc47f10060a58489",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "绑定节点字段不合",
+        "line": 8,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005563,
+      "passed": true
+    },
+    {
+      "name": "missing-theorem-type",
+      "fixture": "试卷/首段/边界/missing-theorem-type.jsonl",
+      "input_sha256": "bb6bae51c6489edf56a664c23e06bdd966045999612cd63e28494e8e8353986b",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/missing-theorem-type.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "missing-theorem-type.stdout",
+      "stderr": "missing-theorem-type.stderr",
+      "stdout_sha256": "4dbdd067ff5b88716857cb09183b8eed834bb119c316f68ec4d445895a104d65",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006875,
+      "passed": true
+    },
+    {
+      "name": "unknown-theorem-expression",
+      "fixture": "试卷/首段/边界/unknown-theorem-expression.jsonl",
+      "input_sha256": "e9bc6b4c4345736bf80360225a649a588df7342f14203d2d04352686f859d356",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/unknown-theorem-expression.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "unknown-theorem-expression.stdout",
+      "stderr": "unknown-theorem-expression.stderr",
+      "stdout_sha256": "fc7f24c077e2005577d0245c91a1ab3bf35894c2615442ffadbeefc833b3e837",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明型引用未定义",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.0061,
+      "passed": true
+    },
+    {
+      "name": "theorem-level-parameters",
+      "fixture": "试卷/首段/边界/theorem-level-parameters.jsonl",
+      "input_sha256": "0dada10bc82e3232c0d86d4726fd312bb952a53f8113f8829f31adfe3aff9805",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/theorem-level-parameters.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "theorem-level-parameters.stdout",
+      "stderr": "theorem-level-parameters.stderr",
+      "stdout_sha256": "bb0d0950d5a2a1535b53bb14a0b5e4778f06d6bad64f3655a3e109ccb7a528e7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "层参数尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005166,
+      "passed": true
+    },
+    {
+      "name": "anonymous-theorem-name",
+      "fixture": "试卷/首段/边界/anonymous-theorem-name.jsonl",
+      "input_sha256": "590c360f4cb9942bbcf90a617899a952fe52922d6532b47dd1ad944c01bd06a1",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/anonymous-theorem-name.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "anonymous-theorem-name.stdout",
+      "stderr": "anonymous-theorem-name.stderr",
+      "stdout_sha256": "1abe35ebde4d685ad1d105459d1b60e68f1b25cc2b979085c9cc936b7a310c14",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明不可使用匿名根名",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006141,
+      "passed": true
+    },
+    {
+      "name": "unsupported-app",
+      "fixture": "试卷/首段/边界/unsupported-app.jsonl",
+      "input_sha256": "4a2d208b98ca87e94184bf024d2778306a4a0448db6ee845349fe1fa4a55e8a9",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/unsupported-app.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "unsupported-app.stdout",
+      "stderr": "unsupported-app.stderr",
+      "stdout_sha256": "7403055b9a9f4019bf2e077133bdfd682e638e0cb9401a7951ac8b12a60beb5d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004082,
+      "passed": true
+    },
+    {
+      "name": "duplicate-expression-id",
+      "fixture": "试卷/首段/边界/duplicate-expression-id.jsonl",
+      "input_sha256": "773bedfc3bebd346ebbaa2fd910d3a95c537f99c272fd02a287a082e13cff7ed",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/duplicate-expression-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "duplicate-expression-id.stdout",
+      "stderr": "duplicate-expression-id.stderr",
+      "stdout_sha256": "0a4ec7f2f91298503dd8672082f50e53e0261e832a225564b05e3c6849705956",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "表达式号重复",
+        "line": 7,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004094,
+      "passed": true
+    },
+    {
+      "name": "duplicate-name-id",
+      "fixture": "试卷/首段/边界/duplicate-name-id.jsonl",
+      "input_sha256": "126a2743c0332f19b242c68efd7df9951e4fca9397c8e8ebc3fe099dce947413",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/duplicate-name-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "duplicate-name-id.stdout",
+      "stderr": "duplicate-name-id.stderr",
+      "stdout_sha256": "6a6a22a25e670b31639ef7faff6c382e2d13159a83404ad21a28b77e9f02d968",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称号重复或改写根名",
+        "line": 3,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003975,
+      "passed": true
+    },
+    {
+      "name": "duplicate-theorem-name",
+      "fixture": "试卷/首段/边界/duplicate-theorem-name.jsonl",
+      "input_sha256": "a5a4ee6a8377cb97735c699fe6c8c4137eceaa4a7ab5766ef3dad52bb83f63b1",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/duplicate-theorem-name.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "duplicate-theorem-name.stdout",
+      "stderr": "duplicate-theorem-name.stderr",
+      "stdout_sha256": "279d1b1926ac9c285f65967e39a42de9a17f263503a0c12d33ec08c848e0ad75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006751,
+      "passed": true
+    },
+    {
+      "name": "duplicate-canonical-name",
+      "fixture": "试卷/首段/边界/duplicate-canonical-name.jsonl",
+      "input_sha256": "2536b9c9366224de11599eef2a1bec1c2401af20cae47e9d932ff8ae64297671",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/duplicate-canonical-name.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "duplicate-canonical-name.stdout",
+      "stderr": "duplicate-canonical-name.stderr",
+      "stdout_sha256": "0c2db12a4469fc59b12568a3911c5dbd9b80a66c7eb8ffbbea1fde95c2b8dc37",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007302,
+      "passed": true
+    },
+    {
+      "name": "repeated-meta",
+      "fixture": "试卷/首段/边界/repeated-meta.jsonl",
+      "input_sha256": "d9dadf47e7b79fa84859dd905e69d502abcb53d80c76d87a5c396d01bf41e4dc",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/repeated-meta.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "repeated-meta.stdout",
+      "stderr": "repeated-meta.stderr",
+      "stdout_sha256": "c19d693672a7593260d63d07abd9d2d49afdbad1c5daf1e967ee1442c640c470",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "meta只能出现于首行",
+        "line": 13,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006432,
+      "passed": true
+    },
+    {
+      "name": "unknown-format",
+      "fixture": "试卷/首段/边界/unknown-format.jsonl",
+      "input_sha256": "0c577bd4babad292f272508d16674346eff0aff681573d6a2c7baa0476221470",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/unknown-format.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "unknown-format.stdout",
+      "stderr": "unknown-format.stderr",
+      "stdout_sha256": "9aa88eb0cf6ba2d8cb312bf82160a952a02cb0b426da5c96b366b503709fedbb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "仅接 Export 3.1.0",
+        "line": 1,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003812,
+      "passed": true
+    },
+    {
+      "name": "missing-meta",
+      "fixture": "试卷/首段/边界/missing-meta.jsonl",
+      "input_sha256": "6cfb1e3832f7b52524c94820d909a9ae79439fe05e7a70be8af6a64bff9d66f3",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/missing-meta.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "missing-meta.stdout",
+      "stderr": "missing-meta.stderr",
+      "stdout_sha256": "bac660a4aefff7c7f3a81866d2741695bea59a10cdc265c61b206f4766a47b78",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "首行必须为唯一meta对象",
+        "line": 1,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003631,
+      "passed": true
+    },
+    {
+      "name": "no-theorem",
+      "fixture": "试卷/首段/边界/no-theorem.jsonl",
+      "input_sha256": "63fc52f9e1a67dcb627841f3422f1af3bf1284cf3ece86a89a4bfb60b50903ab",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/no-theorem.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "no-theorem.stdout",
+      "stderr": "no-theorem.stderr",
+      "stdout_sha256": "244ebd582b0f2255939dc14e8f3283c0626faaccaa0ab50c8c97a6474d245173",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "没有声明，不能报接受",
+        "line": 11,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006639,
+      "passed": true
+    },
+    {
+      "name": "empty",
+      "fixture": "试卷/首段/边界/empty.jsonl",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/empty.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "empty.stdout",
+      "stderr": "empty.stderr",
+      "stdout_sha256": "ea48ad655206e4d21e2f57093bcb04598abe553d068604bb32b7098380b4e392",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "没有声明，不能报接受",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.002988,
+      "passed": true
+    },
+    {
+      "name": "duplicate-json-key",
+      "fixture": "试卷/首段/边界/duplicate-json-key.jsonl",
+      "input_sha256": "138ed46b7d00e797c1a61a62c819cbb15712522bae188478a91b1aeb73cb5cfb",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/duplicate-json-key.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "duplicate-json-key.stdout",
+      "stderr": "duplicate-json-key.stderr",
+      "stdout_sha256": "61662617c97a19263eea44ec8066be3becbff0567808c9aa3578b1ad8a09f8f7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "对象出现重复键",
+        "line": 1,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003806,
+      "passed": true
+    },
+    {
+      "name": "trailing-json-garbage",
+      "fixture": "试卷/首段/边界/trailing-json-garbage.jsonl",
+      "input_sha256": "ca92c603d29d310a333c1ac238d034aac084f2d67e61cc2e54643696e3a8edb2",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/trailing-json-garbage.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "trailing-json-garbage.stdout",
+      "stderr": "trailing-json-garbage.stderr",
+      "stdout_sha256": "e92a8d8a154a01018873ff5e4390d377851adc0a659ae7b99c5c387db2b957e6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "完整 JSON 值后仍有尾随内容",
+        "line": 1,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003315,
+      "passed": true
+    },
+    {
+      "name": "middle-blank",
+      "fixture": "试卷/首段/边界/middle-blank.jsonl",
+      "input_sha256": "b71339c66a23712c1f5e97067014bb0c8995ef1a97351b9568400f8378698775",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/middle-blank.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "middle-blank.stdout",
+      "stderr": "middle-blank.stderr",
+      "stdout_sha256": "cc411e05ba1387e714058ad3a82b03c3229169ff74692c124e5c8012465b76e9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "没有声明，不能报接受",
+        "line": 2,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003683,
+      "passed": true
+    },
+    {
+      "name": "truncated-json",
+      "fixture": "试卷/首段/边界/truncated-json.jsonl",
+      "input_sha256": "700e2b26299a4c7992636c562fbf51885f2d9858ee4852769c92d44a94a0d119",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/truncated-json.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "truncated-json.stdout",
+      "stderr": "truncated-json.stderr",
+      "stdout_sha256": "eac9fa58060f292785545866eee52c74174845d3a2215d99e81a6ad2516eb41e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "此处需要 JSON 值",
+        "line": 1,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00319,
+      "passed": true
+    },
+    {
+      "name": "unsupported-level-record",
+      "fixture": "试卷/首段/边界/unsupported-level-record.jsonl",
+      "input_sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/unsupported-level-record.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "unsupported-level-record.stdout",
+      "stderr": "unsupported-level-record.stderr",
+      "stdout_sha256": "a40510103be89e44d018d7d01c78a764959a13077d17a76069625867c4153a4f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007561,
+      "passed": true
+    },
+    {
+      "name": "unpermitted-axiom",
+      "fixture": "试卷/首段/边界/unpermitted-axiom.jsonl",
+      "input_sha256": "8adfb9be0196214792e5c7e7844ef55cdefd4b8c75e6370cf82a26c92c8f3bcc",
+      "expected": "policy-rejected",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/unpermitted-axiom.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "unpermitted-axiom.stdout",
+      "stderr": "unpermitted-axiom.stderr",
+      "stdout_sha256": "71b59e014c1e155c98e74e11a3247790063dccc9386da93524332586c2d03a22",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005508,
+      "passed": true
+    },
+    {
+      "name": "file-size-limit",
+      "fixture": "试卷/首段/边界/file-size-limit.jsonl",
+      "input_sha256": "27cb03b898e978f2493818e414119edabc05246a6697a65ea42b21b682dc07d4",
+      "expected": "incomplete",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/file-size-limit.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "file-size-limit.stdout",
+      "stderr": "file-size-limit.stderr",
+      "stdout_sha256": "462c6d742fd0311a8aa3afa15b90df065f580103a648e766d4f28f66f33140b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "全文超262144字节限额；此检查在全文读取后",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.0032,
+      "passed": true
+    },
+    {
+      "name": "line-size-limit",
+      "fixture": "试卷/首段/边界/line-size-limit.jsonl",
+      "input_sha256": "cf0b57c6667ebba95631b5fc0c652a3af30c71170999cfef8f4b33453d62312a",
+      "expected": "incomplete",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/line-size-limit.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "line-size-limit.stdout",
+      "stderr": "line-size-limit.stderr",
+      "stdout_sha256": "890fdfa5a3323e67ea95a03386a250d918653994828f60394499b648c5996b53",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "JSON 原文超过 65536 字节",
+        "line": 1,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.629268,
+      "passed": true
+    },
+    {
+      "name": "expression-count-limit",
+      "fixture": "试卷/首段/边界/expression-count-limit.jsonl",
+      "input_sha256": "307c1fcf0eb337330a16565e28f33189fd6c0dad71fc1db656de01bf65042f3d",
+      "expected": "incomplete",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/expression-count-limit.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "expression-count-limit.stdout",
+      "stderr": "expression-count-limit.stderr",
+      "stdout_sha256": "0f45910c3bc902ffeb336a1bf89e14281f54591972aa8a886b11bdac4a048679",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "表达式节点超256",
+        "line": 261,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.047192,
+      "passed": true
+    },
+    {
+      "name": "expression-depth-limit",
+      "fixture": "试卷/首段/边界/expression-depth-limit.jsonl",
+      "input_sha256": "796bd5d9cad6f5dd2aa649ace3381809ee367e11df3a6cedc7259fcf5227ffcf",
+      "expected": "incomplete",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/expression-depth-limit.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "expression-depth-limit.stdout",
+      "stderr": "expression-depth-limit.stderr",
+      "stdout_sha256": "ba7efefc133dc951d3befdbd58017615e48e05aa74f121c57da4082c94b3771e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项深度超32",
+        "line": 37,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.015456,
+      "passed": true
+    },
+    {
+      "name": "expansion-size-limit",
+      "fixture": "试卷/首段/边界/expansion-size-limit.jsonl",
+      "input_sha256": "72c9abbbbd2f03cf8e7cf9a104af3c709fd6b5b533c9574cbae98ba4f7babaa6",
+      "expected": "incomplete",
+      "command": [
+        "<compiled-checker>",
+        "试卷/首段/边界/expansion-size-limit.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "expansion-size-limit.stdout",
+      "stderr": "expansion-size-limit.stderr",
+      "stdout_sha256": "eee232783f6ad6a0ce4ab1a29f863ef01d09cfa9e0e3d8b32712150ba6aa2961",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 17,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008148,
+      "passed": true
+    },
+    {
+      "name": "baseline-identity-unpermitted-axiom",
+      "fixture": "../baseline/fixtures/identity-unpermitted-axiom.jsonl",
+      "input_sha256": "8bcdfe56717f90522515eaccf3cc4848dd756cb2b8f5c387b99c8e62913900ad",
+      "expected": "policy-rejected",
+      "command": [
+        "<compiled-checker>",
+        "../baseline/fixtures/identity-unpermitted-axiom.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "baseline-identity-unpermitted-axiom.stdout",
+      "stderr": "baseline-identity-unpermitted-axiom.stderr",
+      "stdout_sha256": "bb5d7f9ea518b99321a23ce3b0e7075676f0d7e27fd08292e9ecca236821e36f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006397,
+      "passed": true
+    },
+    {
+      "name": "baseline-upstream-punit-prefix",
+      "fixture": "../baseline/fixtures/upstream-punit-prefix.jsonl",
+      "input_sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "../baseline/fixtures/upstream-punit-prefix.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "baseline-upstream-punit-prefix.stdout",
+      "stderr": "baseline-upstream-punit-prefix.stderr",
+      "stdout_sha256": "04e648e90d11fce4dc4412373d21142979e59497038f110df9662054e2711293",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "层参数或此层构造尚未支持",
+        "line": 4,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005134,
+      "passed": true
+    },
+    {
+      "name": "baseline-upstream-proj-from-prop",
+      "fixture": "../baseline/fixtures/upstream-proj-from-prop.jsonl",
+      "input_sha256": "5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "../baseline/fixtures/upstream-proj-from-prop.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "baseline-upstream-proj-from-prop.stdout",
+      "stderr": "baseline-upstream-proj-from-prop.stderr",
+      "stdout_sha256": "04e648e90d11fce4dc4412373d21142979e59497038f110df9662054e2711293",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "层参数或此层构造尚未支持",
+        "line": 4,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.011836,
+      "passed": true
+    },
+    {
+      "name": "v2-01-app-local-identity",
+      "fixture": "试卷/二段/导出/01-app-local-identity.jsonl",
+      "input_sha256": "d042c2f0e80d244db3520cd25aeee5bb84223b635321d70c729618ac82aaba16",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/01-app-local-identity.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-01-app-local-identity.stdout",
+      "stderr": "v2-01-app-local-identity.stderr",
+      "stdout_sha256": "8f178435eb118077dbf0c2e81943bfa442eebbce2b198b6f6720e70ff28dcbbe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006712,
+      "passed": true
+    },
+    {
+      "name": "v2-02-app-whole-identity",
+      "fixture": "试卷/二段/导出/02-app-whole-identity.jsonl",
+      "input_sha256": "36826f0da81729c968051fe5a8c259f711d9594ae16f967c9c1cfc5063bec624",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/02-app-whole-identity.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-02-app-whole-identity.stdout",
+      "stderr": "v2-02-app-whole-identity.stderr",
+      "stdout_sha256": "8f178435eb118077dbf0c2e81943bfa442eebbce2b198b6f6720e70ff28dcbbe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006755,
+      "passed": true
+    },
+    {
+      "name": "v2-03-app-two-arguments",
+      "fixture": "试卷/二段/导出/03-app-two-arguments.jsonl",
+      "input_sha256": "91bc44e755876c3100ebfc057d1aa6f3040e5380835deb9b55c4762970c5cfd6",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/03-app-two-arguments.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-03-app-two-arguments.stdout",
+      "stderr": "v2-03-app-two-arguments.stderr",
+      "stdout_sha256": "b4e48a5e984cfc51823383468fd00b3db9155e16a90a528a9b8e87cd05fca1b8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006599,
+      "passed": true
+    },
+    {
+      "name": "v2-04-app-not-function",
+      "fixture": "试卷/二段/导出/04-app-not-function.jsonl",
+      "input_sha256": "4fc9df919f3a7d3a930c2814dd62b532c867f20e74d567cc520500fe932f2de2",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/04-app-not-function.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-04-app-not-function.stdout",
+      "stderr": "v2-04-app-not-function.stderr",
+      "stdout_sha256": "95fb973d90de60d4be2a836ece0ab89b44708c23ba89d8b45ca46ac2c415cbc9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用的函数型不是Pi",
+        "line": 13,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005677,
+      "passed": true
+    },
+    {
+      "name": "v2-05-app-wrong-argument",
+      "fixture": "试卷/二段/导出/05-app-wrong-argument.jsonl",
+      "input_sha256": "aaf545649e0982cd889b69e42584c8fc9a7e70af2e0e10e36095437e456cde78",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/05-app-wrong-argument.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-05-app-wrong-argument.stdout",
+      "stderr": "v2-05-app-wrong-argument.stderr",
+      "stdout_sha256": "6d3ac12ab6d68ad8b970bbb2b62c8a15a1a07d5da8743504102d2ebae523d27f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 19,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006847,
+      "passed": true
+    },
+    {
+      "name": "v2-06-beta-avoid-capture",
+      "fixture": "试卷/二段/导出/06-beta-avoid-capture.jsonl",
+      "input_sha256": "7af7f3a1bc70433af97e1b9590b3babe9d649243ca7bddc7e577bcbe51928272",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/06-beta-avoid-capture.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-06-beta-avoid-capture.stdout",
+      "stderr": "v2-06-beta-avoid-capture.stderr",
+      "stdout_sha256": "4531a583c255a8412538d98b71f4458e8ce1eb2551d2d69c4a4693f0e0c50e41",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 25,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008427,
+      "passed": true
+    },
+    {
+      "name": "v2-07-beta-wrong-return",
+      "fixture": "试卷/二段/导出/07-beta-wrong-return.jsonl",
+      "input_sha256": "290330b654566083ecefb047ca56a9cb3ea8da9d63b34814d15bef992f55b34e",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/07-beta-wrong-return.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-07-beta-wrong-return.stdout",
+      "stderr": "v2-07-beta-wrong-return.stderr",
+      "stdout_sha256": "c9323c4863924b1a0a7a3c24989a204c5c482069ecccd872e2668a74f2603109",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 25,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008447,
+      "passed": true
+    },
+    {
+      "name": "v2-08-dependent-application",
+      "fixture": "试卷/二段/导出/08-dependent-application.jsonl",
+      "input_sha256": "f2e40853e41003c83d5f45580b4b0c1a9af59a06d88d740e3d27557c233aceeb",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/08-dependent-application.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-08-dependent-application.stdout",
+      "stderr": "v2-08-dependent-application.stderr",
+      "stdout_sha256": "5d2c8456df5c7f1dba7a535e1719c9780b457a7c1b15ab926c278dd37f055deb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 32,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.010159,
+      "passed": true
+    },
+    {
+      "name": "v2-09-dependent-wrong-argument",
+      "fixture": "试卷/二段/导出/09-dependent-wrong-argument.jsonl",
+      "input_sha256": "498bf8879025c2f0ad5732864ce6208ea04012200ca540fa40b241daf13bf150",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/09-dependent-wrong-argument.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-09-dependent-wrong-argument.stdout",
+      "stderr": "v2-09-dependent-wrong-argument.stderr",
+      "stdout_sha256": "9df3b113a3fa5adcd7480b112840928fb3a9df0b0bb77d735ba12f3af9c5ea3e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 36,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.010964,
+      "passed": true
+    },
+    {
+      "name": "v2-10-function-type-beta",
+      "fixture": "试卷/二段/导出/10-function-type-beta.jsonl",
+      "input_sha256": "befe9877f0ac44a2ed6736c7e418dac77aec3c79e398a5084bd008b8f92470e7",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/10-function-type-beta.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-10-function-type-beta.stdout",
+      "stderr": "v2-10-function-type-beta.stderr",
+      "stdout_sha256": "581564b40fde906cebb91def977ec6619cff44fdcf6666b23a9026b482fc0d18",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 22,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007751,
+      "passed": true
+    },
+    {
+      "name": "v2-11-theorem-type-beta",
+      "fixture": "试卷/二段/导出/11-theorem-type-beta.jsonl",
+      "input_sha256": "ab25164905079b6f669296a73ff8ee557d69721484d5a21445242078809a510b",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/11-theorem-type-beta.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-11-theorem-type-beta.stdout",
+      "stderr": "v2-11-theorem-type-beta.stderr",
+      "stdout_sha256": "8f178435eb118077dbf0c2e81943bfa442eebbce2b198b6f6720e70ff28dcbbe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006211,
+      "passed": true
+    },
+    {
+      "name": "v2-12-theorem-type-nested-beta",
+      "fixture": "试卷/二段/导出/12-theorem-type-nested-beta.jsonl",
+      "input_sha256": "cc923e1421473d00b3f4e943d3375051074f74bf66168310bae8858288d4672f",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/12-theorem-type-nested-beta.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-12-theorem-type-nested-beta.stdout",
+      "stderr": "v2-12-theorem-type-nested-beta.stderr",
+      "stdout_sha256": "e09278c21679e1782eefb7cbd1223a2b0f718d4085724dd136a964df143607e4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007063,
+      "passed": true
+    },
+    {
+      "name": "v2-13-bad-beta-type-argument",
+      "fixture": "试卷/二段/导出/13-bad-beta-type-argument.jsonl",
+      "input_sha256": "36cac79abec4fd4e98d8f7df6e0dcc5e8baeafc3199a19ddda4d5b90e8c6be0a",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/13-bad-beta-type-argument.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-13-bad-beta-type-argument.stdout",
+      "stderr": "v2-13-bad-beta-type-argument.stderr",
+      "stdout_sha256": "d9d70113e257ad87f25cf4cf0070f9945720ade1d2aeec701b09881939a6354b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005297,
+      "passed": true
+    },
+    {
+      "name": "v2-14-let-proof",
+      "fixture": "试卷/二段/导出/14-let-proof.jsonl",
+      "input_sha256": "d52570bbaa211ef4d0618b86d28916831f24a25b3f81768b40df6cd8332c8da9",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/14-let-proof.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-14-let-proof.stdout",
+      "stderr": "v2-14-let-proof.stderr",
+      "stdout_sha256": "7682d44843f1bef40c680af3f06a97a1db92704e0bef7c61300f57d69a0ffdcc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005758,
+      "passed": true
+    },
+    {
+      "name": "v2-15-let-unused-bad-value",
+      "fixture": "试卷/二段/导出/15-let-unused-bad-value.jsonl",
+      "input_sha256": "cfc671c01af1f722865c0ed2529f64427016cc1b95a7b530d3d4b7e6305b9971",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/15-let-unused-bad-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-15-let-unused-bad-value.stdout",
+      "stderr": "v2-15-let-unused-bad-value.stderr",
+      "stdout_sha256": "82f231ada632ed3f254ab0c3ed0c17d00e06b62c72c30d7d33656167c189741b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "Let值的类型不合",
+        "line": 18,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006614,
+      "passed": true
+    },
+    {
+      "name": "v2-16-let-annotation-not-type",
+      "fixture": "试卷/二段/导出/16-let-annotation-not-type.jsonl",
+      "input_sha256": "00526c3678cc2316c8c07a5c6050524591e6e81f7df175bdf733c06a9489538b",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/16-let-annotation-not-type.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-16-let-annotation-not-type.stdout",
+      "stderr": "v2-16-let-annotation-not-type.stderr",
+      "stdout_sha256": "00a78bd2b5f378ecb607c265a15129f6913a5ad6ff8320d03c6b88bf579ac563",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "绑定域不是类型",
+        "line": 16,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006474,
+      "passed": true
+    },
+    {
+      "name": "v2-17-let-unused-unbound-value",
+      "fixture": "试卷/二段/导出/17-let-unused-unbound-value.jsonl",
+      "input_sha256": "0be71b7ebca86b3d569287ff95c46408c7217ace9f65ed9bf7469a1b3bddc70c",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/17-let-unused-unbound-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-17-let-unused-unbound-value.stdout",
+      "stderr": "v2-17-let-unused-unbound-value.stderr",
+      "stdout_sha256": "fff7a4c4ca6d1dacc60d43dd8aee70451a045be71294adfcd56292fddf17aea8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 15,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006354,
+      "passed": true
+    },
+    {
+      "name": "v2-18-let-type-alias",
+      "fixture": "试卷/二段/导出/18-let-type-alias.jsonl",
+      "input_sha256": "2c3c2a43e91bd78c82f633d73c9cb559b088a3bc5e4b10e7020ffc55ecf6a803",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/18-let-type-alias.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-18-let-type-alias.stdout",
+      "stderr": "v2-18-let-type-alias.stderr",
+      "stdout_sha256": "b4e48a5e984cfc51823383468fd00b3db9155e16a90a528a9b8e87cd05fca1b8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007041,
+      "passed": true
+    },
+    {
+      "name": "v2-19-theorem-type-let",
+      "fixture": "试卷/二段/导出/19-theorem-type-let.jsonl",
+      "input_sha256": "76fde99ca04e38a9ea9cfb05bee16741ca77d9f1c557f3245de30a63db690db4",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/19-theorem-type-let.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-19-theorem-type-let.stdout",
+      "stderr": "v2-19-theorem-type-let.stderr",
+      "stdout_sha256": "7682d44843f1bef40c680af3f06a97a1db92704e0bef7c61300f57d69a0ffdcc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006525,
+      "passed": true
+    },
+    {
+      "name": "v2-20-let-function-application",
+      "fixture": "试卷/二段/导出/20-let-function-application.jsonl",
+      "input_sha256": "c0c05283653188fc86cb7fd177c240e9e6955ecd98fb00ea7fefa0911c089361",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/20-let-function-application.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-20-let-function-application.stdout",
+      "stderr": "v2-20-let-function-application.stderr",
+      "stdout_sha256": "e4fb7597190d80829e28dabed06be8905f57d53bef613ed344d83ce519a7919c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007754,
+      "passed": true
+    },
+    {
+      "name": "v2-21-let-avoid-capture",
+      "fixture": "试卷/二段/导出/21-let-avoid-capture.jsonl",
+      "input_sha256": "c69ebf6813ba57f6f70461329908673e4df4c189fa9926b64734730a3a949d25",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/21-let-avoid-capture.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-21-let-avoid-capture.stdout",
+      "stderr": "v2-21-let-avoid-capture.stderr",
+      "stdout_sha256": "4c8ceed982233260df0f63130c6dd711c26e02a1adeca4bc27095a76451a6e27",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008949,
+      "passed": true
+    },
+    {
+      "name": "v2-22-let-nondep-true-unused",
+      "fixture": "试卷/二段/导出/22-let-nondep-true-unused.jsonl",
+      "input_sha256": "b8db6a1a9b61cea70908e87a671263578ba4905e5700171500bc1a74b6183111",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/22-let-nondep-true-unused.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-22-let-nondep-true-unused.stdout",
+      "stderr": "v2-22-let-nondep-true-unused.stderr",
+      "stdout_sha256": "7682d44843f1bef40c680af3f06a97a1db92704e0bef7c61300f57d69a0ffdcc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00634,
+      "passed": true
+    },
+    {
+      "name": "v2-23-let-nested-alias-function",
+      "fixture": "试卷/二段/导出/23-let-nested-alias-function.jsonl",
+      "input_sha256": "178ac0d3d887ddaa8a267ff087233c719f5e39119fe0c70176868981c3474e86",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/23-let-nested-alias-function.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-23-let-nested-alias-function.stdout",
+      "stderr": "v2-23-let-nested-alias-function.stderr",
+      "stdout_sha256": "86877364631d5182d972d9745f7f7e2591b39ee7c49f4d50132c9ba8e10e7f75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 21,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008464,
+      "passed": true
+    },
+    {
+      "name": "v2-24-level-max-equality",
+      "fixture": "试卷/二段/导出/24-level-max-equality.jsonl",
+      "input_sha256": "1993ad56d585a693574a535ca51257a466b7508e7a927621329dbd67771fe8c0",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/24-level-max-equality.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-24-level-max-equality.stdout",
+      "stderr": "v2-24-level-max-equality.stderr",
+      "stdout_sha256": "a677f449cada892a35dc99bb2a2ec15f5147d9040074c00ff6fc7a573a312470",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.009567,
+      "passed": true
+    },
+    {
+      "name": "v2-25-level-imax-zero",
+      "fixture": "试卷/二段/导出/25-level-imax-zero.jsonl",
+      "input_sha256": "b569f52fd82ea722b725b74da5d9789844e48514a89b4f52c351a1b3f009f6c5",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/25-level-imax-zero.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-25-level-imax-zero.stdout",
+      "stderr": "v2-25-level-imax-zero.stderr",
+      "stdout_sha256": "8f178435eb118077dbf0c2e81943bfa442eebbce2b198b6f6720e70ff28dcbbe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00634,
+      "passed": true
+    },
+    {
+      "name": "v2-26-level-imax-positive",
+      "fixture": "试卷/二段/导出/26-level-imax-positive.jsonl",
+      "input_sha256": "e9b025a60c015ea78d3ed83378bfe72c497e3d51ccbc826445fef013a117c0b4",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/26-level-imax-positive.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-26-level-imax-positive.stdout",
+      "stderr": "v2-26-level-imax-positive.stderr",
+      "stdout_sha256": "fdac47a3efd0338cf61b55467f41958ce16685f6004ed0a5cdd150edbcc297c1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 28,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.009629,
+      "passed": true
+    },
+    {
+      "name": "v2-27-level-mismatch",
+      "fixture": "试卷/二段/导出/27-level-mismatch.jsonl",
+      "input_sha256": "621b39bbd8cd6e0790b05991a52b7cefe0b4e01372a24aa05ded03ee36b9ea77",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/27-level-mismatch.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-27-level-mismatch.stdout",
+      "stderr": "v2-27-level-mismatch.stderr",
+      "stdout_sha256": "d7e67648f5685d25e67eeb44200b8cd46c68d4e47eda6d242f8e44dd98188dfd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 27,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00948,
+      "passed": true
+    },
+    {
+      "name": "v2-28-level-imax-wrong-domain",
+      "fixture": "试卷/二段/导出/28-level-imax-wrong-domain.jsonl",
+      "input_sha256": "df5249b73d274413eee5c8e354e4ef338335a19fcafe435e3429730556681c55",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/28-level-imax-wrong-domain.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-28-level-imax-wrong-domain.stdout",
+      "stderr": "v2-28-level-imax-wrong-domain.stderr",
+      "stdout_sha256": "b8148f051eefdb139c1997abf527dc61ee0a5d0eee298bcf10f8665169dbffd8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 15,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006286,
+      "passed": true
+    },
+    {
+      "name": "v2-29-second-declaration-bad",
+      "fixture": "试卷/二段/导出/29-second-declaration-bad.jsonl",
+      "input_sha256": "4353547beecdb1d7789896321a2ac2f8790c9d685cae320460a2bed1cba725b7",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/29-second-declaration-bad.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-29-second-declaration-bad.stdout",
+      "stderr": "v2-29-second-declaration-bad.stderr",
+      "stdout_sha256": "d2d6fe16359061ad304f83efde5f122e07c0bfd6edb72f633184cc5f3b9d68b2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用的函数型不是Pi",
+        "line": 20,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.0086,
+      "passed": true
+    },
+    {
+      "name": "v2-30-two-declarations-good",
+      "fixture": "试卷/二段/导出/30-two-declarations-good.jsonl",
+      "input_sha256": "5ad2a34dcd964f3f3d8ef2d2b2daa7cc448ee572cfebb62fc1a019028d20c925",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/30-two-declarations-good.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-30-two-declarations-good.stdout",
+      "stderr": "v2-30-two-declarations-good.stderr",
+      "stdout_sha256": "377738cadbc4fff3e180826b6772d44bce92bc2dcbe0448aa529147fd3643edb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008681,
+      "passed": true
+    },
+    {
+      "name": "v2-31-proof-irrelevance",
+      "fixture": "试卷/二段/导出/31-proof-irrelevance.jsonl",
+      "input_sha256": "bd29c859e9c2dab41523137fe3d79f177eae1505c03a62a860102e023d82e2cd",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/31-proof-irrelevance.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-31-proof-irrelevance.stdout",
+      "stderr": "v2-31-proof-irrelevance.stderr",
+      "stdout_sha256": "a677f449cada892a35dc99bb2a2ec15f5147d9040074c00ff6fc7a573a312470",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.010074,
+      "passed": true
+    },
+    {
+      "name": "v2-32-function-eta",
+      "fixture": "试卷/二段/导出/32-function-eta.jsonl",
+      "input_sha256": "e49a90bffcb4f18844e05aefacea22d3c9dc9ab4a6f4f06c5c9377f89d994f49",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/32-function-eta.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-32-function-eta.stdout",
+      "stderr": "v2-32-function-eta.stderr",
+      "stdout_sha256": "fcb061d3a169b33356919e554d5425dbf3b246474b562a42ce7dff5291b8f056",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 30,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.011095,
+      "passed": true
+    },
+    {
+      "name": "v2-33-app-forward-reference",
+      "fixture": "试卷/二段/导出/33-app-forward-reference.jsonl",
+      "input_sha256": "06be4efaf31b7b8f55595a76666d78248aac2ff4e3d5bbebf2892f1744e28ede",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/33-app-forward-reference.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-33-app-forward-reference.stdout",
+      "stderr": "v2-33-app-forward-reference.stderr",
+      "stdout_sha256": "d5fe1471f1303919e5735d80775619a59255ccc6bc1fe9123231e9d40afbfe7f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005341,
+      "passed": true
+    },
+    {
+      "name": "v2-34-let-forward-reference",
+      "fixture": "试卷/二段/导出/34-let-forward-reference.jsonl",
+      "input_sha256": "409498f79e3a0e2c2ff5f8d84dd959f098c64574a2fc7c5945017cece97968fa",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/34-let-forward-reference.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-34-let-forward-reference.stdout",
+      "stderr": "v2-34-let-forward-reference.stderr",
+      "stdout_sha256": "8bdf3d990fab27536e1f82af2d8f7670155151e4e4f11502abcc03d7c2fdcb6b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 11,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005006,
+      "passed": true
+    },
+    {
+      "name": "v2-35-let-alias-direct-lambda-application",
+      "fixture": "试卷/二段/导出/35-let-alias-direct-lambda-application.jsonl",
+      "input_sha256": "b9d3ecee0dd3dac5ccbf8f28ee24bc534fea4b08b4c7311fe0d4bd6642f58b14",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/导出/35-let-alias-direct-lambda-application.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-35-let-alias-direct-lambda-application.stdout",
+      "stderr": "v2-35-let-alias-direct-lambda-application.stderr",
+      "stdout_sha256": "d3d2899b023bf40b0cab74fd5ca9508eca99c6f6690074bf5daec9da60029b5e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006508,
+      "passed": true
+    },
+    {
+      "name": "v2-level-succ-unused",
+      "fixture": "试卷/二段/边界/level-succ-unused.jsonl",
+      "input_sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-succ-unused.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-succ-unused.stdout",
+      "stderr": "v2-level-succ-unused.stderr",
+      "stdout_sha256": "a40510103be89e44d018d7d01c78a764959a13077d17a76069625867c4153a4f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005368,
+      "passed": true
+    },
+    {
+      "name": "v2-level-duplicate-zero",
+      "fixture": "试卷/二段/边界/level-duplicate-zero.jsonl",
+      "input_sha256": "c3cfe498956edc8bc1c8e64e1450926a4008772932b477058e57a81a02965983",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-duplicate-zero.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-duplicate-zero.stdout",
+      "stderr": "v2-level-duplicate-zero.stderr",
+      "stdout_sha256": "46d43fa0c8fd4c149a2be0d79dfd7b20618ea2c77ea4f1b1521c8e08e787b3c7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层号重复或改写隐含零层",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003912,
+      "passed": true
+    },
+    {
+      "name": "v2-level-duplicate-id",
+      "fixture": "试卷/二段/边界/level-duplicate-id.jsonl",
+      "input_sha256": "a2ba2c63cc9d8533597f6ba538f1e84319c602cd7dc2c0a56c8cfca3681af859",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-duplicate-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-duplicate-id.stdout",
+      "stderr": "v2-level-duplicate-id.stderr",
+      "stdout_sha256": "310a8061b91f32a0ec8a89bebfd5586586ba782f861824b4fe4105bd372239bd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层号重复或改写隐含零层",
+        "line": 6,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003852,
+      "passed": true
+    },
+    {
+      "name": "v2-level-self",
+      "fixture": "试卷/二段/边界/level-self.jsonl",
+      "input_sha256": "fec21f929e3b3a937ae2732f9621dfa57332c2a59528c064ff016c9edce07eb7",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-self.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-self.stdout",
+      "stderr": "v2-level-self.stderr",
+      "stdout_sha256": "7403055b9a9f4019bf2e077133bdfd682e638e0cb9401a7951ac8b12a60beb5d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004006,
+      "passed": true
+    },
+    {
+      "name": "v2-level-missing",
+      "fixture": "试卷/二段/边界/level-missing.jsonl",
+      "input_sha256": "0e4ef5a4041589ed6314d685f0124da1985b588d6233f9443865630466e10041",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-missing.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-missing.stdout",
+      "stderr": "v2-level-missing.stderr",
+      "stdout_sha256": "7403055b9a9f4019bf2e077133bdfd682e638e0cb9401a7951ac8b12a60beb5d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003897,
+      "passed": true
+    },
+    {
+      "name": "v2-level-bool-id",
+      "fixture": "试卷/二段/边界/level-bool-id.jsonl",
+      "input_sha256": "147079c48c21a149395c001b6c46737c760a1a1e11b9fb853a539c7fb459988e",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-bool-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-bool-id.stdout",
+      "stderr": "v2-level-bool-id.stderr",
+      "stdout_sha256": "6e38cb0806ffa8703d5cde11d68b48d82c1548cd749e724192f6c0e382a9b66c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003855,
+      "passed": true
+    },
+    {
+      "name": "v2-level-float-ref",
+      "fixture": "试卷/二段/边界/level-float-ref.jsonl",
+      "input_sha256": "68f5b23c83d12cb033774ceee7aa5858eb02f9f2dff714a0473301c2c67acb28",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-float-ref.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-float-ref.stdout",
+      "stderr": "v2-level-float-ref.stderr",
+      "stdout_sha256": "6e38cb0806ffa8703d5cde11d68b48d82c1548cd749e724192f6c0e382a9b66c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003913,
+      "passed": true
+    },
+    {
+      "name": "v2-level-bool-ref",
+      "fixture": "试卷/二段/边界/level-bool-ref.jsonl",
+      "input_sha256": "66455303251e02e6a2419e9d763eaa2ff41a8b054cc6f82fa58987dda7d31ba1",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-bool-ref.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-bool-ref.stdout",
+      "stderr": "v2-level-bool-ref.stderr",
+      "stdout_sha256": "6e38cb0806ffa8703d5cde11d68b48d82c1548cd749e724192f6c0e382a9b66c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003953,
+      "passed": true
+    },
+    {
+      "name": "v2-level-max-short",
+      "fixture": "试卷/二段/边界/level-max-short.jsonl",
+      "input_sha256": "2b1476a535463d814e6ac23acadb3d7a7962f92ef0c324a96fc4a54512742853",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-max-short.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-max-short.stdout",
+      "stderr": "v2-level-max-short.stderr",
+      "stdout_sha256": "321056a486882851152d8d81257a5b37fef3394dee6a89299a2384b96beff780",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003752,
+      "passed": true
+    },
+    {
+      "name": "v2-level-imax-long",
+      "fixture": "试卷/二段/边界/level-imax-long.jsonl",
+      "input_sha256": "e840b8f1c83004b935c937dcf1f1ebc82993d5b43d42419f78def90dbee983d3",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-imax-long.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-imax-long.stdout",
+      "stderr": "v2-level-imax-long.stderr",
+      "stdout_sha256": "321056a486882851152d8d81257a5b37fef3394dee6a89299a2384b96beff780",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003888,
+      "passed": true
+    },
+    {
+      "name": "v2-level-max-not-array",
+      "fixture": "试卷/二段/边界/level-max-not-array.jsonl",
+      "input_sha256": "5d833e14de3a86843190c2edfe39f968b4d68a975cc49f3d1df5759409563153",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-max-not-array.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-max-not-array.stdout",
+      "stderr": "v2-level-max-not-array.stderr",
+      "stdout_sha256": "052d56fbce267857b8abf1efd1bfd0d010ddcf30750de1171402b6f204d753e4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax需要两项层号列",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00388,
+      "passed": true
+    },
+    {
+      "name": "v2-level-two-tags",
+      "fixture": "试卷/二段/边界/level-two-tags.jsonl",
+      "input_sha256": "f211e438329d2a81b371a26971ac3b917f205d37313e6816179ed93438311fdb",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-two-tags.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-two-tags.stdout",
+      "stderr": "v2-level-two-tags.stderr",
+      "stdout_sha256": "b7d3d6de8a11f6c38a48c7d99da958a372791dcf039acacf3d1bf0f1b6619851",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层记录须恰有il和一种层构造",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003842,
+      "passed": true
+    },
+    {
+      "name": "v2-level-parameter",
+      "fixture": "试卷/二段/边界/level-parameter.jsonl",
+      "input_sha256": "26f901a3e98f5732167ffcd74dc2cb02b5cde71f87d6389a2a925f14eeb52a1b",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-parameter.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-parameter.stdout",
+      "stderr": "v2-level-parameter.stderr",
+      "stdout_sha256": "719905a51aec5659e661602388331d34cad40a16e9c52558721861417dff04ed",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "层参数或此层构造尚未支持",
+        "line": 5,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003885,
+      "passed": true
+    },
+    {
+      "name": "v2-level-33",
+      "fixture": "试卷/二段/边界/level-33.jsonl",
+      "input_sha256": "9ccded41260a899aa9c840c410e9fe3fca8f9411a7c5efe7f24298492786dbb4",
+      "expected": "incomplete",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-33.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-33.stdout",
+      "stderr": "v2-level-33.stderr",
+      "stdout_sha256": "663a239f1701a0981ba54af83c20d9fac3bc10be338080dfca6834d089682958",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "具体宇宙层超32",
+        "line": 37,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007784,
+      "passed": true
+    },
+    {
+      "name": "v2-level-record-257",
+      "fixture": "试卷/二段/边界/level-record-257.jsonl",
+      "input_sha256": "924468de2855d5572a2f4dff88216583680c322e78303613448051f3e466c526",
+      "expected": "incomplete",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/level-record-257.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-level-record-257.stdout",
+      "stderr": "v2-level-record-257.stderr",
+      "stdout_sha256": "27f1cb10cfcbb8a636cceb2f04811ec8603dfd2b8f876e14e6f80c5f2fd9d340",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "层记录超256",
+        "line": 261,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.055844,
+      "passed": true
+    },
+    {
+      "name": "v2-app-missing-arg",
+      "fixture": "试卷/二段/边界/app-missing-arg.jsonl",
+      "input_sha256": "32ba0f9291f10246ad29b3d881256a960486d87a877996ecb2e7e77caafa4ecb",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/app-missing-arg.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-app-missing-arg.stdout",
+      "stderr": "v2-app-missing-arg.stderr",
+      "stdout_sha256": "31d0a2640a44cbf72f5091e0b71cd95c896f1a1d5511bb8748e6c4dca0073428",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005235,
+      "passed": true
+    },
+    {
+      "name": "v2-app-extra-field",
+      "fixture": "试卷/二段/边界/app-extra-field.jsonl",
+      "input_sha256": "358dc2459e27eabed709e3148327b9b8ed3bd9dc1e935d7d43ed97f07f651299",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/app-extra-field.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-app-extra-field.stdout",
+      "stderr": "v2-app-extra-field.stderr",
+      "stdout_sha256": "31d0a2640a44cbf72f5091e0b71cd95c896f1a1d5511bb8748e6c4dca0073428",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005212,
+      "passed": true
+    },
+    {
+      "name": "v2-app-bool-fn",
+      "fixture": "试卷/二段/边界/app-bool-fn.jsonl",
+      "input_sha256": "743dc0b8e856087aee01f55d998e6ead8fd82af579678062094e369899ad93f8",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/app-bool-fn.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-app-bool-fn.stdout",
+      "stderr": "v2-app-bool-fn.stderr",
+      "stdout_sha256": "31d0a2640a44cbf72f5091e0b71cd95c896f1a1d5511bb8748e6c4dca0073428",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00521,
+      "passed": true
+    },
+    {
+      "name": "v2-app-self-fn",
+      "fixture": "试卷/二段/边界/app-self-fn.jsonl",
+      "input_sha256": "7d842c2aa3d5c8c29ae97d1461c23353d7667f28931707115301eb6c96865641",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/app-self-fn.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-app-self-fn.stdout",
+      "stderr": "v2-app-self-fn.stderr",
+      "stdout_sha256": "d5fe1471f1303919e5735d80775619a59255ccc6bc1fe9123231e9d40afbfe7f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005238,
+      "passed": true
+    },
+    {
+      "name": "v2-let-missing-nondep",
+      "fixture": "试卷/二段/边界/let-missing-nondep.jsonl",
+      "input_sha256": "4488d2a5de91b0046e986bf6d3a36af4f06b9be692847b695d8f71c7663b8475",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/let-missing-nondep.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-let-missing-nondep.stdout",
+      "stderr": "v2-let-missing-nondep.stderr",
+      "stdout_sha256": "3bd7f441377cd56449ab36729a58f61986263521bf2c26a831c728663220a2ad",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005147,
+      "passed": true
+    },
+    {
+      "name": "v2-let-nondep-number",
+      "fixture": "试卷/二段/边界/let-nondep-number.jsonl",
+      "input_sha256": "e1cf237ef61ede55a17b0230486298bfd3a52063faf23bff9bdc9f5cbd576237",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/let-nondep-number.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-let-nondep-number.stdout",
+      "stderr": "v2-let-nondep-number.stderr",
+      "stdout_sha256": "3bd7f441377cd56449ab36729a58f61986263521bf2c26a831c728663220a2ad",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005127,
+      "passed": true
+    },
+    {
+      "name": "v2-let-unknown-name",
+      "fixture": "试卷/二段/边界/let-unknown-name.jsonl",
+      "input_sha256": "b31a960c629dffb0619abec9b2596e803c4741e2456afe273546c499b86b23a9",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/let-unknown-name.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-let-unknown-name.stdout",
+      "stderr": "v2-let-unknown-name.stderr",
+      "stdout_sha256": "d5fe1471f1303919e5735d80775619a59255ccc6bc1fe9123231e9d40afbfe7f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005091,
+      "passed": true
+    },
+    {
+      "name": "v2-let-self-body",
+      "fixture": "试卷/二段/边界/let-self-body.jsonl",
+      "input_sha256": "78db0e8b5cca5a700edee0d33091f58e6eb913717533dfe1cc022eab2fadba50",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/let-self-body.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-let-self-body.stdout",
+      "stderr": "v2-let-self-body.stderr",
+      "stdout_sha256": "d5fe1471f1303919e5735d80775619a59255ccc6bc1fe9123231e9d40afbfe7f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005273,
+      "passed": true
+    },
+    {
+      "name": "v2-let-extra-field",
+      "fixture": "试卷/二段/边界/let-extra-field.jsonl",
+      "input_sha256": "38440ffdc6580b9e4329774854858da937eed19f0c9d2fd4574c5dcd0266b3ba",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/let-extra-field.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-let-extra-field.stdout",
+      "stderr": "v2-let-extra-field.stderr",
+      "stdout_sha256": "3bd7f441377cd56449ab36729a58f61986263521bf2c26a831c728663220a2ad",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005328,
+      "passed": true
+    },
+    {
+      "name": "v2-mixed-il-ie",
+      "fixture": "试卷/二段/边界/mixed-il-ie.jsonl",
+      "input_sha256": "3b4456bdf84dc22416b9164961b62b60aa11adf8f78d3dea5fe8476661eb7c57",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/mixed-il-ie.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-mixed-il-ie.stdout",
+      "stderr": "v2-mixed-il-ie.stderr",
+      "stdout_sha256": "4b5350e28788d263490993d2351b1d0f33d712c3aa6e929cbd8158291770ce3b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 6,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003883,
+      "passed": true
+    },
+    {
+      "name": "v2-mixed-il-app",
+      "fixture": "试卷/二段/边界/mixed-il-app.jsonl",
+      "input_sha256": "15ab284fe9f82ffa1620197ef3a827af4359c47b7d5bae42c2a24761558d6e35",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/mixed-il-app.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-mixed-il-app.stdout",
+      "stderr": "v2-mixed-il-app.stderr",
+      "stdout_sha256": "2a75ed1e30570f5b4e618efda545631b0749ff1ee0d1cf4d8eeabb89c2e8c67b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层记录混入别家的载荷",
+        "line": 6,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003929,
+      "passed": true
+    },
+    {
+      "name": "v2-mixed-ie-succ",
+      "fixture": "试卷/二段/边界/mixed-ie-succ.jsonl",
+      "input_sha256": "b62dcc93638244cdbc61e3e975a230048d80fd159b6feb6544095182922a10bf",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/mixed-ie-succ.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-mixed-ie-succ.stdout",
+      "stderr": "v2-mixed-ie-succ.stderr",
+      "stdout_sha256": "278c2c4d78c0cf520fcb5ef0184a8d3402414ea243022dddd2f16dbd884c0f46",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "表达式记录混入别家的载荷",
+        "line": 6,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003958,
+      "passed": true
+    },
+    {
+      "name": "v2-mixed-ie-in",
+      "fixture": "试卷/二段/边界/mixed-ie-in.jsonl",
+      "input_sha256": "87d86d6925b6541d76dbb84cb344eebc418d50e7ef186bfca12e74a21033a91f",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/mixed-ie-in.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-mixed-ie-in.stdout",
+      "stderr": "v2-mixed-ie-in.stderr",
+      "stdout_sha256": "4b5350e28788d263490993d2351b1d0f33d712c3aa6e929cbd8158291770ce3b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 6,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003824,
+      "passed": true
+    },
+    {
+      "name": "v2-missing-il-succ",
+      "fixture": "试卷/二段/边界/missing-il-succ.jsonl",
+      "input_sha256": "0cf242d811ab6f0ec78994593cfe968d89e3c7e825444eab2143c14f50c2a382",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/二段/边界/missing-il-succ.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "v2-missing-il-succ.stdout",
+      "stderr": "v2-missing-il-succ.stderr",
+      "stdout_sha256": "4b5350e28788d263490993d2351b1d0f33d712c3aa6e929cbd8158291770ce3b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 6,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.003735,
+      "passed": true
+    },
+    {
+      "name": "const-01-definition-proof-reference",
+      "fixture": "试卷/三段/导出/01-definition-proof-reference.jsonl",
+      "input_sha256": "f5dad800777e610ce780598f6dd9e673ee11698b1d3c8fdade32c34dceac6a99",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/01-definition-proof-reference.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-01-definition-proof-reference.stdout",
+      "stderr": "const-01-definition-proof-reference.stderr",
+      "stdout_sha256": "968598a352e941bf24aed648ace66cc048962c12d21491aa6fbef8b7eb490460",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005865,
+      "passed": true
+    },
+    {
+      "name": "const-02-definition-type-alias",
+      "fixture": "试卷/三段/导出/02-definition-type-alias.jsonl",
+      "input_sha256": "338a6dc0e13a27f0e24aba21dd28943b491b95cb337f5d5b339342c8afdf200e",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/02-definition-type-alias.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-02-definition-type-alias.stdout",
+      "stderr": "const-02-definition-type-alias.stderr",
+      "stdout_sha256": "c21359279f942f4e9d903c565715d70bd45651c58ff9b5a7d072da865385ad22",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006221,
+      "passed": true
+    },
+    {
+      "name": "const-03-proposition-alias",
+      "fixture": "试卷/三段/导出/03-proposition-alias.jsonl",
+      "input_sha256": "129892f7bf5100cd367b7ed5c14054b4820b5f3d7edd8aff322959cf440ae542",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/03-proposition-alias.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-03-proposition-alias.stdout",
+      "stderr": "const-03-proposition-alias.stderr",
+      "stdout_sha256": "968598a352e941bf24aed648ace66cc048962c12d21491aa6fbef8b7eb490460",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006105,
+      "passed": true
+    },
+    {
+      "name": "const-04-theorem-reference",
+      "fixture": "试卷/三段/导出/04-theorem-reference.jsonl",
+      "input_sha256": "4e6ecf68ee7f3f4b99a28c28abd3ecccfe0d40b5c7b123c0e24e9a71f18aa6cb",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/04-theorem-reference.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-04-theorem-reference.stdout",
+      "stderr": "const-04-theorem-reference.stderr",
+      "stdout_sha256": "968598a352e941bf24aed648ace66cc048962c12d21491aa6fbef8b7eb490460",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005938,
+      "passed": true
+    },
+    {
+      "name": "const-05-theorem-application",
+      "fixture": "试卷/三段/导出/05-theorem-application.jsonl",
+      "input_sha256": "05e60278a734e2d4e2fbe6480686a8480bc1785ff227c72e6c398cee3cbd7c79",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/05-theorem-application.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-05-theorem-application.stdout",
+      "stderr": "const-05-theorem-application.stderr",
+      "stdout_sha256": "fc314f68227a80d2e15d6947451b9166a9433fcad4a15a96de4cc820c4305795",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007685,
+      "passed": true
+    },
+    {
+      "name": "const-06-definition-function-application",
+      "fixture": "试卷/三段/导出/06-definition-function-application.jsonl",
+      "input_sha256": "ce7bacf94136cc17c5f131ef0be45964ed61565fe63b2fd183a6f7230959d755",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/06-definition-function-application.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-06-definition-function-application.stdout",
+      "stderr": "const-06-definition-function-application.stderr",
+      "stdout_sha256": "fc314f68227a80d2e15d6947451b9166a9433fcad4a15a96de4cc820c4305795",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007765,
+      "passed": true
+    },
+    {
+      "name": "const-07-type-alias-chain",
+      "fixture": "试卷/三段/导出/07-type-alias-chain.jsonl",
+      "input_sha256": "92d451c4600135fce5b85bc1371fbdcba18431336ce78dd1bcef4f7ba1acd366",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/07-type-alias-chain.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-07-type-alias-chain.stdout",
+      "stderr": "const-07-type-alias-chain.stderr",
+      "stdout_sha256": "96f34ef2ceb876c32c0d2d058f38a6639d43f10f9c54f6f414dc65a7ec7e88f7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 38,
+        "checked": 9,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.013094,
+      "passed": true
+    },
+    {
+      "name": "const-08-theorem-chain",
+      "fixture": "试卷/三段/导出/08-theorem-chain.jsonl",
+      "input_sha256": "11c047277f999f2899966b4ad580d03e401c449dba1f3e3605cb2684516a4ded",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/08-theorem-chain.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-08-theorem-chain.stdout",
+      "stderr": "const-08-theorem-chain.stderr",
+      "stdout_sha256": "4fb8dbb594ae501b71feff3c43fa9ca1cf37c7e48784d20f83d5208e18283953",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 33,
+        "checked": 8,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.010808,
+      "passed": true
+    },
+    {
+      "name": "const-09-prefix-names",
+      "fixture": "试卷/三段/导出/09-prefix-names.jsonl",
+      "input_sha256": "2bf45ced7084326aacf800d1f52b1514f62e626105cee8c9ac9a09789f3d9dcb",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/09-prefix-names.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-09-prefix-names.stdout",
+      "stderr": "const-09-prefix-names.stderr",
+      "stdout_sha256": "29b239fb74306dbaa73785bf32498e8e8567060ba39e0206e2f1cb72cb45340b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 3,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007575,
+      "passed": true
+    },
+    {
+      "name": "const-10-dot-name-not-path",
+      "fixture": "试卷/三段/导出/10-dot-name-not-path.jsonl",
+      "input_sha256": "c101c9f877370e77a7b1ec8bdd99fdfeb09c62e427acc25fcb2ee33062921778",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/10-dot-name-not-path.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-10-dot-name-not-path.stdout",
+      "stderr": "const-10-dot-name-not-path.stderr",
+      "stdout_sha256": "97d81c4e3bfbb7a6fc8e2efecf6e3610787459782eed6304486829ecefcb653f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 3,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007396,
+      "passed": true
+    },
+    {
+      "name": "const-11-unicode-constant-name",
+      "fixture": "试卷/三段/导出/11-unicode-constant-name.jsonl",
+      "input_sha256": "6af51c4978f9a234959501c6cc2c10e5bcdefd1ef9d93ec266f589c315582e18",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/11-unicode-constant-name.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-11-unicode-constant-name.stdout",
+      "stderr": "const-11-unicode-constant-name.stderr",
+      "stdout_sha256": "c21359279f942f4e9d903c565715d70bd45651c58ff9b5a7d072da865385ad22",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007386,
+      "passed": true
+    },
+    {
+      "name": "const-12-empty-name-component",
+      "fixture": "试卷/三段/导出/12-empty-name-component.jsonl",
+      "input_sha256": "c64eddbf74a7f17fb71050eb159d90f8d7dd33e0180d0f2d2de265b5ad3b61ac",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/12-empty-name-component.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-12-empty-name-component.stdout",
+      "stderr": "const-12-empty-name-component.stderr",
+      "stdout_sha256": "968598a352e941bf24aed648ace66cc048962c12d21491aa6fbef8b7eb490460",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006932,
+      "passed": true
+    },
+    {
+      "name": "const-13-unused-unknown-constant",
+      "fixture": "试卷/三段/导出/13-unused-unknown-constant.jsonl",
+      "input_sha256": "eeb01d4351973d30c57079ba2bbf8957872aa0883916bb088e0ce254308cbe93",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/13-unused-unknown-constant.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-13-unused-unknown-constant.stdout",
+      "stderr": "const-13-unused-unknown-constant.stderr",
+      "stdout_sha256": "7682d44843f1bef40c680af3f06a97a1db92704e0bef7c61300f57d69a0ffdcc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007031,
+      "passed": true
+    },
+    {
+      "name": "const-14-const-node-before-definition",
+      "fixture": "试卷/三段/导出/14-const-node-before-definition.jsonl",
+      "input_sha256": "6017dcf5055eae4d424cf6a2498cf8bac3fb4019b95e12ffde22f035dee4d8f5",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/14-const-node-before-definition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-14-const-node-before-definition.stdout",
+      "stderr": "const-14-const-node-before-definition.stderr",
+      "stdout_sha256": "968598a352e941bf24aed648ace66cc048962c12d21491aa6fbef8b7eb490460",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006981,
+      "passed": true
+    },
+    {
+      "name": "const-15-used-unknown-constant",
+      "fixture": "试卷/三段/导出/15-used-unknown-constant.jsonl",
+      "input_sha256": "89094dd9d78e587a12c317230306cf7392473968d40e2dc450f612db16d42215",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/15-used-unknown-constant.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-15-used-unknown-constant.stdout",
+      "stderr": "const-15-used-unknown-constant.stderr",
+      "stdout_sha256": "0f3225e7d4d83594914f4cd7cc2914e93479e161e0e2ebd948d0a9ff2d802b9f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005859,
+      "passed": true
+    },
+    {
+      "name": "const-16-self-value",
+      "fixture": "试卷/三段/导出/16-self-value.jsonl",
+      "input_sha256": "37dbea59e9e40defb84a5ee121a1d18470dd87329172ffbb995a071ebd971818",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/16-self-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-16-self-value.stdout",
+      "stderr": "const-16-self-value.stderr",
+      "stdout_sha256": "b2667f20f9a0378d7942f6648c4381163812fc0894e82fc1e8eec1b34e4a488c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 11,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005575,
+      "passed": true
+    },
+    {
+      "name": "const-17-self-type",
+      "fixture": "试卷/三段/导出/17-self-type.jsonl",
+      "input_sha256": "7fb0187b4ceeadfa6a566f5d24e44b5855fe3e3b32af95d365e74587e3caa81d",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/17-self-type.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-17-self-type.stdout",
+      "stderr": "const-17-self-type.stderr",
+      "stdout_sha256": "6c1cb01090c4b4969161cd402bc4c2c43efd00540298fe10d2ce72c2d31f7d55",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005676,
+      "passed": true
+    },
+    {
+      "name": "const-18-forward-value",
+      "fixture": "试卷/三段/导出/18-forward-value.jsonl",
+      "input_sha256": "11d80b3bfe3f9d18738601436cfd51c4d224f22d7ee9fa482807587123454122",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/18-forward-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-18-forward-value.stdout",
+      "stderr": "const-18-forward-value.stderr",
+      "stdout_sha256": "0f3225e7d4d83594914f4cd7cc2914e93479e161e0e2ebd948d0a9ff2d802b9f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006459,
+      "passed": true
+    },
+    {
+      "name": "const-19-forward-type",
+      "fixture": "试卷/三段/导出/19-forward-type.jsonl",
+      "input_sha256": "d1196b63f90eefcfdbfa70c92cc6638de6f36d9db714933fc0806f8d99c42824",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/19-forward-type.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-19-forward-type.stdout",
+      "stderr": "const-19-forward-type.stderr",
+      "stdout_sha256": "b2667f20f9a0378d7942f6648c4381163812fc0894e82fc1e8eec1b34e4a488c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 11,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006466,
+      "passed": true
+    },
+    {
+      "name": "const-20-two-declaration-cycle",
+      "fixture": "试卷/三段/导出/20-two-declaration-cycle.jsonl",
+      "input_sha256": "cdc8a178948d05d52e6e3062069a7ab8287e178fe0f81c35846984780bec36f5",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/20-two-declaration-cycle.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-20-two-declaration-cycle.stdout",
+      "stderr": "const-20-two-declaration-cycle.stderr",
+      "stdout_sha256": "0f3225e7d4d83594914f4cd7cc2914e93479e161e0e2ebd948d0a9ff2d802b9f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006299,
+      "passed": true
+    },
+    {
+      "name": "const-21-duplicate-definition",
+      "fixture": "试卷/三段/导出/21-duplicate-definition.jsonl",
+      "input_sha256": "c81711147858cab27baae515d29ee27ae9e7978ac34d2b3c5e64a0281ef59064",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/21-duplicate-definition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-21-duplicate-definition.stdout",
+      "stderr": "const-21-duplicate-definition.stderr",
+      "stdout_sha256": "279d1b1926ac9c285f65967e39a42de9a17f263503a0c12d33ec08c848e0ad75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006068,
+      "passed": true
+    },
+    {
+      "name": "const-22-duplicate-cross-kind",
+      "fixture": "试卷/三段/导出/22-duplicate-cross-kind.jsonl",
+      "input_sha256": "2a710e26f2f3f5fc26cfc13130bd2d5eb17eb2addf8c109c82719235f807fc3f",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/22-duplicate-cross-kind.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-22-duplicate-cross-kind.stdout",
+      "stderr": "const-22-duplicate-cross-kind.stderr",
+      "stdout_sha256": "279d1b1926ac9c285f65967e39a42de9a17f263503a0c12d33ec08c848e0ad75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006151,
+      "passed": true
+    },
+    {
+      "name": "const-23-equivalent-name-different-id",
+      "fixture": "试卷/三段/导出/23-equivalent-name-different-id.jsonl",
+      "input_sha256": "8d9f1c185137d88f42d1cd32fea3f9f48213b6e0ac7c47bf22f3a4f1242d54b1",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/23-equivalent-name-different-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-23-equivalent-name-different-id.stdout",
+      "stderr": "const-23-equivalent-name-different-id.stderr",
+      "stdout_sha256": "0c2db12a4469fc59b12568a3911c5dbd9b80a66c7eb8ffbbea1fde95c2b8dc37",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006355,
+      "passed": true
+    },
+    {
+      "name": "const-24-definition-wrong-value",
+      "fixture": "试卷/三段/导出/24-definition-wrong-value.jsonl",
+      "input_sha256": "ebe3bd768ac49f8a7dddc77da47416c25165311dbfcf74fdb418d12942072059",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/24-definition-wrong-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-24-definition-wrong-value.stdout",
+      "stderr": "const-24-definition-wrong-value.stderr",
+      "stdout_sha256": "c356fd4b0e11bca69ec43cd193be3d8d1d67cbd919f47c1d96c0dee302a4fa00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005394,
+      "passed": true
+    },
+    {
+      "name": "const-25-opaque-witness-reference",
+      "fixture": "试卷/三段/导出/25-opaque-witness-reference.jsonl",
+      "input_sha256": "711d59cb2c6ed94a67acc52311cd0da46864fb4cc95a229a35803cebdfd148a5",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/25-opaque-witness-reference.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-25-opaque-witness-reference.stdout",
+      "stderr": "const-25-opaque-witness-reference.stderr",
+      "stdout_sha256": "968598a352e941bf24aed648ace66cc048962c12d21491aa6fbef8b7eb490460",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006766,
+      "passed": true
+    },
+    {
+      "name": "const-26-opaque-type-no-unfold",
+      "fixture": "试卷/三段/导出/26-opaque-type-no-unfold.jsonl",
+      "input_sha256": "7aea385bf4041239b3d18beb2167b0a2001866c51bd5be55ff88d4af00019a39",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/26-opaque-type-no-unfold.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-26-opaque-type-no-unfold.stdout",
+      "stderr": "const-26-opaque-type-no-unfold.stderr",
+      "stdout_sha256": "2330f1553a16e996af10a08d47aa4473bdc3f90f9515c21c6ab95417fcc87e3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "绑定域不是类型",
+        "line": 17,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006741,
+      "passed": true
+    },
+    {
+      "name": "const-27-opaque-nonprop",
+      "fixture": "试卷/三段/导出/27-opaque-nonprop.jsonl",
+      "input_sha256": "e29a021186993a1bf45a7e9c2ea1a8712a8406f86169cf60aea0c44c27613fa8",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/27-opaque-nonprop.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-27-opaque-nonprop.stdout",
+      "stderr": "const-27-opaque-nonprop.stderr",
+      "stdout_sha256": "cabcddba0481a9d858d84a16f82c40096e010de92c435213e793ea8e0fb14c92",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 6,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004591,
+      "passed": true
+    },
+    {
+      "name": "const-28-opaque-wrong-value",
+      "fixture": "试卷/三段/导出/28-opaque-wrong-value.jsonl",
+      "input_sha256": "b499afc1e9f94cef86ace1222e6aa718069dfd03769f4ff2b2792611b92b2e9e",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/28-opaque-wrong-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-28-opaque-wrong-value.stdout",
+      "stderr": "const-28-opaque-wrong-value.stderr",
+      "stdout_sha256": "c356fd4b0e11bca69ec43cd193be3d8d1d67cbd919f47c1d96c0dee302a4fa00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005182,
+      "passed": true
+    },
+    {
+      "name": "const-29-definition-opaque-hint",
+      "fixture": "试卷/三段/导出/29-definition-opaque-hint.jsonl",
+      "input_sha256": "44b8520fe8c4cb6cf381b1e4f3c460f81ef49f99a5bec547503c190447dbd59d",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/29-definition-opaque-hint.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-29-definition-opaque-hint.stdout",
+      "stderr": "const-29-definition-opaque-hint.stderr",
+      "stdout_sha256": "c21359279f942f4e9d903c565715d70bd45651c58ff9b5a7d072da865385ad22",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00672,
+      "passed": true
+    },
+    {
+      "name": "const-30-definition-abbrev-hint",
+      "fixture": "试卷/三段/导出/30-definition-abbrev-hint.jsonl",
+      "input_sha256": "ec6558729c969a979e5e252c8f2f4ca61101160421a66eadfd8e2fe8670b20f4",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/30-definition-abbrev-hint.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-30-definition-abbrev-hint.stdout",
+      "stderr": "const-30-definition-abbrev-hint.stderr",
+      "stdout_sha256": "c21359279f942f4e9d903c565715d70bd45651c58ff9b5a7d072da865385ad22",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006832,
+      "passed": true
+    },
+    {
+      "name": "const-31-definition-regular-hint",
+      "fixture": "试卷/三段/导出/31-definition-regular-hint.jsonl",
+      "input_sha256": "14d440621c032569f280819dddd86c68599cd0e071820eac722e8affc8765ed5",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/31-definition-regular-hint.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-31-definition-regular-hint.stdout",
+      "stderr": "const-31-definition-regular-hint.stderr",
+      "stdout_sha256": "c21359279f942f4e9d903c565715d70bd45651c58ff9b5a7d072da865385ad22",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007041,
+      "passed": true
+    },
+    {
+      "name": "const-32-theorem-nonprop",
+      "fixture": "试卷/三段/导出/32-theorem-nonprop.jsonl",
+      "input_sha256": "592a3b6a02abaf6c8fb3929e3d8488a414f22ec14a66ee1294bb0697fce5ce3a",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/32-theorem-nonprop.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-32-theorem-nonprop.stdout",
+      "stderr": "const-32-theorem-nonprop.stderr",
+      "stdout_sha256": "01645e4ff0455b955195c261060f64eac030c2f7af280e269ce600b80e848ac5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "定理声明必须是命题（Sort0）",
+        "line": 6,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004244,
+      "passed": true
+    },
+    {
+      "name": "const-33-loose-variable-type",
+      "fixture": "试卷/三段/导出/33-loose-variable-type.jsonl",
+      "input_sha256": "31274ef4726bb804440d0342ce80a1cbfc15eef64d24d1aa6e9d6bb0cb9d6079",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/33-loose-variable-type.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-33-loose-variable-type.stdout",
+      "stderr": "const-33-loose-variable-type.stderr",
+      "stdout_sha256": "cff0788c6cdbda0eb773050871d28a2e21f98488eee5874e00d900de137fbfb5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 9,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.004981,
+      "passed": true
+    },
+    {
+      "name": "const-34-loose-variable-value",
+      "fixture": "试卷/三段/导出/34-loose-variable-value.jsonl",
+      "input_sha256": "d4454f130bd002e15236bbea55c899a9583f642ac0802b4ba26985b2b10aba90",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/34-loose-variable-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-34-loose-variable-value.stdout",
+      "stderr": "const-34-loose-variable-value.stderr",
+      "stdout_sha256": "d7b5f514485e6e1ffb95d9f642ec6108fbc1f040aae38a0ce88799a613f860e6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005165,
+      "passed": true
+    },
+    {
+      "name": "const-35-unused-let-unknown-constant",
+      "fixture": "试卷/三段/导出/35-unused-let-unknown-constant.jsonl",
+      "input_sha256": "e0115ddbe223771eb7f7d2ce1615e6a46901feba5d585da1655d32d1c7078a7f",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/35-unused-let-unknown-constant.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-35-unused-let-unknown-constant.stdout",
+      "stderr": "const-35-unused-let-unknown-constant.stderr",
+      "stdout_sha256": "4bc56744bcd2a06144ba8155778a6c3bd51d3d9153be1beee472f585e8cad57b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 16,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006381,
+      "passed": true
+    },
+    {
+      "name": "const-36-discarded-argument-unknown-constant",
+      "fixture": "试卷/三段/导出/36-discarded-argument-unknown-constant.jsonl",
+      "input_sha256": "4222f677321b467e0a0c898a8b1adf80273d2ea0cd0fdf56b794d07fbcb93ffb",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/36-discarded-argument-unknown-constant.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-36-discarded-argument-unknown-constant.stdout",
+      "stderr": "const-36-discarded-argument-unknown-constant.stderr",
+      "stdout_sha256": "1aa9c7cd8ddda273366f3f27f3a63276f36573f58849874b6c7b1603a4b44edc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 17,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007173,
+      "passed": true
+    },
+    {
+      "name": "const-37-bad-definition-not-trusted",
+      "fixture": "试卷/三段/导出/37-bad-definition-not-trusted.jsonl",
+      "input_sha256": "b088e96aeb1bcef76654207779ae78cb9dde7f049212b2b734eae9bc4760cd12",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/37-bad-definition-not-trusted.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-37-bad-definition-not-trusted.stdout",
+      "stderr": "const-37-bad-definition-not-trusted.stderr",
+      "stdout_sha256": "c356fd4b0e11bca69ec43cd193be3d8d1d67cbd919f47c1d96c0dee302a4fa00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005987,
+      "passed": true
+    },
+    {
+      "name": "const-38-theorem-proof-irrelevance",
+      "fixture": "试卷/三段/导出/38-theorem-proof-irrelevance.jsonl",
+      "input_sha256": "a984f13c3b5f893536d03c79ecce1ed72fc82f78e53beebe666afbdc6b1133a4",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/38-theorem-proof-irrelevance.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-38-theorem-proof-irrelevance.stdout",
+      "stderr": "const-38-theorem-proof-irrelevance.stderr",
+      "stdout_sha256": "a343996f1900dc84a3e1dc866b64f7065d003c6a824d1dfdbe8eeab24e2d2e0d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 3,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.010154,
+      "passed": true
+    },
+    {
+      "name": "const-39-prefix-declaration-independent",
+      "fixture": "试卷/三段/导出/39-prefix-declaration-independent.jsonl",
+      "input_sha256": "db8f6988880c1cc0ca94ef9e16864370e08b480162fc60628711cb62363f9412",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/39-prefix-declaration-independent.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-39-prefix-declaration-independent.stdout",
+      "stderr": "const-39-prefix-declaration-independent.stderr",
+      "stdout_sha256": "d103d41a53438d4dbf347d95e075534035d5c32cb476d604bb77f2d910d09f38",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 3,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007318,
+      "passed": true
+    },
+    {
+      "name": "const-40-used-constant-extra-universe",
+      "fixture": "试卷/三段/导出/40-used-constant-extra-universe.jsonl",
+      "input_sha256": "98b4c22ffc2bd080937e591d35cf941c54190f4df9e15aec42136d2d0b52cf0e",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/40-used-constant-extra-universe.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-40-used-constant-extra-universe.stdout",
+      "stderr": "const-40-used-constant-extra-universe.stderr",
+      "stdout_sha256": "374cee853ffefd68e50f5620b27e9677445f89c90af4b71b613513cb75ad4b3b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "零层参声明的常量实参数量不合",
+        "line": 15,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006522,
+      "passed": true
+    },
+    {
+      "name": "const-41-unused-constant-extra-universe",
+      "fixture": "试卷/三段/导出/41-unused-constant-extra-universe.jsonl",
+      "input_sha256": "69a98895078b1ac9dcfefef9845e68f6689c005d8d7085e6c7e1a85839d76ae0",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/41-unused-constant-extra-universe.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-41-unused-constant-extra-universe.stdout",
+      "stderr": "const-41-unused-constant-extra-universe.stderr",
+      "stdout_sha256": "968598a352e941bf24aed648ace66cc048962c12d21491aa6fbef8b7eb490460",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006605,
+      "passed": true
+    },
+    {
+      "name": "const-42-unsafe-definition",
+      "fixture": "试卷/三段/导出/42-unsafe-definition.jsonl",
+      "input_sha256": "7b96f62c7205075954975b65655c811cec1da1c6c077c486a4014323fa05e2ea",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/42-unsafe-definition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-42-unsafe-definition.stdout",
+      "stderr": "const-42-unsafe-definition.stderr",
+      "stdout_sha256": "b49f4641c870ea47e5e15dd0cb7aa0fc9af8e961838079dd564ec477b5a9e41d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe定义尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005684,
+      "passed": true
+    },
+    {
+      "name": "const-43-partial-definition",
+      "fixture": "试卷/三段/导出/43-partial-definition.jsonl",
+      "input_sha256": "b46214072a667df969ba8ccf9203ed2d78905a480f117b86cd5cae2acc0cc9e6",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/43-partial-definition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-43-partial-definition.stdout",
+      "stderr": "const-43-partial-definition.stderr",
+      "stdout_sha256": "62e840e5ac5c3f2a1a0cf0921e9453808e5bee7d1d7b5470602c7a9b572ad7b1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "partial定义尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00706,
+      "passed": true
+    },
+    {
+      "name": "const-44-unsafe-opaque",
+      "fixture": "试卷/三段/导出/44-unsafe-opaque.jsonl",
+      "input_sha256": "cb4f044734712406ebfe53232abf1ab3cd12dc004eaaaabd96fcfa7ab85de59b",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/导出/44-unsafe-opaque.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-44-unsafe-opaque.stdout",
+      "stderr": "const-44-unsafe-opaque.stderr",
+      "stdout_sha256": "cd084564c5697df19b4513c4d6d07221794a664913c54089f75eb37eb7c14cdb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe不透明声明尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.005793,
+      "passed": true
+    },
+    {
+      "name": "input3-01-const-no-us",
+      "fixture": "试卷/三段/边界/fixtures/input3-01-const-no-us.jsonl",
+      "input_sha256": "637f9a91ff6b9a5332ee00e4f82e638eadfbbdb3b59f8a1286f6e551ea6561b0",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-01-const-no-us.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-01-const-no-us.stdout",
+      "stderr": "input3-01-const-no-us.stderr",
+      "stdout_sha256": "e20d41fb7d78d3807800ff2852e3e31c1c4984cc45c76677b12d383d0eeb1ba7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "常量节点字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006014,
+      "passed": true
+    },
+    {
+      "name": "input3-02-const-name-bool",
+      "fixture": "试卷/三段/边界/fixtures/input3-02-const-name-bool.jsonl",
+      "input_sha256": "67b2a4570a9ceee1170bcba22d4aa4438cec9a7166ac531fa03c6f33626d58b0",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-02-const-name-bool.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-02-const-name-bool.stdout",
+      "stderr": "input3-02-const-name-bool.stderr",
+      "stdout_sha256": "e20d41fb7d78d3807800ff2852e3e31c1c4984cc45c76677b12d383d0eeb1ba7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "常量节点字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007077,
+      "passed": true
+    },
+    {
+      "name": "input3-03-const-us-not-array",
+      "fixture": "试卷/三段/边界/fixtures/input3-03-const-us-not-array.jsonl",
+      "input_sha256": "bae54c1691ef007b1ae6b816419a9a1ecc663f90b1e338742044b2fca01d87e0",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-03-const-us-not-array.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-03-const-us-not-array.stdout",
+      "stderr": "input3-03-const-us-not-array.stderr",
+      "stdout_sha256": "e20d41fb7d78d3807800ff2852e3e31c1c4984cc45c76677b12d383d0eeb1ba7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "常量节点字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00639,
+      "passed": true
+    },
+    {
+      "name": "input3-04-const-us-bool-item",
+      "fixture": "试卷/三段/边界/fixtures/input3-04-const-us-bool-item.jsonl",
+      "input_sha256": "21ca6a0eba583e6b4820fc717346a377fd2fa11bf7fa5559897af22eeaa25c8f",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-04-const-us-bool-item.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-04-const-us-bool-item.stdout",
+      "stderr": "input3-04-const-us-bool-item.stderr",
+      "stdout_sha256": "6adb9234631e999109038530803cc028d3acce401cd9aa850182726469f50a0c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007492,
+      "passed": true
+    },
+    {
+      "name": "input3-05-const-us-missing-level",
+      "fixture": "试卷/三段/边界/fixtures/input3-05-const-us-missing-level.jsonl",
+      "input_sha256": "95609d9cf329d690eaa8d805e825438ae5e104718285f2c8d8d5cce0484e0a0f",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-05-const-us-missing-level.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-05-const-us-missing-level.stdout",
+      "stderr": "input3-05-const-us-missing-level.stderr",
+      "stdout_sha256": "177188859f81f1bbaea5927787fed2b3cbacc1adbbfeaf8bd937134ee2af5938",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00732,
+      "passed": true
+    },
+    {
+      "name": "input3-06-used-nonzero-arity",
+      "fixture": "试卷/三段/边界/fixtures/input3-06-used-nonzero-arity.jsonl",
+      "input_sha256": "361b10d4e9c599d6d23f9a5fcbd133e83c79e9cdbacbd94fd96e3509ed390d3f",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-06-used-nonzero-arity.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-06-used-nonzero-arity.stdout",
+      "stderr": "input3-06-used-nonzero-arity.stderr",
+      "stdout_sha256": "259f4446b2e85e10e036fabc92b901b0b25c7396b642b034f348b22c01ed448c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "零层参声明的常量实参数量不合",
+        "line": 17,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008595,
+      "passed": true
+    },
+    {
+      "name": "input3-07-unused-nonzero-arity",
+      "fixture": "试卷/三段/边界/fixtures/input3-07-unused-nonzero-arity.jsonl",
+      "input_sha256": "bd9bf0f7da38144195a50e01dafcb1d1ce4a7967dc93c635dd39ee26b1f722cd",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-07-unused-nonzero-arity.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-07-unused-nonzero-arity.stdout",
+      "stderr": "input3-07-unused-nonzero-arity.stderr",
+      "stdout_sha256": "8f178435eb118077dbf0c2e81943bfa442eebbce2b198b6f6720e70ff28dcbbe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007322,
+      "passed": true
+    },
+    {
+      "name": "input3-08-definition-no-hints",
+      "fixture": "试卷/三段/边界/fixtures/input3-08-definition-no-hints.jsonl",
+      "input_sha256": "4a729889dabcacca995350e48ae4dc856950acf3898bb159b2c56c257cd3948d",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-08-definition-no-hints.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-08-definition-no-hints.stdout",
+      "stderr": "input3-08-definition-no-hints.stderr",
+      "stdout_sha256": "73d345a9ba8a39fef48a0f6305498dc222e1a5e7d7b2820a15ebbfe084373334",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义缺少展开提示",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006766,
+      "passed": true
+    },
+    {
+      "name": "input3-09-hint-u32-max",
+      "fixture": "试卷/三段/边界/fixtures/input3-09-hint-u32-max.jsonl",
+      "input_sha256": "244b20f70d563e9c1a1fbef8e3fd5929791a34643543ae8caa244074b9ca5d81",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-09-hint-u32-max.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-09-hint-u32-max.stdout",
+      "stderr": "input3-09-hint-u32-max.stderr",
+      "stdout_sha256": "7682d44843f1bef40c680af3f06a97a1db92704e0bef7c61300f57d69a0ffdcc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007482,
+      "passed": true
+    },
+    {
+      "name": "input3-10-hint-u32-overflow",
+      "fixture": "试卷/三段/边界/fixtures/input3-10-hint-u32-overflow.jsonl",
+      "input_sha256": "4c0d95dacd8e406dc5505254773cb9f757dc1e619908799b508a808ad02bc6f5",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-10-hint-u32-overflow.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-10-hint-u32-overflow.stdout",
+      "stderr": "input3-10-hint-u32-overflow.stderr",
+      "stdout_sha256": "3bd288b1d0d904006ba19aa0bd729a545217395e5984c5bc6b5bde725993c568",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007385,
+      "passed": true
+    },
+    {
+      "name": "input3-11-hint-negative",
+      "fixture": "试卷/三段/边界/fixtures/input3-11-hint-negative.jsonl",
+      "input_sha256": "cb923d77f78237768129b0b5dfcf6f7992c09a71bcdcd72d0a13681b5eb791ba",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-11-hint-negative.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-11-hint-negative.stdout",
+      "stderr": "input3-11-hint-negative.stderr",
+      "stdout_sha256": "3bd288b1d0d904006ba19aa0bd729a545217395e5984c5bc6b5bde725993c568",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006684,
+      "passed": true
+    },
+    {
+      "name": "input3-12-hint-fraction",
+      "fixture": "试卷/三段/边界/fixtures/input3-12-hint-fraction.jsonl",
+      "input_sha256": "ba4b2cec604bb746d024fe3fe56169943be1a8d404fdd99fcf110189432e2f02",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-12-hint-fraction.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-12-hint-fraction.stdout",
+      "stderr": "input3-12-hint-fraction.stderr",
+      "stdout_sha256": "3bd288b1d0d904006ba19aa0bd729a545217395e5984c5bc6b5bde725993c568",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006828,
+      "passed": true
+    },
+    {
+      "name": "input3-13-hint-extra-key",
+      "fixture": "试卷/三段/边界/fixtures/input3-13-hint-extra-key.jsonl",
+      "input_sha256": "932f6babb61aa7b20dcfaccd5c41b98841b9b72ba0bb423eaf86b947cbc84e99",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-13-hint-extra-key.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-13-hint-extra-key.stdout",
+      "stderr": "input3-13-hint-extra-key.stderr",
+      "stdout_sha256": "3bd288b1d0d904006ba19aa0bd729a545217395e5984c5bc6b5bde725993c568",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007545,
+      "passed": true
+    },
+    {
+      "name": "input3-14-hint-unknown-string",
+      "fixture": "试卷/三段/边界/fixtures/input3-14-hint-unknown-string.jsonl",
+      "input_sha256": "574172056e7705d50baf37dd10736b7a962cc8d1e15f38f928b92b22706b3f7c",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-14-hint-unknown-string.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-14-hint-unknown-string.stdout",
+      "stderr": "input3-14-hint-unknown-string.stderr",
+      "stdout_sha256": "3bd288b1d0d904006ba19aa0bd729a545217395e5984c5bc6b5bde725993c568",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007177,
+      "passed": true
+    },
+    {
+      "name": "input3-15-safety-unknown",
+      "fixture": "试卷/三段/边界/fixtures/input3-15-safety-unknown.jsonl",
+      "input_sha256": "58a168bf6dff8c00f66a36df7a7c1d496627465e062c8fb0ccc33fc7858e06d2",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-15-safety-unknown.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-15-safety-unknown.stdout",
+      "stderr": "input3-15-safety-unknown.stderr",
+      "stdout_sha256": "0b51fe234675e74ff7bf75fefc172018b891b6081b8a078a59130ddbf104e20f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义安全形不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006189,
+      "passed": true
+    },
+    {
+      "name": "input3-16-opaque-unsafe-integer",
+      "fixture": "试卷/三段/边界/fixtures/input3-16-opaque-unsafe-integer.jsonl",
+      "input_sha256": "9b9a16e1f95eab0bc8e53276f7fd49768393d3938e547a8342e02ea56b2dbfc7",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-16-opaque-unsafe-integer.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-16-opaque-unsafe-integer.stdout",
+      "stderr": "input3-16-opaque-unsafe-integer.stderr",
+      "stdout_sha256": "c1e0327e2b354b1b3ea2208be0a7f111d70467472e67a7428c5ca5469382e08c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007158,
+      "passed": true
+    },
+    {
+      "name": "input3-17-opaque-unsafe-true",
+      "fixture": "试卷/三段/边界/fixtures/input3-17-opaque-unsafe-true.jsonl",
+      "input_sha256": "0d22f13b7fa519bb55d725ece01372c531315a034948998f34a4cdccda81dc93",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-17-opaque-unsafe-true.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-17-opaque-unsafe-true.stdout",
+      "stderr": "input3-17-opaque-unsafe-true.stderr",
+      "stdout_sha256": "3dee852077171f7bc4088a0b57ee36134e205448fecf0cf2c4e29bd982d9f85b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe不透明声明尚未支持",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00676,
+      "passed": true
+    },
+    {
+      "name": "input3-18-def-unsafe",
+      "fixture": "试卷/三段/边界/fixtures/input3-18-def-unsafe.jsonl",
+      "input_sha256": "021c62d4bc6f2d6f53f6037dc507eb95d609533ee4d79e18648c51eb41d313b6",
+      "expected": "unsupported",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-18-def-unsafe.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-18-def-unsafe.stdout",
+      "stderr": "input3-18-def-unsafe.stderr",
+      "stdout_sha256": "5daa654410a1d2aba1472423a2188c4d86e94e583333d56d89e1976b8b0bedde",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe定义尚未支持",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007202,
+      "passed": true
+    },
+    {
+      "name": "input3-19-mixed-ie-def",
+      "fixture": "试卷/三段/边界/fixtures/input3-19-mixed-ie-def.jsonl",
+      "input_sha256": "f44eccacc15723450f17e4dcb009c23ead136a82e9bf0552fd3f0e6c04f862a1",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-19-mixed-ie-def.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-19-mixed-ie-def.stdout",
+      "stderr": "input3-19-mixed-ie-def.stderr",
+      "stdout_sha256": "2ea3d2b3dd7518bcbedb967a8be0c3e95d148c44dd676b1ed30f9cad440fef79",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007027,
+      "passed": true
+    },
+    {
+      "name": "input3-20-missing-ie-const",
+      "fixture": "试卷/三段/边界/fixtures/input3-20-missing-ie-const.jsonl",
+      "input_sha256": "dd9065b5a995cd58ce0d16ab99a4189cc2bc96e6926f5ca7c70255064edea8c1",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-20-missing-ie-const.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-20-missing-ie-const.stdout",
+      "stderr": "input3-20-missing-ie-const.stderr",
+      "stdout_sha256": "2ea3d2b3dd7518bcbedb967a8be0c3e95d148c44dd676b1ed30f9cad440fef79",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.006947,
+      "passed": true
+    },
+    {
+      "name": "input3-21-mixed-in-def",
+      "fixture": "试卷/三段/边界/fixtures/input3-21-mixed-in-def.jsonl",
+      "input_sha256": "6a7353796380d4c240ef26f719fae2c338ac14bdced4294a86a67d2db4535338",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-21-mixed-in-def.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-21-mixed-in-def.stdout",
+      "stderr": "input3-21-mixed-in-def.stderr",
+      "stdout_sha256": "2ea3d2b3dd7518bcbedb967a8be0c3e95d148c44dd676b1ed30f9cad440fef79",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007074,
+      "passed": true
+    },
+    {
+      "name": "input3-22-opaque-extra-hints",
+      "fixture": "试卷/三段/边界/fixtures/input3-22-opaque-extra-hints.jsonl",
+      "input_sha256": "a082910b0d2c04ae919f9f8a5f6fc211a692e96835f58906a984490c0f3cae4d",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-22-opaque-extra-hints.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-22-opaque-extra-hints.stdout",
+      "stderr": "input3-22-opaque-extra-hints.stderr",
+      "stdout_sha256": "c1e0327e2b354b1b3ea2208be0a7f111d70467472e67a7428c5ca5469382e08c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.00707,
+      "passed": true
+    },
+    {
+      "name": "input3-23-name-alias-duplicate",
+      "fixture": "试卷/三段/边界/fixtures/input3-23-name-alias-duplicate.jsonl",
+      "input_sha256": "d5cb987350d304107de193218ab5bf2413de6d860e553d7bef909de8be4c0364",
+      "expected": "input-error",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-23-name-alias-duplicate.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-23-name-alias-duplicate.stdout",
+      "stderr": "input3-23-name-alias-duplicate.stderr",
+      "stdout_sha256": "bfe4fb1161c8586c9d243c96864c2a0ab2df162876872197aaab45de154b3c34",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 16,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008059,
+      "passed": true
+    },
+    {
+      "name": "input3-24-name-quote-path-distinct",
+      "fixture": "试卷/三段/边界/fixtures/input3-24-name-quote-path-distinct.jsonl",
+      "input_sha256": "de2e35a7ef0f4ed3adea19ec78086357e93733aa3bb216c9ebda0b67763d1a15",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-24-name-quote-path-distinct.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-24-name-quote-path-distinct.stdout",
+      "stderr": "input3-24-name-quote-path-distinct.stderr",
+      "stdout_sha256": "175426a9de4fc2437dcbc899513ff02cf34b358e54a39b61baa2803d26a74bb9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008234,
+      "passed": true
+    },
+    {
+      "name": "input3-25-name-control-slash-distinct",
+      "fixture": "试卷/三段/边界/fixtures/input3-25-name-control-slash-distinct.jsonl",
+      "input_sha256": "629e97b74501eddc02941d78831cf6764678208f6a5512d032b4042a5cd716ad",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-25-name-control-slash-distinct.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-25-name-control-slash-distinct.stdout",
+      "stderr": "input3-25-name-control-slash-distinct.stderr",
+      "stdout_sha256": "c21359279f942f4e9d903c565715d70bd45651c58ff9b5a7d072da865385ad22",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007885,
+      "passed": true
+    },
+    {
+      "name": "input3-26-mixed-declaration-batch",
+      "fixture": "试卷/三段/边界/fixtures/input3-26-mixed-declaration-batch.jsonl",
+      "input_sha256": "8bd4229c0703f2f3ccecccc1280b075089c9a57280ce49f7c628250826277ec3",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-26-mixed-declaration-batch.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-26-mixed-declaration-batch.stdout",
+      "stderr": "input3-26-mixed-declaration-batch.stderr",
+      "stdout_sha256": "97d81c4e3bfbb7a6fc8e2efecf6e3610787459782eed6304486829ecefcb653f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 3,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008419,
+      "passed": true
+    },
+    {
+      "name": "input3-27-unknown-discarded-app",
+      "fixture": "试卷/三段/边界/fixtures/input3-27-unknown-discarded-app.jsonl",
+      "input_sha256": "a71556a9b019cdc09b1e6334da7921db14a09452007a2f6ce968d50b1d5c4a82",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-27-unknown-discarded-app.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-27-unknown-discarded-app.stdout",
+      "stderr": "input3-27-unknown-discarded-app.stderr",
+      "stdout_sha256": "c80aba781c6045a984d025badbf1465e7b924cb622c8425129fc2e30d43fbc00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 18,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008227,
+      "passed": true
+    },
+    {
+      "name": "input3-28-unknown-unused-let",
+      "fixture": "试卷/三段/边界/fixtures/input3-28-unknown-unused-let.jsonl",
+      "input_sha256": "471140ae258b383ee0d2623ddd5eba58890785dd1cc4cafa1416d4639bc11d2c",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-28-unknown-unused-let.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-28-unknown-unused-let.stdout",
+      "stderr": "input3-28-unknown-unused-let.stderr",
+      "stdout_sha256": "1aa9c7cd8ddda273366f3f27f3a63276f36573f58849874b6c7b1603a4b44edc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 17,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007613,
+      "passed": true
+    },
+    {
+      "name": "input3-29-invalid-unused-declaration",
+      "fixture": "试卷/三段/边界/fixtures/input3-29-invalid-unused-declaration.jsonl",
+      "input_sha256": "9bbd784a0441c1bb0eeaa7a6797471e1a71351d3b9872af87d5f2217e9614e8b",
+      "expected": "invalid",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-29-invalid-unused-declaration.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-29-invalid-unused-declaration.stdout",
+      "stderr": "input3-29-invalid-unused-declaration.stderr",
+      "stdout_sha256": "b8148f051eefdb139c1997abf527dc61ee0a5d0eee298bcf10f8665169dbffd8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 15,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.007529,
+      "passed": true
+    },
+    {
+      "name": "input3-30-def-opaque-hint-type-alias",
+      "fixture": "试卷/三段/边界/fixtures/input3-30-def-opaque-hint-type-alias.jsonl",
+      "input_sha256": "20da06653ad4413ebf42a380ec6682d6fb1e1c82d69b0ef46bc19717ec422085",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-30-def-opaque-hint-type-alias.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-30-def-opaque-hint-type-alias.stdout",
+      "stderr": "input3-30-def-opaque-hint-type-alias.stderr",
+      "stdout_sha256": "175426a9de4fc2437dcbc899513ff02cf34b358e54a39b61baa2803d26a74bb9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.008385,
+      "passed": true
+    },
+    {
+      "name": "input3-31-long-name-control-distinct",
+      "fixture": "试卷/三段/边界/fixtures/input3-31-long-name-control-distinct.jsonl",
+      "input_sha256": "35ad73774c57a7a0d34451f32d3a02115cdd16f476c9ed3b1ed1549a265a51cf",
+      "expected": "accepted",
+      "command": [
+        "<compiled-checker>",
+        "试卷/三段/边界/fixtures/input3-31-long-name-control-distinct.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "input3-31-long-name-control-distinct.stdout",
+      "stderr": "input3-31-long-name-control-distinct.stderr",
+      "stdout_sha256": "c21359279f942f4e9d903c565715d70bd45651c58ff9b5a7d072da865385ad22",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 0.047912,
+      "passed": true
+    }
+  ],
+  "sources_after": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "sources_unchanged": true,
+  "passed": true,
+  "total": 200
+}

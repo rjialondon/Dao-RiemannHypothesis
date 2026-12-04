@@ -1,0 +1,105 @@
+{
+  "kind": "independent static audit; no additional engine executions",
+  "result": "pass within zero-parameter seven-term and verified-prefix-environment contract",
+  "sources": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/表示/导出.dao": "d111b4eadd2a696ce6bf38099fa6c5045c4f3e86ee66cdd33ff700d984dc0678"
+  },
+  "checks": [
+    {
+      "area": "delta",
+      "result": "pass",
+      "evidence": [
+        "小核.dao:312取常",
+        "小核.dao:354弱头有境",
+        "导出.dao:235验提示"
+      ],
+      "detail": "def/thm bodies unfold; opaque returns unchanged. Definition hints are validated separately and do not alter declaration kind."
+    },
+    {
+      "area": "declaration visibility",
+      "result": "pass",
+      "evidence": [
+        "导出.dao:543 Const parse",
+        "导出.dao:869 sequential checks",
+        "导出.dao:884 checked install"
+      ],
+      "detail": "Const record only validates existing name/level IDs; declaration lookup deferred. Each declaration checks under current verified prefix and only afterward installs kind/type/value. No self/future declaration available."
+    },
+    {
+      "area": "arity",
+      "result": "pass",
+      "evidence": [
+        "小核.dao:28 Const shape",
+        "小核.dao:343 us count",
+        "导出.dao:558 concrete level list"
+      ],
+      "detail": "Const keeps actual levels; used zero-parameter constants reject nonempty us as invalid. Unused nodes need not resolve declaration. Nonempty declaration levelParams explicitly remain unsupported."
+    },
+    {
+      "area": "closure",
+      "result": "pass",
+      "evidence": [
+        "小核.dao:196移位",
+        "小核.dao:252代入",
+        "小核.dao:420推型有境",
+        "小核.dao:791核声明有境"
+      ],
+      "detail": "Const is closed leaf for de Bruijn shifts/substitution. Statement and value both checked in empty local context, under prefix environment. Bound variables in imported constant type/value cannot originate from a successful prior declaration."
+    },
+    {
+      "area": "declaration kind checks",
+      "result": "pass",
+      "evidence": [
+        "导出.dao:876 kind dispatch",
+        "小核.dao:851核定理有境"
+      ],
+      "detail": "Def/opaque share type/value checks without Prop-only restriction; theorem additionally proves declared type infers to Sort0 before installation."
+    },
+    {
+      "area": "discarded inputs",
+      "result": "pass",
+      "evidence": [
+        "小核.dao:463 App",
+        "小核.dao:522 Let"
+      ],
+      "detail": "App argument is inferred before substitution; Let value is inferred and checked before body substitution. Delta only reads previously checked definitions."
+    },
+    {
+      "area": "equality",
+      "result": "pass under typed-caller precondition",
+      "evidence": [
+        "小核.dao:588等型有境",
+        "小核.dao:791核声明有境"
+      ],
+      "detail": "Raw structural-equality fast path does not resolve operands itself, but authoritative entry checks entire statement/value before comparing inferred types. No newly introduced route from raw unchecked terms to accepted declaration was found."
+    },
+    {
+      "area": "budget",
+      "result": "pass with existing documented result-size bound",
+      "evidence": [
+        "小核.dao:312取常",
+        "小核.dao:354弱头有境",
+        "小核.dao:144计内",
+        "小核.dao:791核声明有境"
+      ],
+      "detail": "Each constant lookup and each unfolding traversal consumes shared fuel; recursive weak-head depth bounded64. Error/incomplete propagated as nonzero, not unequal/success. Shape check input depth32 and nodes4096 remain; constants count one AST leaf; stored environment bodies separately checked when declared. Bounds are not allocator-peak claims."
+    },
+    {
+      "area": "strict new fields",
+      "result": "pass",
+      "evidence": [
+        "导出.dao:235验提示",
+        "导出.dao:267验声明壳"
+      ],
+      "detail": "Def hints accept abbrev/opaque/u32 regular only; exact field sets; safe/unsafe/partial distinguished; opaque isUnsafe boolean only. Empty axiom permission policy unchanged."
+    }
+  ],
+  "blocking_findings": [],
+  "notes": [
+    "有境 internal APIs trust caller-provided environment to contain earlier checked declarations. They are not standalone proof certificates for an arbitrary map. Public核导出 establishes this invariant.",
+    "Low-level success reason still says 已核此六形片段 though kernel now accepts Const. This preserves old-output compatibility, but documentation should call it a legacy reason string; it does not enumerate current capabilities.",
+    "Review is bounded static reasoning, not a formal kernel correctness proof. Existing/new matrices and upstream oracles remain separate evidence.",
+    "Resource limits cover accepted AST/result shapes and explicit steps; they do not bound every intermediate allocation or serializer operation."
+  ]
+}

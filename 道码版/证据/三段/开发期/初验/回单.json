@@ -1,0 +1,1209 @@
+{
+  "schema": 2,
+  "source_binding": "interpreted source files",
+  "created_utc": "2026-12-04T15:27:56.188949+00:00",
+  "backend": "xianglu-frozen",
+  "system": "Darwin",
+  "machine": "arm64",
+  "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "sources": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "2280182eefda7e5c61022bc9f99ecc746aa5840e3468b70b23449a7e9bf01aa1",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "manifest_sha256": "e21b7bbcde1fc8e800caf6bf1f75085d53d0d1fbfeed8263f952f547469406a7",
+  "timeout_seconds": 90,
+  "cases": [
+    {
+      "name": "const-01-definition-proof-reference",
+      "fixture": "试卷/三段/导出/01-definition-proof-reference.jsonl",
+      "input_sha256": "f5dad800777e610ce780598f6dd9e673ee11698b1d3c8fdade32c34dceac6a99",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/01-definition-proof-reference.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-01-definition-proof-reference.stdout",
+      "stderr": "const-01-definition-proof-reference.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.875013,
+      "passed": false
+    },
+    {
+      "name": "const-02-definition-type-alias",
+      "fixture": "试卷/三段/导出/02-definition-type-alias.jsonl",
+      "input_sha256": "338a6dc0e13a27f0e24aba21dd28943b491b95cb337f5d5b339342c8afdf200e",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/02-definition-type-alias.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-02-definition-type-alias.stdout",
+      "stderr": "const-02-definition-type-alias.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.786292,
+      "passed": false
+    },
+    {
+      "name": "const-03-proposition-alias",
+      "fixture": "试卷/三段/导出/03-proposition-alias.jsonl",
+      "input_sha256": "129892f7bf5100cd367b7ed5c14054b4820b5f3d7edd8aff322959cf440ae542",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/03-proposition-alias.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-03-proposition-alias.stdout",
+      "stderr": "const-03-proposition-alias.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.849242,
+      "passed": false
+    },
+    {
+      "name": "const-04-theorem-reference",
+      "fixture": "试卷/三段/导出/04-theorem-reference.jsonl",
+      "input_sha256": "4e6ecf68ee7f3f4b99a28c28abd3ecccfe0d40b5c7b123c0e24e9a71f18aa6cb",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/04-theorem-reference.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-04-theorem-reference.stdout",
+      "stderr": "const-04-theorem-reference.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.015046,
+      "passed": false
+    },
+    {
+      "name": "const-05-theorem-application",
+      "fixture": "试卷/三段/导出/05-theorem-application.jsonl",
+      "input_sha256": "05e60278a734e2d4e2fbe6480686a8480bc1785ff227c72e6c398cee3cbd7c79",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/05-theorem-application.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-05-theorem-application.stdout",
+      "stderr": "const-05-theorem-application.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.894732,
+      "passed": false
+    },
+    {
+      "name": "const-06-definition-function-application",
+      "fixture": "试卷/三段/导出/06-definition-function-application.jsonl",
+      "input_sha256": "ce7bacf94136cc17c5f131ef0be45964ed61565fe63b2fd183a6f7230959d755",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/06-definition-function-application.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-06-definition-function-application.stdout",
+      "stderr": "const-06-definition-function-application.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.95667,
+      "passed": false
+    },
+    {
+      "name": "const-07-type-alias-chain",
+      "fixture": "试卷/三段/导出/07-type-alias-chain.jsonl",
+      "input_sha256": "92d451c4600135fce5b85bc1371fbdcba18431336ce78dd1bcef4f7ba1acd366",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/07-type-alias-chain.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-07-type-alias-chain.stdout",
+      "stderr": "const-07-type-alias-chain.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.766323,
+      "passed": false
+    },
+    {
+      "name": "const-08-theorem-chain",
+      "fixture": "试卷/三段/导出/08-theorem-chain.jsonl",
+      "input_sha256": "11c047277f999f2899966b4ad580d03e401c449dba1f3e3605cb2684516a4ded",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/08-theorem-chain.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-08-theorem-chain.stdout",
+      "stderr": "const-08-theorem-chain.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.725591,
+      "passed": false
+    },
+    {
+      "name": "const-09-prefix-names",
+      "fixture": "试卷/三段/导出/09-prefix-names.jsonl",
+      "input_sha256": "2bf45ced7084326aacf800d1f52b1514f62e626105cee8c9ac9a09789f3d9dcb",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/09-prefix-names.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-09-prefix-names.stdout",
+      "stderr": "const-09-prefix-names.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.030756,
+      "passed": false
+    },
+    {
+      "name": "const-10-dot-name-not-path",
+      "fixture": "试卷/三段/导出/10-dot-name-not-path.jsonl",
+      "input_sha256": "c101c9f877370e77a7b1ec8bdd99fdfeb09c62e427acc25fcb2ee33062921778",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/10-dot-name-not-path.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-10-dot-name-not-path.stdout",
+      "stderr": "const-10-dot-name-not-path.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.900918,
+      "passed": false
+    },
+    {
+      "name": "const-11-unicode-constant-name",
+      "fixture": "试卷/三段/导出/11-unicode-constant-name.jsonl",
+      "input_sha256": "6af51c4978f9a234959501c6cc2c10e5bcdefd1ef9d93ec266f589c315582e18",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/11-unicode-constant-name.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-11-unicode-constant-name.stdout",
+      "stderr": "const-11-unicode-constant-name.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.002812,
+      "passed": false
+    },
+    {
+      "name": "const-12-empty-name-component",
+      "fixture": "试卷/三段/导出/12-empty-name-component.jsonl",
+      "input_sha256": "c64eddbf74a7f17fb71050eb159d90f8d7dd33e0180d0f2d2de265b5ad3b61ac",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/12-empty-name-component.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-12-empty-name-component.stdout",
+      "stderr": "const-12-empty-name-component.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.986753,
+      "passed": false
+    },
+    {
+      "name": "const-13-unused-unknown-constant",
+      "fixture": "试卷/三段/导出/13-unused-unknown-constant.jsonl",
+      "input_sha256": "eeb01d4351973d30c57079ba2bbf8957872aa0883916bb088e0ce254308cbe93",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/13-unused-unknown-constant.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-13-unused-unknown-constant.stdout",
+      "stderr": "const-13-unused-unknown-constant.stderr",
+      "stdout_sha256": "7682d44843f1bef40c680af3f06a97a1db92704e0bef7c61300f57d69a0ffdcc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.833771,
+      "passed": true
+    },
+    {
+      "name": "const-14-const-node-before-definition",
+      "fixture": "试卷/三段/导出/14-const-node-before-definition.jsonl",
+      "input_sha256": "6017dcf5055eae4d424cf6a2498cf8bac3fb4019b95e12ffde22f035dee4d8f5",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/14-const-node-before-definition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-14-const-node-before-definition.stdout",
+      "stderr": "const-14-const-node-before-definition.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.841162,
+      "passed": false
+    },
+    {
+      "name": "const-15-used-unknown-constant",
+      "fixture": "试卷/三段/导出/15-used-unknown-constant.jsonl",
+      "input_sha256": "89094dd9d78e587a12c317230306cf7392473968d40e2dc450f612db16d42215",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/15-used-unknown-constant.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-15-used-unknown-constant.stdout",
+      "stderr": "const-15-used-unknown-constant.stderr",
+      "stdout_sha256": "0f3225e7d4d83594914f4cd7cc2914e93479e161e0e2ebd948d0a9ff2d802b9f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.736282,
+      "passed": true
+    },
+    {
+      "name": "const-16-self-value",
+      "fixture": "试卷/三段/导出/16-self-value.jsonl",
+      "input_sha256": "37dbea59e9e40defb84a5ee121a1d18470dd87329172ffbb995a071ebd971818",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/16-self-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-16-self-value.stdout",
+      "stderr": "const-16-self-value.stderr",
+      "stdout_sha256": "b2667f20f9a0378d7942f6648c4381163812fc0894e82fc1e8eec1b34e4a488c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 11,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.635511,
+      "passed": true
+    },
+    {
+      "name": "const-17-self-type",
+      "fixture": "试卷/三段/导出/17-self-type.jsonl",
+      "input_sha256": "7fb0187b4ceeadfa6a566f5d24e44b5855fe3e3b32af95d365e74587e3caa81d",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/17-self-type.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-17-self-type.stdout",
+      "stderr": "const-17-self-type.stderr",
+      "stdout_sha256": "6c1cb01090c4b4969161cd402bc4c2c43efd00540298fe10d2ce72c2d31f7d55",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.663781,
+      "passed": true
+    },
+    {
+      "name": "const-18-forward-value",
+      "fixture": "试卷/三段/导出/18-forward-value.jsonl",
+      "input_sha256": "11d80b3bfe3f9d18738601436cfd51c4d224f22d7ee9fa482807587123454122",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/18-forward-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-18-forward-value.stdout",
+      "stderr": "const-18-forward-value.stderr",
+      "stdout_sha256": "0f3225e7d4d83594914f4cd7cc2914e93479e161e0e2ebd948d0a9ff2d802b9f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.975827,
+      "passed": true
+    },
+    {
+      "name": "const-19-forward-type",
+      "fixture": "试卷/三段/导出/19-forward-type.jsonl",
+      "input_sha256": "d1196b63f90eefcfdbfa70c92cc6638de6f36d9db714933fc0806f8d99c42824",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/19-forward-type.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-19-forward-type.stdout",
+      "stderr": "const-19-forward-type.stderr",
+      "stdout_sha256": "b2667f20f9a0378d7942f6648c4381163812fc0894e82fc1e8eec1b34e4a488c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 11,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.914464,
+      "passed": true
+    },
+    {
+      "name": "const-20-two-declaration-cycle",
+      "fixture": "试卷/三段/导出/20-two-declaration-cycle.jsonl",
+      "input_sha256": "cdc8a178948d05d52e6e3062069a7ab8287e178fe0f81c35846984780bec36f5",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/20-two-declaration-cycle.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-20-two-declaration-cycle.stdout",
+      "stderr": "const-20-two-declaration-cycle.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.5661,
+      "passed": false
+    },
+    {
+      "name": "const-21-duplicate-definition",
+      "fixture": "试卷/三段/导出/21-duplicate-definition.jsonl",
+      "input_sha256": "c81711147858cab27baae515d29ee27ae9e7978ac34d2b3c5e64a0281ef59064",
+      "expected": "input-error",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/21-duplicate-definition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-21-duplicate-definition.stdout",
+      "stderr": "const-21-duplicate-definition.stderr",
+      "stdout_sha256": "279d1b1926ac9c285f65967e39a42de9a17f263503a0c12d33ec08c848e0ad75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.879252,
+      "passed": true
+    },
+    {
+      "name": "const-22-duplicate-cross-kind",
+      "fixture": "试卷/三段/导出/22-duplicate-cross-kind.jsonl",
+      "input_sha256": "2a710e26f2f3f5fc26cfc13130bd2d5eb17eb2addf8c109c82719235f807fc3f",
+      "expected": "input-error",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/22-duplicate-cross-kind.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-22-duplicate-cross-kind.stdout",
+      "stderr": "const-22-duplicate-cross-kind.stderr",
+      "stdout_sha256": "279d1b1926ac9c285f65967e39a42de9a17f263503a0c12d33ec08c848e0ad75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 1.952087,
+      "passed": true
+    },
+    {
+      "name": "const-23-equivalent-name-different-id",
+      "fixture": "试卷/三段/导出/23-equivalent-name-different-id.jsonl",
+      "input_sha256": "8d9f1c185137d88f42d1cd32fea3f9f48213b6e0ac7c47bf22f3a4f1242d54b1",
+      "expected": "input-error",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/23-equivalent-name-different-id.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-23-equivalent-name-different-id.stdout",
+      "stderr": "const-23-equivalent-name-different-id.stderr",
+      "stdout_sha256": "0c2db12a4469fc59b12568a3911c5dbd9b80a66c7eb8ffbbea1fde95c2b8dc37",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 14,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.101122,
+      "passed": true
+    },
+    {
+      "name": "const-24-definition-wrong-value",
+      "fixture": "试卷/三段/导出/24-definition-wrong-value.jsonl",
+      "input_sha256": "ebe3bd768ac49f8a7dddc77da47416c25165311dbfcf74fdb418d12942072059",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/24-definition-wrong-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-24-definition-wrong-value.stdout",
+      "stderr": "const-24-definition-wrong-value.stderr",
+      "stdout_sha256": "c356fd4b0e11bca69ec43cd193be3d8d1d67cbd919f47c1d96c0dee302a4fa00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.124825,
+      "passed": true
+    },
+    {
+      "name": "const-25-opaque-witness-reference",
+      "fixture": "试卷/三段/导出/25-opaque-witness-reference.jsonl",
+      "input_sha256": "711d59cb2c6ed94a67acc52311cd0da46864fb4cc95a229a35803cebdfd148a5",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/25-opaque-witness-reference.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-25-opaque-witness-reference.stdout",
+      "stderr": "const-25-opaque-witness-reference.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.265783,
+      "passed": false
+    },
+    {
+      "name": "const-26-opaque-type-no-unfold",
+      "fixture": "试卷/三段/导出/26-opaque-type-no-unfold.jsonl",
+      "input_sha256": "7aea385bf4041239b3d18beb2167b0a2001866c51bd5be55ff88d4af00019a39",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/26-opaque-type-no-unfold.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-26-opaque-type-no-unfold.stdout",
+      "stderr": "const-26-opaque-type-no-unfold.stderr",
+      "stdout_sha256": "2330f1553a16e996af10a08d47aa4473bdc3f90f9515c21c6ab95417fcc87e3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "绑定域不是类型",
+        "line": 17,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.13956,
+      "passed": true
+    },
+    {
+      "name": "const-27-opaque-nonprop",
+      "fixture": "试卷/三段/导出/27-opaque-nonprop.jsonl",
+      "input_sha256": "e29a021186993a1bf45a7e9c2ea1a8712a8406f86169cf60aea0c44c27613fa8",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/27-opaque-nonprop.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-27-opaque-nonprop.stdout",
+      "stderr": "const-27-opaque-nonprop.stderr",
+      "stdout_sha256": "cabcddba0481a9d858d84a16f82c40096e010de92c435213e793ea8e0fb14c92",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 6,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.409424,
+      "passed": true
+    },
+    {
+      "name": "const-28-opaque-wrong-value",
+      "fixture": "试卷/三段/导出/28-opaque-wrong-value.jsonl",
+      "input_sha256": "b499afc1e9f94cef86ace1222e6aa718069dfd03769f4ff2b2792611b92b2e9e",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/28-opaque-wrong-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-28-opaque-wrong-value.stdout",
+      "stderr": "const-28-opaque-wrong-value.stderr",
+      "stdout_sha256": "c356fd4b0e11bca69ec43cd193be3d8d1d67cbd919f47c1d96c0dee302a4fa00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.107583,
+      "passed": true
+    },
+    {
+      "name": "const-29-definition-opaque-hint",
+      "fixture": "试卷/三段/导出/29-definition-opaque-hint.jsonl",
+      "input_sha256": "44b8520fe8c4cb6cf381b1e4f3c460f81ef49f99a5bec547503c190447dbd59d",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/29-definition-opaque-hint.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-29-definition-opaque-hint.stdout",
+      "stderr": "const-29-definition-opaque-hint.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.224241,
+      "passed": false
+    },
+    {
+      "name": "const-30-definition-abbrev-hint",
+      "fixture": "试卷/三段/导出/30-definition-abbrev-hint.jsonl",
+      "input_sha256": "ec6558729c969a979e5e252c8f2f4ca61101160421a66eadfd8e2fe8670b20f4",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/30-definition-abbrev-hint.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-30-definition-abbrev-hint.stdout",
+      "stderr": "const-30-definition-abbrev-hint.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.168229,
+      "passed": false
+    },
+    {
+      "name": "const-31-definition-regular-hint",
+      "fixture": "试卷/三段/导出/31-definition-regular-hint.jsonl",
+      "input_sha256": "14d440621c032569f280819dddd86c68599cd0e071820eac722e8affc8765ed5",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/31-definition-regular-hint.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-31-definition-regular-hint.stdout",
+      "stderr": "const-31-definition-regular-hint.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.140775,
+      "passed": false
+    },
+    {
+      "name": "const-32-theorem-nonprop",
+      "fixture": "试卷/三段/导出/32-theorem-nonprop.jsonl",
+      "input_sha256": "592a3b6a02abaf6c8fb3929e3d8488a414f22ec14a66ee1294bb0697fce5ce3a",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/32-theorem-nonprop.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-32-theorem-nonprop.stdout",
+      "stderr": "const-32-theorem-nonprop.stderr",
+      "stdout_sha256": "01645e4ff0455b955195c261060f64eac030c2f7af280e269ce600b80e848ac5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "定理声明必须是命题（Sort0）",
+        "line": 6,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.061064,
+      "passed": true
+    },
+    {
+      "name": "const-33-loose-variable-type",
+      "fixture": "试卷/三段/导出/33-loose-variable-type.jsonl",
+      "input_sha256": "31274ef4726bb804440d0342ce80a1cbfc15eef64d24d1aa6e9d6bb0cb9d6079",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/33-loose-variable-type.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-33-loose-variable-type.stdout",
+      "stderr": "const-33-loose-variable-type.stderr",
+      "stdout_sha256": "cff0788c6cdbda0eb773050871d28a2e21f98488eee5874e00d900de137fbfb5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 9,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.225013,
+      "passed": true
+    },
+    {
+      "name": "const-34-loose-variable-value",
+      "fixture": "试卷/三段/导出/34-loose-variable-value.jsonl",
+      "input_sha256": "d4454f130bd002e15236bbea55c899a9583f642ac0802b4ba26985b2b10aba90",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/34-loose-variable-value.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-34-loose-variable-value.stdout",
+      "stderr": "const-34-loose-variable-value.stderr",
+      "stdout_sha256": "d7b5f514485e6e1ffb95d9f642ec6108fbc1f040aae38a0ce88799a613f860e6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.327497,
+      "passed": true
+    },
+    {
+      "name": "const-35-unused-let-unknown-constant",
+      "fixture": "试卷/三段/导出/35-unused-let-unknown-constant.jsonl",
+      "input_sha256": "e0115ddbe223771eb7f7d2ce1615e6a46901feba5d585da1655d32d1c7078a7f",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/35-unused-let-unknown-constant.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-35-unused-let-unknown-constant.stdout",
+      "stderr": "const-35-unused-let-unknown-constant.stderr",
+      "stdout_sha256": "4bc56744bcd2a06144ba8155778a6c3bd51d3d9153be1beee472f585e8cad57b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 16,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.223317,
+      "passed": true
+    },
+    {
+      "name": "const-36-discarded-argument-unknown-constant",
+      "fixture": "试卷/三段/导出/36-discarded-argument-unknown-constant.jsonl",
+      "input_sha256": "4222f677321b467e0a0c898a8b1adf80273d2ea0cd0fdf56b794d07fbcb93ffb",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/36-discarded-argument-unknown-constant.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-36-discarded-argument-unknown-constant.stdout",
+      "stderr": "const-36-discarded-argument-unknown-constant.stderr",
+      "stdout_sha256": "1aa9c7cd8ddda273366f3f27f3a63276f36573f58849874b6c7b1603a4b44edc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 17,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.272386,
+      "passed": true
+    },
+    {
+      "name": "const-37-bad-definition-not-trusted",
+      "fixture": "试卷/三段/导出/37-bad-definition-not-trusted.jsonl",
+      "input_sha256": "b088e96aeb1bcef76654207779ae78cb9dde7f049212b2b734eae9bc4760cd12",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/37-bad-definition-not-trusted.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-37-bad-definition-not-trusted.stdout",
+      "stderr": "const-37-bad-definition-not-trusted.stderr",
+      "stdout_sha256": "c356fd4b0e11bca69ec43cd193be3d8d1d67cbd919f47c1d96c0dee302a4fa00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.027816,
+      "passed": true
+    },
+    {
+      "name": "const-38-theorem-proof-irrelevance",
+      "fixture": "试卷/三段/导出/38-theorem-proof-irrelevance.jsonl",
+      "input_sha256": "a984f13c3b5f893536d03c79ecce1ed72fc82f78e53beebe666afbdc6b1133a4",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/38-theorem-proof-irrelevance.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-38-theorem-proof-irrelevance.stdout",
+      "stderr": "const-38-theorem-proof-irrelevance.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.121254,
+      "passed": false
+    },
+    {
+      "name": "const-39-prefix-declaration-independent",
+      "fixture": "试卷/三段/导出/39-prefix-declaration-independent.jsonl",
+      "input_sha256": "db8f6988880c1cc0ca94ef9e16864370e08b480162fc60628711cb62363f9412",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/39-prefix-declaration-independent.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-39-prefix-declaration-independent.stdout",
+      "stderr": "const-39-prefix-declaration-independent.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.307556,
+      "passed": false
+    },
+    {
+      "name": "const-40-used-constant-extra-universe",
+      "fixture": "试卷/三段/导出/40-used-constant-extra-universe.jsonl",
+      "input_sha256": "98b4c22ffc2bd080937e591d35cf941c54190f4df9e15aec42136d2d0b52cf0e",
+      "expected": "invalid",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/40-used-constant-extra-universe.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-40-used-constant-extra-universe.stdout",
+      "stderr": "const-40-used-constant-extra-universe.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.091201,
+      "passed": false
+    },
+    {
+      "name": "const-41-unused-constant-extra-universe",
+      "fixture": "试卷/三段/导出/41-unused-constant-extra-universe.jsonl",
+      "input_sha256": "69a98895078b1ac9dcfefef9845e68f6689c005d8d7085e6c7e1a85839d76ae0",
+      "expected": "accepted",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/41-unused-constant-extra-universe.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-41-unused-constant-extra-universe.stdout",
+      "stderr": "const-41-unused-constant-extra-universe.stderr",
+      "stdout_sha256": "dc90117654d4068cef0bb9f1aad8a42cbb692bc4b31654ad8f5f44677b9da897",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.062967,
+      "passed": false
+    },
+    {
+      "name": "const-42-unsafe-definition",
+      "fixture": "试卷/三段/导出/42-unsafe-definition.jsonl",
+      "input_sha256": "7b96f62c7205075954975b65655c811cec1da1c6c077c486a4014323fa05e2ea",
+      "expected": "unsupported",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/42-unsafe-definition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-42-unsafe-definition.stdout",
+      "stderr": "const-42-unsafe-definition.stderr",
+      "stdout_sha256": "b49f4641c870ea47e5e15dd0cb7aa0fc9af8e961838079dd564ec477b5a9e41d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe定义尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.042834,
+      "passed": true
+    },
+    {
+      "name": "const-43-partial-definition",
+      "fixture": "试卷/三段/导出/43-partial-definition.jsonl",
+      "input_sha256": "b46214072a667df969ba8ccf9203ed2d78905a480f117b86cd5cae2acc0cc9e6",
+      "expected": "unsupported",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/43-partial-definition.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-43-partial-definition.stdout",
+      "stderr": "const-43-partial-definition.stderr",
+      "stdout_sha256": "62e840e5ac5c3f2a1a0cf0921e9453808e5bee7d1d7b5470602c7a9b572ad7b1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "partial定义尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.190394,
+      "passed": true
+    },
+    {
+      "name": "const-44-unsafe-opaque",
+      "fixture": "试卷/三段/导出/44-unsafe-opaque.jsonl",
+      "input_sha256": "cb4f044734712406ebfe53232abf1ab3cd12dc004eaaaabd96fcfa7ab85de59b",
+      "expected": "unsupported",
+      "command": [
+        "<bundled-xianglu>",
+        "源码/核验导出.dao",
+        "试卷/三段/导出/44-unsafe-opaque.jsonl"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout": "const-44-unsafe-opaque.stdout",
+      "stderr": "const-44-unsafe-opaque.stderr",
+      "stdout_sha256": "cd084564c5697df19b4513c4d6d07221794a664913c54089f75eb37eb7c14cdb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe不透明声明尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v3"
+      },
+      "seconds": 2.107277,
+      "passed": true
+    }
+  ],
+  "passed": false,
+  "total": 44
+}

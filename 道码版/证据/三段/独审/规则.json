@@ -1,0 +1,163 @@
+{
+  "scope": "无参数 Const / safe Def / Theorem / safe Opaque；只读上游规则审读，未运行原器",
+  "upstream": {
+    "nanoda": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+    "con_leche": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78"
+  },
+  "formats": {
+    "const": {
+      "ie": "fresh expression ID",
+      "const": {
+        "name": "existing name ID",
+        "us": "array of existing universe level IDs; [] in this phase"
+      }
+    },
+    "def": {
+      "def": {
+        "name": "existing nonanonymous name ID",
+        "levelParams": [],
+        "type": "existing expression ID",
+        "value": "existing expression ID",
+        "hints": "abbrev | opaque | {regular:u32}",
+        "safety": "safe"
+      }
+    },
+    "thm": {
+      "thm": {
+        "name": "existing nonanonymous name ID",
+        "levelParams": [],
+        "type": "existing expression ID",
+        "value": "existing expression ID"
+      }
+    },
+    "opaque": {
+      "opaque": {
+        "name": "existing nonanonymous name ID",
+        "levelParams": [],
+        "type": "existing expression ID",
+        "value": "existing expression ID",
+        "isUnsafe": false
+      }
+    }
+  },
+  "rules": [
+    {
+      "name": "Const parse does not resolve declaration",
+      "rule": "Validate name/level IDs at Const record parse; do not require declaration already installed. Resolve used constants at declaration checking with that declaration's predecessor environment. An earlier Const record may validly refer to a later definition if all actual uses occur after its verified install. An unused dangling Const record is not itself a bad declaration.",
+      "sources": [
+        "nanoda/src/parser.rs:726",
+        "nanoda/src/tc.rs:228",
+        "nanoda/src/env.rs:269"
+      ]
+    },
+    {
+      "name": "strict predecessor visibility",
+      "rule": "Simple declaration type and value see only earlier verified declarations, never current declaration or future declaration; add current declaration only after type/value checks pass. Prevents ordinary direct/mutual recursion. Forward reference in expression/name tables remains a separate format failure.",
+      "sources": [
+        "nanoda/src/util.rs:253",
+        "nanoda/src/env.rs:248",
+        "nanoda/src/env.rs:269",
+        "con-leche/ConLeche/Kernel/Checker.lean:34"
+      ]
+    },
+    {
+      "name": "common declaration checking",
+      "rule": "Fresh canonical name; no loose variables; declared type must itself infer to a Sort; all universe parameters used must be declared and no duplicates. Check value fully before any discarded beta/let branch can hide an invalid term. Value inferred type must be definitionally equal to declared type.",
+      "sources": [
+        "nanoda/src/tc.rs:82",
+        "nanoda/src/tc.rs:200",
+        "con-leche/ConLeche/Kernel/CheckerBase.lean:108",
+        "con-leche/ConLeche/Kernel/Checker.lean:34"
+      ]
+    },
+    {
+      "name": "theorem extra gate",
+      "rule": "Theorem declared type must infer to Sort 0. Def and Opaque have no Prop-only restriction. A well-typed non-Prop def is valid and must not be passed to the theorem-only gate.",
+      "sources": [
+        "nanoda/src/tc.rs:215",
+        "con-leche/ConLeche/Kernel/Checker.lean:59"
+      ]
+    },
+    {
+      "name": "delta transparency",
+      "rule": "Nanoda get_declar_val exposes Definition and Theorem bodies, never Opaque bodies. Def hints=opaque is a reducibility scheduling hint, not an Opaque declaration; all three Def hint forms may unfold. Opaque is typeable and may be used at its declared type, but its witness is not δ-reducible.",
+      "sources": [
+        "nanoda/src/env.rs:9",
+        "nanoda/src/env.rs:322",
+        "nanoda/src/tc.rs:1189",
+        "nanoda/src/tc.rs:1209"
+      ]
+    },
+    {
+      "name": "theorem implementation difference",
+      "rule": "Con-leche checks theorem witness then stores only type (thmInfo), so does not unfold theorem body. Nanoda does. Follow nanoda primary semantics while independently checking both outcomes; same-proposition proof irrelevance should cover ordinary theorem use. Do not describe their reduction implementations as identical.",
+      "sources": [
+        "con-leche/ConLeche/Kernel/Checker.lean:49",
+        "nanoda/src/env.rs:322"
+      ]
+    },
+    {
+      "name": "Const inference and universe arity",
+      "rule": "Look up visible constant, require supplied us count equal declared levelParams count, then substitute parameters in the declared type. No level parameters in this phase => nonempty us is invalid when constant is used (not generic unsupported). Unused Const may carry valid concrete us without forcing a declaration lookup.",
+      "sources": [
+        "nanoda/src/tc.rs:228",
+        "nanoda/src/expr.rs:454",
+        "con-leche/ConLeche/Kernel/Core.lean:1244"
+      ]
+    },
+    {
+      "name": "safe declarations only",
+      "rule": "Known safety unsafe/partial definitions or isUnsafe=true opaque are unsupported, not type-invalid. Unknown safety spelling is malformed in nanoda; con-leche declines it. Explicitly document own strict field policy. Malformed field shape remains input-error. Keep axiom allowlist empty.",
+      "sources": [
+        "nanoda/src/parser.rs:145",
+        "nanoda/src/parser.rs:857",
+        "nanoda/src/parser.rs:880",
+        "con-leche/ConLeche/Frontend/ExportC.lean:433"
+      ]
+    },
+    {
+      "name": "bounded explicit δ",
+      "rule": "Thread checked environment through inference, weak head reduction and equality; constant is a closed leaf in bound-variable shift/substitution, but declared type/value may contain constants. Every δ unfolding pays shared budget; unresolved constant never gets a default type or self-identical bypass. Opaque equality is name+levels or same-proposition proof irrelevance, not witness equality.",
+      "sources": [
+        "nanoda/src/tc.rs:1209",
+        "nanoda/src/tc.rs:973",
+        "con-leche/ConLeche/Kernel/Core.lean:1244"
+      ]
+    }
+  ],
+  "minimum_cases": [
+    "safe def id followed by theorem applying id",
+    "type alias def T := Prop required by later binder/annotation δ",
+    "same definition under abbrev/regular/opaque hints all work",
+    "opaque identity use accepts but witness-based conversion rejects",
+    "theorem constant referenced by later theorem accepts",
+    "non-Prop def and opaque accept while same thm rejects",
+    "Const record created before declaration but only used after accepts",
+    "unknown constant in statement/value rejects",
+    "direct self-reference and ordinary mutual recursion rejects",
+    "forward referenced declaration in a prior theorem rejects",
+    "bad value of earlier unused declaration still rejects whole file",
+    "unknown constant hidden in unused Let value or discarded App arg rejects",
+    "alias declaration names structurally equal with different IDs reject duplicate",
+    "nonempty us to zero-parameter used constant rejects arity; dangling unused constant is not automatically rejected",
+    "malformed hints and const fields => input-error; unsafe/partial => unsupported",
+    "deep chain exhausted => incomplete, not invalid; shorter chain matches originals"
+  ],
+  "future_symbolic_levels": {
+    "representation": "Keep structural level values zero / succ(level) / max(left,right) / imax(left,right) / param(canonicalName), not integers or host floats.",
+    "declaration_levelParams": "Ordered distinct parameter names; parser get_uparams_ptr requires matching Param level nodes already exist. Header and value parameters must be subset of list.",
+    "const_us": "Ordered actual levels; arity exactly equals declaration parameters. Substitute structurally into all Sort and Const.us nodes in type and unfold body.",
+    "comparison": "Semantic level equivalence via original simplify/subst/leq/eq_antisymm; do not compare arbitrary ASTs structurally or evaluate unknown parameters at one numeric assignment.",
+    "api": "Reserve Const(name, actualLevelList), declaration(name, params, type, value, kind, hint), infer(expr, ctx, env, currentParams, fuel), unfold(expr, env, fuel). The current no-param slice can keep params=[] while avoiding later AST shape churn."
+  },
+  "source_sha256": {
+    "nanoda-rust/src/parser.rs": "cbc98eb3c379ecab0a66ae56f4c037461350da7a30e1684a2eb26e51bf26e3a1",
+    "nanoda-rust/src/env.rs": "4a0d510a32ff98b434aa42e364c3f150e6147cdc9ced8f807ac7808d829ce69a",
+    "nanoda-rust/src/tc.rs": "d81c4dd70db8f5907e642b0f7a3f9d5600d6c0dce11fdd470e4af8b7c0a57785",
+    "nanoda-rust/src/expr.rs": "b68cd2eac1922b9928fa3e98496248ee3a8cb653a7679fb438e594d9bd933a3b",
+    "nanoda-rust/src/util.rs": "0d1121ea4d0ccaf54979b37847785e9da855e5a10ad9f700160a024394c3fa72",
+    "con-leche-lean/ConLeche/Kernel/Checker.lean": "01942ee8e6d55021210dda0727988c9facb5c737282a2775d60bcc788783b101",
+    "con-leche-lean/ConLeche/Kernel/CheckerBase.lean": "4042913a0e07d602fcba03b01b192b2c6fb3555aa2331a3eb4da62c5dcbaeb59",
+    "con-leche-lean/ConLeche/Kernel/Core.lean": "7aa14eaffa437c1c95cc06128269b0188fd163c6205abd1c0ce9a607d5ff7c23"
+  }
+}

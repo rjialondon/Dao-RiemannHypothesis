@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "cases": 44,
+  "executions": 88,
+  "distribution": {
+    "accepted": 22,
+    "invalid": 18,
+    "input-error": 1,
+    "unsupported": 3
+  },
+  "all_as_expected": true,
+  "manifest_sha256": "ad50ab9e9b719f04502ece90b819ed2b05f94b01d4837d68fcd3a6e279725054",
+  "receipt_sha256": "565b5194a15d26ed6fd3e2deef2376095484a23d7ed9b20a7d5506c1ec802944",
+  "fixture_business": "independently handwritten terms, no inference/typecheck implemented in Python",
+  "rules": {
+    "const_creation": "Only names and supplied universe IDs must already exist; declaration resolution occurs at statement checking",
+    "environment": "A declaration may read only declarations earlier than itself, and cannot trust its own value/type",
+    "delta": "Definitions including opaque hints unfold. True opaque declarations do not. Nanoda theorem values can unfold, con-leche stores theorem statements only.",
+    "universe_arity": "Checked only when the constant is used; an unused constant with an extra supplied concrete universe is allowed by both originals.",
+    "names": "Name structure matters: a single string a.b differs from path a/b. Empty components and Unicode accepted.",
+    "declaration_duplicates": "Originals reject. DaoCode may retain its previous input-error classification; record this explicitly rather than relabel original logs."
+  },
+  "original_source_refs": [
+    "nanoda-rust/src/parser.rs:278-285,342-365,726,857-892",
+    "nanoda-rust/src/env.rs:269-278,322-326",
+    "nanoda-rust/src/tc.rs:197-244",
+    "con-leche-lean/ConLeche/Kernel/Checker.lean:27-105",
+    "con-leche-lean/ConLeche/Kernel/CheckerBase.lean:59-63,104-125"
+  ]
+}

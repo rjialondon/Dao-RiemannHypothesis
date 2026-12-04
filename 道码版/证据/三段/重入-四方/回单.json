@@ -1,0 +1,31 @@
+{
+  "sources": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "sources_after": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "sources_unchanged": true,
+  "engine_sha256": "d3b8d71b7ad80f5b5cd0f9ed0d142864525c46edc0d02c27664a4a1822cefec4",
+  "entry_sha256": "f2633ae2731e555c0bfb006245e89a0fef85cd6d05c8a768ca211d15d39c1300",
+  "fixtures": {
+    "reentry-first.jsonl": "d5ad5a4ed0e5b9e8af5b17d3cc315e458c2f1f6918639b8e2609786b4a8924e5",
+    "reentry-second.jsonl": "1b4470bb5c0611c6957b275e60fd7f6b1c3ce982558f6cb37e2c22dc7e56500d"
+  },
+  "expected_codes": [
+    0,
+    1
+  ],
+  "stdout_sha256": "82c1315e6c757f33c4a77ca58b2a184f5a88614470c05ec77f3d28918db6b8ae",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "seconds": 0.30491362512111664,
+  "exit_code": 0,
+  "passed": true,
+  "binding": "compiled entry requires separate compilation receipt"
+}

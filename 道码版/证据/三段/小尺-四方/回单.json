@@ -1,0 +1,3659 @@
+{
+  "schema_version": 1,
+  "scope": "JSON 119 案 + 首段小核 47 案 + 六形小核 26 案 + 常量小核 34 案；非全 Lean、非黎曼证明",
+  "backend": {
+    "kind": "precompiled",
+    "directory": "<scratch-v3>/sifang-local/units"
+  },
+  "module_sha256": {
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729"
+  },
+  "modules_unchanged": true,
+  "passed": true,
+  "expected_total": 226,
+  "matching": 226,
+  "complete_output_manifest_sha256": "ef5ac1d84afd62c7c520912792bd0f5cf3204413c8523fcc97896731ab37f597",
+  "jobs": [
+    {
+      "name": "正反例",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "seconds": 0.275,
+      "launch_error": null,
+      "source": "JSON/正反例.dao",
+      "source_sha256": "3c35a7ab3b15231b3ccae36b7298912ca25d4c6fb3ae468a0ee78eb377d5e5b4",
+      "expected": "JSON/正反期望.json",
+      "expected_sha256": "e71d2ee24ee42ca3c5b9b11361acb1a0ff341f55271fc05e23fcab211bb26794",
+      "executable_sha256": "8da0927443a18a6696e37abdc954f98100f8949c7da99c4cfdad263cc6357a60",
+      "stdout_sha256": "7f8ec07fb2b698d9425ad2062bcf0088ba324e23bd360e91a434aa9bb9973b84",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "cb68c7ab1a8badb2192576ac7235cdf74dc37533dd8600cb43ae7cf9685015c5",
+      "actual_count": 73,
+      "expected_count": 73,
+      "matching": 73,
+      "results": [
+        {
+          "name": "json-01",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "null",
+              0
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-02",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "bool",
+              1
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-03",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "bool",
+              0
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-04",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "0"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-05",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "-0"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-06",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "123"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-07",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "-123"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-08",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "0.0"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-09",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "1e0"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-10",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "1E+009"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-11",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "-1.3000e-2"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-12",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "1e9999999999999999999999999"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-13",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "999999999999999999999999999999999999"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-14",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              ""
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-15",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              "普通中文😀"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-16",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              "\"\\/\b\f\n\r\t"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-17",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              "A中😀"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-18",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              "\u0001\u001f"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-19",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "object",
+              {}
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-20",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "array",
+              []
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-21",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "array",
+              [
+                [
+                  "object",
+                  {}
+                ],
+                [
+                  "array",
+                  []
+                ],
+                [
+                  "number",
+                  "1"
+                ],
+                [
+                  "string",
+                  "x"
+                ]
+              ]
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-22",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "object",
+              {
+                "": [
+                  "number",
+                  "1"
+                ],
+                "a": [
+                  "number",
+                  "2"
+                ]
+              }
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-23",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "object",
+              {
+                "a": [
+                  "bool",
+                  1
+                ]
+              }
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-24",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-25",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-26",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-27",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "数字不许前导零"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-28",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "数字不许前导零"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-29",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "数字不许前导零"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-30",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "非法数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-31",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "小数点后缺数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-32",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-33",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "指数缺数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-34",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "指数缺数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-35",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "指数缺数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-36",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-37",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-38",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-39",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-40",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-41",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-42",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-43",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-44",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器不许尾随逗号"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-45",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-46",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-47",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器项后须逗号或闭合符"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-48",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器项后须逗号或闭合符"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-49",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象键须是字符串"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-50",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象键后缺冒号"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-51",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-52",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器不许尾随逗号"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-53",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象键后缺冒号"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-54",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象键须是字符串"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-55",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器项后须逗号或闭合符"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-56",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象出现重复键"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-57",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象出现重复键"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-58",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "字符串未闭合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-59",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "非法字符串转义"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-60",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 转义须四个十六进字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-61",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 转义须四个十六进字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-62",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "字符串含未转义控制字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-63",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 高代理未配低代理"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-64",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 高代理未配低代理"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-65",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 孤立低代理"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-66",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-67",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-68",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-69",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-70",
+          "expected_code": 2,
+          "actual": [
+            2,
+            [
+              "null",
+              0
+            ],
+            "NUL 不能表示为道码文字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-71",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "array",
+              [
+                [
+                  "array",
+                  [
+                    [
+                      "array",
+                      [
+                        [
+                          "array",
+                          [
+                            [
+                              "array",
+                              [
+                                [
+                                  "array",
+                                  [
+                                    [
+                                      "array",
+                                      [
+                                        [
+                                          "array",
+                                          [
+                                            [
+                                              "array",
+                                              [
+                                                [
+                                                  "array",
+                                                  [
+                                                    [
+                                                      "array",
+                                                      [
+                                                        [
+                                                          "array",
+                                                          [
+                                                            [
+                                                              "array",
+                                                              [
+                                                                [
+                                                                  "array",
+                                                                  [
+                                                                    [
+                                                                      "array",
+                                                                      [
+                                                                        [
+                                                                          "array",
+                                                                          [
+                                                                            [
+                                                                              "array",
+                                                                              [
+                                                                                [
+                                                                                  "array",
+                                                                                  [
+                                                                                    [
+                                                                                      "array",
+                                                                                      [
+                                                                                        [
+                                                                                          "array",
+                                                                                          [
+                                                                                            [
+                                                                                              "array",
+                                                                                              [
+                                                                                                [
+                                                                                                  "array",
+                                                                                                  [
+                                                                                                    [
+                                                                                                      "array",
+                                                                                                      [
+                                                                                                        [
+                                                                                                          "array",
+                                                                                                          [
+                                                                                                            [
+                                                                                                              "array",
+                                                                                                              [
+                                                                                                                [
+                                                                                                                  "array",
+                                                                                                                  [
+                                                                                                                    [
+                                                                                                                      "array",
+                                                                                                                      [
+                                                                                                                        [
+                                                                                                                          "array",
+                                                                                                                          [
+                                                                                                                            [
+                                                                                                                              "array",
+                                                                                                                              [
+                                                                                                                                [
+                                                                                                                                  "array",
+                                                                                                                                  [
+                                                                                                                                    [
+                                                                                                                                      "array",
+                                                                                                                                      [
+                                                                                                                                        [
+                                                                                                                                          "array",
+                                                                                                                                          [
+                                                                                                                                            [
+                                                                                                                                              "number",
+                                                                                                                                              "0"
+                                                                                                                                            ]
+                                                                                                                                          ]
+                                                                                                                                        ]
+                                                                                                                                      ]
+                                                                                                                                    ]
+                                                                                                                                  ]
+                                                                                                                                ]
+                                                                                                                              ]
+                                                                                                                            ]
+                                                                                                                          ]
+                                                                                                                        ]
+                                                                                                                      ]
+                                                                                                                    ]
+                                                                                                                  ]
+                                                                                                                ]
+                                                                                                              ]
+                                                                                                            ]
+                                                                                                          ]
+                                                                                                        ]
+                                                                                                      ]
+                                                                                                    ]
+                                                                                                  ]
+                                                                                                ]
+                                                                                              ]
+                                                                                            ]
+                                                                                          ]
+                                                                                        ]
+                                                                                      ]
+                                                                                    ]
+                                                                                  ]
+                                                                                ]
+                                                                              ]
+                                                                            ]
+                                                                          ]
+                                                                        ]
+                                                                      ]
+                                                                    ]
+                                                                  ]
+                                                                ]
+                                                              ]
+                                                            ]
+                                                          ]
+                                                        ]
+                                                      ]
+                                                    ]
+                                                  ]
+                                                ]
+                                              ]
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-72",
+          "expected_code": 3,
+          "actual": [
+            3,
+            [
+              "null",
+              0
+            ],
+            "JSON 容器嵌套超过 32 层"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-73",
+          "expected_code": 3,
+          "actual": [
+            3,
+            [
+              "null",
+              0
+            ],
+            "JSON 原文超过 65536 字节"
+          ],
+          "matched": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "字节例",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "seconds": 0.526,
+      "launch_error": null,
+      "source": "JSON/字节例.dao",
+      "source_sha256": "9dbd83f22051ff695f58ac9b6e0c21471ad8571d283ee0385e27b3af6d972d62",
+      "expected": "JSON/字节期望.json",
+      "expected_sha256": "21dcd9435659f28f274ef7288ba2f143c90ed3cbe02b682bf1496d66e39c7b9e",
+      "executable_sha256": "06dba4fc47e2e75ed140af8368f52fd731a04a1ed3b04d3015cf604f8a4d8019",
+      "stdout_sha256": "8e49d9ccb90d60fdcf9137a02a45f4266b95d6d3d86f92d121209b8a9ec97a39",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "e9e85122f4b9f4cb8217327b324dc4355c9db1689a2d9b188987139d64be961f",
+      "actual_count": 45,
+      "expected_count": 45,
+      "matching": 45,
+      "results": [
+        {
+          "name": "byte-01",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-02",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-03",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-04",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-05",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-06",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-07",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-08",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-09",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-10",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-11",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-12",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-13",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-14",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-15",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-16",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-17",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-18",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-19",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-20",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-21",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-22",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-23",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-24",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-25",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-26",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-27",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-28",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-29",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-30",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-31",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-32",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-33",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-34",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-35",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-36",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-37",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-38",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-39",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-40",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-41",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-42",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-43",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-44",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-45",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "满额",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "seconds": 1.531,
+      "launch_error": null,
+      "source": "JSON/满额.dao",
+      "source_sha256": "56127d9f25ad17cd45193f011c2cc098acf15b704861a33b041716983c79c837",
+      "expected": "JSON/满额期望.json",
+      "expected_sha256": "e61d7e737ecb56fe1bcce34d9f4deb634c9bc9f29e333bb882511e23a26220fc",
+      "executable_sha256": "2051643c32d9318238730dfdfe5bb308ecb3a4ebde36e8f4af499a799d41161d",
+      "stdout_sha256": "ac3596652edb286f78205c17452c8d67d5a4bca947aecd204a4be2b70f4ac4e7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "5192002522e0fb317f6c78b34ba9931206e118b509e69888800f148136ca1bfb",
+      "actual_count": 1,
+      "expected_count": 1,
+      "matching": 1,
+      "results": [
+        {
+          "name": "full-65536-bytes",
+          "expected": [
+            "0",
+            "65534"
+          ],
+          "actual": [
+            "0",
+            "65534"
+          ],
+          "matched": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "小核",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "seconds": 0.373,
+      "launch_error": null,
+      "source": "小核/小核.dao",
+      "source_sha256": "72b8f807b69923e99da7fe64cbe9fd646d501e50c0bed6e9551b68141b809bae",
+      "expected": "小核/预期.json",
+      "expected_sha256": "f5186ae1de0bf2ef3210ad9a49a5735a07691a86671b3a559c0e9712ad554e6a",
+      "executable_sha256": "2bb4b75eea2b7585b54c0f75416784d8806dc408ef53b4806a4210438e58f033",
+      "stdout_sha256": "b15942e12aeb3291c282836555df9b76e7427d57c2e367dcadf5ae0408915967",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "fff564918e00f488bb89f17911690e92fa71ca12743dbe8ccd646f88ad09f038",
+      "actual_count": 47,
+      "expected_count": 47,
+      "matching": 47,
+      "results": [
+        {
+          "name": "identity",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "bad-sort-proof",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "sort",
+              1
+            ],
+            "证明的推得型不等于声明型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "wrong-variable-returned",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "sort",
+                  0
+                ]
+              ]
+            ],
+            "证明的推得型不等于声明型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "polymorphic-type-identity",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                1
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "three-binders-first",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    1
+                  ],
+                  [
+                    "var",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "three-binders-second",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    1
+                  ],
+                  [
+                    "var",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "three-binders-wrong-type",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "绑定域不是类型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "shift-open-function-domain",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "pi",
+                  [
+                    "var",
+                    0
+                  ],
+                  [
+                    "var",
+                    1
+                  ]
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    1
+                  ],
+                  [
+                    "var",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "shift-closed-function-domain",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "pi",
+                [
+                  "sort",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    0
+                  ],
+                  [
+                    "var",
+                    1
+                  ]
+                ]
+              ],
+              [
+                "pi",
+                [
+                  "sort",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    0
+                  ],
+                  [
+                    "var",
+                    1
+                  ]
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "prop-imax",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "sort",
+              0
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "pi-max-nonprop",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "sort",
+              2
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "sort-successor",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "sort",
+              2
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "sort-wrong-level",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "sort",
+              2
+            ],
+            "证明的推得型不等于声明型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "sort-upper-input",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "sort",
+              32
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "level-incomplete",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "输入宇宙层超过32"
+          ],
+          "matched": true
+        },
+        {
+          "name": "unbound",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "变量未绑定"
+          ],
+          "matched": true
+        },
+        {
+          "name": "unbound-in-body",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "变量未绑定"
+          ],
+          "matched": true
+        },
+        {
+          "name": "huge-unbound",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "变量未绑定"
+          ],
+          "matched": true
+        },
+        {
+          "name": "declaration-is-term",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "声明所给不是类型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "domain-is-term",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "绑定域不是类型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "pi-body-is-term",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "Π的体不是类型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "negative-index",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "层级和变量号不得为负"
+          ],
+          "matched": true
+        },
+        {
+          "name": "string-index",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "层级和变量号必须为整数"
+          ],
+          "matched": true
+        },
+        {
+          "name": "fraction-index",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "层级和变量号必须为整数"
+          ],
+          "matched": true
+        },
+        {
+          "name": "negative-level",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "层级和变量号不得为负"
+          ],
+          "matched": true
+        },
+        {
+          "name": "string-level",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "层级和变量号必须为整数"
+          ],
+          "matched": true
+        },
+        {
+          "name": "empty-term",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "项必须是列"
+          ],
+          "matched": true
+        },
+        {
+          "name": "scalar-term",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "项必须是列"
+          ],
+          "matched": true
+        },
+        {
+          "name": "numeric-tag",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "项必须是列"
+          ],
+          "matched": true
+        },
+        {
+          "name": "missing-leaf-value",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "叶项必须两项"
+          ],
+          "matched": true
+        },
+        {
+          "name": "extra-leaf-value",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "叶项必须两项"
+          ],
+          "matched": true
+        },
+        {
+          "name": "missing-body",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "构造项数不合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "extra-body",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "构造项数不合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "unknown-app",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "应用实参类型不合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "unknown-let",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "Let值的类型不合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "unknown-const",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "常量项必须三项"
+          ],
+          "matched": true
+        },
+        {
+          "name": "malformed-nested",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "项必须是列"
+          ],
+          "matched": true
+        },
+        {
+          "name": "depth-incomplete",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "项深度超过32"
+          ],
+          "matched": true
+        },
+        {
+          "name": "total-nodes-incomplete",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "声明与证明合计超过4096节点"
+          ],
+          "matched": true
+        },
+        {
+          "name": "shift-cutoff",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "var",
+                2
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    1
+                  ],
+                  [
+                    "var",
+                    5
+                  ]
+                ]
+              ]
+            ],
+            "",
+            93
+          ],
+          "matched": true
+        },
+        {
+          "name": "shift-lambda-cutoff",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "lam",
+              [
+                "var",
+                3
+              ],
+              [
+                "lam",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  5
+                ]
+              ]
+            ],
+            "",
+            95
+          ],
+          "matched": true
+        },
+        {
+          "name": "step-incomplete",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "推型资源用尽",
+            0
+          ],
+          "matched": true
+        },
+        {
+          "name": "nonprop-generic-witness",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "sort",
+                0
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "nonprop-witness",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "sort",
+              1
+            ],
+            "定理声明必须是命题（Sort0）"
+          ],
+          "matched": true
+        },
+        {
+          "name": "identity-theorem",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "bad-proof-theorem",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "sort",
+              1
+            ],
+            "证明的推得型不等于声明型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "sort-witness-not-theorem",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "sort",
+              2
+            ],
+            "定理声明必须是命题（Sort0）"
+          ],
+          "matched": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "六形",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "seconds": 0.598,
+      "launch_error": null,
+      "source": "../二段/小核/六形.dao",
+      "source_sha256": "ac684eaad7f16f83d1ddeb77e724fc9ef5dfb90d1719bd962f0968cfbb0cedef",
+      "expected": "../二段/小核/预期.json",
+      "expected_sha256": "3f4c004c021e2e8655100c9b9589c9b6e0639802e77e304e436125e807495000",
+      "executable_sha256": "33ae30745b4395760bef9b7166cd114e046c03dbd13fe80440c3ea83dc1cc95a",
+      "stdout_sha256": "f48fdcfef738e3c5499afb3ebc59c27c3ea7cd7c3f85da538b60fd2506ff43fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "3bb1e2987acc509abf79ea636b790b3602230c50a37c282efc3260d02977b281",
+      "actual_count": 26,
+      "expected_count": 26,
+      "matching": 26,
+      "results": [
+        {
+          "name": "beta-identity",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "capture-inner-lambda",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    1
+                  ],
+                  [
+                    "var",
+                    2
+                  ]
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "capture-two-apps",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "wrong-argument",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "应用实参类型不合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "non-function",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "应用的函数型不是Pi"
+          ],
+          "matched": true
+        },
+        {
+          "name": "let-local-type-alias",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "unused-bad-let-value",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "Let值的类型不合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "let-bad-annotation",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "绑定域不是类型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "let-function",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "nested-let-values",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "beta-in-declared-type",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "let-in-declared-type",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "dependent-type-substitution",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                1
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "sort",
+                    0
+                  ],
+                  [
+                    "pi",
+                    [
+                      "pi",
+                      [
+                        "var",
+                        2
+                      ],
+                      [
+                        "var",
+                        1
+                      ]
+                    ],
+                    [
+                      "var",
+                      1
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "proof-irrelevance",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    1
+                  ],
+                  [
+                    "pi",
+                    [
+                      "pi",
+                      [
+                        "var",
+                        2
+                      ],
+                      [
+                        "sort",
+                        0
+                      ]
+                    ],
+                    [
+                      "pi",
+                      [
+                        "app",
+                        [
+                          "var",
+                          0
+                        ],
+                        [
+                          "var",
+                          2
+                        ]
+                      ],
+                      [
+                        "app",
+                        [
+                          "var",
+                          1
+                        ],
+                        [
+                          "var",
+                          3
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "proof-irrelevance-not-all-propositions",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    1
+                  ],
+                  [
+                    "pi",
+                    [
+                      "pi",
+                      [
+                        "var",
+                        2
+                      ],
+                      [
+                        "sort",
+                        0
+                      ]
+                    ],
+                    [
+                      "pi",
+                      [
+                        "pi",
+                        [
+                          "var",
+                          3
+                        ],
+                        [
+                          "sort",
+                          0
+                        ]
+                      ],
+                      [
+                        "pi",
+                        [
+                          "app",
+                          [
+                            "var",
+                            1
+                          ],
+                          [
+                            "var",
+                            3
+                          ]
+                        ],
+                        [
+                          "app",
+                          [
+                            "var",
+                            2
+                          ],
+                          [
+                            "var",
+                            4
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "证明的推得型不等于声明型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "eta-right",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                1
+              ],
+              [
+                "pi",
+                [
+                  "pi",
+                  [
+                    "var",
+                    0
+                  ],
+                  [
+                    "var",
+                    1
+                  ]
+                ],
+                [
+                  "pi",
+                  [
+                    "pi",
+                    [
+                      "pi",
+                      [
+                        "var",
+                        1
+                      ],
+                      [
+                        "var",
+                        2
+                      ]
+                    ],
+                    [
+                      "sort",
+                      0
+                    ]
+                  ],
+                  [
+                    "pi",
+                    [
+                      "app",
+                      [
+                        "var",
+                        0
+                      ],
+                      [
+                        "var",
+                        1
+                      ]
+                    ],
+                    [
+                      "app",
+                      [
+                        "var",
+                        1
+                      ],
+                      [
+                        "var",
+                        2
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "eta-left",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                1
+              ],
+              [
+                "pi",
+                [
+                  "pi",
+                  [
+                    "var",
+                    0
+                  ],
+                  [
+                    "var",
+                    1
+                  ]
+                ],
+                [
+                  "pi",
+                  [
+                    "pi",
+                    [
+                      "pi",
+                      [
+                        "var",
+                        1
+                      ],
+                      [
+                        "var",
+                        2
+                      ]
+                    ],
+                    [
+                      "sort",
+                      0
+                    ]
+                  ],
+                  [
+                    "pi",
+                    [
+                      "app",
+                      [
+                        "var",
+                        0
+                      ],
+                      [
+                        "lam",
+                        [
+                          "var",
+                          2
+                        ],
+                        [
+                          "app",
+                          [
+                            "var",
+                            2
+                          ],
+                          [
+                            "var",
+                            0
+                          ]
+                        ]
+                      ]
+                    ],
+                    [
+                      "app",
+                      [
+                        "var",
+                        1
+                      ],
+                      [
+                        "lam",
+                        [
+                          "var",
+                          3
+                        ],
+                        [
+                          "app",
+                          [
+                            "var",
+                            3
+                          ],
+                          [
+                            "var",
+                            0
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "eta-wrong-function",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "pi",
+              [
+                "sort",
+                1
+              ],
+              [
+                "pi",
+                [
+                  "pi",
+                  [
+                    "var",
+                    0
+                  ],
+                  [
+                    "var",
+                    1
+                  ]
+                ],
+                [
+                  "pi",
+                  [
+                    "pi",
+                    [
+                      "var",
+                      1
+                    ],
+                    [
+                      "var",
+                      2
+                    ]
+                  ],
+                  [
+                    "pi",
+                    [
+                      "pi",
+                      [
+                        "pi",
+                        [
+                          "var",
+                          2
+                        ],
+                        [
+                          "var",
+                          3
+                        ]
+                      ],
+                      [
+                        "sort",
+                        0
+                      ]
+                    ],
+                    [
+                      "pi",
+                      [
+                        "app",
+                        [
+                          "var",
+                          0
+                        ],
+                        [
+                          "var",
+                          2
+                        ]
+                      ],
+                      [
+                        "app",
+                        [
+                          "var",
+                          1
+                        ],
+                        [
+                          "var",
+                          3
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "证明的推得型不等于声明型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "distinct-proposition-proof",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "sort",
+                  0
+                ],
+                [
+                  "pi",
+                  [
+                    "var",
+                    1
+                  ],
+                  [
+                    "pi",
+                    [
+                      "var",
+                      1
+                    ],
+                    [
+                      "var",
+                      2
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            "证明的推得型不等于声明型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "unused-bad-app-argument",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "应用实参类型不合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "substitution-capture",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "lam",
+              [
+                "var",
+                0
+              ],
+              [
+                "var",
+                1
+              ]
+            ],
+            "",
+            993
+          ],
+          "matched": true
+        },
+        {
+          "name": "substitution-lowering",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "app",
+              [
+                "var",
+                1
+              ],
+              [
+                "var",
+                4
+              ]
+            ],
+            "",
+            993
+          ],
+          "matched": true
+        },
+        {
+          "name": "substitution-let-cutoff",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "let",
+              [
+                "var",
+                2
+              ],
+              [
+                "var",
+                2
+              ],
+              [
+                "var",
+                3
+              ]
+            ],
+            "",
+            989
+          ],
+          "matched": true
+        },
+        {
+          "name": "weakhead-budget",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "弱头归约资源用尽",
+            0
+          ],
+          "matched": true
+        },
+        {
+          "name": "substitution-budget",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "代入资源用尽",
+            0
+          ],
+          "matched": true
+        },
+        {
+          "name": "equality-budget",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "等型资源用尽",
+            0
+          ],
+          "matched": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "常量",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "seconds": 0.754,
+      "launch_error": null,
+      "source": "../三段/小核/常量.dao",
+      "source_sha256": "8a0ada66a7ff374256c0fac3f1236da183402a452176fa67457541c7f790b0d8",
+      "expected": "../三段/小核/预期.json",
+      "expected_sha256": "02f18ffc34cf634c0d38cabdf41e8b306b6be456f75480e385c3f8b9836633db",
+      "executable_sha256": "5193c11ef35e6ee0bd026c3f462c2411725d3aa521f5c2216e49bfac4a8b91bb",
+      "stdout_sha256": "ebea5799c76bc71586aaefed8fdca1a12dae90773e32179948d97396cbc77abb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "685d0485dd90fb0e8d16e5139827adbaa032e7a006227650ebf8684050cd2b7a",
+      "actual_count": 34,
+      "expected_count": 34,
+      "matching": 34,
+      "results": [
+        {
+          "name": "define-prop",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "sort",
+              1
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "define-identity-proposition",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "sort",
+              0
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "use-definition-type-alias",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "use-theorem",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "use-opaque-proof",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                0
+              ],
+              [
+                "pi",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  1
+                ]
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "def-delta",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "sort",
+              0
+            ],
+            "",
+            97
+          ],
+          "matched": true
+        },
+        {
+          "name": "thm-delta",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "lam",
+              [
+                "sort",
+                0
+              ],
+              [
+                "lam",
+                [
+                  "var",
+                  0
+                ],
+                [
+                  "var",
+                  0
+                ]
+              ]
+            ],
+            "",
+            97
+          ],
+          "matched": true
+        },
+        {
+          "name": "opaque-stays",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "const",
+              "O",
+              []
+            ],
+            "",
+            98
+          ],
+          "matched": true
+        },
+        {
+          "name": "opaque-type-not-definition",
+          "expected_code": 0,
+          "actual": [
+            0,
+            0,
+            "",
+            992
+          ],
+          "matched": true
+        },
+        {
+          "name": "opaque-binding-domain",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "const",
+                "Z",
+                []
+              ],
+              [
+                "const",
+                "Z",
+                []
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        },
+        {
+          "name": "unknown-constant",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "常量尚未在前序环境声明"
+          ],
+          "matched": true
+        },
+        {
+          "name": "self-not-in-environment",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "常量尚未在前序环境声明"
+          ],
+          "matched": true
+        },
+        {
+          "name": "wrong-const-type",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "sort",
+              1
+            ],
+            "证明的推得型不等于声明型"
+          ],
+          "matched": true
+        },
+        {
+          "name": "constant-shift",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "const",
+              "D",
+              []
+            ],
+            "",
+            99
+          ],
+          "matched": true
+        },
+        {
+          "name": "constant-substitute",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "const",
+              "D",
+              []
+            ],
+            "",
+            99
+          ],
+          "matched": true
+        },
+        {
+          "name": "delta-with-too-small-budget",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "弱头归约资源用尽",
+            0
+          ],
+          "matched": true
+        },
+        {
+          "name": "delta-exact-budget",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "sort",
+              0
+            ],
+            "",
+            0
+          ],
+          "matched": true
+        },
+        {
+          "name": "opaque-equals-self",
+          "expected_code": 0,
+          "actual": [
+            0,
+            1,
+            "",
+            99
+          ],
+          "matched": true
+        },
+        {
+          "name": "constant-empty-env-old-entry",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "常量尚未在前序环境声明"
+          ],
+          "matched": true
+        },
+        {
+          "name": "unused-layer-args-shape",
+          "expected_code": 0,
+          "actual": [
+            0,
+            1,
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "used-layer-args-infer",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "零层参声明的常量实参数量不合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "used-layer-args-delta",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "零层参声明的常量实参数量不合",
+            98
+          ],
+          "matched": true
+        },
+        {
+          "name": "bad-name-shape",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "常量名键必须是串"
+          ],
+          "matched": true
+        },
+        {
+          "name": "bad-empty-name-shape",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "常量名键不得为空"
+          ],
+          "matched": true
+        },
+        {
+          "name": "bad-layer-list-shape",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "常量层实参必须是列"
+          ],
+          "matched": true
+        },
+        {
+          "name": "bad-layer-element-shape",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "常量层实参必须为整数"
+          ],
+          "matched": true
+        },
+        {
+          "name": "negative-layer-shape",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "常量层实参不得为负"
+          ],
+          "matched": true
+        },
+        {
+          "name": "layer-over-cap",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "常量层实参超过32"
+          ],
+          "matched": true
+        },
+        {
+          "name": "bad-const-arity",
+          "expected_code": 4,
+          "actual": [
+            4,
+            0,
+            "常量项必须三项"
+          ],
+          "matched": true
+        },
+        {
+          "name": "missing-in-discarded-arg",
+          "expected_code": 1,
+          "actual": [
+            1,
+            0,
+            "常量尚未在前序环境声明"
+          ],
+          "matched": true
+        },
+        {
+          "name": "malformed-private-cycle-bounded",
+          "expected_code": 3,
+          "actual": [
+            3,
+            0,
+            "弱头归约资源用尽",
+            870
+          ],
+          "matched": true
+        },
+        {
+          "name": "theorem-not-prop",
+          "expected_code": 1,
+          "actual": [
+            1,
+            [
+              "sort",
+              2
+            ],
+            "定理声明必须是命题（Sort0）"
+          ],
+          "matched": true
+        },
+        {
+          "name": "opaque-function-eta",
+          "expected_code": 0,
+          "actual": [
+            0,
+            1,
+            "",
+            979
+          ],
+          "matched": true
+        },
+        {
+          "name": "delta-under-shadowing",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "pi",
+              [
+                "sort",
+                1
+              ],
+              [
+                "sort",
+                1
+              ]
+            ],
+            "已核此六形片段"
+          ],
+          "matched": true
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

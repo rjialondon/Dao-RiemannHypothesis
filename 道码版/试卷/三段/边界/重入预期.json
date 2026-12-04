@@ -1,0 +1,7 @@
+{
+  "codes": [
+    0,
+    1
+  ],
+  "reason": "Second call must not retain definition from first call; each export starts a fresh verified environment."
+}

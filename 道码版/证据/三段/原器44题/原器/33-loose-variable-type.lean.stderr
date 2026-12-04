@@ -1,0 +1,3 @@
+con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s
+con-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.7%)
+con-leche: invalid: loose bound variable in type of open [at def open, fold position 11] (--verified) t=0.0s

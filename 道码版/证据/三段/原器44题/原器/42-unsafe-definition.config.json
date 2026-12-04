@@ -1,0 +1,12 @@
+{
+  "export_file_path": "<scratch-v3>/原器三段/fixtures/42-unsafe-definition.jsonl",
+  "num_threads": 1,
+  "permitted_axioms": [],
+  "unpermitted_axiom_hard_error": true,
+  "unsafe_permit_all_axioms": false,
+  "nat_extension": false,
+  "string_extension": false,
+  "print_success_message": true,
+  "pp_to_stdout": true,
+  "print_axioms": true
+}

@@ -1,0 +1,82 @@
+{
+  "source": "<scratch-v3>/道码版/源码/核验/小核.dao",
+  "source_sha256": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+  "term": [
+    "const",
+    "canonical-name-key",
+    "concrete-universe-argument-list"
+  ],
+  "environment": {
+    "key": [
+      "def|thm|opaque",
+      "type-term",
+      "value-term"
+    ]
+  },
+  "trusted_boundary": "environment constructed only from prior successfully checked declarations by export front end; low-level env APIs are not an external axiom admission path",
+  "new_public_entries": {
+    "核声明有境": [
+      "declared_type",
+      "value",
+      "global_environment"
+    ],
+    "核定理有境": [
+      "declared_type",
+      "proof",
+      "global_environment"
+    ],
+    "推型有境": [
+      "term",
+      "local_context",
+      "depth",
+      "fuel",
+      "global_environment"
+    ],
+    "弱头有境": [
+      "term",
+      "depth",
+      "fuel",
+      "global_environment"
+    ],
+    "等型有境": [
+      "left",
+      "right",
+      "local_context",
+      "depth",
+      "fuel",
+      "global_environment"
+    ]
+  },
+  "legacy_signatures": "retained as empty-global-environment wrappers",
+  "semantics": [
+    "def and thm delta-unfold using shared fuel; opaque does not unfold",
+    "global closed constants are leaves for local shift/substitution",
+    "nonempty concrete universe arguments are preserved during input shape checking; rejected as invalid when resolved against current zero-parameter declarations",
+    "unknown constant invalid during type inference; declarations may not use themselves or future declarations because not admitted to prior environment",
+    "all new resource stops return incomplete code3"
+  ],
+  "tests": {
+    "new_kernel_probes": 34,
+    "new_kernel_passed": 34,
+    "old_kernel": {
+      "matching": 46,
+      "cases": 47,
+      "expected_change": {
+        "name": "unknown-const",
+        "input": [
+          "const",
+          "anything"
+        ],
+        "from": 2,
+        "to": 4,
+        "reason": "recognized Const shape requires name and universe-arguments; original two-element unit input is malformed"
+      }
+    },
+    "six_form_kernel": {
+      "matching": 26,
+      "cases": 26
+    }
+  },
+  "review_status": "passed; independent review at <rule-review>/候选静审.json",
+  "legacy_reason_note": "已核此六形片段 remains a legacy success reason for stable old output, not a current feature enumeration."
+}

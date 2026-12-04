@@ -48,3 +48,5 @@
 ## 道码第二段改写
 
 同一锁版继续承接 `expr.rs::inst`、`tc.rs` 的应用/Let推型、βζ、定义相等、证明无关性、函数η及 `level.rs` 的无参数具体层规则。道码保留开放de Bruijn环境，专门实现移位/防捕获代入；不照搬原器闭合局部变量的前提。规则来源、限制与实际考题见 [二段说明](道码版/说明/二段.md)。新增35份导出题由本项目独立制样，两原器只作外部对照，不由道码调用代算。原许可和归属保持。
+
+第三段另据同锁定 nanoda `parser.rs` 的 Const/Defn/Thm/Opaque、`env.rs::get_declar/get_declar_val`、`tc.rs::infer_const/unfold_def/check_declar` 改写前序声明与δ规则；con-leche 作独立审读和对照。两器 theorem 透明性的实现差异见三段说明。道码实现及实测不自动继承原器的正确性证明。

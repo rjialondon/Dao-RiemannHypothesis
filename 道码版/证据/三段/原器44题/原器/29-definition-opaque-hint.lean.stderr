@@ -1,0 +1,2 @@
+con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s
+con-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.7%)

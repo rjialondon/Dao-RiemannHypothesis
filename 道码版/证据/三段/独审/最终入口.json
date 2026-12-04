@@ -1,0 +1,71 @@
+{
+  "scope": "Independent review of strict Const/def/opaque input, canonical name separation, predecessor-environment publication, and same-process reentry",
+  "sources_reviewed_now": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "blocking_findings": [],
+  "static_checks": [
+    "All recognized top-level family IDs (including def/opaque) cannot be mixed",
+    "Declaration exact shape is checked in fresh helper locals; def hints are distinct from opaque declaration semantics",
+    "Const resolves known name/level table entries on parse, but declaration visibility and arity are delayed until actual use",
+    "Only successful declarations are installed into fresh per-export environment",
+    "Declaration names use full component-list serialization, not dot-joined text; accepted UTF-8/control cases covered below",
+    "Def and opaque use general declaration check; theorem retains Prop check"
+  ],
+  "first_run": {
+    "path": "香炉首验/回单.json",
+    "total": 30,
+    "first_22_passed": true,
+    "remaining_8_failed": true,
+    "note": "Implementation changed during first run; failures were execution-error from parent-reported loop variable redeclarations. This run is developmental and not frozen-source acceptance evidence."
+  },
+  "after_fix_8": {
+    "path": "香炉修后八题/回单.json",
+    "passed": true,
+    "total": 8
+  },
+  "reentry": {
+    "path": "重入回单/回单.json",
+    "passed": true,
+    "expected_codes": [
+      0,
+      1
+    ],
+    "source_before_after_equal": true
+  },
+  "manifest": "清单.json",
+  "manifest_sha256": "1b62a300d7fb6f45c36ac12214e69b6fd64a7970156dfbd691c691a99f28427b",
+  "fixture_count": 31,
+  "final_gate": "Include all manifest cases in parent frozen-source two-engine matrix; these probes do not replace that final gate.",
+  "retracted_static_suspicion": "in+def/opaque is caught by family-count check before name payload handling; not a remaining issue.",
+  "long_name": {
+    "path": "香炉长名/回单.json",
+    "passed": true,
+    "total": 1,
+    "purpose": "1024 Han characters followed by literal newline versus backslash+n remain distinct names"
+  },
+  "frozen_review": {
+    "source_manifest": "三段冻结签.json",
+    "source_manifest_sha256": "c71b1c91eede42ef834d6e79b2d4ed8eb869c3843bc029d8ebdfe20786518082",
+    "all_current_source_hashes_equal_manifest": true,
+    "parser_matches_after_fix_8_reentry_and_long_name_source": true,
+    "static_result": "No remaining parser acceptance blocker found. Current loop lists are initialized outside record loops and explicitly cleared per item; fresh declaration-shape helper and predecessor publication reviewed.",
+    "earlier_failed_run_is_not_final_evidence": true,
+    "final_31_case_matrix": "Parent frozen-source 200-case run includes all 31 input-review fixtures; this static receipt does not predeclare that run result."
+  },
+  "migration_review": {
+    "status": "one orchestration path fix required; business source frozen unchanged",
+    "runner": "道码版/试卷/三段/边界/验重入.py",
+    "incorrect_root_expression": "R.parent/'道码版'",
+    "correct_root_expression": "R.parents[2]",
+    "dao_import_correct": "../../../源码/表示/导出.dao",
+    "fixture_cwd_correct": true,
+    "generator_project_root_correct": "R.parents[3]",
+    "suggestion": "Put execution receipts in a new temporary/output directory instead of modifying the fixture tree; refuse existing output path.",
+    "edits_made_by_reviewer": false
+  },
+  "receipt_correction": "Earlier draft sources_reviewed_now was empty because its report-only helper used a relative Path parent. Replaced here with an asserted four-file comparison to final frozen manifest; underlying execution receipts already had correct absolute source roots and hashes."
+}

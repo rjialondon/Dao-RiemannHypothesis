@@ -1,0 +1,171 @@
+{
+  "frozen_sources": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "steps": [
+    {
+      "label": "主程序编译",
+      "command": [
+        "<python>",
+        "<scratch-v3>/道码版/工具/编四方.py",
+        "--toolchain",
+        "<scratch-v1>/sifang-probe/toolchain",
+        "--clang",
+        "<clang-install>/bin/clang",
+        "--output",
+        "<scratch-v3>/sifang-local/核验器"
+      ],
+      "exit_code": 0,
+      "seconds": 7.185986750060692,
+      "stdout_sha256": "7752c80bab8fa3e88b3e87c067112d473d4ececaf480f0f32d49fd75e1694615",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "文件200题",
+      "command": [
+        "<python>",
+        "<scratch-v3>/道码版/工具/验首段.py",
+        "--compiled",
+        "<scratch-v3>/sifang-local/核验器",
+        "--output",
+        "<scratch-v3>/文件-四方"
+      ],
+      "exit_code": 0,
+      "seconds": 3.3595219580456614,
+      "stdout_sha256": "17ca7d2b97b62401ef92e30f9b18f8ce6eca7859bf434213352b9e44cc7c7b4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "编译-正反例",
+      "command": [
+        "<python>",
+        "<scratch-v3>/道码版/工具/编四方.py",
+        "--toolchain",
+        "<scratch-v1>/sifang-probe/toolchain",
+        "--clang",
+        "<clang-install>/bin/clang",
+        "--source",
+        "<scratch-v3>/道码版/试卷/首段/JSON/正反例.dao",
+        "--output",
+        "<scratch-v3>/sifang-local/units/正反例"
+      ],
+      "exit_code": 0,
+      "seconds": 2.495191416935995,
+      "stdout_sha256": "2f75b46a72243bcc8ef0aedaa82282d109130fa1c16a802fc42fd8b823ba20e4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "编译-字节例",
+      "command": [
+        "<python>",
+        "<scratch-v3>/道码版/工具/编四方.py",
+        "--toolchain",
+        "<scratch-v1>/sifang-probe/toolchain",
+        "--clang",
+        "<clang-install>/bin/clang",
+        "--source",
+        "<scratch-v3>/道码版/试卷/首段/JSON/字节例.dao",
+        "--output",
+        "<scratch-v3>/sifang-local/units/字节例"
+      ],
+      "exit_code": 0,
+      "seconds": 2.0362855410203338,
+      "stdout_sha256": "ca48da41222196d2be1b51e92429b314ec4ce5d661c14757e0cfd9e7424bdc5f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "编译-满额",
+      "command": [
+        "<python>",
+        "<scratch-v3>/道码版/工具/编四方.py",
+        "--toolchain",
+        "<scratch-v1>/sifang-probe/toolchain",
+        "--clang",
+        "<clang-install>/bin/clang",
+        "--source",
+        "<scratch-v3>/道码版/试卷/首段/JSON/满额.dao",
+        "--output",
+        "<scratch-v3>/sifang-local/units/满额"
+      ],
+      "exit_code": 0,
+      "seconds": 1.8545805409085006,
+      "stdout_sha256": "aa4586827b5c72fd7188d87212a05579d0800e0d88a244bc8ca96c7c59b8208d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "编译-小核",
+      "command": [
+        "<python>",
+        "<scratch-v3>/道码版/工具/编四方.py",
+        "--toolchain",
+        "<scratch-v1>/sifang-probe/toolchain",
+        "--clang",
+        "<clang-install>/bin/clang",
+        "--source",
+        "<scratch-v3>/道码版/试卷/首段/小核/小核.dao",
+        "--output",
+        "<scratch-v3>/sifang-local/units/小核"
+      ],
+      "exit_code": 0,
+      "seconds": 4.431646541925147,
+      "stdout_sha256": "32f0f0f79e0042b6d31c0e790ba8f382cf630b06b785c21f5732cb794dcaec7d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "编译-六形",
+      "command": [
+        "<python>",
+        "<scratch-v3>/道码版/工具/编四方.py",
+        "--toolchain",
+        "<scratch-v1>/sifang-probe/toolchain",
+        "--clang",
+        "<clang-install>/bin/clang",
+        "--source",
+        "<scratch-v3>/道码版/试卷/二段/小核/六形.dao",
+        "--output",
+        "<scratch-v3>/sifang-local/units/六形"
+      ],
+      "exit_code": 0,
+      "seconds": 5.760099499952048,
+      "stdout_sha256": "0691c335a405b3475008ca79d765ebacfdd31bb4ca6f64f4674fbcdd6a0b39f1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "编译-常量",
+      "command": [
+        "<python>",
+        "<scratch-v3>/道码版/工具/编四方.py",
+        "--toolchain",
+        "<scratch-v1>/sifang-probe/toolchain",
+        "--clang",
+        "<clang-install>/bin/clang",
+        "--source",
+        "<scratch-v3>/道码版/试卷/三段/小核/常量.dao",
+        "--output",
+        "<scratch-v3>/sifang-local/units/常量"
+      ],
+      "exit_code": 0,
+      "seconds": 11.498651959002018,
+      "stdout_sha256": "7564034f913b2e541aec715705f59830e1938c487ad957ade97c1a40feafecce",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "小尺226项",
+      "command": [
+        "<python>",
+        "<scratch-v3>/道码版/工具/验小尺.py",
+        "--compiled-dir",
+        "<scratch-v3>/sifang-local/units",
+        "--evidence-dir",
+        "<scratch-v3>/小尺-四方"
+      ],
+      "exit_code": 0,
+      "seconds": 4.122927916934714,
+      "stdout_sha256": "452ab8cc9ecb4bff2b0284a9f536cb119f987baac135e4dbc8624b6738e43278",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

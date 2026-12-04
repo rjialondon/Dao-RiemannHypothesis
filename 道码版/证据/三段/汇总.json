@@ -1,0 +1,72 @@
+{
+  "schema": 3,
+  "date": "2026-12-04",
+  "scope": "七形、具体层、无参数def/thm/opaque与前序已验环境；非完整Lean或黎曼证明",
+  "sources": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "file_matrix": {
+    "cases": 200,
+    "previous_125_unchanged": true,
+    "new_oracle_cases": 44,
+    "new_input_cases": 31,
+    "both_passed": true,
+    "full_stdout_stderr_equal": true,
+    "distribution": {
+      "accepted": 65,
+      "invalid": 40,
+      "input-error": 74,
+      "incomplete": 8,
+      "unsupported": 11,
+      "policy-rejected": 2
+    },
+    "xianglu": "文件-香炉/回单.json",
+    "sifang": "文件-四方/回单.json",
+    "xianglu_summed_case_seconds": 368.714
+  },
+  "unit_matrix": {
+    "cases": 226,
+    "json": 119,
+    "old_kernel": 47,
+    "six_forms": 26,
+    "constants": 34,
+    "both_passed": true,
+    "complete_outputs_equal": true,
+    "xianglu": "小尺-香炉/回单.json",
+    "sifang": "小尺-四方/回单.json"
+  },
+  "original_oracles": {
+    "cases": 44,
+    "executions": 88,
+    "all_as_expected": true,
+    "evidence": "原器44题/原器/回单.json",
+    "classification_differences": "重复声明21—23归本道码input-error，原器原分类另存"
+  },
+  "reentry": {
+    "both_passed": true,
+    "codes": [
+      0,
+      1
+    ],
+    "full_output_equal": true,
+    "note": "同一进程两次核导出，环境不跨文件继承"
+  },
+  "expectation_changes": {
+    "old_file_cases": 0,
+    "old_unit_cases": 1,
+    "detail": "unknown-const: 旧输入缺us第三项，由2未支持改4输入错误，输入/旧证不改"
+  },
+  "unimplemented": [
+    "数字名称与其余绑定提示",
+    "符号宇宙层和实例化",
+    "归纳/递归器/投影/商类型",
+    "大Nat/String扩展",
+    "DAG/缓存/流式大材料"
+  ],
+  "privacy": "四方器件、运行时药包、IR、目标与机器码全部仅本地；此处只收摘要和本项目文本证据",
+  "baseline": "d45d59a1d6d21ec5a4e5b6409921c3d1b6b36942",
+  "actions": "manual-only"
+}

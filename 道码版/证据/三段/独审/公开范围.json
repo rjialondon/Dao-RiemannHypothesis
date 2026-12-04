@@ -1,0 +1,27 @@
+{
+  "scope": [
+    "道码版/源码",
+    "道码版/试卷/三段",
+    "道码版/试卷/首段/小核",
+    "道码版/工具",
+    "道码版/README.md",
+    "道码版/说明",
+    "道码版/证据/三段",
+    "根文书"
+  ],
+  "files": 1277,
+  "bytes": 3042286,
+  "symlinks": [],
+  "binary_magic": [],
+  "suspicious_extensions": [],
+  "machine_paths": [],
+  "credential_hits": [],
+  "potential_ir": [],
+  "private_name_files": [],
+  "passed": true,
+  "embedded_ir_hits": [],
+  "resolved": [
+    "Python缓存已移出公开范围",
+    "九处宿主Python路径已脱敏为<python>；公开签更新，原证签仍对应本地原件"
+  ]
+}

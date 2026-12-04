@@ -1,0 +1,82 @@
+{
+  "frozen_sources": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "compiled_and_run": true,
+  "compiles": [
+    {
+      "receipt": "units/六形.编译.json",
+      "seconds": 5.67915558279492,
+      "binary_sha256": "33ae30745b4395760bef9b7166cd114e046c03dbd13fe80440c3ea83dc1cc95a",
+      "source_sha256": "ac684eaad7f16f83d1ddeb77e724fc9ef5dfb90d1719bd962f0968cfbb0cedef"
+    },
+    {
+      "receipt": "units/字节例.编译.json",
+      "seconds": 1.9518613331019878,
+      "binary_sha256": "06dba4fc47e2e75ed140af8368f52fd731a04a1ed3b04d3015cf604f8a4d8019",
+      "source_sha256": "9dbd83f22051ff695f58ac9b6e0c21471ad8571d283ee0385e27b3af6d972d62"
+    },
+    {
+      "receipt": "units/小核.编译.json",
+      "seconds": 4.358664250001311,
+      "binary_sha256": "2bb4b75eea2b7585b54c0f75416784d8806dc408ef53b4806a4210438e58f033",
+      "source_sha256": "72b8f807b69923e99da7fe64cbe9fd646d501e50c0bed6e9551b68141b809bae"
+    },
+    {
+      "receipt": "units/常量.编译.json",
+      "seconds": 11.4141224171035,
+      "binary_sha256": "5193c11ef35e6ee0bd026c3f462c2411725d3aa521f5c2216e49bfac4a8b91bb",
+      "source_sha256": "8a0ada66a7ff374256c0fac3f1236da183402a452176fa67457541c7f790b0d8"
+    },
+    {
+      "receipt": "units/正反例.编译.json",
+      "seconds": 2.414272125111893,
+      "binary_sha256": "8da0927443a18a6696e37abdc954f98100f8949c7da99c4cfdad263cc6357a60",
+      "source_sha256": "3c35a7ab3b15231b3ccae36b7298912ca25d4c6fb3ae468a0ee78eb377d5e5b4"
+    },
+    {
+      "receipt": "units/满额.编译.json",
+      "seconds": 1.771483999909833,
+      "binary_sha256": "2051643c32d9318238730dfdfe5bb308ecb3a4ebde36e8f4af499a799d41161d",
+      "source_sha256": "56127d9f25ad17cd45193f011c2cc098acf15b704861a33b041716983c79c837"
+    },
+    {
+      "receipt": "核验器.编译.json",
+      "seconds": 7.094727625139058,
+      "binary_sha256": "28d3202ad93c316007dbcb786550c886c3c6d1eab8313e8d760fc44ca0690396",
+      "source_sha256": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832"
+    },
+    {
+      "receipt": "重入.编译.json",
+      "seconds": 6.930609167087823,
+      "binary_sha256": "d3b8d71b7ad80f5b5cd0f9ed0d142864525c46edc0d02c27664a4a1822cefec4",
+      "source_sha256": "f2633ae2731e555c0bfb006245e89a0fef85cd6d05c8a768ca211d15d39c1300"
+    }
+  ],
+  "file_cases": 200,
+  "file_passed": true,
+  "unit_cases": 226,
+  "unit_passed": true,
+  "unit_full_output_matches_xianglu": true,
+  "reentry_passed": true,
+  "file_full_output_comparison": "all 200 complete stdout and stderr pairs identical",
+  "privacy": "All compiler artifacts, IR, objects and generated executables stay in sifang-local; only named text receipts are publishable.",
+  "reentry_full_output_matches_xianglu": true,
+  "file_full_output_matches_xianglu": true,
+  "file_distribution": {
+    "accepted": 65,
+    "invalid": 40,
+    "input-error": 74,
+    "incomplete": 8,
+    "unsupported": 11,
+    "policy-rejected": 2
+  },
+  "file_manifest_sha256": "94f73247516552d5ac6f089e1b6df0730714d3cac631ac475b7a9368a388168c",
+  "file_receipt_sha256": {
+    "xianglu": "d8285aa2eab56e6a3aa4ed40d1c99a599054e571d456ed67fbdf17defdb313a9",
+    "sifang": "665a053784ddbd0fee2ab4b24372a7787de5483aa6179469c24963b265d65ade"
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "scope": "Independent parser, boundary, name-key, batch, and discarded-term checks; expectations declared before execution",
+  "cases": [
+    {
+      "name": "input3-01-const-no-us",
+      "fixture": "试卷/三段/边界/fixtures/input3-01-const-no-us.jsonl",
+      "sha256": "637f9a91ff6b9a5332ee00e4f82e638eadfbbdb3b59f8a1286f6e551ea6561b0",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "Const requires explicit us array"
+    },
+    {
+      "name": "input3-02-const-name-bool",
+      "fixture": "试卷/三段/边界/fixtures/input3-02-const-name-bool.jsonl",
+      "sha256": "67b2a4570a9ceee1170bcba22d4aa4438cec9a7166ac531fa03c6f33626d58b0",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "bool is not a name ID"
+    },
+    {
+      "name": "input3-03-const-us-not-array",
+      "fixture": "试卷/三段/边界/fixtures/input3-03-const-us-not-array.jsonl",
+      "sha256": "bae54c1691ef007b1ae6b816419a9a1ecc663f90b1e338742044b2fca01d87e0",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "us must be array"
+    },
+    {
+      "name": "input3-04-const-us-bool-item",
+      "fixture": "试卷/三段/边界/fixtures/input3-04-const-us-bool-item.jsonl",
+      "sha256": "21ca6a0eba583e6b4820fc717346a377fd2fa11bf7fa5559897af22eeaa25c8f",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "us elements are level IDs, not booleans"
+    },
+    {
+      "name": "input3-05-const-us-missing-level",
+      "fixture": "试卷/三段/边界/fixtures/input3-05-const-us-missing-level.jsonl",
+      "sha256": "95609d9cf329d690eaa8d805e825438ae5e104718285f2c8d8d5cce0484e0a0f",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "even unused constant levels must exist"
+    },
+    {
+      "name": "input3-06-used-nonzero-arity",
+      "fixture": "试卷/三段/边界/fixtures/input3-06-used-nonzero-arity.jsonl",
+      "sha256": "361b10d4e9c599d6d23f9a5fcbd133e83c79e9cdbacbd94fd96e3509ed390d3f",
+      "expected": "invalid",
+      "checked": 1,
+      "purpose": "used zero-parameter declaration cannot take one universe argument"
+    },
+    {
+      "name": "input3-07-unused-nonzero-arity",
+      "fixture": "试卷/三段/边界/fixtures/input3-07-unused-nonzero-arity.jsonl",
+      "sha256": "bd9bf0f7da38144195a50e01dafcb1d1ce4a7967dc93c635dd39ee26b1f722cd",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "unused expression does not resolve declaration or enforce arity"
+    },
+    {
+      "name": "input3-08-definition-no-hints",
+      "fixture": "试卷/三段/边界/fixtures/input3-08-definition-no-hints.jsonl",
+      "sha256": "4a729889dabcacca995350e48ae4dc856950acf3898bb159b2c56c257cd3948d",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "definition hints required"
+    },
+    {
+      "name": "input3-09-hint-u32-max",
+      "fixture": "试卷/三段/边界/fixtures/input3-09-hint-u32-max.jsonl",
+      "sha256": "244b20f70d563e9c1a1fbef8e3fd5929791a34643543ae8caa244074b9ca5d81",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "full uint32 upper endpoint is accepted"
+    },
+    {
+      "name": "input3-10-hint-u32-overflow",
+      "fixture": "试卷/三段/边界/fixtures/input3-10-hint-u32-overflow.jsonl",
+      "sha256": "4c0d95dacd8e406dc5505254773cb9f757dc1e619908799b508a808ad02bc6f5",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "uint32 overflow rejected"
+    },
+    {
+      "name": "input3-11-hint-negative",
+      "fixture": "试卷/三段/边界/fixtures/input3-11-hint-negative.jsonl",
+      "sha256": "cb923d77f78237768129b0b5dfcf6f7992c09a71bcdcd72d0a13681b5eb791ba",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "negative height malformed"
+    },
+    {
+      "name": "input3-12-hint-fraction",
+      "fixture": "试卷/三段/边界/fixtures/input3-12-hint-fraction.jsonl",
+      "sha256": "ba4b2cec604bb746d024fe3fe56169943be1a8d404fdd99fcf110189432e2f02",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "fraction height malformed"
+    },
+    {
+      "name": "input3-13-hint-extra-key",
+      "fixture": "试卷/三段/边界/fixtures/input3-13-hint-extra-key.jsonl",
+      "sha256": "932f6babb61aa7b20dcfaccd5c41b98841b9b72ba0bb423eaf86b947cbc84e99",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "exact hint key set"
+    },
+    {
+      "name": "input3-14-hint-unknown-string",
+      "fixture": "试卷/三段/边界/fixtures/input3-14-hint-unknown-string.jsonl",
+      "sha256": "574172056e7705d50baf37dd10736b7a962cc8d1e15f38f928b92b22706b3f7c",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "unknown hint malformed"
+    },
+    {
+      "name": "input3-15-safety-unknown",
+      "fixture": "试卷/三段/边界/fixtures/input3-15-safety-unknown.jsonl",
+      "sha256": "58a168bf6dff8c00f66a36df7a7c1d496627465e062c8fb0ccc33fc7858e06d2",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "unknown safety malformed"
+    },
+    {
+      "name": "input3-16-opaque-unsafe-integer",
+      "fixture": "试卷/三段/边界/fixtures/input3-16-opaque-unsafe-integer.jsonl",
+      "sha256": "9b9a16e1f95eab0bc8e53276f7fd49768393d3938e547a8342e02ea56b2dbfc7",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "isUnsafe must be JSON bool"
+    },
+    {
+      "name": "input3-17-opaque-unsafe-true",
+      "fixture": "试卷/三段/边界/fixtures/input3-17-opaque-unsafe-true.jsonl",
+      "sha256": "0d22f13b7fa519bb55d725ece01372c531315a034948998f34a4cdccda81dc93",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "unsafe opaque explicitly unsupported"
+    },
+    {
+      "name": "input3-18-def-unsafe",
+      "fixture": "试卷/三段/边界/fixtures/input3-18-def-unsafe.jsonl",
+      "sha256": "021c62d4bc6f2d6f53f6037dc507eb95d609533ee4d79e18648c51eb41d313b6",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "unsafe definition explicitly unsupported"
+    },
+    {
+      "name": "input3-19-mixed-ie-def",
+      "fixture": "试卷/三段/边界/fixtures/input3-19-mixed-ie-def.jsonl",
+      "sha256": "f44eccacc15723450f17e4dcb009c23ead136a82e9bf0552fd3f0e6c04f862a1",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "expression and declaration families cannot mix"
+    },
+    {
+      "name": "input3-20-missing-ie-const",
+      "fixture": "试卷/三段/边界/fixtures/input3-20-missing-ie-const.jsonl",
+      "sha256": "dd9065b5a995cd58ce0d16ab99a4189cc2bc96e6926f5ca7c70255064edea8c1",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "known payload requires its family ID"
+    },
+    {
+      "name": "input3-21-mixed-in-def",
+      "fixture": "试卷/三段/边界/fixtures/input3-21-mixed-in-def.jsonl",
+      "sha256": "6a7353796380d4c240ef26f719fae2c338ac14bdced4294a86a67d2db4535338",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "name and declaration families cannot mix"
+    },
+    {
+      "name": "input3-22-opaque-extra-hints",
+      "fixture": "试卷/三段/边界/fixtures/input3-22-opaque-extra-hints.jsonl",
+      "sha256": "a082910b0d2c04ae919f9f8a5f6fc211a692e96835f58906a984490c0f3cae4d",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "opaque cannot carry def fields"
+    },
+    {
+      "name": "input3-23-name-alias-duplicate",
+      "fixture": "试卷/三段/边界/fixtures/input3-23-name-alias-duplicate.jsonl",
+      "sha256": "d5cb987350d304107de193218ab5bf2413de6d860e553d7bef909de8be4c0364",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "different name IDs with equal full name cannot bypass duplicate declaration rejection"
+    },
+    {
+      "name": "input3-24-name-quote-path-distinct",
+      "fixture": "试卷/三段/边界/fixtures/input3-24-name-quote-path-distinct.jsonl",
+      "sha256": "de2e35a7ef0f4ed3adea19ec78086357e93733aa3bb216c9ebda0b67763d1a15",
+      "expected": "accepted",
+      "checked": 2,
+      "purpose": "single escaped component differs from two path components"
+    },
+    {
+      "name": "input3-25-name-control-slash-distinct",
+      "fixture": "试卷/三段/边界/fixtures/input3-25-name-control-slash-distinct.jsonl",
+      "sha256": "629e97b74501eddc02941d78831cf6764678208f6a5512d032b4042a5cd716ad",
+      "expected": "accepted",
+      "checked": 2,
+      "purpose": "literal newline and backslash-n are distinct names"
+    },
+    {
+      "name": "input3-26-mixed-declaration-batch",
+      "fixture": "试卷/三段/边界/fixtures/input3-26-mixed-declaration-batch.jsonl",
+      "sha256": "8bd4229c0703f2f3ccecccc1280b075089c9a57280ce49f7c628250826277ec3",
+      "expected": "accepted",
+      "checked": 3,
+      "purpose": "def/opaque/thm consecutive schemas and environment values do not leak fields"
+    },
+    {
+      "name": "input3-27-unknown-discarded-app",
+      "fixture": "试卷/三段/边界/fixtures/input3-27-unknown-discarded-app.jsonl",
+      "sha256": "a71556a9b019cdc09b1e6334da7921db14a09452007a2f6ce968d50b1d5c4a82",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "discarded application argument must still infer"
+    },
+    {
+      "name": "input3-28-unknown-unused-let",
+      "fixture": "试卷/三段/边界/fixtures/input3-28-unknown-unused-let.jsonl",
+      "sha256": "471140ae258b383ee0d2623ddd5eba58890785dd1cc4cafa1416d4639bc11d2c",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "nondep/unused Let value is not exempt from checking"
+    },
+    {
+      "name": "input3-29-invalid-unused-declaration",
+      "fixture": "试卷/三段/边界/fixtures/input3-29-invalid-unused-declaration.jsonl",
+      "sha256": "9bbd784a0441c1bb0eeaa7a6797471e1a71351d3b9872af87d5f2217e9614e8b",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "unused bad earlier declaration rejects before later theorem"
+    },
+    {
+      "name": "input3-30-def-opaque-hint-type-alias",
+      "fixture": "试卷/三段/边界/fixtures/input3-30-def-opaque-hint-type-alias.jsonl",
+      "sha256": "20da06653ad4413ebf42a380ec6682d6fb1e1c82d69b0ef46bc19717ec422085",
+      "expected": "accepted",
+      "checked": 2,
+      "purpose": "def hint opaque remains transparent for conversion under lambda"
+    },
+    {
+      "name": "input3-31-long-name-control-distinct",
+      "fixture": "试卷/三段/边界/fixtures/input3-31-long-name-control-distinct.jsonl",
+      "sha256": "35ad73774c57a7a0d34451f32d3a02115cdd16f476c9ed3b1ed1549a265a51cf",
+      "expected": "accepted",
+      "checked": 2,
+      "purpose": "long UTF-8 name keys retain control-character versus literal escape distinction"
+    }
+  ]
+}

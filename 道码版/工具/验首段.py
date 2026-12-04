@@ -10,12 +10,12 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--compiled',type=Path,help='已由同源DAO编成的四方鼎程序；省略即用仓内固定香炉')
     ap.add_argument('--output',type=Path,help='新回单目录，默认新建tmp；不会覆写已有目录')
-    ap.add_argument('--manifest',type=Path,help='指定题集清单；默认现役第二段（不存在则首段）')
+    ap.add_argument('--manifest',type=Path,help='指定题集清单；默认最新阶段题集')
     ap.add_argument('--case',action='append',help='只跑指定清单名，可重复')
     args=ap.parse_args()
     out=args.output.resolve() if args.output else Path(tempfile.mkdtemp(prefix='dao-riemann-first-'))
     if args.output:out.mkdir(parents=True,exist_ok=False)
-    current=ROOT/'试卷/二段/清单.json'
+    current=next((ROOT/f'试卷/{stage}/清单.json' for stage in ('三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
     manifest=args.manifest.resolve(strict=True) if args.manifest else (current if current.exists() else ROOT/'试卷/首段/清单.json')
     cases=json.loads(manifest.read_text())['cases']
     if args.case:
@@ -48,7 +48,9 @@ def main():
         (out/stdout_name).write_bytes(stdout);(out/stderr_name).write_bytes(stderr)
         receipt['cases'].append(dict(name=c['name'],fixture=c['fixture'],input_sha256=c['sha256'],expected=c['expected'],command=['<compiled-checker>',c['fixture']] if args.compiled else ['<bundled-xianglu>','源码/核验导出.dao',c['fixture']],exit_code=code,timed_out=timed_out,stdout=stdout_name,stderr=stderr_name,stdout_sha256=hashlib.sha256(stdout).hexdigest(),stderr_sha256=hashlib.sha256(stderr).hexdigest(),result=report,seconds=round(time.monotonic()-started,6),passed=bool(passed)))
         print(c['name'], 'PASS' if passed else 'FAIL',flush=True)
-    receipt['passed']=all(c['passed'] for c in receipt['cases']);receipt['total']=len(cases)
+    receipt['sources_after']={str(p.relative_to(ROOT)):digest(p) for p in sorted((ROOT/'源码').rglob('*.dao'))}
+    receipt['sources_unchanged']=sources==receipt['sources_after']
+    receipt['passed']=all(c['passed'] for c in receipt['cases']) and receipt['sources_unchanged'];receipt['total']=len(cases)
     (out/'回单.json').write_text(json.dumps(receipt,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(dict(passed=receipt['passed'],total=len(cases),evidence=str(out)),ensure_ascii=False))
     return 0 if receipt['passed'] else 1

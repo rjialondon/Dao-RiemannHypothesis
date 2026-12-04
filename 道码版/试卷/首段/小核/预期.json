@@ -374,7 +374,7 @@
   },
   {
     "name": "unknown-const",
-    "code": 2,
+    "code": 4,
     "inferred": null,
     "arity": 3
   },

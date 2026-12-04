@@ -1,0 +1,4 @@
+
+thread 'thread_0' (216513421) panicked at src/tc.rs:238:17:
+infer_const: declaration self depends on self which was not found in the environment
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

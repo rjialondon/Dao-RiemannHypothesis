@@ -1,0 +1,30 @@
+{
+  "errors": [],
+  "public_manifest_files": 1165,
+  "file_cases_each": 200,
+  "unit_cases_each": 226,
+  "oracle_cases": 44,
+  "oracle_executions": 88,
+  "compiled_artifacts_bound": 8,
+  "old_125_inputs_and_expectations_unchanged": true,
+  "old_47_changed_only_unknown_const_2_to_4": true,
+  "reentry_codes": [
+    0,
+    1
+  ],
+  "full_outputs_identical": true,
+  "sources": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "summary_sha256": "a3caec7cf97eb939d201f49f5882fd21d50eb397ed5ec562ac39bb7a7b3a26b6",
+  "link_errors": [],
+  "notes": [
+    "Xianglu unit receipt scope text predates added constant clause, but six named jobs and total 226 are present; current tool scope text corrected without rewriting raw evidence."
+  ],
+  "privacy_passed": true,
+  "privacy_report_sha256": "10fb282e407d62b548408ded427f0b99f068dd2a4305df380f32d5a6cbf77727",
+  "privacy_public_files": 1277
+}
