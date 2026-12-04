@@ -1,0 +1,24 @@
+[
+  {
+    "file": "readable-solution.ndjson",
+    "mode": "release_download",
+    "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/readable-solution.ndjson.zst",
+    "compressed": {
+      "bytes": 573753074,
+      "sha256": "7e99e474ecb7351f8ae2dbca76acab33eb5bfe5e626af34a4f298306762ac09d"
+    },
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  {
+    "file": "challenge.ndjson",
+    "mode": "release_download",
+    "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/challenge.ndjson.zst",
+    "compressed": {
+      "bytes": 46679352,
+      "sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05"
+    },
+    "bytes": 354827875,
+    "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+  }
+]

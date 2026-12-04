@@ -1,0 +1,403 @@
+{
+  "schema": 1,
+  "recorded_utc": "2026-12-04T15:55:23.207592+00:00",
+  "corpus": "shortened RH and GRH for Dirichlet L-functions; readable export",
+  "source": {
+    "repository": "https://github.com/lsernau/grh-lean",
+    "commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+    "path": "上游源码/grh-lean-72fead102f663d5c7a407964a13dc0cf9d977207",
+    "archive_url": "https://codeload.github.com/lsernau/grh-lean/tar.gz/72fead102f663d5c7a407964a13dc0cf9d977207",
+    "archive_bytes": 10972158,
+    "archive_sha256": "55b10ac94709eb3e00a3841b6c4e46c0ba6eefca9bda1f8f815f3b9630cfc3cd",
+    "files": 1627,
+    "bytes": 37916981,
+    "license": "Apache-2.0; preserve root/edition LICENSE, NOTICE, ATTRIBUTION.md",
+    "editions": {
+      "grh": {
+        "src_lean_files": 803,
+        "physical_lines": 477124,
+        "newline_bytes": 477124,
+        "nonblank_lines": 432527,
+        "source_bytes": 30050271,
+        "note": "不把非空行数冒称代码行数；注释剥离统计本轮未做。"
+      },
+      "grh-compact": {
+        "src_lean_files": 794,
+        "physical_lines": 112827,
+        "newline_bytes": 112827,
+        "nonblank_lines": 95030,
+        "source_bytes": 7420187,
+        "note": "不把非空行数冒称代码行数；注释剥离统计本轮未做。"
+      }
+    }
+  },
+  "compiler": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "installed_for_this_corpus": false
+  },
+  "build_dependencies": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+      "status": "not_downloaded"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "status": "not_downloaded"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "status": "not_downloaded"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "status": "not_downloaded"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "status": "not_downloaded"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "4a174c490d8707121c4a9290800489f105d85e07",
+      "status": "not_downloaded"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "status": "not_downloaded"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "status": "not_downloaded"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "status": "not_downloaded"
+    }
+  ],
+  "targets": [
+    "riemannHypothesis",
+    "riemannZeta_eq_zero_re",
+    "LFunction_ne_zero_of_half_lt_re",
+    "LFunction_eq_zero_re",
+    "LFunction_eq_zero_re_of_isPrimitive"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "comparator_path": "上游源码/grh-lean-72fead102f663d5c7a407964a13dc0cf9d977207/grh/comparator.json",
+  "exports": [
+    {
+      "path": "校验正文/readable-solution.ndjson.zst",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-solution.ndjson.zst",
+      "started_utc": "2026-12-04T15:51:15.845168+00:00",
+      "fetched_utc": "2026-12-04T15:54:54.157186+00:00",
+      "bytes": 573753074,
+      "sha256": "7e99e474ecb7351f8ae2dbca76acab33eb5bfe5e626af34a4f298306762ac09d",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-solution.ndjson.zst",
+        "200",
+        "573753074"
+      ],
+      "publisher_sha256_match": true,
+      "status": "local",
+      "uncompressed": {
+        "bytes": 4485867644,
+        "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+      },
+      "uncompressed_hash_source": "https://math.mit.edu/~drew/shortgrh/exports.sha256"
+    },
+    {
+      "path": "校验正文/challenge.ndjson.zst",
+      "url": "https://math.mit.edu/~drew/shortgrh/challenge.ndjson.zst",
+      "started_utc": "2026-12-04T15:51:15.946677+00:00",
+      "fetched_utc": "2026-12-04T15:52:23.308865+00:00",
+      "bytes": 46679352,
+      "sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/challenge.ndjson.zst",
+        "200",
+        "46679352"
+      ],
+      "publisher_sha256_match": true,
+      "status": "local",
+      "uncompressed": {
+        "bytes": 354827875,
+        "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+      },
+      "uncompressed_hash_source": "https://math.mit.edu/~drew/shortgrh/exports.sha256"
+    },
+    {
+      "path": "校验正文/compact-solution.ndjson.zst",
+      "status": "remote_only",
+      "url": "https://math.mit.edu/~drew/shortgrh/compact-solution.ndjson.zst",
+      "sha256": "d558294b0c2c659b76118cc8af8aa24c42464a22e1c0180440fa46997a4518c3",
+      "uncompressed": {
+        "bytes": 5172274528,
+        "sha256": "ab7b4223b9bd748a1aa68bdb63afb6d6264121fc834aadba7ba3d3796c32115b"
+      },
+      "reason": "已收两版源码；本轮先收可读版完整导出，不重复存第二份大导出。"
+    }
+  ],
+  "local_support_files": [
+    {
+      "path": "来源证据/exports.sha256",
+      "url": "https://math.mit.edu/~drew/shortgrh/exports.sha256",
+      "started_utc": "2026-12-04T15:50:48.182405+00:00",
+      "fetched_utc": "2026-12-04T15:50:48.545285+00:00",
+      "bytes": 259,
+      "sha256": "9ba41e35d5b0857fe18d5bbb4d8b1707bd5e6336e091470f60d5c5fbeba10d79",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/exports.sha256",
+        "200",
+        "259"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/SHA256SUMS",
+      "url": "https://math.mit.edu/~drew/shortgrh/SHA256SUMS",
+      "started_utc": "2026-12-04T15:50:48.180191+00:00",
+      "fetched_utc": "2026-12-04T15:50:48.619643+00:00",
+      "bytes": 5786,
+      "sha256": "245c3d994f61845f4d8e5f6d63ebf40158802018e5f16d6e161e6ff1eff06917",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/SHA256SUMS",
+        "200",
+        "5786"
+      ],
+      "publisher_sha256_match": null,
+      "note": "HTTPS 下载的上游摘要清单自身；未另获签名或上级摘要。"
+    },
+    {
+      "path": "来源证据/source-files.sha256",
+      "url": "https://math.mit.edu/~drew/shortgrh/source-files.sha256",
+      "started_utc": "2026-12-04T15:50:48.180356+00:00",
+      "fetched_utc": "2026-12-04T15:50:48.846690+00:00",
+      "bytes": 192400,
+      "sha256": "cd537287df9d0580afa93fcf7237370967520295f38075805964e4d4bbb9f1f8",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/source-files.sha256",
+        "200",
+        "192400"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/explicit-statements.out",
+      "url": "https://math.mit.edu/~drew/shortgrh/explicit-statements.out",
+      "started_utc": "2026-12-04T15:50:48.545836+00:00",
+      "fetched_utc": "2026-12-04T15:50:48.849410+00:00",
+      "bytes": 7580,
+      "sha256": "0e887a8805d86342bc4f8f6b5861d46cfc0db4220338664d23a3ffd7c8157a4d",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/explicit-statements.out",
+        "200",
+        "7580"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/explicit-statements.lean",
+      "url": "https://math.mit.edu/~drew/shortgrh/explicit-statements.lean",
+      "started_utc": "2026-12-04T15:50:48.620223+00:00",
+      "fetched_utc": "2026-12-04T15:50:48.943605+00:00",
+      "bytes": 393,
+      "sha256": "61a75d31a1a0831bb37c4d9a81bef17d1dd98ee184f9172f7b46c2d0238225a5",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/explicit-statements.lean",
+        "200",
+        "393"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-axioms.log",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-axioms.log",
+      "started_utc": "2026-12-04T15:51:14.987339+00:00",
+      "fetched_utc": "2026-12-04T15:51:15.332411+00:00",
+      "bytes": 1254,
+      "sha256": "78c2329a9d68ab0aa16fa381690525c18413a1c818536f54acbe7750bfa00d63",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-axioms.log",
+        "200",
+        "1254"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-build.log",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-build.log",
+      "started_utc": "2026-12-04T15:51:14.987481+00:00",
+      "fetched_utc": "2026-12-04T15:51:15.439780+00:00",
+      "bytes": 57352,
+      "sha256": "f2e80bda2f86092dbdb4b386c350816186932aac9da3f14deee215b14190f6ec",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-build.log",
+        "200",
+        "57352"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-standalone-con-leche.log",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-standalone-con-leche.log",
+      "started_utc": "2026-12-04T15:50:48.945054+00:00",
+      "fetched_utc": "2026-12-04T15:50:49.255133+00:00",
+      "bytes": 858,
+      "sha256": "3f06033701ebee83491d665f9cfbebe5f2c60f9ab3ba35b3b637d22033ac03ab",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-standalone-con-leche.log",
+        "200",
+        "858"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-standalone-con-leche-compare.log",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-standalone-con-leche-compare.log",
+      "started_utc": "2026-12-04T15:50:48.948734+00:00",
+      "fetched_utc": "2026-12-04T15:50:49.260084+00:00",
+      "bytes": 2603,
+      "sha256": "3300a7bc862fd91a22a65190be28ab8cd00483c47651c3e4b6ad8908a5ea4a8c",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-standalone-con-leche-compare.log",
+        "200",
+        "2603"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-standalone-con-ron.log",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-standalone-con-ron.log",
+      "started_utc": "2026-12-04T15:50:48.951781+00:00",
+      "fetched_utc": "2026-12-04T15:50:49.251630+00:00",
+      "bytes": 851,
+      "sha256": "340988f8dcfdd398375fc9e85ce51bb3260e1f47b5a9f2afdd898fe7164b62e2",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-standalone-con-ron.log",
+        "200",
+        "851"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-standalone-con-ron-compare.log",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-standalone-con-ron-compare.log",
+      "started_utc": "2026-12-04T15:51:14.989855+00:00",
+      "fetched_utc": "2026-12-04T15:51:15.334838+00:00",
+      "bytes": 1339,
+      "sha256": "a4cc9699ceacb266a9104b04570d4c81e790b3e7aa92c3bb886e107cde94d2ac",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-standalone-con-ron-compare.log",
+        "200",
+        "1339"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-lake-comparator-paranoid-remote.log",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-lake-comparator-paranoid-remote.log",
+      "started_utc": "2026-12-04T15:51:15.333024+00:00",
+      "fetched_utc": "2026-12-04T15:51:15.844500+00:00",
+      "bytes": 65588,
+      "sha256": "7557041cd29ffe0b8e57d1fcb0d809c2827d2baf2e81f26d97f3f1f15b042881",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-lake-comparator-paranoid-remote.log",
+        "200",
+        "65588"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-modules.txt",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-modules.txt",
+      "started_utc": "2026-12-04T15:51:15.335377+00:00",
+      "fetched_utc": "2026-12-04T15:51:15.745151+00:00",
+      "bytes": 29987,
+      "sha256": "d79ced80772713620c4f42b07ae705edc02a0dbfac885254640a747d58748524",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-modules.txt",
+        "200",
+        "29987"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-replay-leanchecker.results.txt",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-replay-leanchecker.results.txt",
+      "started_utc": "2026-12-04T15:51:15.440381+00:00",
+      "fetched_utc": "2026-12-04T15:51:15.946060+00:00",
+      "bytes": 42081,
+      "sha256": "dd08f088afafd6a1dde6b34ac122eceed5890d1ee3f81ecdf4b9575bd2ed1573",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-replay-leanchecker.results.txt",
+        "200",
+        "42081"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/readable-export-timeline.txt",
+      "url": "https://math.mit.edu/~drew/shortgrh/readable-export-timeline.txt",
+      "started_utc": "2026-12-04T15:51:15.745688+00:00",
+      "fetched_utc": "2026-12-04T15:51:16.052935+00:00",
+      "bytes": 158,
+      "sha256": "de842bd460e0c68648f70d8847e6613fbdf15c78d39b048a7ef37e0b18f3ffb7",
+      "curl_receipt": [
+        "https://math.mit.edu/~drew/shortgrh/readable-export-timeline.txt",
+        "200",
+        "158"
+      ],
+      "publisher_sha256_match": true
+    },
+    {
+      "path": "来源证据/shortgrh.html",
+      "url": "https://math.mit.edu/~drew/shortgrh/",
+      "bytes": 38907,
+      "sha256": "b19fb2febcf84f1cf0edfaf1981f0c13398f3affadea00f72c0c98a8c93e08d9",
+      "publisher_sha256_match": null,
+      "note": "原始页面快照；本地摘要用于后续查变，不是数学核验。"
+    },
+    {
+      "path": "来源证据/lean-community.html",
+      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "bytes": 8064,
+      "sha256": "000f82acbb362ff1e7e367c106dc756292d1a645e5adf255edb0db1250318808",
+      "publisher_sha256_match": null,
+      "note": "原始页面快照；本地摘要用于后续查变，不是数学核验。"
+    }
+  ],
+  "original_proof": {
+    "status": "reference_only_not_downloaded",
+    "repository": "https://github.com/leanprover-community/riemann-hypothesis",
+    "verification_page": "https://math.mit.edu/~drew/grh/"
+  },
+  "receipt_boundary": {
+    "download_integrity_checked_separately": true,
+    "source_build_performed": false,
+    "proof_checked": false,
+    "daocode_full_proof_checked": false,
+    "upstream_check_logs_are_not_local_runs": true,
+    "all_source_build_dependencies_downloaded": false,
+    "public_git_payload": "metadata_and_hashes_only"
+  }
+}

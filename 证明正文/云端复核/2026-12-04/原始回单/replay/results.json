@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-04T17:02:47.449771+00:00",
+  "completed": true,
+  "all_accepted": true,
+  "all_expected": true,
+  "setup_error": null,
+  "scope": "complete published proof exports checked by frozen original reference checkers",
+  "daocode_full_proof_checked": false,
+  "lean_proof_source_rebuilt": false,
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "results": [
+    {
+      "engine": "lean",
+      "started_utc": "2026-12-04T17:03:19.083492+00:00",
+      "command": [
+        "/home/runner/work/_temp/riemann-full-corpus/con-leche/.lake/build/bin/con-leche",
+        "--verified",
+        "--jobs=1",
+        "--progress=10s",
+        "--compare",
+        "/home/runner/work/_temp/riemann-full-corpus/corpus/challenge.ndjson",
+        "/home/runner/work/_temp/riemann-full-corpus/corpus/readable-solution.ndjson"
+      ],
+      "binary": {
+        "path": "/home/runner/work/_temp/riemann-full-corpus/con-leche/.lake/build/bin/con-leche",
+        "bytes": 23190160,
+        "sha256": "b7cb892cfaa4a3ddf9702a0152c823e8c9cd087856fc2ea324b1c94448ec478c",
+        "source_commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78"
+      },
+      "policy": {
+        "sequential": true,
+        "workers": 1,
+        "timeout_seconds_per_checker": 2400,
+        "rss_stop_bytes": 12884901888,
+        "rss_limit_note": "min(12 GiB, visible cgroup v2 max minus 1 GiB)",
+        "core_dump_limit": 0,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "unsafe_permit_all_axioms": false,
+        "nat_extension": true,
+        "string_extension": true
+      },
+      "consumed_inputs": [
+        "readable-solution.ndjson",
+        "challenge.ndjson"
+      ],
+      "prepared_input_identities": [
+        {
+          "file": "readable-solution.ndjson",
+          "mode": "release_download",
+          "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/readable-solution.ndjson.zst",
+          "compressed": {
+            "bytes": 573753074,
+            "sha256": "7e99e474ecb7351f8ae2dbca76acab33eb5bfe5e626af34a4f298306762ac09d"
+          },
+          "bytes": 4485867644,
+          "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+        },
+        {
+          "file": "challenge.ndjson",
+          "mode": "release_download",
+          "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/challenge.ndjson.zst",
+          "compressed": {
+            "bytes": 46679352,
+            "sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05"
+          },
+          "bytes": 354827875,
+          "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+        }
+      ],
+      "cgroup_before": {
+        "available": true,
+        "path": "/sys/fs/cgroup/system.slice/hosted-compute-agent.service",
+        "memory.events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0,
+          "sock_throttled": 0
+        },
+        "memory.max": "max",
+        "memory.current": "10948939776",
+        "memory.peak": "10964619264"
+      },
+      "stopped_reason": null,
+      "launch_error": null,
+      "exit_code": 0,
+      "ended_utc": "2026-12-04T17:12:27.304416+00:00",
+      "elapsed_seconds": 548.221,
+      "observed_peak_rss_bytes": 3668623360,
+      "peak_rss_bytes": 3678871552,
+      "cpu_user_seconds": 545.11766,
+      "cpu_system_seconds": 2.640872,
+      "cgroup_after": {
+        "available": true,
+        "path": "/sys/fs/cgroup/system.slice/hosted-compute-agent.service",
+        "memory.events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0,
+          "sock_throttled": 0
+        },
+        "memory.max": "max",
+        "memory.current": "10960990208",
+        "memory.peak": "14642954240"
+      },
+      "cgroup_oom_kill_delta": 0,
+      "stdout_path": "lean/stdout.log",
+      "stderr_path": "lean/stderr.log",
+      "stdout_sha256": "2c3269d73efdda92ff63a43991b8d475bf5b3d0fa74fcc43ac8978efbdae2019",
+      "stderr_sha256": "4a1fe8ba0dc655dc5fa173c56511ed2b14b0ba219b128522c7dd03a975f52c9b",
+      "status": "accepted",
+      "matches_expected": true,
+      "diagnostic_checks": {
+        "full_counts_and_verified_mode": true,
+        "all_five_targets_compared": true,
+        "no_negative_diagnostics": true
+      }
+    },
+    {
+      "engine": "rust",
+      "started_utc": "2026-12-04T17:12:27.305798+00:00",
+      "command": [
+        "/home/runner/work/_temp/riemann-full-corpus/nanoda-target/release/nanoda_bin",
+        "/home/runner/work/_temp/riemann-full-corpus/corpus/nanoda-config.json"
+      ],
+      "binary": {
+        "path": "/home/runner/work/_temp/riemann-full-corpus/nanoda-target/release/nanoda_bin",
+        "bytes": 1383048,
+        "sha256": "92b205be6c75342760a4137d458e9331061b1fd9f4282c1cf25842a5ac2ab92f",
+        "source_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25"
+      },
+      "policy": {
+        "sequential": true,
+        "workers": 1,
+        "timeout_seconds_per_checker": 2400,
+        "rss_stop_bytes": 12884901888,
+        "rss_limit_note": "min(12 GiB, visible cgroup v2 max minus 1 GiB)",
+        "core_dump_limit": 0,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "unsafe_permit_all_axioms": false,
+        "nat_extension": true,
+        "string_extension": true
+      },
+      "consumed_inputs": [
+        "readable-solution.ndjson"
+      ],
+      "prepared_input_identities": [
+        {
+          "file": "readable-solution.ndjson",
+          "mode": "release_download",
+          "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/readable-solution.ndjson.zst",
+          "compressed": {
+            "bytes": 573753074,
+            "sha256": "7e99e474ecb7351f8ae2dbca76acab33eb5bfe5e626af34a4f298306762ac09d"
+          },
+          "bytes": 4485867644,
+          "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+        },
+        {
+          "file": "challenge.ndjson",
+          "mode": "release_download",
+          "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/challenge.ndjson.zst",
+          "compressed": {
+            "bytes": 46679352,
+            "sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05"
+          },
+          "bytes": 354827875,
+          "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+        }
+      ],
+      "cgroup_before": {
+        "available": true,
+        "path": "/sys/fs/cgroup/system.slice/hosted-compute-agent.service",
+        "memory.events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0,
+          "sock_throttled": 0
+        },
+        "memory.max": "max",
+        "memory.current": "10960904192",
+        "memory.peak": "14642954240"
+      },
+      "stopped_reason": null,
+      "launch_error": null,
+      "exit_code": 0,
+      "ended_utc": "2026-12-04T17:29:25.703773+00:00",
+      "elapsed_seconds": 1018.398,
+      "observed_peak_rss_bytes": 5803352064,
+      "peak_rss_bytes": 5808578560,
+      "cpu_user_seconds": 1002.031289,
+      "cpu_system_seconds": 15.354927,
+      "cgroup_after": {
+        "available": true,
+        "path": "/sys/fs/cgroup/system.slice/hosted-compute-agent.service",
+        "memory.events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0,
+          "sock_throttled": 0
+        },
+        "memory.max": "max",
+        "memory.current": "9661640704",
+        "memory.peak": "15527862272"
+      },
+      "cgroup_oom_kill_delta": 0,
+      "stdout_path": "rust/stdout.log",
+      "stderr_path": "rust/stderr.log",
+      "stdout_sha256": "91da8803dd8dc7e55644fd1eb84bef148999799e5e8ebae0ba1e1a686139012d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "accepted",
+      "matches_expected": true,
+      "diagnostic_checks": {
+        "full_environment_count": true,
+        "all_five_targets_present": true,
+        "exact_three_axioms_printed": true,
+        "no_skipped_axioms_or_printer_errors": true,
+        "no_fatal_diagnostics": true
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "file": "readable-solution.ndjson",
+      "mode": "release_download",
+      "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/readable-solution.ndjson.zst",
+      "compressed": {
+        "bytes": 573753074,
+        "sha256": "7e99e474ecb7351f8ae2dbca76acab33eb5bfe5e626af34a4f298306762ac09d"
+      },
+      "bytes": 4485867644,
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+    },
+    {
+      "file": "challenge.ndjson",
+      "mode": "release_download",
+      "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/challenge.ndjson.zst",
+      "compressed": {
+        "bytes": 46679352,
+        "sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05"
+      },
+      "bytes": 354827875,
+      "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+    }
+  ],
+  "binaries": {
+    "rust": {
+      "path": "/home/runner/work/_temp/riemann-full-corpus/nanoda-target/release/nanoda_bin",
+      "bytes": 1383048,
+      "sha256": "92b205be6c75342760a4137d458e9331061b1fd9f4282c1cf25842a5ac2ab92f",
+      "source_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25"
+    },
+    "lean": {
+      "path": "/home/runner/work/_temp/riemann-full-corpus/con-leche/.lake/build/bin/con-leche",
+      "bytes": 23190160,
+      "sha256": "b7cb892cfaa4a3ddf9702a0152c823e8c9cd087856fc2ea324b1c94448ec478c",
+      "source_commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78"
+    }
+  },
+  "policy": {
+    "sequential": true,
+    "workers": 1,
+    "timeout_seconds_per_checker": 2400,
+    "rss_stop_bytes": 12884901888,
+    "rss_limit_note": "min(12 GiB, visible cgroup v2 max minus 1 GiB)",
+    "core_dump_limit": 0,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true
+  },
+  "corpus_source_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "post_run_inputs": [
+    {
+      "file": "readable-solution.ndjson",
+      "bytes": 4485867644,
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+    },
+    {
+      "file": "challenge.ndjson",
+      "bytes": 354827875,
+      "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+    }
+  ],
+  "ended_utc": "2026-12-04T17:29:28.805485+00:00"
+}

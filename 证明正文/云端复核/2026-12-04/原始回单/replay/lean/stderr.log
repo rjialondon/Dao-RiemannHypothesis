@@ -1,0 +1,65 @@
+con-leche: reading /home/runner/work/_temp/riemann-full-corpus/corpus/challenge.ndjson
+con-leche: reading /home/runner/work/_temp/riemann-full-corpus/corpus/readable-solution.ndjson
+con-leche: checking: 216571 declarations on 1 workers t=17.2s
+con-leche: check 32988 (15%) t=27.2s
+con-leche: check 49057 (22%) t=37.2s
+con-leche: check 62525 (28%) t=47.2s
+con-leche: check 73779 (34%) t=57.2s
+con-leche: check 85052 (39%) t=67.2s
+con-leche: check 89875 (41%) t=77.2s
+con-leche: check 96657 (44%) t=87.2s
+con-leche: check 103282 (47%) t=97.2s
+con-leche: check 109586 (50%) t=107.2s
+con-leche: check 116635 (53%) t=117.2s
+con-leche: check 122496 (56%) t=127.2s
+con-leche: check 126240 (58%) t=137.2s
+con-leche: check 130338 (60%) t=147.4s
+con-leche: check 133701 (61%) t=157.4s
+con-leche: check 136045 (62%) t=167.7s
+con-leche: check 140142 (64%) t=177.7s
+con-leche: check 143338 (66%) t=187.7s
+con-leche: check 145946 (67%) t=197.7s
+con-leche: check 148116 (68%) t=207.7s
+con-leche: check 149832 (69%) t=217.8s
+con-leche: check 151184 (69%) t=227.9s
+con-leche: check 152264 (70%) t=237.9s
+con-leche: check 155564 (71%) t=247.9s
+con-leche: check 157590 (72%) t=257.9s
+con-leche: check 159879 (73%) t=267.9s
+con-leche: check 161415 (74%) t=278.0s
+con-leche: check 165119 (76%) t=288.0s
+con-leche: check 167780 (77%) t=298.0s
+con-leche: check 171881 (79%) t=308.0s
+con-leche: check 177448 (81%) t=318.0s
+con-leche: check 181718 (83%) t=328.0s
+con-leche: check 184143 (85%) t=338.0s
+con-leche: check 186304 (86%) t=348.1s
+con-leche: check 189183 (87%) t=358.1s
+con-leche: check 196209 (90%) t=368.1s
+con-leche: check 198144 (91%) t=378.1s
+con-leche: check 199286 (92%) t=388.1s
+con-leche: check 200557 (92%) t=398.1s
+con-leche: check 201204 (92%) t=408.1s
+con-leche: check 202932 (93%) t=418.1s
+con-leche: check 204592 (94%) t=428.2s
+con-leche: check 206141 (95%) t=438.2s
+con-leche: check 208144 (96%) t=448.2s
+con-leche: check 209695 (96%) t=458.2s
+con-leche: check 210616 (97%) t=468.3s
+con-leche: check 211769 (97%) t=482.8s
+con-leche: check 212970 (98%) t=492.8s
+con-leche: check 214049 (98%) t=502.9s
+con-leche: check 215375 (99%) t=512.9s
+con-leche: check done: 216571 declarations t=521.8s (check 504.6s)
+con-leche: done: parse 17.2s, check 504.6s, 1 worker t=521.8s
+con-leche: stats: phases: parse 17.2s (index 2.2s), check 504.6s
+con-leche: stats: check (one worker): 504.647s wall, 1 worker, 216571 records, busy 504.411s (99.9%)
+con-leche: stats: peak RSS 3.42 GiB
+con-leche: checking: 52173 declarations on 1 workers t=523.9s
+con-leche: check 32869 (63%) t=533.9s
+con-leche: check 48612 (93%) t=543.9s
+con-leche: check done: 52173 declarations t=546.8s (check 22.8s)
+con-leche: done: parse 523.9s, check 22.8s, 1 worker t=546.8s
+con-leche: stats: phases: parse 523.9s (index 0.3s), check 22.8s
+con-leche: stats: check (one worker): 22.891s wall, 1 worker, 52173 records, busy 22.854s (99.8%)
+con-leche: stats: peak RSS 3.42 GiB

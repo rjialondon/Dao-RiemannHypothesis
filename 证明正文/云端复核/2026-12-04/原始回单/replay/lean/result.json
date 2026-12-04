@@ -1,0 +1,116 @@
+{
+  "engine": "lean",
+  "started_utc": "2026-12-04T17:03:19.083492+00:00",
+  "command": [
+    "/home/runner/work/_temp/riemann-full-corpus/con-leche/.lake/build/bin/con-leche",
+    "--verified",
+    "--jobs=1",
+    "--progress=10s",
+    "--compare",
+    "/home/runner/work/_temp/riemann-full-corpus/corpus/challenge.ndjson",
+    "/home/runner/work/_temp/riemann-full-corpus/corpus/readable-solution.ndjson"
+  ],
+  "binary": {
+    "path": "/home/runner/work/_temp/riemann-full-corpus/con-leche/.lake/build/bin/con-leche",
+    "bytes": 23190160,
+    "sha256": "b7cb892cfaa4a3ddf9702a0152c823e8c9cd087856fc2ea324b1c94448ec478c",
+    "source_commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78"
+  },
+  "policy": {
+    "sequential": true,
+    "workers": 1,
+    "timeout_seconds_per_checker": 2400,
+    "rss_stop_bytes": 12884901888,
+    "rss_limit_note": "min(12 GiB, visible cgroup v2 max minus 1 GiB)",
+    "core_dump_limit": 0,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true
+  },
+  "consumed_inputs": [
+    "readable-solution.ndjson",
+    "challenge.ndjson"
+  ],
+  "prepared_input_identities": [
+    {
+      "file": "readable-solution.ndjson",
+      "mode": "release_download",
+      "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/readable-solution.ndjson.zst",
+      "compressed": {
+        "bytes": 573753074,
+        "sha256": "7e99e474ecb7351f8ae2dbca76acab33eb5bfe5e626af34a4f298306762ac09d"
+      },
+      "bytes": 4485867644,
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+    },
+    {
+      "file": "challenge.ndjson",
+      "mode": "release_download",
+      "url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/challenge.ndjson.zst",
+      "compressed": {
+        "bytes": 46679352,
+        "sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05"
+      },
+      "bytes": 354827875,
+      "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+    }
+  ],
+  "cgroup_before": {
+    "available": true,
+    "path": "/sys/fs/cgroup/system.slice/hosted-compute-agent.service",
+    "memory.events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+    },
+    "memory.max": "max",
+    "memory.current": "10948939776",
+    "memory.peak": "10964619264"
+  },
+  "stopped_reason": null,
+  "launch_error": null,
+  "exit_code": 0,
+  "ended_utc": "2026-12-04T17:12:27.304416+00:00",
+  "elapsed_seconds": 548.221,
+  "observed_peak_rss_bytes": 3668623360,
+  "peak_rss_bytes": 3678871552,
+  "cpu_user_seconds": 545.11766,
+  "cpu_system_seconds": 2.640872,
+  "cgroup_after": {
+    "available": true,
+    "path": "/sys/fs/cgroup/system.slice/hosted-compute-agent.service",
+    "memory.events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+    },
+    "memory.max": "max",
+    "memory.current": "10960990208",
+    "memory.peak": "14642954240"
+  },
+  "cgroup_oom_kill_delta": 0,
+  "stdout_path": "lean/stdout.log",
+  "stderr_path": "lean/stderr.log",
+  "stdout_sha256": "2c3269d73efdda92ff63a43991b8d475bf5b3d0fa74fcc43ac8978efbdae2019",
+  "stderr_sha256": "4a1fe8ba0dc655dc5fa173c56511ed2b14b0ba219b128522c7dd03a975f52c9b",
+  "status": "accepted",
+  "matches_expected": true,
+  "diagnostic_checks": {
+    "full_counts_and_verified_mode": true,
+    "all_five_targets_compared": true,
+    "no_negative_diagnostics": true
+  }
+}

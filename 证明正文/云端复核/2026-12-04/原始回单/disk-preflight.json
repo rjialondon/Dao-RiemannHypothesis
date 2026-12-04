@@ -1,0 +1,7 @@
+{
+  "compressed_bytes": 620432426,
+  "uncompressed_bytes": 4840695519,
+  "required_free_bytes_with_margin": 5997998857,
+  "observed_free_bytes": 89769914368,
+  "enough_disk": true
+}

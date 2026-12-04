@@ -1,0 +1,175 @@
+{
+  "artifact_id": 15868383425,
+  "files": [
+    {
+      "path": "原始回单/binaries.sha256",
+      "bytes": 289,
+      "sha256": "e90577dd675844db26b594f0e0feb8370f4c7637117ef59e47225760f17e6dde"
+    },
+    {
+      "path": "原始回单/build-lean.log",
+      "bytes": 23424,
+      "sha256": "73fd4a333cc4ad692d0610ba072c94bcaf9b708ecb9b777922e6e20ffc3613bc"
+    },
+    {
+      "path": "原始回单/build-rust.log",
+      "bytes": 2505,
+      "sha256": "82135dc4cec6941352604c0e38167bea9fd1e355946b20513aee9cc75c4de81e"
+    },
+    {
+      "path": "原始回单/corpus-publication-lock.json",
+      "bytes": 2395,
+      "sha256": "c6a3e8ffa6427fb28bd1856b1d3929ed302cd7ab8712efa09aecd23adb45d17a"
+    },
+    {
+      "path": "原始回单/corpus-source-lock.json",
+      "bytes": 15316,
+      "sha256": "4d13949800bd298a893f28ac35a02147fb301ddc84601d1495f256621957c9ca"
+    },
+    {
+      "path": "原始回单/disk-preflight.json",
+      "bytes": 182,
+      "sha256": "9b68af2401b2bca883dbfbbd5d20f207e93a2b3914d639ef574e351bd4d61e17"
+    },
+    {
+      "path": "原始回单/fetch.log",
+      "bytes": 411,
+      "sha256": "545c887c03f9b6ada36820d3dce2313afdeb2ee985cd238202c9930fa7396c0a"
+    },
+    {
+      "path": "原始回单/lean-archive.sha256",
+      "bytes": 123,
+      "sha256": "5329d32a6afde25c7349366355562ba5dbaf6231c2a443ab071454ae84560b83"
+    },
+    {
+      "path": "原始回单/replay/challenge.ndjson.zst.download.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "原始回单/replay/challenge.ndjson.zst.zstd.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "原始回单/replay/inputs.json",
+      "bytes": 905,
+      "sha256": "76e9f6b4316e2f3fd20a5265bee79806039cdcd08f00e8c145381afc96a44d85"
+    },
+    {
+      "path": "原始回单/replay/lean/resources.jsonl",
+      "bytes": 52978,
+      "sha256": "80d7f183bf2db61cadbadeebc4bc7c3f40c85fd1f855ce1337f078b65f50a691"
+    },
+    {
+      "path": "原始回单/replay/lean/result.json",
+      "bytes": 3721,
+      "sha256": "530c19d99373c12e1dc46faff9b069443851038faef96fd3999e850c5ef90251"
+    },
+    {
+      "path": "原始回单/replay/lean/stderr.log",
+      "bytes": 2935,
+      "sha256": "4a1fe8ba0dc655dc5fa173c56511ed2b14b0ba219b128522c7dd03a975f52c9b"
+    },
+    {
+      "path": "原始回单/replay/lean/stdout.log",
+      "bytes": 550,
+      "sha256": "2c3269d73efdda92ff63a43991b8d475bf5b3d0fa74fcc43ac8978efbdae2019"
+    },
+    {
+      "path": "原始回单/replay/lock.json",
+      "bytes": 2328,
+      "sha256": "a5ebe4b078b90d10639c6d1e63eed96d8837be45a71ab7644bac352929f5a264"
+    },
+    {
+      "path": "原始回单/replay/nanoda-config.json",
+      "bytes": 701,
+      "sha256": "a8a1746659d98383066b236d830a13e38b7dcfb923616b69ca8b445e0b6624b2"
+    },
+    {
+      "path": "原始回单/replay/readable-solution.ndjson.zst.download.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "原始回单/replay/readable-solution.ndjson.zst.zstd.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "原始回单/replay/results.json",
+      "bytes": 11154,
+      "sha256": "42af06400cd422e25b0900f6cbfff53ee369ab8c3be63b65fec50c37cae2be41"
+    },
+    {
+      "path": "原始回单/replay/rust/resources.jsonl",
+      "bytes": 98531,
+      "sha256": "6368cb00a220515f8e22550fb216f262645e4ffeda02a44eb3c686c84078f5db"
+    },
+    {
+      "path": "原始回单/replay/rust/result.json",
+      "bytes": 3617,
+      "sha256": "503b2ce7b4626fb084f0462324dba84dd76ecc651f3cfee233d2ff959c124893"
+    },
+    {
+      "path": "原始回单/replay/rust/stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "原始回单/replay/rust/stdout.log",
+      "bytes": 608,
+      "sha256": "91da8803dd8dc7e55644fd1eb84bef148999799e5e8ebae0ba1e1a686139012d"
+    },
+    {
+      "path": "原始回单/replay/发布索引.json",
+      "bytes": 2395,
+      "sha256": "c6a3e8ffa6427fb28bd1856b1d3929ed302cd7ab8712efa09aecd23adb45d17a"
+    },
+    {
+      "path": "原始回单/replay/来源锁.json",
+      "bytes": 15316,
+      "sha256": "4d13949800bd298a893f28ac35a02147fb301ddc84601d1495f256621957c9ca"
+    },
+    {
+      "path": "原始回单/replay.log",
+      "bytes": 2010,
+      "sha256": "fd9986fa3bdf2d5fe71132e73aba186ef4e44a848449b4f71b261800c9ef4f15"
+    },
+    {
+      "path": "原始回单/runner-after.txt",
+      "bytes": 380,
+      "sha256": "59631d4fb7d8cbd27bee7fa48199c9b0477b8bf86b5ffc02ad74efe6a5fdfa85"
+    },
+    {
+      "path": "原始回单/runner-before-replay.txt",
+      "bytes": 354,
+      "sha256": "d6a88abc50cd7a2ba3b4ff106932bfeeb21ae200e6f4856b356a0f257242abc5"
+    },
+    {
+      "path": "原始回单/runner-before.txt",
+      "bytes": 1804,
+      "sha256": "8e75a03d80dbf7cb93f1f59e659f5515705b9c1235a2c68d04c6d684d475e16d"
+    },
+    {
+      "path": "原始回单/source-commits.txt",
+      "bytes": 99,
+      "sha256": "d6c62d25bbb9b383f29efc8467f0544d7f390fdea67b6d94ef624e8a7fd3b257"
+    },
+    {
+      "path": "原始回单/toolchain-install.log",
+      "bytes": 1110,
+      "sha256": "46fc4f2dcfa9c609e2fef37bfc574f3c6f0e18ce606d0b7f0ef02b073d1decb4"
+    },
+    {
+      "path": "原始回单/toolchain-versions.txt",
+      "bytes": 231,
+      "sha256": "9aa49ff6b3a4e309e305ec4b885936cf98f3c343c75b1e938e25ec4213395fc8"
+    },
+    {
+      "path": "原始回单/upstream-lock.json",
+      "bytes": 2328,
+      "sha256": "a5ebe4b078b90d10639c6d1e63eed96d8837be45a71ab7644bac352929f5a264"
+    }
+  ]
+}

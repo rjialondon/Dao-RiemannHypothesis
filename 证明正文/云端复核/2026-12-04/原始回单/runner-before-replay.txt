@@ -1,0 +1,6 @@
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       1.1Gi       9.2Gi        47Mi       5.4Gi        14Gi
+Swap:             0B          0B          0B
+Filesystem            Size  Used Avail Use% Mounted on
+/dev/mapper/cow-root  145G   61G   84G  43% /
+/dev/mapper/cow-root  145G   61G   84G  43% /

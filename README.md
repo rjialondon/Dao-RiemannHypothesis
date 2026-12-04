@@ -6,11 +6,13 @@
 
 **当前进度：道码已能自行核验七形项（Sort/BVar/Pi/Lambda/App/Let/Const）、无参数具体宇宙层和前序定义/定理/不透明声明。200 个文件场景在冻结香炉与四方鼎编译产物上均符合预期；原 Rust/Lean 基准保留不动。本道码尚未实现完整 Lean 内核，也未核验完整黎曼正文。**
 
-This repository now includes a bounded DaoCode proof-checker fragment for Sort/BVar/Pi/Lambda/App/Let/Const with concrete universes and sequential checked declarations, alongside the frozen upstream-checker baseline. The DaoCode implementation does not yet implement the complete Lean kernel or verify the full RH corpus. Separately, the frozen Rust/Lean reference checkers have passed a local full-corpus run; con-leche also matched all five target statements.
+This repository now includes a bounded DaoCode proof-checker fragment for Sort/BVar/Pi/Lambda/App/Let/Const with concrete universes and sequential checked declarations, alongside the frozen upstream-checker baseline. The DaoCode implementation does not yet implement the complete Lean kernel or verify the full RH corpus. Separately, the frozen Rust/Lean reference checkers have passed both local and GitHub Actions full-corpus runs; con-leche also matched all five target statements.
 
 数学正文已另收在 [证明正文/](证明正文/README.md)：固定版 Lean 可读/紧凑源码，以及可读版完整证明导出和命题比对导出。原件与解压后摘要均已核对；这次收存不增加道码规则覆盖，也不代表本道码已验证全文。按后续人令，1,627 件固定版数学源码已收入 `main`；两份完整压缩导出在[同仓正文 Release](https://github.com/rjialondon/Dao-RiemannHypothesis/releases/tag/proof-corpus-2026-12-04)，原许可、来源、摘要和核收工具一并提供。
 
 本机原器全核已完成：[完整回单](证明正文/本机复核/2026-12-04/README.md)。冻结 con-leche 接受完整正文并比对五目标，约 165 秒；冻结 nanoda 独立接受完整正文，约 339 秒。两者均退出 0；这份成绩属于原版校验器，未计入道码规则覆盖。
+
+云端原器全核也已通过：[2026-12-04 回单](证明正文/云端复核/2026-12-04/README.md)。两器从固定源码现场构建后，各用单线程串行核全文，均退出 0；con-leche 约 548 秒，nanoda 约 1,018 秒。含构建整轮约 34 分钟，标准 Ubuntu runner 即可完成。
 
 ## Base：2026-12-04
 

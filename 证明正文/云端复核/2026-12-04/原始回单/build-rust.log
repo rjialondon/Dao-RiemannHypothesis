@@ -1,0 +1,74 @@
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded autocfg v1.1.0
+  Downloaded indexmap v2.13.0
+  Downloaded cfg-if v1.0.0
+  Downloaded equivalent v1.0.1
+  Downloaded cpufeatures v0.3.1
+  Downloaded itoa v1.0.15
+  Downloaded rustc-hash v1.1.0
+  Downloaded quote v1.0.35
+  Downloaded rand_core v0.10.1
+  Downloaded semver v1.0.27
+  Downloaded num-integer v0.1.47
+  Downloaded getrandom v0.4.3
+  Downloaded chacha20 v0.10.2
+  Downloaded proc-macro2 v1.0.103
+  Downloaded unicode-ident v1.0.12
+  Downloaded ryu v1.0.20
+  Downloaded num-traits v0.2.19
+  Downloaded serde_derive v1.0.228
+  Downloaded serde v1.0.228
+  Downloaded serde_core v1.0.228
+  Downloaded rand v0.10.2
+  Downloaded num-bigint v0.5.1
+  Downloaded memchr v2.7.6
+  Downloaded hashbrown v0.16.1
+  Downloaded serde_json v1.0.145
+  Downloaded syn v2.0.111
+  Downloaded libc v0.2.180
+   Compiling proc-macro2 v1.0.103
+   Compiling unicode-ident v1.0.12
+   Compiling autocfg v1.1.0
+   Compiling serde_core v1.0.228
+   Compiling num-traits v0.2.19
+   Compiling quote v1.0.35
+   Compiling syn v2.0.111
+   Compiling serde v1.0.228
+   Compiling serde_derive v1.0.228
+   Compiling serde_json v1.0.145
+   Compiling num-integer v0.1.47
+   Compiling ryu v1.0.20
+   Compiling itoa v1.0.15
+   Compiling equivalent v1.0.1
+   Compiling hashbrown v0.16.1
+   Compiling memchr v2.7.6
+   Compiling indexmap v2.13.0
+   Compiling num-bigint v0.5.1
+   Compiling semver v1.0.27
+   Compiling rustc-hash v1.1.0
+   Compiling nanoda_lib v0.4.33 (/home/runner/work/_temp/riemann-full-corpus/nanoda)
+    Finished `release` profile [optimized] target(s) in 22.51s
+	Command being timed: "rustup run 1.98.1-x86_64-unknown-linux-gnu cargo build --manifest-path /home/runner/work/_temp/riemann-full-corpus/nanoda/Cargo.toml --release --locked --jobs 1"
+	User time (seconds): 20.83
+	System time (seconds): 1.00
+	Percent of CPU this job got: 96%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 408588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 58
+	Minor (reclaiming a frame) page faults: 649276
+	Voluntary context switches: 2706
+	Involuntary context switches: 277
+	Swaps: 0
+	File system inputs: 3816
+	File system outputs: 259936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

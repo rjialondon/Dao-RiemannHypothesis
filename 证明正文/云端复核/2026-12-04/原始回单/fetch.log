@@ -1,0 +1,6 @@
+From https://github.com/ammkrn/nanoda_lib
+ * branch            7aa17cf6d5aca6a298db935f5a317076db2d1e25 -> FETCH_HEAD
+HEAD is now at 7aa17cf Merge pull request #98 from ammkrn/nested_shadow
+From https://github.com/leanprover/con-leche
+ * branch            f619b39396be03e2a51ee96aa9ff20f9df6f3b78 -> FETCH_HEAD
+HEAD is now at f619b39 Merge agent/641-json: the line format is standard JSON, then a schema (#641)

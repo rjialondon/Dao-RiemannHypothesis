@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "prepared_utc": "2026-12-04T16:35:18.383461+00:00",
+  "release_tag": "proof-corpus-2026-12-04",
+  "release_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/tag/proof-corpus-2026-12-04",
+  "source_commit": "72fead102f663d5c7a407964a13dc0cf9d977207",
+  "source_path": "上游源码/grh-lean-72fead102f663d5c7a407964a13dc0cf9d977207",
+  "distribution": "Lean source files in Git main; two exact compressed exports as same-repository Release assets",
+  "exports": [
+    {
+      "path": "校验正文/readable-solution.ndjson.zst",
+      "name": "readable-solution.ndjson.zst",
+      "bytes": 573753074,
+      "sha256": "7e99e474ecb7351f8ae2dbca76acab33eb5bfe5e626af34a4f298306762ac09d",
+      "uncompressed": {
+        "bytes": 4485867644,
+        "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+      },
+      "upstream_url": "https://math.mit.edu/~drew/shortgrh/readable-solution.ndjson.zst",
+      "download_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/readable-solution.ndjson.zst"
+    },
+    {
+      "path": "校验正文/challenge.ndjson.zst",
+      "name": "challenge.ndjson.zst",
+      "bytes": 46679352,
+      "sha256": "ddc9f046c1f4f60954fad7e903075016488385fdccd3f571495a6250b7a15a05",
+      "uncompressed": {
+        "bytes": 354827875,
+        "sha256": "20eb99a04b40f6afe1b44931e7ee82b15208542517dc588ace9634acffc41694"
+      },
+      "upstream_url": "https://math.mit.edu/~drew/shortgrh/challenge.ndjson.zst",
+      "download_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/challenge.ndjson.zst"
+    }
+  ],
+  "daocode_full_proof_checked": false,
+  "reference_checker_receipt": "本机复核/2026-12-04/汇总.json",
+  "licenses": {
+    "name": "proof-corpus-licenses.tar.gz",
+    "bytes": 35839,
+    "sha256": "ed3fb04ffbbce2ace74f80db5d62b25917ac4eb54c33b12407d4ef8e35a0cd2a",
+    "download_url": "https://github.com/rjialondon/Dao-RiemannHypothesis/releases/download/proof-corpus-2026-12-04/proof-corpus-licenses.tar.gz",
+    "git_directory": "随附许可"
+  },
+  "published_at": "2026-12-04T16:42:13Z",
+  "source_git_commit": "0d0fa6bc3004bf4ad17b05df778b0d6d244b76dd",
+  "release_id": 469433170,
+  "verification_receipt": "发布回单.json",
+  "source_remote_verification": "远端源码核验.json"
+}
