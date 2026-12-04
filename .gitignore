@@ -3,6 +3,7 @@
 !/.gitignore
 !/.github/
 !/README.md
+!/AGENTS.md
 !/THIRD_PARTY.md
 !/baseline/
 !/docs/
@@ -18,3 +19,23 @@
 **/target/
 **/bin/
 
+
+# 2026-12-04 人令：四方鼎只供本地验证，不发布源码、成品或配套实物。
+**/四方鼎
+**/四方鼎.exe
+**/四方鼎.dao
+**/草四.dao
+**/四方成品/
+**/四方鼎成品/
+**/toolchain/
+**/药包/
+**/药殿/
+**/*四方*.tgz
+**/*四方*.zip
+**/*四方*.tar*
+**/*.o
+**/*.ll
+**/*.bc
+**/*.a
+**/*.so
+**/*.dylib
