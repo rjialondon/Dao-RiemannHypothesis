@@ -1158,9 +1158,10 @@
         ]
       ]
     ],
-    "code": 2,
+    "code": 1,
     "inferred": null,
-    "entry": "核声明"
+    "entry": "核声明",
+    "expectation_change": "第二段新增此项；原题其实有型错。旧首段仅因未支持返回2。"
   },
   {
     "name": "unknown-let",
@@ -1185,9 +1186,10 @@
         ]
       ]
     ],
-    "code": 2,
+    "code": 1,
     "inferred": null,
-    "entry": "核声明"
+    "entry": "核声明",
+    "expectation_change": "第二段新增此项；原题其实有型错。旧首段仅因未支持返回2。"
   },
   {
     "name": "unknown-const",

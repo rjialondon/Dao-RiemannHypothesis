@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python3",
+    "<scratch-v2>/道码版/工具/验首段.py",
+    "--compiled",
+    "<scratch-v2>/sifang-local/核验器",
+    "--output",
+    "<scratch-v2>/final-sifang"
+  ],
+  "exit_code": 0,
+  "seconds": 2.718255,
+  "stdout": "验题.stdout",
+  "stderr": "验题.stderr"
+}

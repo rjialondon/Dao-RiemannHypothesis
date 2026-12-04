@@ -10,11 +10,13 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--compiled',type=Path,help='已由同源DAO编成的四方鼎程序；省略即用仓内固定香炉')
     ap.add_argument('--output',type=Path,help='新回单目录，默认新建tmp；不会覆写已有目录')
+    ap.add_argument('--manifest',type=Path,help='指定题集清单；默认现役第二段（不存在则首段）')
     ap.add_argument('--case',action='append',help='只跑指定清单名，可重复')
     args=ap.parse_args()
     out=args.output.resolve() if args.output else Path(tempfile.mkdtemp(prefix='dao-riemann-first-'))
     if args.output:out.mkdir(parents=True,exist_ok=False)
-    manifest=ROOT/'试卷/首段/清单.json'
+    current=ROOT/'试卷/二段/清单.json'
+    manifest=args.manifest.resolve(strict=True) if args.manifest else (current if current.exists() else ROOT/'试卷/首段/清单.json')
     cases=json.loads(manifest.read_text())['cases']
     if args.case:
         selected=set(args.case);known={c['name'] for c in cases}
@@ -26,7 +28,7 @@ def main():
         got=subprocess.run(['sh',str(ROOT/'香炉成品/取用.sh')],capture_output=True,text=True,check=True)
         engine=Path(got.stdout.strip());cmd=[str(engine),str(ROOT/'源码/核验导出.dao')];backend='xianglu-frozen'
     sources={str(p.relative_to(ROOT)):digest(p) for p in sorted((ROOT/'源码').rglob('*.dao'))}
-    receipt=dict(schema=1,created_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),backend=backend,system=platform.system(),machine=platform.machine(),engine_sha256=digest(engine),sources=sources,manifest_sha256=digest(manifest),timeout_seconds=90,cases=[])
+    receipt=dict(schema=2,source_binding='interpreted source files' if not args.compiled else 'observed source snapshot; binary binding requires the separate compilation receipt',created_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),backend=backend,system=platform.system(),machine=platform.machine(),engine_sha256=digest(engine),sources=sources,manifest_sha256=digest(manifest),timeout_seconds=90,cases=[])
     for c in cases:
         fixture=ROOT/c['fixture']
         if digest(fixture)!=c['sha256']:raise RuntimeError('输入签不合: '+c['name'])

@@ -1,0 +1,301 @@
+{
+  "sources": {
+    "源码/核验导出.dao": "1c54ca91224086647e42a2079ecce62d06c1f364da35d21f1222ade470768153",
+    "源码/表示/导出.dao": "7450a4d3017a46a0ce888d48c0b83ca6f4255becd6b9aa036763176bc9063212",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6"
+  },
+  "cases": [
+    {
+      "name": "succ0",
+      "node": {
+        "il": 99,
+        "succ": 0
+      },
+      "expected_code": 0,
+      "expected_value": 1,
+      "result": [
+        0,
+        1,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "succ2",
+      "node": {
+        "il": 99,
+        "succ": 2
+      },
+      "expected_code": 0,
+      "expected_value": 3,
+      "result": [
+        0,
+        3,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "succ32",
+      "node": {
+        "il": 99,
+        "succ": 32
+      },
+      "expected_code": 3,
+      "expected_value": null,
+      "result": [
+        3,
+        0,
+        "具体宇宙层超32"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "max-0-0",
+      "node": {
+        "il": 99,
+        "max": [
+          0,
+          0
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 0,
+      "result": [
+        0,
+        0,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "max-1-2",
+      "node": {
+        "il": 99,
+        "max": [
+          1,
+          2
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 2,
+      "result": [
+        0,
+        2,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "max-2-1",
+      "node": {
+        "il": 99,
+        "max": [
+          2,
+          1
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 2,
+      "result": [
+        0,
+        2,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "max-32-0",
+      "node": {
+        "il": 99,
+        "max": [
+          32,
+          0
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 32,
+      "result": [
+        0,
+        32,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "max-0-32",
+      "node": {
+        "il": 99,
+        "max": [
+          0,
+          32
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 32,
+      "result": [
+        0,
+        32,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "max-32-32",
+      "node": {
+        "il": 99,
+        "max": [
+          32,
+          32
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 32,
+      "result": [
+        0,
+        32,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "imax-0-0",
+      "node": {
+        "il": 99,
+        "imax": [
+          0,
+          0
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 0,
+      "result": [
+        0,
+        0,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "imax-1-2",
+      "node": {
+        "il": 99,
+        "imax": [
+          1,
+          2
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 2,
+      "result": [
+        0,
+        2,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "imax-2-1",
+      "node": {
+        "il": 99,
+        "imax": [
+          2,
+          1
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 2,
+      "result": [
+        0,
+        2,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "imax-32-0",
+      "node": {
+        "il": 99,
+        "imax": [
+          32,
+          0
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 0,
+      "result": [
+        0,
+        0,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "imax-0-32",
+      "node": {
+        "il": 99,
+        "imax": [
+          0,
+          32
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 32,
+      "result": [
+        0,
+        32,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    },
+    {
+      "name": "imax-32-32",
+      "node": {
+        "il": 99,
+        "imax": [
+          32,
+          32
+        ]
+      },
+      "expected_code": 0,
+      "expected_value": 32,
+      "result": [
+        0,
+        32,
+        ""
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "matched": true
+    }
+  ]
+}

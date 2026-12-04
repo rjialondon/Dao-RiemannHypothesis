@@ -1,0 +1,52 @@
+[
+  {
+    "name": "semantic-let-closed-body-false",
+    "path": "cases/semantic-let-closed-body-false.jsonl",
+    "expected": 0
+  },
+  {
+    "name": "semantic-let-dependent-body-false",
+    "path": "cases/semantic-let-dependent-body-false.jsonl",
+    "expected": 0
+  },
+  {
+    "name": "semantic-let-bad-value-erased-false",
+    "path": "cases/semantic-let-bad-value-erased-false.jsonl",
+    "expected": 1
+  },
+  {
+    "name": "semantic-let-bad-type-erased-false",
+    "path": "cases/semantic-let-bad-type-erased-false.jsonl",
+    "expected": 1
+  },
+  {
+    "name": "semantic-let-closed-body-true",
+    "path": "cases/semantic-let-closed-body-true.jsonl",
+    "expected": 0
+  },
+  {
+    "name": "semantic-let-dependent-body-true",
+    "path": "cases/semantic-let-dependent-body-true.jsonl",
+    "expected": 0
+  },
+  {
+    "name": "semantic-let-bad-value-erased-true",
+    "path": "cases/semantic-let-bad-value-erased-true.jsonl",
+    "expected": 1
+  },
+  {
+    "name": "semantic-let-bad-type-erased-true",
+    "path": "cases/semantic-let-bad-type-erased-true.jsonl",
+    "expected": 1
+  },
+  {
+    "name": "semantic-app-erased-argument-good",
+    "path": "cases/semantic-app-erased-argument-good.jsonl",
+    "expected": 0
+  },
+  {
+    "name": "semantic-app-erased-argument-bad",
+    "path": "cases/semantic-app-erased-argument-bad.jsonl",
+    "expected": 1
+  }
+]

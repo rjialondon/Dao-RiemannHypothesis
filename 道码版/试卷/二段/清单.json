@@ -1,0 +1,1036 @@
+{
+  "schema": 2,
+  "scope": "无Const/归纳/层参数的六形证明片段与具体层",
+  "first_manifest_retained": true,
+  "first_case_changes": {
+    "nonzero-sort-level": [
+      "input-error",
+      null,
+      "第二段已识别具体层，输入层号1未定义，属于缺引用，不再笼统未支持"
+    ],
+    "unsupported-app": [
+      "input-error",
+      null,
+      "第二段已识别App，此旧题fn/arg自引未定义表达式，属于缺引用"
+    ],
+    "unsupported-level-record": [
+      "accepted",
+      1,
+      "第二段已支持无参数succ层记录；此题多余但合法的层行现在可以读完"
+    ]
+  },
+  "cases": [
+    {
+      "name": "01-frozen-identity-good",
+      "fixture": "试卷/首段/导出/fixtures/01-frozen-identity-good.jsonl",
+      "sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Original frozen identity input, byte for byte."
+    },
+    {
+      "name": "02-frozen-identity-bad",
+      "fixture": "试卷/首段/导出/fixtures/02-frozen-identity-bad.jsonl",
+      "sha256": "bdc29fc60b14bcee37ad29404c91282769889ac3e7f95c8893549dd3655c30ab",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "Original frozen wrong-value input, byte for byte."
+    },
+    {
+      "name": "03-中文改名恒等",
+      "fixture": "试卷/首段/导出/fixtures/03-中文改名恒等.jsonl",
+      "sha256": "4992ab5cd9d95d51a206f03790e13e018d0617d3aa39fcd46b1d79c5cd3799b9",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "All binder names changed to Chinese; indices retain their meaning."
+    },
+    {
+      "name": "04-whitespace-key-order",
+      "fixture": "试卷/首段/导出/fixtures/04-whitespace-key-order.jsonl",
+      "sha256": "a32e66f8d671cf668b9015124ca91abda723558d8a999a0d7efce956a5debe05",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Object key order and insignificant whitespace change; same grammar."
+    },
+    {
+      "name": "05-shadowed-binder-names",
+      "fixture": "试卷/首段/导出/fixtures/05-shadowed-binder-names.jsonl",
+      "sha256": "46b01b5e0d0c9f301b16bd13a365de2c5aafbbb0d0a47defa56edd74e4e97477",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Identical binder names; de Bruijn indices govern scope."
+    },
+    {
+      "name": "06-two-hypotheses-outer",
+      "fixture": "试卷/首段/导出/fixtures/06-two-hypotheses-outer.jsonl",
+      "sha256": "7a814239968591e79b8d9a37a6f1fff218aa89259ba9bcd9e21e07590dd73946",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Choose the outer of two proof assumptions."
+    },
+    {
+      "name": "07-two-hypotheses-inner",
+      "fixture": "试卷/首段/导出/fixtures/07-two-hypotheses-inner.jsonl",
+      "sha256": "2b347e88df6e78df0d2bd0641b92f7eb576b45a5244489f0b1542076525b150d",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Choose the inner of two proof assumptions."
+    },
+    {
+      "name": "08-two-hypotheses-proposition",
+      "fixture": "试卷/首段/导出/fixtures/08-two-hypotheses-proposition.jsonl",
+      "sha256": "7d0201c7d33eec96d923528f1a36249d801321fc3efcff6ca155bc5ff2ebd5d0",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "Return proposition p itself where a proof of p is required."
+    },
+    {
+      "name": "09-three-hypotheses-outer",
+      "fixture": "试卷/首段/导出/fixtures/09-three-hypotheses-outer.jsonl",
+      "sha256": "c77cb28fd4d781f379e2a21b7a91bb996d08d0bb7be98774d6ba400938d448a2",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Choose the outer of three proof assumptions."
+    },
+    {
+      "name": "10-three-hypotheses-middle",
+      "fixture": "试卷/首段/导出/fixtures/10-three-hypotheses-middle.jsonl",
+      "sha256": "fb3c696a513af4f9694891d07c3c216b715bf447bd853b343b7a7ced3c7529e8",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Choose the middle of three proof assumptions."
+    },
+    {
+      "name": "11-three-hypotheses-inner",
+      "fixture": "试卷/首段/导出/fixtures/11-three-hypotheses-inner.jsonl",
+      "sha256": "464f038230a8d6fbd13416e97918c954058f1224388fd0cc7e727b2c127570cd",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Choose the inner of three proof assumptions."
+    },
+    {
+      "name": "12-three-hypotheses-proposition",
+      "fixture": "试卷/首段/导出/fixtures/12-three-hypotheses-proposition.jsonl",
+      "sha256": "111d4bfbc0e6a6f61de7225b887d796843dde7332436719fb8b245f7619ed6ca",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "Return p instead of one of its three proofs."
+    },
+    {
+      "name": "13-mixed-propositions-return-p",
+      "fixture": "试卷/首段/导出/fixtures/13-mixed-propositions-return-p.jsonl",
+      "sha256": "16d5e8d29fdd8eea9c4f0f9be0a8bd4100541446e5dbe52264234a18a74e8cf4",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "p and q differ; return the proof of p with target p."
+    },
+    {
+      "name": "14-mixed-propositions-return-q",
+      "fixture": "试卷/首段/导出/fixtures/14-mixed-propositions-return-q.jsonl",
+      "sha256": "e8d728b5b9c128b8a4464026e07d47b9f97703f485fff3a7e34ec772d1a114c2",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "p and q differ; return the proof of q with target q."
+    },
+    {
+      "name": "15-mixed-propositions-wrong-target",
+      "fixture": "试卷/首段/导出/fixtures/15-mixed-propositions-wrong-target.jsonl",
+      "sha256": "c9aa318add8a42d05c172bfad2740e3f2a8b147b606b626335a61531fea6b228",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "Return proof of p but declare q; position-only acceptance would be wrong."
+    },
+    {
+      "name": "16-unbound-proof-variable",
+      "fixture": "试卷/首段/导出/fixtures/16-unbound-proof-variable.jsonl",
+      "sha256": "0ab1bdb0cc689b43432e7cd618111ae3c166e7bae80fe22cc5d0963880f36856",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "The entire proof is a loose variable with no enclosing binder."
+    },
+    {
+      "name": "17-wrong-binder-type",
+      "fixture": "试卷/首段/导出/fixtures/17-wrong-binder-type.jsonl",
+      "sha256": "3d62537d7e0a0150f7ec6e6ea19a1dda946c0ac752d843506159b55dd0b3328d",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "The second proof binder has Prop as its type instead of p."
+    },
+    {
+      "name": "18-second-declaration-invalid",
+      "fixture": "试卷/首段/导出/fixtures/18-second-declaration-invalid.jsonl",
+      "sha256": "1d955211b811bbc384347361dcef92fd85e73790a00efc9fa521135d3381bb84",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "First theorem valid, second wrong; do not return success after first."
+    },
+    {
+      "name": "19-two-declarations-valid",
+      "fixture": "试卷/首段/导出/fixtures/19-two-declarations-valid.jsonl",
+      "sha256": "7e6ae8cf61cc7bd313a64edaad6389dd6eed77ea66ec781c6a3c4eec876b4dfc",
+      "expected": "accepted",
+      "checked": 2,
+      "purpose": "Both theorem declarations valid; inspect the entire file."
+    },
+    {
+      "name": "20-unbound-statement-variable",
+      "fixture": "试卷/首段/导出/fixtures/20-unbound-statement-variable.jsonl",
+      "sha256": "79d7741245d7f934cf14a71bd4602b3fb5b7d8a7cd1d0022606d139f45b7686d",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "The declared theorem type has a loose bound variable."
+    },
+    {
+      "name": "21-theorem-non-proposition",
+      "fixture": "试卷/首段/导出/fixtures/21-theorem-non-proposition.jsonl",
+      "sha256": "0aaead206d9b9c8d4f3a7619f0be9944e8bc7b6a7f7be2518b33d46c81ada91c",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "thm 必须属于 Prop；普通类型见证不能作为定理。"
+    },
+    {
+      "name": "bool-expression-id",
+      "fixture": "试卷/首段/边界/bool-expression-id.jsonl",
+      "sha256": "31b781025cd122bfef2af3760a955d0383e0810c2ef4e79b0d993e08ef8707ce",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "fraction-expression-id",
+      "fixture": "试卷/首段/边界/fraction-expression-id.jsonl",
+      "sha256": "61ae2326e2ff92eeaa7dd1391ef943daa226989489728110f696bd8449b85944",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "negative-expression-id",
+      "fixture": "试卷/首段/边界/negative-expression-id.jsonl",
+      "sha256": "94347f902142e83d0286dcaccd41f8d04ef4897af71c876df8ff765724410bbb",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "huge-expression-id",
+      "fixture": "试卷/首段/边界/huge-expression-id.jsonl",
+      "sha256": "3e61bb13a4cd435ccb53935976dc57509916209f50cb07599272835c73dcde00",
+      "expected": "incomplete",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "missing-name-prefix",
+      "fixture": "试卷/首段/边界/missing-name-prefix.jsonl",
+      "sha256": "3d671fc96f34ee5233ec9175c337288128a90345ea58077d1e40088f007eceff",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "self-name-prefix",
+      "fixture": "试卷/首段/边界/self-name-prefix.jsonl",
+      "sha256": "3bd78c85213f6addde7400f2bf8294a098bb9fa9bd2d14a06aeba4ac685dc4b8",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "extra-name-field",
+      "fixture": "试卷/首段/边界/extra-name-field.jsonl",
+      "sha256": "4409903a5873146dbc1f0c82dbd07b73af06528d8e73f1060bfd611ad1c84e2c",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "wrong-expression-body",
+      "fixture": "试卷/首段/边界/wrong-expression-body.jsonl",
+      "sha256": "6e76815bd0cc92df8a3d9f4f73638eeb68935d9750d4169475e2b2fecef5ff52",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "self-expression-body",
+      "fixture": "试卷/首段/边界/self-expression-body.jsonl",
+      "sha256": "3c76a242b5b7db0b83553a929f1b20e27c67f93c4f1f8fd25f792e590e5fa859",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "nonzero-sort-level",
+      "fixture": "试卷/首段/边界/nonzero-sort-level.jsonl",
+      "sha256": "eaaaa74ad4cf67c383b2231dfbc2cf7d66b524ec180f60ee8e8d10824375dc01",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖",
+      "expectation_change": {
+        "previous": "unsupported",
+        "reason": "第二段已识别具体层，输入层号1未定义，属于缺引用，不再笼统未支持"
+      }
+    },
+    {
+      "name": "unknown-binder-info",
+      "fixture": "试卷/首段/边界/unknown-binder-info.jsonl",
+      "sha256": "1d88704bd9f59fedb739e0dfe93ecb857c11520f0647cd02aaeffa2c8e0fb636",
+      "expected": "unsupported",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "wrong-binder-field-kind",
+      "fixture": "试卷/首段/边界/wrong-binder-field-kind.jsonl",
+      "sha256": "af346bc868da7d321c8f8fe86a5caa9a512c70219b5789a464b61c75543f9d33",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "missing-theorem-type",
+      "fixture": "试卷/首段/边界/missing-theorem-type.jsonl",
+      "sha256": "bb6bae51c6489edf56a664c23e06bdd966045999612cd63e28494e8e8353986b",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "unknown-theorem-expression",
+      "fixture": "试卷/首段/边界/unknown-theorem-expression.jsonl",
+      "sha256": "e9bc6b4c4345736bf80360225a649a588df7342f14203d2d04352686f859d356",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "theorem-level-parameters",
+      "fixture": "试卷/首段/边界/theorem-level-parameters.jsonl",
+      "sha256": "0dada10bc82e3232c0d86d4726fd312bb952a53f8113f8829f31adfe3aff9805",
+      "expected": "unsupported",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "anonymous-theorem-name",
+      "fixture": "试卷/首段/边界/anonymous-theorem-name.jsonl",
+      "sha256": "590c360f4cb9942bbcf90a617899a952fe52922d6532b47dd1ad944c01bd06a1",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "unsupported-app",
+      "fixture": "试卷/首段/边界/unsupported-app.jsonl",
+      "sha256": "4a2d208b98ca87e94184bf024d2778306a4a0448db6ee845349fe1fa4a55e8a9",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖",
+      "expectation_change": {
+        "previous": "unsupported",
+        "reason": "第二段已识别App，此旧题fn/arg自引未定义表达式，属于缺引用"
+      }
+    },
+    {
+      "name": "duplicate-expression-id",
+      "fixture": "试卷/首段/边界/duplicate-expression-id.jsonl",
+      "sha256": "773bedfc3bebd346ebbaa2fd910d3a95c537f99c272fd02a287a082e13cff7ed",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "duplicate-name-id",
+      "fixture": "试卷/首段/边界/duplicate-name-id.jsonl",
+      "sha256": "126a2743c0332f19b242c68efd7df9951e4fca9397c8e8ebc3fe099dce947413",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "duplicate-theorem-name",
+      "fixture": "试卷/首段/边界/duplicate-theorem-name.jsonl",
+      "sha256": "a5a4ee6a8377cb97735c699fe6c8c4137eceaa4a7ab5766ef3dad52bb83f63b1",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "duplicate-canonical-name",
+      "fixture": "试卷/首段/边界/duplicate-canonical-name.jsonl",
+      "sha256": "2536b9c9366224de11599eef2a1bec1c2401af20cae47e9d932ff8ae64297671",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "repeated-meta",
+      "fixture": "试卷/首段/边界/repeated-meta.jsonl",
+      "sha256": "d9dadf47e7b79fa84859dd905e69d502abcb53d80c76d87a5c396d01bf41e4dc",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "unknown-format",
+      "fixture": "试卷/首段/边界/unknown-format.jsonl",
+      "sha256": "0c577bd4babad292f272508d16674346eff0aff681573d6a2c7baa0476221470",
+      "expected": "unsupported",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "missing-meta",
+      "fixture": "试卷/首段/边界/missing-meta.jsonl",
+      "sha256": "6cfb1e3832f7b52524c94820d909a9ae79439fe05e7a70be8af6a64bff9d66f3",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "no-theorem",
+      "fixture": "试卷/首段/边界/no-theorem.jsonl",
+      "sha256": "63fc52f9e1a67dcb627841f3422f1af3bf1284cf3ece86a89a4bfb60b50903ab",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "empty",
+      "fixture": "试卷/首段/边界/empty.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "duplicate-json-key",
+      "fixture": "试卷/首段/边界/duplicate-json-key.jsonl",
+      "sha256": "138ed46b7d00e797c1a61a62c819cbb15712522bae188478a91b1aeb73cb5cfb",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "trailing-json-garbage",
+      "fixture": "试卷/首段/边界/trailing-json-garbage.jsonl",
+      "sha256": "ca92c603d29d310a333c1ac238d034aac084f2d67e61cc2e54643696e3a8edb2",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "middle-blank",
+      "fixture": "试卷/首段/边界/middle-blank.jsonl",
+      "sha256": "b71339c66a23712c1f5e97067014bb0c8995ef1a97351b9568400f8378698775",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "truncated-json",
+      "fixture": "试卷/首段/边界/truncated-json.jsonl",
+      "sha256": "700e2b26299a4c7992636c562fbf51885f2d9858ee4852769c92d44a94a0d119",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "unsupported-level-record",
+      "fixture": "试卷/首段/边界/unsupported-level-record.jsonl",
+      "sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖",
+      "expectation_change": {
+        "previous": "unsupported",
+        "reason": "第二段已支持无参数succ层记录；此题多余但合法的层行现在可以读完"
+      }
+    },
+    {
+      "name": "unpermitted-axiom",
+      "fixture": "试卷/首段/边界/unpermitted-axiom.jsonl",
+      "sha256": "8adfb9be0196214792e5c7e7844ef55cdefd4b8c75e6370cf82a26c92c8f3bcc",
+      "expected": "policy-rejected",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "file-size-limit",
+      "fixture": "试卷/首段/边界/file-size-limit.jsonl",
+      "sha256": "27cb03b898e978f2493818e414119edabc05246a6697a65ea42b21b682dc07d4",
+      "expected": "incomplete",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "line-size-limit",
+      "fixture": "试卷/首段/边界/line-size-limit.jsonl",
+      "sha256": "cf0b57c6667ebba95631b5fc0c652a3af30c71170999cfef8f4b33453d62312a",
+      "expected": "incomplete",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "expression-count-limit",
+      "fixture": "试卷/首段/边界/expression-count-limit.jsonl",
+      "sha256": "307c1fcf0eb337330a16565e28f33189fd6c0dad71fc1db656de01bf65042f3d",
+      "expected": "incomplete",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "expression-depth-limit",
+      "fixture": "试卷/首段/边界/expression-depth-limit.jsonl",
+      "sha256": "796bd5d9cad6f5dd2aa649ace3381809ee367e11df3a6cedc7259fcf5227ffcf",
+      "expected": "incomplete",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "expansion-size-limit",
+      "fixture": "试卷/首段/边界/expansion-size-limit.jsonl",
+      "sha256": "72c9abbbbd2f03cf8e7cf9a104af3c709fd6b5b533c9574cbae98ba4f7babaa6",
+      "expected": "incomplete",
+      "checked": null,
+      "purpose": "输入或资源边界，不冒充证明规则覆盖"
+    },
+    {
+      "name": "baseline-identity-unpermitted-axiom",
+      "fixture": "../baseline/fixtures/identity-unpermitted-axiom.jsonl",
+      "sha256": "8bcdfe56717f90522515eaccf3cc4848dd756cb2b8f5c387b99c8e62913900ad",
+      "expected": "policy-rejected",
+      "checked": null,
+      "purpose": "原五题中尚未完成业务规则的三题，状态必须明示"
+    },
+    {
+      "name": "baseline-upstream-punit-prefix",
+      "fixture": "../baseline/fixtures/upstream-punit-prefix.jsonl",
+      "sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
+      "expected": "unsupported",
+      "checked": null,
+      "purpose": "原五题中尚未完成业务规则的三题，状态必须明示"
+    },
+    {
+      "name": "baseline-upstream-proj-from-prop",
+      "fixture": "../baseline/fixtures/upstream-proj-from-prop.jsonl",
+      "sha256": "5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022",
+      "expected": "unsupported",
+      "checked": null,
+      "purpose": "原五题中尚未完成业务规则的三题，状态必须明示"
+    },
+    {
+      "name": "v2-01-app-local-identity",
+      "fixture": "试卷/二段/导出/01-app-local-identity.jsonl",
+      "sha256": "d042c2f0e80d244db3520cd25aeee5bb84223b635321d70c729618ac82aaba16",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "应用局部恒等函数到证明h。"
+    },
+    {
+      "name": "v2-02-app-whole-identity",
+      "fixture": "试卷/二段/导出/02-app-whole-identity.jsonl",
+      "sha256": "36826f0da81729c968051fe5a8c259f711d9594ae16f967c9c1cfc5063bec624",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "闭合恒等证明作为参数传入再返回。"
+    },
+    {
+      "name": "v2-03-app-two-arguments",
+      "fixture": "试卷/二段/导出/03-app-two-arguments.jsonl",
+      "sha256": "91bc44e755876c3100ebfc057d1aa6f3040e5380835deb9b55c4762970c5cfd6",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "依次应用多态恒等证明的p和h。"
+    },
+    {
+      "name": "v2-04-app-not-function",
+      "fixture": "试卷/二段/导出/04-app-not-function.jsonl",
+      "sha256": "4fc9df919f3a7d3a930c2814dd62b532c867f20e74d567cc520500fe932f2de2",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "证明h的型是p，不是Pi，不能作函数。"
+    },
+    {
+      "name": "v2-05-app-wrong-argument",
+      "fixture": "试卷/二段/导出/05-app-wrong-argument.jsonl",
+      "sha256": "aaf545649e0982cd889b69e42584c8fc9a7e70af2e0e10e36095437e456cde78",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "函数要求q的证明而实参是p的证明。"
+    },
+    {
+      "name": "v2-06-beta-avoid-capture",
+      "fixture": "试卷/二段/导出/06-beta-avoid-capture.jsonl",
+      "sha256": "7af7f3a1bc70433af97e1b9590b3babe9d649243ca7bddc7e577bcbe51928272",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "替换h进入lambda y时必须移位，返回外层p的证明。"
+    },
+    {
+      "name": "v2-07-beta-wrong-return",
+      "fixture": "试卷/二段/导出/07-beta-wrong-return.jsonl",
+      "sha256": "290330b654566083ecefb047ca56a9cb3ea8da9d63b34814d15bef992f55b34e",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "返回内层q的证明却声明p；不可靠捕获误接受。"
+    },
+    {
+      "name": "v2-08-dependent-application",
+      "fixture": "试卷/二段/导出/08-dependent-application.jsonl",
+      "sha256": "f2e40853e41003c83d5f45580b4b0c1a9af59a06d88d740e3d27557c233aceeb",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Pi余域依赖实参x；实例化后需要P x。"
+    },
+    {
+      "name": "v2-09-dependent-wrong-argument",
+      "fixture": "试卷/二段/导出/09-dependent-wrong-argument.jsonl",
+      "sha256": "498bf8879025c2f0ad5732864ce6208ea04012200ca540fa40b241daf13bf150",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "P y不等于P x，不能给期望P x的函数。"
+    },
+    {
+      "name": "v2-10-function-type-beta",
+      "fixture": "试卷/二段/导出/10-function-type-beta.jsonl",
+      "sha256": "befe9877f0ac44a2ed6736c7e418dac77aec3c79e398a5084bd008b8f92470e7",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "函数型头部要beta归约后才能看见Pi。"
+    },
+    {
+      "name": "v2-11-theorem-type-beta",
+      "fixture": "试卷/二段/导出/11-theorem-type-beta.jsonl",
+      "sha256": "ab25164905079b6f669296a73ff8ee557d69721484d5a21445242078809a510b",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "声明型本身是一个beta红式。"
+    },
+    {
+      "name": "v2-12-theorem-type-nested-beta",
+      "fixture": "试卷/二段/导出/12-theorem-type-nested-beta.jsonl",
+      "sha256": "cc923e1421473d00b3f4e943d3375051074f74bf66168310bae8858288d4672f",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "声明型两层beta归约后为恒等命题。"
+    },
+    {
+      "name": "v2-13-bad-beta-type-argument",
+      "fixture": "试卷/二段/导出/13-bad-beta-type-argument.jsonl",
+      "sha256": "36cac79abec4fd4e98d8f7df6e0dcc5e8baeafc3199a19ddda4d5b90e8c6be0a",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "声明型中的函数要求Prop项，传入Prop本身（Sort1）。"
+    },
+    {
+      "name": "v2-14-let-proof",
+      "fixture": "试卷/二段/导出/14-let-proof.jsonl",
+      "sha256": "d52570bbaa211ef4d0618b86d28916831f24a25b3f81768b40df6cd8332c8da9",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "let绑定证明再返回。"
+    },
+    {
+      "name": "v2-15-let-unused-bad-value",
+      "fixture": "试卷/二段/导出/15-let-unused-bad-value.jsonl",
+      "sha256": "cfc671c01af1f722865c0ed2529f64427016cc1b95a7b530d3d4b7e6305b9971",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "即使let变量未使用，也须查值是否属于所声明型。"
+    },
+    {
+      "name": "v2-16-let-annotation-not-type",
+      "fixture": "试卷/二段/导出/16-let-annotation-not-type.jsonl",
+      "sha256": "00526c3678cc2316c8c07a5c6050524591e6e81f7df175bdf733c06a9489538b",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "let类型注解给了lambda项，不是类型。"
+    },
+    {
+      "name": "v2-17-let-unused-unbound-value",
+      "fixture": "试卷/二段/导出/17-let-unused-unbound-value.jsonl",
+      "sha256": "0be71b7ebca86b3d569287ff95c46408c7217ace9f65ed9bf7469a1b3bddc70c",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "未使用的let值仍有未绑定变量，不可直接zeta跳过检查。"
+    },
+    {
+      "name": "v2-18-let-type-alias",
+      "fixture": "试卷/二段/导出/18-let-type-alias.jsonl",
+      "sha256": "2c3c2a43e91bd78c82f633d73c9cb559b088a3bc5e4b10e7020ffc55ecf6a803",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "let将命题p别名为q，内层注解q与h的p应定义等价。"
+    },
+    {
+      "name": "v2-19-theorem-type-let",
+      "fixture": "试卷/二段/导出/19-theorem-type-let.jsonl",
+      "sha256": "76fde99ca04e38a9ea9cfb05bee16741ca77d9f1c557f3245de30a63db690db4",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "声明型由let展开得到恒等命题。"
+    },
+    {
+      "name": "v2-20-let-function-application",
+      "fixture": "试卷/二段/导出/20-let-function-application.jsonl",
+      "sha256": "c0c05283653188fc86cb7fd177c240e9e6955ecd98fb00ea7fefa0911c089361",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "let函数值展开后接应用。"
+    },
+    {
+      "name": "v2-21-let-avoid-capture",
+      "fixture": "试卷/二段/导出/21-let-avoid-capture.jsonl",
+      "sha256": "c69ebf6813ba57f6f70461329908673e4df4c189fa9926b64734730a3a949d25",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "let替换在lambda之下保护外部h不被y捕获。"
+    },
+    {
+      "name": "v2-22-let-nondep-true-unused",
+      "fixture": "试卷/二段/导出/22-let-nondep-true-unused.jsonl",
+      "sha256": "b8db6a1a9b61cea70908e87a671263578ba4905e5700171500bc1a74b6183111",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "nondep=true且body实际未用let变量。"
+    },
+    {
+      "name": "v2-23-let-nested-alias-function",
+      "fixture": "试卷/二段/导出/23-let-nested-alias-function.jsonl",
+      "sha256": "178ac0d3d887ddaa8a267ff087233c719f5e39119fe0c70176868981c3474e86",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "嵌套let别名与函数应用协作，不能只替换最外一层。"
+    },
+    {
+      "name": "v2-24-level-max-equality",
+      "fixture": "试卷/二段/导出/24-level-max-equality.jsonl",
+      "sha256": "1993ad56d585a693574a535ca51257a466b7508e7a927621329dbd67771fe8c0",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "A域的max(1,0)与1相同，符号结构不同但层等价。"
+    },
+    {
+      "name": "v2-25-level-imax-zero",
+      "fixture": "试卷/二段/导出/25-level-imax-zero.jsonl",
+      "sha256": "b569f52fd82ea722b725b74da5d9789844e48514a89b4f52c351a1b3f009f6c5",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "imax(1,0)=0，Prop域正确。"
+    },
+    {
+      "name": "v2-26-level-imax-positive",
+      "fixture": "试卷/二段/导出/26-level-imax-positive.jsonl",
+      "sha256": "e9b025a60c015ea78d3ed83378bfe72c497e3d51ccbc826445fef013a117c0b4",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "imax(2,1)=2，保持具体正层的最大值规则。"
+    },
+    {
+      "name": "v2-27-level-mismatch",
+      "fixture": "试卷/二段/导出/27-level-mismatch.jsonl",
+      "sha256": "621b39bbd8cd6e0790b05991a52b7cefe0b4e01372a24aa05ded03ee36b9ea77",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "A域Sort1与Sort2不等，不能默认为宇宙累积接受。"
+    },
+    {
+      "name": "v2-28-level-imax-wrong-domain",
+      "fixture": "试卷/二段/导出/28-level-imax-wrong-domain.jsonl",
+      "sha256": "df5249b73d274413eee5c8e354e4ef338335a19fcafe435e3429730556681c55",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "声明Prop域，证明却使用Type域；层化简后仍须检查不同。"
+    },
+    {
+      "name": "v2-29-second-declaration-bad",
+      "fixture": "试卷/二段/导出/29-second-declaration-bad.jsonl",
+      "sha256": "4353547beecdb1d7789896321a2ac2f8790c9d685cae320460a2bed1cba725b7",
+      "expected": "invalid",
+      "checked": null,
+      "purpose": "第一声明正确，第二声明的应用非法，整文件不得接受。"
+    },
+    {
+      "name": "v2-30-two-declarations-good",
+      "fixture": "试卷/二段/导出/30-two-declarations-good.jsonl",
+      "sha256": "5ad2a34dcd964f3f3d8ef2d2b2daa7cc448ee572cfebb62fc1a019028d20c925",
+      "expected": "accepted",
+      "checked": 2,
+      "purpose": "一条beta、一条let声明均需核验。"
+    },
+    {
+      "name": "v2-31-proof-irrelevance",
+      "fixture": "试卷/二段/导出/31-proof-irrelevance.jsonl",
+      "sha256": "bd29c859e9c2dab41523137fe3d79f177eae1505c03a62a860102e023d82e2cd",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "h1/h2是同命题证明，P h1与P h2因证明无关性定义等价。"
+    },
+    {
+      "name": "v2-32-function-eta",
+      "fixture": "试卷/二段/导出/32-function-eta.jsonl",
+      "sha256": "e49a90bffcb4f18844e05aefacea22d3c9dc9ab4a6f4f06c5c9377f89d994f49",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "F f与F(lambda x => f x)需函数eta定义等价。"
+    },
+    {
+      "name": "v2-33-app-forward-reference",
+      "fixture": "试卷/二段/导出/33-app-forward-reference.jsonl",
+      "sha256": "06be4efaf31b7b8f55595a76666d78248aac2ff4e3d5bbebf2892f1744e28ede",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "前向/缺号引用是输入结构错误，不是数学反例。"
+    },
+    {
+      "name": "v2-34-let-forward-reference",
+      "fixture": "试卷/二段/导出/34-let-forward-reference.jsonl",
+      "sha256": "409498f79e3a0e2c2ff5f8d84dd959f098c64574a2fc7c5945017cece97968fa",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "let值缺号引用不得填默认值或跳过。"
+    },
+    {
+      "name": "v2-35-let-alias-direct-lambda-application",
+      "fixture": "试卷/二段/导出/35-let-alias-direct-lambda-application.jsonl",
+      "sha256": "b9d3ecee0dd3dac5ccbf8f28ee24bc534fea4b08b4c7311fe0d4bd6642f58b14",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "先检查let q:Prop:=p，再实例化q=p后核lambda x:q的应用；不得把q误作无定义的抽象假设。"
+    },
+    {
+      "name": "v2-level-succ-unused",
+      "fixture": "试卷/二段/边界/level-succ-unused.jsonl",
+      "sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-duplicate-zero",
+      "fixture": "试卷/二段/边界/level-duplicate-zero.jsonl",
+      "sha256": "c3cfe498956edc8bc1c8e64e1450926a4008772932b477058e57a81a02965983",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-duplicate-id",
+      "fixture": "试卷/二段/边界/level-duplicate-id.jsonl",
+      "sha256": "a2ba2c63cc9d8533597f6ba538f1e84319c602cd7dc2c0a56c8cfca3681af859",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-self",
+      "fixture": "试卷/二段/边界/level-self.jsonl",
+      "sha256": "fec21f929e3b3a937ae2732f9621dfa57332c2a59528c064ff016c9edce07eb7",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-missing",
+      "fixture": "试卷/二段/边界/level-missing.jsonl",
+      "sha256": "0e4ef5a4041589ed6314d685f0124da1985b588d6233f9443865630466e10041",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-bool-id",
+      "fixture": "试卷/二段/边界/level-bool-id.jsonl",
+      "sha256": "147079c48c21a149395c001b6c46737c760a1a1e11b9fb853a539c7fb459988e",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-float-ref",
+      "fixture": "试卷/二段/边界/level-float-ref.jsonl",
+      "sha256": "68f5b23c83d12cb033774ceee7aa5858eb02f9f2dff714a0473301c2c67acb28",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-bool-ref",
+      "fixture": "试卷/二段/边界/level-bool-ref.jsonl",
+      "sha256": "66455303251e02e6a2419e9d763eaa2ff41a8b054cc6f82fa58987dda7d31ba1",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-max-short",
+      "fixture": "试卷/二段/边界/level-max-short.jsonl",
+      "sha256": "2b1476a535463d814e6ac23acadb3d7a7962f92ef0c324a96fc4a54512742853",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-imax-long",
+      "fixture": "试卷/二段/边界/level-imax-long.jsonl",
+      "sha256": "e840b8f1c83004b935c937dcf1f1ebc82993d5b43d42419f78def90dbee983d3",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-max-not-array",
+      "fixture": "试卷/二段/边界/level-max-not-array.jsonl",
+      "sha256": "5d833e14de3a86843190c2edfe39f968b4d68a975cc49f3d1df5759409563153",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-two-tags",
+      "fixture": "试卷/二段/边界/level-two-tags.jsonl",
+      "sha256": "f211e438329d2a81b371a26971ac3b917f205d37313e6816179ed93438311fdb",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-parameter",
+      "fixture": "试卷/二段/边界/level-parameter.jsonl",
+      "sha256": "26f901a3e98f5732167ffcd74dc2cb02b5cde71f87d6389a2a925f14eeb52a1b",
+      "expected": "unsupported",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-33",
+      "fixture": "试卷/二段/边界/level-33.jsonl",
+      "sha256": "9ccded41260a899aa9c840c410e9fe3fca8f9411a7c5efe7f24298492786dbb4",
+      "expected": "incomplete",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-level-record-257",
+      "fixture": "试卷/二段/边界/level-record-257.jsonl",
+      "sha256": "924468de2855d5572a2f4dff88216583680c322e78303613448051f3e466c526",
+      "expected": "incomplete",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-app-missing-arg",
+      "fixture": "试卷/二段/边界/app-missing-arg.jsonl",
+      "sha256": "32ba0f9291f10246ad29b3d881256a960486d87a877996ecb2e7e77caafa4ecb",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-app-extra-field",
+      "fixture": "试卷/二段/边界/app-extra-field.jsonl",
+      "sha256": "358dc2459e27eabed709e3148327b9b8ed3bd9dc1e935d7d43ed97f07f651299",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-app-bool-fn",
+      "fixture": "试卷/二段/边界/app-bool-fn.jsonl",
+      "sha256": "743dc0b8e856087aee01f55d998e6ead8fd82af579678062094e369899ad93f8",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-app-self-fn",
+      "fixture": "试卷/二段/边界/app-self-fn.jsonl",
+      "sha256": "7d842c2aa3d5c8c29ae97d1461c23353d7667f28931707115301eb6c96865641",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-let-missing-nondep",
+      "fixture": "试卷/二段/边界/let-missing-nondep.jsonl",
+      "sha256": "4488d2a5de91b0046e986bf6d3a36af4f06b9be692847b695d8f71c7663b8475",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-let-nondep-number",
+      "fixture": "试卷/二段/边界/let-nondep-number.jsonl",
+      "sha256": "e1cf237ef61ede55a17b0230486298bfd3a52063faf23bff9bdc9f5cbd576237",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-let-unknown-name",
+      "fixture": "试卷/二段/边界/let-unknown-name.jsonl",
+      "sha256": "b31a960c629dffb0619abec9b2596e803c4741e2456afe273546c499b86b23a9",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-let-self-body",
+      "fixture": "试卷/二段/边界/let-self-body.jsonl",
+      "sha256": "78db0e8b5cca5a700edee0d33091f58e6eb913717533dfe1cc022eab2fadba50",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-let-extra-field",
+      "fixture": "试卷/二段/边界/let-extra-field.jsonl",
+      "sha256": "38440ffdc6580b9e4329774854858da937eed19f0c9d2fd4574c5dcd0266b3ba",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+    },
+    {
+      "name": "v2-mixed-il-ie",
+      "fixture": "试卷/二段/边界/mixed-il-ie.jsonl",
+      "sha256": "3b4456bdf84dc22416b9164961b62b60aa11adf8f78d3dea5fe8476661eb7c57",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "已知标签混家/缺编号的精确分类；由独审补入"
+    },
+    {
+      "name": "v2-mixed-il-app",
+      "fixture": "试卷/二段/边界/mixed-il-app.jsonl",
+      "sha256": "15ab284fe9f82ffa1620197ef3a827af4359c47b7d5bae42c2a24761558d6e35",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "已知标签混家/缺编号的精确分类；由独审补入"
+    },
+    {
+      "name": "v2-mixed-ie-succ",
+      "fixture": "试卷/二段/边界/mixed-ie-succ.jsonl",
+      "sha256": "b62dcc93638244cdbc61e3e975a230048d80fd159b6feb6544095182922a10bf",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "已知标签混家/缺编号的精确分类；由独审补入"
+    },
+    {
+      "name": "v2-mixed-ie-in",
+      "fixture": "试卷/二段/边界/mixed-ie-in.jsonl",
+      "sha256": "87d86d6925b6541d76dbb84cb344eebc418d50e7ef186bfca12e74a21033a91f",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "已知标签混家/缺编号的精确分类；由独审补入"
+    },
+    {
+      "name": "v2-missing-il-succ",
+      "fixture": "试卷/二段/边界/missing-il-succ.jsonl",
+      "sha256": "0cf242d811ab6f0ec78994593cfe968d89e3c7e825444eab2143c14f50c2a382",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "已知标签混家/缺编号的精确分类；由独审补入"
+    }
+  ]
+}

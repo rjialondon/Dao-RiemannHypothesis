@@ -1,0 +1,14 @@
+{
+  "command": [
+    "python3",
+    "<scratch-v2>/道码版/工具/验小尺.py",
+    "--compiled-dir",
+    "<scratch-v2>/sifang-local/units",
+    "--evidence-dir",
+    "<scratch-v2>/final-small-sifang"
+  ],
+  "exit_code": 0,
+  "seconds": 2.052378,
+  "stdout": "验题.stdout",
+  "stderr": "验题.stderr"
+}

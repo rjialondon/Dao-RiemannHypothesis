@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python3",
+    "<scratch-v2>/道码版/工具/编四方.py",
+    "--toolchain",
+    "<scratch-v1>/sifang-probe/toolchain",
+    "--clang",
+    "<clang-install>/bin/clang",
+    "--output",
+    "<scratch-v2>/sifang-local/核验器"
+  ],
+  "exit_code": 0,
+  "seconds": 5.466393,
+  "stdout": "编排.stdout",
+  "stderr": "编排.stderr"
+}

@@ -1,0 +1,4 @@
+
+thread 'main' (215515418) panicked at src/parser.rs:591:9:
+assertion failed: (idx as usize) < self.dag.exprs.len()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

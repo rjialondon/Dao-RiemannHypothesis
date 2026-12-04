@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""编排四卷道码小尺，比较独立预期；不实现 JSON 输入解析或证明核验业务。"""
+"""编排五卷道码小尺，比较独立预期；不实现 JSON 输入解析或证明核验业务。"""
 from __future__ import annotations
 
 import argparse
@@ -17,6 +17,7 @@ JOBS = (
     ('字节例', 'JSON/字节例.dao', 'JSON/字节期望.json', 45),
     ('满额', 'JSON/满额.dao', 'JSON/满额期望.json', 1),
     ('小核', '小核/小核.dao', '小核/预期.json', 47),
+    ('六形', '../二段/小核/六形.dao', '../二段/小核/预期.json', 26),
 )
 
 
@@ -55,7 +56,7 @@ def json_records(raw: bytes) -> list:
 
 def compare(name: str, expected, stdout: bytes) -> dict:
     details = []
-    if name in ('正反例', '小核'):
+    if name in ('正反例', '小核', '六形'):
         actual = json_records(stdout)
         for index, item in enumerate(expected):
             got = actual[index] if index < len(actual) else None
@@ -67,10 +68,12 @@ def compare(name: str, expected, stdout: bytes) -> dict:
                 match = got[1] == item['node']
                 if match and got[0] == 0:
                     match = got[2] == ''
-            if match and name == '小核' and item['inferred'] is not None:
+            if match and name in ('小核', '六形') and item['inferred'] is not None:
                 match = got[1] == item['inferred']
             if match and 'remaining_steps' in item:
                 match = type(got[3]) is int and got[3] == item['remaining_steps']
+            if match and 'remaining_steps_max' in item:
+                match = type(got[3]) is int and 0 <= got[3] <= item['remaining_steps_max']
             details.append({'name': item['name'], 'expected_code': item['code'],
                             'actual': got, 'matched': bool(match)})
         count = len(actual)
@@ -112,7 +115,7 @@ def frozen_engine() -> tuple[Path, dict]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--compiled-dir', type=Path,
-                        help='使用目录中已编好的 正反例、字节例、满额、小核 四个程序；本脚本不编译')
+                        help='使用目录中已编好的 正反例、字节例、满额、小核、六形 五个程序；本脚本不编译')
     parser.add_argument('--evidence-dir', type=Path, help='回单和完整输出目录；默认新建系统临时目录')
     parser.add_argument('--timeout', type=float, default=120,
                         help='每卷秒数上限，默认 120；超时记失败，继续其他卷')
@@ -179,10 +182,10 @@ def main() -> int:
     output_manifest = [{key: item[key] for key in (
         'name', 'exit_code', 'stdout_sha256', 'stderr_sha256', 'complete_output_sha256')}
         for item in receipts]
-    receipt = {'schema_version': 1, 'scope': 'JSON 119 案 + 四形小核 47 案；非全 Lean、非黎曼证明',
+    receipt = {'schema_version': 1, 'scope': 'JSON 119 案 + 首段小核 47 案 + 六形小核 26 案；非全 Lean、非黎曼证明',
                'backend': backend, 'module_sha256': before, 'modules_unchanged': stable,
                'passed': stable and all(item['passed'] for item in receipts),
-               'expected_total': 166, 'matching': sum(item['matching'] for item in receipts),
+               'expected_total': sum(job[3] for job in JOBS), 'matching': sum(item['matching'] for item in receipts),
                'complete_output_manifest_sha256': sha(json.dumps(output_manifest, sort_keys=True,
                                                                  ensure_ascii=False).encode('utf-8')),
                'jobs': receipts}

@@ -1,0 +1,27 @@
+{
+  "sources": {
+    "源码/核验导出.dao": "1c54ca91224086647e42a2079ecce62d06c1f364da35d21f1222ade470768153",
+    "源码/表示/导出.dao": "dff095d4e24c92cfbf90a843afae89501bb4004c630ec8bfc95b88a18a105492",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "2fcabddc08a53662fde0461cd1b1ed24df70b8ea04c7ef9760ccbeacda901ad8",
+    "<entry>": "9dbd83f22051ff695f58ac9b6e0c21471ad8571d283ee0385e27b3af6d972d62"
+  },
+  "sources_after": {
+    "源码/核验导出.dao": "1c54ca91224086647e42a2079ecce62d06c1f364da35d21f1222ade470768153",
+    "源码/表示/导出.dao": "dff095d4e24c92cfbf90a843afae89501bb4004c630ec8bfc95b88a18a105492",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "2fcabddc08a53662fde0461cd1b1ed24df70b8ea04c7ef9760ccbeacda901ad8",
+    "<entry>": "9dbd83f22051ff695f58ac9b6e0c21471ad8571d283ee0385e27b3af6d972d62"
+  },
+  "sources_unchanged": true,
+  "source_scope": "project source tree plus explicit entry; arbitrary external imports not enumerated",
+  "source_sha256": "9dbd83f22051ff695f58ac9b6e0c21471ad8571d283ee0385e27b3af6d972d62",
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "exit_code": 0,
+  "timed_out": false,
+  "seconds": 1.552031165920198,
+  "stdout": "编器：<clang-install>/bin/clang-22\n",
+  "stderr": "",
+  "binary_sha256": "06dba4fc47e2e75ed140af8368f52fd731a04a1ed3b04d3015cf604f8a4d8019"
+}

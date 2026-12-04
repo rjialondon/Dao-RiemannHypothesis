@@ -1,0 +1,13 @@
+{
+  "old_bytes": 273957,
+  "new_bytes": 11856,
+  "old_lines": 8660,
+  "new_lines": 425,
+  "changed_cases": [
+    "depth-incomplete",
+    "total-nodes-incomplete"
+  ],
+  "unchanged_cases": 45,
+  "input_and_expectations_unchanged": true,
+  "new_source_sha256": "72b8f807b69923e99da7fe64cbe9fd646d501e50c0bed6e9551b68141b809bae"
+}

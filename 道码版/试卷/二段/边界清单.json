@@ -1,0 +1,194 @@
+[
+  {
+    "name": "v2-level-succ-unused",
+    "fixture": "试卷/二段/边界/level-succ-unused.jsonl",
+    "sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+    "expected": "accepted",
+    "checked": 1,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-duplicate-zero",
+    "fixture": "试卷/二段/边界/level-duplicate-zero.jsonl",
+    "sha256": "c3cfe498956edc8bc1c8e64e1450926a4008772932b477058e57a81a02965983",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-duplicate-id",
+    "fixture": "试卷/二段/边界/level-duplicate-id.jsonl",
+    "sha256": "a2ba2c63cc9d8533597f6ba538f1e84319c602cd7dc2c0a56c8cfca3681af859",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-self",
+    "fixture": "试卷/二段/边界/level-self.jsonl",
+    "sha256": "fec21f929e3b3a937ae2732f9621dfa57332c2a59528c064ff016c9edce07eb7",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-missing",
+    "fixture": "试卷/二段/边界/level-missing.jsonl",
+    "sha256": "0e4ef5a4041589ed6314d685f0124da1985b588d6233f9443865630466e10041",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-bool-id",
+    "fixture": "试卷/二段/边界/level-bool-id.jsonl",
+    "sha256": "147079c48c21a149395c001b6c46737c760a1a1e11b9fb853a539c7fb459988e",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-float-ref",
+    "fixture": "试卷/二段/边界/level-float-ref.jsonl",
+    "sha256": "68f5b23c83d12cb033774ceee7aa5858eb02f9f2dff714a0473301c2c67acb28",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-bool-ref",
+    "fixture": "试卷/二段/边界/level-bool-ref.jsonl",
+    "sha256": "66455303251e02e6a2419e9d763eaa2ff41a8b054cc6f82fa58987dda7d31ba1",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-max-short",
+    "fixture": "试卷/二段/边界/level-max-short.jsonl",
+    "sha256": "2b1476a535463d814e6ac23acadb3d7a7962f92ef0c324a96fc4a54512742853",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-imax-long",
+    "fixture": "试卷/二段/边界/level-imax-long.jsonl",
+    "sha256": "e840b8f1c83004b935c937dcf1f1ebc82993d5b43d42419f78def90dbee983d3",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-max-not-array",
+    "fixture": "试卷/二段/边界/level-max-not-array.jsonl",
+    "sha256": "5d833e14de3a86843190c2edfe39f968b4d68a975cc49f3d1df5759409563153",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-two-tags",
+    "fixture": "试卷/二段/边界/level-two-tags.jsonl",
+    "sha256": "f211e438329d2a81b371a26971ac3b917f205d37313e6816179ed93438311fdb",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-parameter",
+    "fixture": "试卷/二段/边界/level-parameter.jsonl",
+    "sha256": "26f901a3e98f5732167ffcd74dc2cb02b5cde71f87d6389a2a925f14eeb52a1b",
+    "expected": "unsupported",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-33",
+    "fixture": "试卷/二段/边界/level-33.jsonl",
+    "sha256": "9ccded41260a899aa9c840c410e9fe3fca8f9411a7c5efe7f24298492786dbb4",
+    "expected": "incomplete",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-level-record-257",
+    "fixture": "试卷/二段/边界/level-record-257.jsonl",
+    "sha256": "924468de2855d5572a2f4dff88216583680c322e78303613448051f3e466c526",
+    "expected": "incomplete",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-app-missing-arg",
+    "fixture": "试卷/二段/边界/app-missing-arg.jsonl",
+    "sha256": "32ba0f9291f10246ad29b3d881256a960486d87a877996ecb2e7e77caafa4ecb",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-app-extra-field",
+    "fixture": "试卷/二段/边界/app-extra-field.jsonl",
+    "sha256": "358dc2459e27eabed709e3148327b9b8ed3bd9dc1e935d7d43ed97f07f651299",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-app-bool-fn",
+    "fixture": "试卷/二段/边界/app-bool-fn.jsonl",
+    "sha256": "743dc0b8e856087aee01f55d998e6ead8fd82af579678062094e369899ad93f8",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-app-self-fn",
+    "fixture": "试卷/二段/边界/app-self-fn.jsonl",
+    "sha256": "7d842c2aa3d5c8c29ae97d1461c23353d7667f28931707115301eb6c96865641",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-let-missing-nondep",
+    "fixture": "试卷/二段/边界/let-missing-nondep.jsonl",
+    "sha256": "4488d2a5de91b0046e986bf6d3a36af4f06b9be692847b695d8f71c7663b8475",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-let-nondep-number",
+    "fixture": "试卷/二段/边界/let-nondep-number.jsonl",
+    "sha256": "e1cf237ef61ede55a17b0230486298bfd3a52063faf23bff9bdc9f5cbd576237",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-let-unknown-name",
+    "fixture": "试卷/二段/边界/let-unknown-name.jsonl",
+    "sha256": "b31a960c629dffb0619abec9b2596e803c4741e2456afe273546c499b86b23a9",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-let-self-body",
+    "fixture": "试卷/二段/边界/let-self-body.jsonl",
+    "sha256": "78db0e8b5cca5a700edee0d33091f58e6eb913717533dfe1cc022eab2fadba50",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  },
+  {
+    "name": "v2-let-extra-field",
+    "fixture": "试卷/二段/边界/let-extra-field.jsonl",
+    "sha256": "38440ffdc6580b9e4329774854858da937eed19f0c9d2fd4574c5dcd0266b3ba",
+    "expected": "input-error",
+    "checked": null,
+    "purpose": "第二段字段/层/引用边界；不代替类型规则正反题"
+  }
+]

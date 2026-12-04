@@ -1,0 +1,83 @@
+{
+  "scope": "All nonaccepting cases classified by actual original diagnostics; no arbitrary panic counted as mathematical refutation.",
+  "cases": [
+    {
+      "case": "04-app-not-function",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "function expected",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "05-app-wrong-argument",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "application type mismatch",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "07-beta-wrong-return",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "type mismatch in theorem",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "09-dependent-wrong-argument",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "application type mismatch",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "13-bad-beta-type-argument",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "application type mismatch",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "15-let-unused-bad-value",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "let value type mismatch",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "16-let-annotation-not-type",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "expected a sort",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "17-let-unused-unbound-value",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "loose bound variable",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "27-level-mismatch",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "type mismatch in theorem",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "28-level-imax-wrong-domain",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "type mismatch in theorem",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "29-second-declaration-bad",
+      "classification": "semantic-negative",
+      "expected_reason_substring": "function expected",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "33-app-forward-reference",
+      "classification": "input-negative",
+      "expected_reason_substring": "undefined expr index 999",
+      "diagnostic_matched": true
+    },
+    {
+      "case": "34-let-forward-reference",
+      "classification": "input-negative",
+      "expected_reason_substring": "undefined expr index 999",
+      "diagnostic_matched": true
+    }
+  ]
+}

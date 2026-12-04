@@ -1,0 +1,478 @@
+{
+  "schema": 1,
+  "scope": "App/Let/concrete Level zero-succ-max-imax, no Const/inductive/level params",
+  "expectations_written_before_original_execution": true,
+  "note": "input-error entries are format/reference negatives; original nonzero status is not mathematical evidence. Proof-irrelevance/eta may be beyond current DAO implementation, but original accepted result must never be relabelled invalid.",
+  "cases": [
+    {
+      "name": "01-app-local-identity",
+      "fixture": "fixtures/01-app-local-identity.jsonl",
+      "sha256": "d042c2f0e80d244db3520cd25aeee5bb84223b635321d70c729618ac82aaba16",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "应用局部恒等函数到证明h。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "02-app-whole-identity",
+      "fixture": "fixtures/02-app-whole-identity.jsonl",
+      "sha256": "36826f0da81729c968051fe5a8c259f711d9594ae16f967c9c1cfc5063bec624",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "闭合恒等证明作为参数传入再返回。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "03-app-two-arguments",
+      "fixture": "fixtures/03-app-two-arguments.jsonl",
+      "sha256": "91bc44e755876c3100ebfc057d1aa6f3040e5380835deb9b55c4762970c5cfd6",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "依次应用多态恒等证明的p和h。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "04-app-not-function",
+      "fixture": "fixtures/04-app-not-function.jsonl",
+      "sha256": "4fc9df919f3a7d3a930c2814dd62b532c867f20e74d567cc520500fe932f2de2",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "证明h的型是p，不是Pi，不能作函数。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "05-app-wrong-argument",
+      "fixture": "fixtures/05-app-wrong-argument.jsonl",
+      "sha256": "aaf545649e0982cd889b69e42584c8fc9a7e70af2e0e10e36095437e456cde78",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "函数要求q的证明而实参是p的证明。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "06-beta-avoid-capture",
+      "fixture": "fixtures/06-beta-avoid-capture.jsonl",
+      "sha256": "7af7f3a1bc70433af97e1b9590b3babe9d649243ca7bddc7e577bcbe51928272",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "替换h进入lambda y时必须移位，返回外层p的证明。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "07-beta-wrong-return",
+      "fixture": "fixtures/07-beta-wrong-return.jsonl",
+      "sha256": "290330b654566083ecefb047ca56a9cb3ea8da9d63b34814d15bef992f55b34e",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "返回内层q的证明却声明p；不可靠捕获误接受。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "08-dependent-application",
+      "fixture": "fixtures/08-dependent-application.jsonl",
+      "sha256": "f2e40853e41003c83d5f45580b4b0c1a9af59a06d88d740e3d27557c233aceeb",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "Pi余域依赖实参x；实例化后需要P x。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "09-dependent-wrong-argument",
+      "fixture": "fixtures/09-dependent-wrong-argument.jsonl",
+      "sha256": "498bf8879025c2f0ad5732864ce6208ea04012200ca540fa40b241daf13bf150",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "P y不等于P x，不能给期望P x的函数。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "10-function-type-beta",
+      "fixture": "fixtures/10-function-type-beta.jsonl",
+      "sha256": "befe9877f0ac44a2ed6736c7e418dac77aec3c79e398a5084bd008b8f92470e7",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "函数型头部要beta归约后才能看见Pi。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "11-theorem-type-beta",
+      "fixture": "fixtures/11-theorem-type-beta.jsonl",
+      "sha256": "ab25164905079b6f669296a73ff8ee557d69721484d5a21445242078809a510b",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "声明型本身是一个beta红式。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "12-theorem-type-nested-beta",
+      "fixture": "fixtures/12-theorem-type-nested-beta.jsonl",
+      "sha256": "cc923e1421473d00b3f4e943d3375051074f74bf66168310bae8858288d4672f",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "声明型两层beta归约后为恒等命题。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "13-bad-beta-type-argument",
+      "fixture": "fixtures/13-bad-beta-type-argument.jsonl",
+      "sha256": "36cac79abec4fd4e98d8f7df6e0dcc5e8baeafc3199a19ddda4d5b90e8c6be0a",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "声明型中的函数要求Prop项，传入Prop本身（Sort1）。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "14-let-proof",
+      "fixture": "fixtures/14-let-proof.jsonl",
+      "sha256": "d52570bbaa211ef4d0618b86d28916831f24a25b3f81768b40df6cd8332c8da9",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "let绑定证明再返回。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "15-let-unused-bad-value",
+      "fixture": "fixtures/15-let-unused-bad-value.jsonl",
+      "sha256": "cfc671c01af1f722865c0ed2529f64427016cc1b95a7b530d3d4b7e6305b9971",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "即使let变量未使用，也须查值是否属于所声明型。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "16-let-annotation-not-type",
+      "fixture": "fixtures/16-let-annotation-not-type.jsonl",
+      "sha256": "00526c3678cc2316c8c07a5c6050524591e6e81f7df175bdf733c06a9489538b",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "let类型注解给了lambda项，不是类型。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "17-let-unused-unbound-value",
+      "fixture": "fixtures/17-let-unused-unbound-value.jsonl",
+      "sha256": "0be71b7ebca86b3d569287ff95c46408c7217ace9f65ed9bf7469a1b3bddc70c",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "未使用的let值仍有未绑定变量，不可直接zeta跳过检查。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "18-let-type-alias",
+      "fixture": "fixtures/18-let-type-alias.jsonl",
+      "sha256": "2c3c2a43e91bd78c82f633d73c9cb559b088a3bc5e4b10e7020ffc55ecf6a803",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "let将命题p别名为q，内层注解q与h的p应定义等价。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "19-theorem-type-let",
+      "fixture": "fixtures/19-theorem-type-let.jsonl",
+      "sha256": "76fde99ca04e38a9ea9cfb05bee16741ca77d9f1c557f3245de30a63db690db4",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "声明型由let展开得到恒等命题。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "20-let-function-application",
+      "fixture": "fixtures/20-let-function-application.jsonl",
+      "sha256": "c0c05283653188fc86cb7fd177c240e9e6955ecd98fb00ea7fefa0911c089361",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "let函数值展开后接应用。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "21-let-avoid-capture",
+      "fixture": "fixtures/21-let-avoid-capture.jsonl",
+      "sha256": "c69ebf6813ba57f6f70461329908673e4df4c189fa9926b64734730a3a949d25",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "let替换在lambda之下保护外部h不被y捕获。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "22-let-nondep-true-unused",
+      "fixture": "fixtures/22-let-nondep-true-unused.jsonl",
+      "sha256": "b8db6a1a9b61cea70908e87a671263578ba4905e5700171500bc1a74b6183111",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "nondep=true且body实际未用let变量。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "23-let-nested-alias-function",
+      "fixture": "fixtures/23-let-nested-alias-function.jsonl",
+      "sha256": "178ac0d3d887ddaa8a267ff087233c719f5e39119fe0c70176868981c3474e86",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "嵌套let别名与函数应用协作，不能只替换最外一层。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "24-level-max-equality",
+      "fixture": "fixtures/24-level-max-equality.jsonl",
+      "sha256": "1993ad56d585a693574a535ca51257a466b7508e7a927621329dbd67771fe8c0",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "A域的max(1,0)与1相同，符号结构不同但层等价。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "25-level-imax-zero",
+      "fixture": "fixtures/25-level-imax-zero.jsonl",
+      "sha256": "b569f52fd82ea722b725b74da5d9789844e48514a89b4f52c351a1b3f009f6c5",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "imax(1,0)=0，Prop域正确。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "26-level-imax-positive",
+      "fixture": "fixtures/26-level-imax-positive.jsonl",
+      "sha256": "e9b025a60c015ea78d3ed83378bfe72c497e3d51ccbc826445fef013a117c0b4",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "imax(2,1)=2，保持具体正层的最大值规则。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "27-level-mismatch",
+      "fixture": "fixtures/27-level-mismatch.jsonl",
+      "sha256": "621b39bbd8cd6e0790b05991a52b7cefe0b4e01372a24aa05ded03ee36b9ea77",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "A域Sort1与Sort2不等，不能默认为宇宙累积接受。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "28-level-imax-wrong-domain",
+      "fixture": "fixtures/28-level-imax-wrong-domain.jsonl",
+      "sha256": "df5249b73d274413eee5c8e354e4ef338335a19fcafe435e3429730556681c55",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "声明Prop域，证明却使用Type域；层化简后仍须检查不同。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "29-second-declaration-bad",
+      "fixture": "fixtures/29-second-declaration-bad.jsonl",
+      "sha256": "4353547beecdb1d7789896321a2ac2f8790c9d685cae320460a2bed1cba725b7",
+      "expected": "invalid",
+      "expected_checked": null,
+      "purpose": "第一声明正确，第二声明的应用非法，整文件不得接受。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative"
+    },
+    {
+      "name": "30-two-declarations-good",
+      "fixture": "fixtures/30-two-declarations-good.jsonl",
+      "sha256": "5ad2a34dcd964f3f3d8ef2d2b2daa7cc448ee572cfebb62fc1a019028d20c925",
+      "expected": "accepted",
+      "expected_checked": 2,
+      "purpose": "一条beta、一条let声明均需核验。",
+      "feature": "app-let-concrete-level",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "31-proof-irrelevance",
+      "fixture": "fixtures/31-proof-irrelevance.jsonl",
+      "sha256": "bd29c859e9c2dab41523137fe3d79f177eae1505c03a62a860102e023d82e2cd",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "h1/h2是同命题证明，P h1与P h2因证明无关性定义等价。",
+      "feature": "proof-irrelevance",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "32-function-eta",
+      "fixture": "fixtures/32-function-eta.jsonl",
+      "sha256": "e49a90bffcb4f18844e05aefacea22d3c9dc9ab4a6f4f06c5c9377f89d994f49",
+      "expected": "accepted",
+      "expected_checked": 1,
+      "purpose": "F f与F(lambda x => f x)需函数eta定义等价。",
+      "feature": "function-eta",
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "semantic-positive"
+    },
+    {
+      "name": "33-app-forward-reference",
+      "fixture": "fixtures/33-app-forward-reference.jsonl",
+      "sha256": "06be4efaf31b7b8f55595a76666d78248aac2ff4e3d5bbebf2892f1744e28ede",
+      "expected": "input-error",
+      "expected_checked": null,
+      "purpose": "前向/缺号引用是输入结构错误，不是数学反例。",
+      "feature": "input-reference",
+      "expected_original_exit": null,
+      "classification": "input-negative"
+    },
+    {
+      "name": "34-let-forward-reference",
+      "fixture": "fixtures/34-let-forward-reference.jsonl",
+      "sha256": "409498f79e3a0e2c2ff5f8d84dd959f098c64574a2fc7c5945017cece97968fa",
+      "expected": "input-error",
+      "expected_checked": null,
+      "purpose": "let值缺号引用不得填默认值或跳过。",
+      "feature": "input-reference",
+      "expected_original_exit": null,
+      "classification": "input-negative"
+    }
+  ]
+}

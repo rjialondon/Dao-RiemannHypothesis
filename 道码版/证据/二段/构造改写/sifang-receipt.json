@@ -1,0 +1,814 @@
+{
+  "source_hashes": {
+    "frozen/道码版/试卷/首段/小核/小核.dao": "72b8f807b69923e99da7fe64cbe9fd646d501e50c0bed6e9551b68141b809bae",
+    "frozen/道码版/源码/核验/小核.dao": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6",
+    "参数见证.dao": "99f67cd5a9db098a53f2deb97a2d0ef2453ced8c9021f9e610e752dcd6c7345b"
+  },
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "jobs": [
+    {
+      "name": "小核",
+      "compile": {
+        "command": [
+          "<scratch-v1>/sifang-probe/toolchain/升/四方鼎",
+          "<scratch-v2>/compact-work/frozen/道码版/试卷/首段/小核/小核.dao",
+          "<scratch-v2>/compact-work/out/小核"
+        ],
+        "exit_code": 0,
+        "timed_out": false,
+        "seconds": 1.8033427081536502,
+        "stdout_sha256": "eb7f7f0fe70f4b24b0d4fcbd6b9b0c22628b5d248ca550ef0382a07534cd66b0",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "run": {
+        "command": [
+          "<scratch-v2>/compact-work/out/小核"
+        ],
+        "exit_code": 0,
+        "timed_out": false,
+        "seconds": 0.36999379214830697,
+        "stdout_sha256": "ebca1661a028e88d3a67226278f7315ea8b7a4688411f35989277e202e0f23e0",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "binary_sha256": "2bdcf087a2a9a375adfdb474fabc0d4231c067fdf0c54e99756cc0268d3f1f8f",
+        "comparison": {
+          "actual_count": 47,
+          "expected_count": 47,
+          "matching": 47,
+          "results": [
+            {
+              "name": "identity",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "pi",
+                  [
+                    "sort",
+                    0
+                  ],
+                  [
+                    "pi",
+                    [
+                      "var",
+                      0
+                    ],
+                    [
+                      "var",
+                      1
+                    ]
+                  ]
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "bad-sort-proof",
+              "expected_code": 1,
+              "actual": [
+                1,
+                [
+                  "sort",
+                  1
+                ],
+                "证明的推得型不等于声明型"
+              ],
+              "matched": true
+            },
+            {
+              "name": "wrong-variable-returned",
+              "expected_code": 1,
+              "actual": [
+                1,
+                [
+                  "pi",
+                  [
+                    "sort",
+                    0
+                  ],
+                  [
+                    "pi",
+                    [
+                      "var",
+                      0
+                    ],
+                    [
+                      "sort",
+                      0
+                    ]
+                  ]
+                ],
+                "证明的推得型不等于声明型"
+              ],
+              "matched": true
+            },
+            {
+              "name": "polymorphic-type-identity",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "pi",
+                  [
+                    "sort",
+                    1
+                  ],
+                  [
+                    "pi",
+                    [
+                      "var",
+                      0
+                    ],
+                    [
+                      "var",
+                      1
+                    ]
+                  ]
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "three-binders-first",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "pi",
+                  [
+                    "sort",
+                    0
+                  ],
+                  [
+                    "pi",
+                    [
+                      "var",
+                      0
+                    ],
+                    [
+                      "pi",
+                      [
+                        "var",
+                        1
+                      ],
+                      [
+                        "var",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "three-binders-second",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "pi",
+                  [
+                    "sort",
+                    0
+                  ],
+                  [
+                    "pi",
+                    [
+                      "var",
+                      0
+                    ],
+                    [
+                      "pi",
+                      [
+                        "var",
+                        1
+                      ],
+                      [
+                        "var",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "three-binders-wrong-type",
+              "expected_code": 1,
+              "actual": [
+                1,
+                0,
+                "绑定域不是类型"
+              ],
+              "matched": true
+            },
+            {
+              "name": "shift-open-function-domain",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "pi",
+                  [
+                    "sort",
+                    0
+                  ],
+                  [
+                    "pi",
+                    [
+                      "pi",
+                      [
+                        "var",
+                        0
+                      ],
+                      [
+                        "var",
+                        1
+                      ]
+                    ],
+                    [
+                      "pi",
+                      [
+                        "var",
+                        1
+                      ],
+                      [
+                        "var",
+                        2
+                      ]
+                    ]
+                  ]
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "shift-closed-function-domain",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "pi",
+                  [
+                    "pi",
+                    [
+                      "sort",
+                      0
+                    ],
+                    [
+                      "pi",
+                      [
+                        "var",
+                        0
+                      ],
+                      [
+                        "var",
+                        1
+                      ]
+                    ]
+                  ],
+                  [
+                    "pi",
+                    [
+                      "sort",
+                      0
+                    ],
+                    [
+                      "pi",
+                      [
+                        "var",
+                        0
+                      ],
+                      [
+                        "var",
+                        1
+                      ]
+                    ]
+                  ]
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "prop-imax",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "sort",
+                  0
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "pi-max-nonprop",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "sort",
+                  2
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "sort-successor",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "sort",
+                  2
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "sort-wrong-level",
+              "expected_code": 1,
+              "actual": [
+                1,
+                [
+                  "sort",
+                  2
+                ],
+                "证明的推得型不等于声明型"
+              ],
+              "matched": true
+            },
+            {
+              "name": "sort-upper-input",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "sort",
+                  32
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "level-incomplete",
+              "expected_code": 3,
+              "actual": [
+                3,
+                0,
+                "输入宇宙层超过32"
+              ],
+              "matched": true
+            },
+            {
+              "name": "unbound",
+              "expected_code": 1,
+              "actual": [
+                1,
+                0,
+                "变量未绑定"
+              ],
+              "matched": true
+            },
+            {
+              "name": "unbound-in-body",
+              "expected_code": 1,
+              "actual": [
+                1,
+                0,
+                "变量未绑定"
+              ],
+              "matched": true
+            },
+            {
+              "name": "huge-unbound",
+              "expected_code": 1,
+              "actual": [
+                1,
+                0,
+                "变量未绑定"
+              ],
+              "matched": true
+            },
+            {
+              "name": "declaration-is-term",
+              "expected_code": 1,
+              "actual": [
+                1,
+                0,
+                "声明所给不是类型"
+              ],
+              "matched": true
+            },
+            {
+              "name": "domain-is-term",
+              "expected_code": 1,
+              "actual": [
+                1,
+                0,
+                "绑定域不是类型"
+              ],
+              "matched": true
+            },
+            {
+              "name": "pi-body-is-term",
+              "expected_code": 1,
+              "actual": [
+                1,
+                0,
+                "Π的体不是类型"
+              ],
+              "matched": true
+            },
+            {
+              "name": "negative-index",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "层级和变量号不得为负"
+              ],
+              "matched": true
+            },
+            {
+              "name": "string-index",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "层级和变量号必须为整数"
+              ],
+              "matched": true
+            },
+            {
+              "name": "fraction-index",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "层级和变量号必须为整数"
+              ],
+              "matched": true
+            },
+            {
+              "name": "negative-level",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "层级和变量号不得为负"
+              ],
+              "matched": true
+            },
+            {
+              "name": "string-level",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "层级和变量号必须为整数"
+              ],
+              "matched": true
+            },
+            {
+              "name": "empty-term",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "项必须是列"
+              ],
+              "matched": true
+            },
+            {
+              "name": "scalar-term",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "项必须是列"
+              ],
+              "matched": true
+            },
+            {
+              "name": "numeric-tag",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "项必须是列"
+              ],
+              "matched": true
+            },
+            {
+              "name": "missing-leaf-value",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "叶项必须两项"
+              ],
+              "matched": true
+            },
+            {
+              "name": "extra-leaf-value",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "叶项必须两项"
+              ],
+              "matched": true
+            },
+            {
+              "name": "missing-body",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "绑定项必须三项"
+              ],
+              "matched": true
+            },
+            {
+              "name": "extra-body",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "绑定项必须三项"
+              ],
+              "matched": true
+            },
+            {
+              "name": "unknown-app",
+              "expected_code": 2,
+              "actual": [
+                2,
+                0,
+                "尚未支持此项形"
+              ],
+              "matched": true
+            },
+            {
+              "name": "unknown-let",
+              "expected_code": 2,
+              "actual": [
+                2,
+                0,
+                "尚未支持此项形"
+              ],
+              "matched": true
+            },
+            {
+              "name": "unknown-const",
+              "expected_code": 2,
+              "actual": [
+                2,
+                0,
+                "尚未支持此项形"
+              ],
+              "matched": true
+            },
+            {
+              "name": "malformed-nested",
+              "expected_code": 4,
+              "actual": [
+                4,
+                0,
+                "项必须是列"
+              ],
+              "matched": true
+            },
+            {
+              "name": "depth-incomplete",
+              "expected_code": 3,
+              "actual": [
+                3,
+                0,
+                "项深度超过32"
+              ],
+              "matched": true
+            },
+            {
+              "name": "total-nodes-incomplete",
+              "expected_code": 3,
+              "actual": [
+                3,
+                0,
+                "声明与证明合计超过4096节点"
+              ],
+              "matched": true
+            },
+            {
+              "name": "shift-cutoff",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "pi",
+                  [
+                    "var",
+                    2
+                  ],
+                  [
+                    "pi",
+                    [
+                      "var",
+                      0
+                    ],
+                    [
+                      "pi",
+                      [
+                        "var",
+                        1
+                      ],
+                      [
+                        "var",
+                        5
+                      ]
+                    ]
+                  ]
+                ],
+                "",
+                93
+              ],
+              "matched": true
+            },
+            {
+              "name": "shift-lambda-cutoff",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "lam",
+                  [
+                    "var",
+                    3
+                  ],
+                  [
+                    "lam",
+                    [
+                      "var",
+                      0
+                    ],
+                    [
+                      "var",
+                      5
+                    ]
+                  ]
+                ],
+                "",
+                95
+              ],
+              "matched": true
+            },
+            {
+              "name": "step-incomplete",
+              "expected_code": 3,
+              "actual": [
+                3,
+                0,
+                "推型资源用尽",
+                0
+              ],
+              "matched": true
+            },
+            {
+              "name": "nonprop-generic-witness",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "pi",
+                  [
+                    "sort",
+                    0
+                  ],
+                  [
+                    "sort",
+                    0
+                  ]
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "nonprop-witness",
+              "expected_code": 1,
+              "actual": [
+                1,
+                [
+                  "sort",
+                  1
+                ],
+                "定理声明必须是命题（Sort0）"
+              ],
+              "matched": true
+            },
+            {
+              "name": "identity-theorem",
+              "expected_code": 0,
+              "actual": [
+                0,
+                [
+                  "pi",
+                  [
+                    "sort",
+                    0
+                  ],
+                  [
+                    "pi",
+                    [
+                      "var",
+                      0
+                    ],
+                    [
+                      "var",
+                      1
+                    ]
+                  ]
+                ],
+                "已核此四形片段"
+              ],
+              "matched": true
+            },
+            {
+              "name": "bad-proof-theorem",
+              "expected_code": 1,
+              "actual": [
+                1,
+                [
+                  "sort",
+                  1
+                ],
+                "证明的推得型不等于声明型"
+              ],
+              "matched": true
+            },
+            {
+              "name": "sort-witness-not-theorem",
+              "expected_code": 1,
+              "actual": [
+                1,
+                [
+                  "sort",
+                  2
+                ],
+                "定理声明必须是命题（Sort0）"
+              ],
+              "matched": true
+            }
+          ],
+          "passed": true
+        },
+        "equal_xianglu_stdout": true,
+        "passed": true
+      }
+    },
+    {
+      "name": "参数见证",
+      "compile": {
+        "command": [
+          "<scratch-v1>/sifang-probe/toolchain/升/四方鼎",
+          "<scratch-v2>/compact-work/参数见证.dao",
+          "<scratch-v2>/compact-work/out/参数见证"
+        ],
+        "exit_code": 0,
+        "timed_out": false,
+        "seconds": 0.14781074994243681,
+        "stdout_sha256": "eb7f7f0fe70f4b24b0d4fcbd6b9b0c22628b5d248ca550ef0382a07534cd66b0",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "run": {
+        "command": [
+          "<scratch-v2>/compact-work/out/参数见证"
+        ],
+        "exit_code": 0,
+        "timed_out": false,
+        "seconds": 0.3733687500935048,
+        "stdout_sha256": "f08a3c9b31fff29b627e5702df8b42b9fde79cd69834908ebd29a4646a15004f",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "binary_sha256": "5a254881ddb3b579a1f0cccf5a327f25baf54de53e0b5107c0da8c2a8907dc8b",
+        "parameters_equal_full_original_cases": true,
+        "equal_xianglu_stdout": true,
+        "passed": true
+      }
+    }
+  ],
+  "sources_unchanged": true,
+  "passed": true
+}

@@ -1,0 +1,16 @@
+{"meta":{"exporter":{"name":"independent-app-let-fixtures","version":"1.0.0"},"format":{"version":"3.1.0"},"lean":{"version":"not-generated-by-Lean","githash":"not-applicable"}}}
+{"in":1,"str":{"pre":0,"str":"03-app-two-arguments"}}
+{"in":2,"str":{"pre":0,"str":"p"}}
+{"ie":0,"sort":0}
+{"in":3,"str":{"pre":0,"str":"h"}}
+{"ie":1,"bvar":0}
+{"ie":2,"bvar":1}
+{"ie":3,"forallE":{"name":3,"type":1,"body":2,"binderInfo":"default"}}
+{"ie":4,"forallE":{"name":2,"type":0,"body":3,"binderInfo":"default"}}
+{"ie":5,"lam":{"name":3,"type":1,"body":1,"binderInfo":"default"}}
+{"ie":6,"lam":{"name":2,"type":0,"body":5,"binderInfo":"default"}}
+{"ie":7,"app":{"fn":6,"arg":2}}
+{"ie":8,"app":{"fn":7,"arg":1}}
+{"ie":9,"lam":{"name":3,"type":1,"body":8,"binderInfo":"default"}}
+{"ie":10,"lam":{"name":2,"type":0,"body":9,"binderInfo":"default"}}
+{"thm":{"name":1,"levelParams":[],"type":4,"value":10}}

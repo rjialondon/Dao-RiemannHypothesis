@@ -1,0 +1,38 @@
+{
+  "name": "35-let-alias-direct-lambda-application",
+  "fixture": "fixtures/35-let-alias-direct-lambda-application.jsonl",
+  "input_sha256": "b9d3ecee0dd3dac5ccbf8f28ee24bc534fea4b08b4c7311fe0d4bd6642f58b14",
+  "expected": "accepted",
+  "originals": {
+    "rust": {
+      "command": [
+        "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+        "<scratch-v2>/新题原证/原器/35-let-alias-direct-lambda-application.config.json"
+      ],
+      "exit_code": 0,
+      "as_expected": true,
+      "seconds": 0.0050100418739020824,
+      "binary_sha256": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+      "stdout": "35-let-alias-direct-lambda-application.rust.stdout",
+      "stderr": "35-let-alias-direct-lambda-application.rust.stderr",
+      "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "lean": {
+      "command": [
+        "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+        "--verified",
+        "--jobs=1",
+        "<scratch-v2>/新题原证/fixtures/35-let-alias-direct-lambda-application.jsonl"
+      ],
+      "exit_code": 0,
+      "as_expected": true,
+      "seconds": 0.022769040893763304,
+      "binary_sha256": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73",
+      "stdout": "35-let-alias-direct-lambda-application.lean.stdout",
+      "stderr": "35-let-alias-direct-lambda-application.lean.stderr",
+      "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+      "stderr_sha256": "ca4dec095421b739680fb60be9ca4479bba21d4c691bb3e1f7989e14b8826127"
+    }
+  }
+}

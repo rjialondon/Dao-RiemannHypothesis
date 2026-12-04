@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-04T14:54:53.889764+00:00",
+  "scope": "只缩测试卷构造，不改核验器业务；冻结首段小核；四方仅本地验证",
+  "deliverables": {
+    "道码版/试卷/首段/小核/制样.py": "5f650e99e767fd24a677cb32c90278993560c0679130c1475c28bf53c22006fc",
+    "道码版/试卷/首段/小核/小核.dao": "72b8f807b69923e99da7fe64cbe9fd646d501e50c0bed6e9551b68141b809bae",
+    "道码版/试卷/首段/小核/说明.md": "f90fa860987da7180187cbafd1fd8e1a8bea344f9b557b2aa1c5eff43054437e"
+  },
+  "unchanged_data": {
+    "cases.json": "f32861ccde5c440f0e4be51ae0793dac1268be953339d0c1324cfedf6b5a0c58",
+    "预期.json": "6934bc58c1f51883b5476732851478bf73e37c18191645ece64b32f3c008f940"
+  },
+  "static_equivalence": {
+    "old_bytes": 273957,
+    "new_bytes": 11856,
+    "old_lines": 8660,
+    "new_lines": 425,
+    "changed_cases": [
+      "depth-incomplete",
+      "total-nodes-incomplete"
+    ],
+    "unchanged_cases": 45,
+    "input_and_expectations_unchanged": true,
+    "new_source_sha256": "72b8f807b69923e99da7fe64cbe9fd646d501e50c0bed6e9551b68141b809bae"
+  },
+  "frozen_kernel_sha256": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6",
+  "xianglu": {
+    "passed": true,
+    "cases": 47,
+    "seconds": 1.610653666779399,
+    "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "stdout_sha256": "ebca1661a028e88d3a67226278f7315ea8b7a4688411f35989277e202e0f23e0",
+    "equals_previous_stdout": true,
+    "full_resource_parameters_equal": true
+  },
+  "sifang": {
+    "passed": true,
+    "cases": 47,
+    "compile_seconds": 1.8033427081536502,
+    "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+    "run_seconds": 0.36999379214830697,
+    "stdout_sha256": "ebca1661a028e88d3a67226278f7315ea8b7a4688411f35989277e202e0f23e0",
+    "full_resource_parameters_equal": true
+  },
+  "evidence": [
+    "static-equivalence.json",
+    "xianglu-receipt.json",
+    "sifang-receipt.json",
+    "参数见证.dao",
+    "xianglu-params.stdout",
+    "参数见证-run.stdout"
+  ],
+  "not_for_publication": [
+    "frozen/",
+    "out/",
+    "tmp/"
+  ],
+  "note": "四方可执行物、.o/.ll与复制小核仅在本地compact-work，不能整目录发布。必要公开只摘文字回单并处理本机路径。"
+}

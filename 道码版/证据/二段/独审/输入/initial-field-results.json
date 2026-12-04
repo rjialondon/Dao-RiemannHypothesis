@@ -1,0 +1,1740 @@
+{
+  "sources": {
+    "源码/核验导出.dao": "1c54ca91224086647e42a2079ecce62d06c1f364da35d21f1222ade470768153",
+    "源码/表示/导出.dao": "7450a4d3017a46a0ce888d48c0b83ca6f4255becd6b9aa036763176bc9063212",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6"
+  },
+  "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "cases": [
+    {
+      "name": "identity-unchanged",
+      "expected": 0,
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "首段声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1357518751174212,
+      "input_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "stdout_sha256": "f2123d24de71f035d82ecfcd47a6ff970e67246c05fee2f0b4ce309bbc07a2c9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-bool",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2112219999544322,
+      "input_sha256": "aa4b5372ace36010b6581769bb00812611eac622ddae7bab002eb0248382f360",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-negative",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2023302919697016,
+      "input_sha256": "3ab48952a2de2ffb98027553f2225fe81f05412be276fa16a75adf77eba1046f",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-float",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1597704999148846,
+      "input_sha256": "ce651b973affe66ccd3892af952c7a2078ba2af66599c099fd05a337ac29e83a",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-string",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1245917500928044,
+      "input_sha256": "84504a02e8221f88865b488b48a383f1aff689696336717b85fc73b35b314014",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-zero-redefinition",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层号重复或改写隐含零层",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.174052415881306,
+      "input_sha256": "9143161091b3b4fa5459a95b9acb819cbe41faabdc7c79fb7ba6b1cb2764cbb3",
+      "stdout_sha256": "4f08a0324074ad1a495023d06a37a3a12593cc9b060c346ad55bd67fc16ab76e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-duplicate",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层号重复或改写隐含零层",
+        "line": 13,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1511424169875681,
+      "input_sha256": "911b8a30ae1e0aec1ee71addf524724235b694b90beabefd7ffe245a7acc0651",
+      "stdout_sha256": "394e2b153510bec87664243379c5329e90522620d01959547c6870fc0b1e2a4c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-self",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.143734874902293,
+      "input_sha256": "fd9741f3b9d6a56fd4f941d750ae9e34f2bf6b19b7df361f0c029a33aef88532",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-forward",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2251679161563516,
+      "input_sha256": "fb6a59a24f1d3ed490f829af42957aaacdf29e073bdce4c2e8342df80509a1b7",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-missing",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层记录须恰有il和一种层构造",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2520512910559773,
+      "input_sha256": "e6096021856ad1ca7c04dc6f482f8fe32bb81a2c050040898ab80a3992e5dfc8",
+      "stdout_sha256": "63d92afb938e5a9632ba071ae3be573c6d12e51d68f237e155c58dca80610316",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-extra",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层记录须恰有il和一种层构造",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.055364083033055,
+      "input_sha256": "5302f476a147b662da98a204955fd5d2460790ad3b7a569b5a2ce6c94f7b9abd",
+      "stdout_sha256": "63d92afb938e5a9632ba071ae3be573c6d12e51d68f237e155c58dca80610316",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-ambiguous",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层记录须恰有il和一种层构造",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1360703331883997,
+      "input_sha256": "18fc89f1b49174b61cefe7aaeab4498cc2861c39f192e9d9ef0b719f76a04c32",
+      "stdout_sha256": "63d92afb938e5a9632ba071ae3be573c6d12e51d68f237e155c58dca80610316",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-4096",
+      "expected": 0,
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "首段声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.20768729201518,
+      "input_sha256": "a954e5422ad9fa639d3ad2a07f819d0352ce5b1c7fe660290bca1f75f5005456",
+      "stdout_sha256": "696eed84b064e8fe7eeda61a2275f9c540684f581f5856c80c85f9bf1c68d291",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-4097",
+      "expected": 3,
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "自然数超首段限额",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0344130001030862,
+      "input_sha256": "7b1a6c1eba5152104d6e60e38f00b4eca00557ffb89c95139ef01120e8c26b66",
+      "stdout_sha256": "2163d08b521c2fbbfd2fadd599d957fc18ee238f68445229ac456c76c1db61be",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "il-six-digit",
+      "expected": 3,
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "自然数字面超首段限额",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1656775828450918,
+      "input_sha256": "8b3fb900d087c52f18bfe8440c500c0a89ecbbd847cce8c1c25df91999d1113b",
+      "stdout_sha256": "1241a59cfbc710c111e3a36600353472e699835d101b4c66517c1fd5cc758262",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "succ-array",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.186511541949585,
+      "input_sha256": "bdf810de2d139edd435f482d5d54d3348f4efcb2727bb89ed7546aea684998b0",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "succ-object",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1605116249993443,
+      "input_sha256": "d1ee85eb4af5656bfcc1a5148568b19ca9d6be7f73461fbc0864c58fd5d24d0a",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "succ-bool",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.966536832973361,
+      "input_sha256": "c3c31fa64dc0a0ec6a54cceb26fdc4c8259a7e62d5ce4ffee76d2b8c649f9ed6",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "succ-negative",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2591810000594705,
+      "input_sha256": "aebcb4bb197ceaef5dd9760d72affffd38934fb55c8bd38d360b64714c43ae21",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "succ-float",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2323065840173513,
+      "input_sha256": "f40cc6e5f0256d2c116265e00fb535086df3cebb7a06c431f7529ad1ab859665",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "succ-string",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2012237079907209,
+      "input_sha256": "b2fe2005d9b0bcdb948e1e8a395bb029462b79d41476625b1f110324c4a09a42",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-object",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax需要两项层号列",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2140423750970513,
+      "input_sha256": "a3f58f844991666eca2bd276a5aa93e8465db6f76844a661977865a440b46e53",
+      "stdout_sha256": "ffd199215690cdf55e77f8797b8f76063691c3f6de5ab85ced4581fe9e77a1c8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-number",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax需要两项层号列",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1641543749719858,
+      "input_sha256": "dfa36cf3a9aa1849e25f74ee5315f231281c0830868f4644e0bfa4850f693cd4",
+      "stdout_sha256": "ffd199215690cdf55e77f8797b8f76063691c3f6de5ab85ced4581fe9e77a1c8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-short",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1610095829237252,
+      "input_sha256": "eaa94aba9bbfe1a1536d79fb19a8521c4058d837e3f436fe8611aede9ffb2756",
+      "stdout_sha256": "f87e21e2f719a0e0c798d678fb788eaaa6d8ec0109650eadfd9ed2f809a3ba97",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-long",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.117947000078857,
+      "input_sha256": "9a895494018bcbf1e6b4f1e846c2621fbcbbce6c5ae692915973173f05cce0fb",
+      "stdout_sha256": "f87e21e2f719a0e0c798d678fb788eaaa6d8ec0109650eadfd9ed2f809a3ba97",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-bool-item",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1052976250648499,
+      "input_sha256": "d9e210ed9130dc3e0204dd3e502c40c46f19c83eb349d3579155b3ee6ca6b2be",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-negative-item",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1038435408845544,
+      "input_sha256": "bde30d60d7ab5017357c7c7855825f393d94bab9e0765b9509dac6881f0f6732",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-float-item",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2363833750132471,
+      "input_sha256": "a11d1760403bcdcffe5bd48dc3001828006311659bb0abf2fdd15acfcdaa7af8",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-string-item",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.3319897081237286,
+      "input_sha256": "c6037bc9aed542fe0cc880970c4e4e9a16d7f7bf1a516fe28f24acbc7e6fb58c",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-missing-right",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.190529374871403,
+      "input_sha256": "24be12ce8ba8723d2dbc2f97f55c89533b26d475639d3f0060a063a5a2e4b83d",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "max-missing-left",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.180808207951486,
+      "input_sha256": "c69a54ccdcd2d5f4c1b79489310799202dbed519c837cd7e9e2acacb4fdd9ab8",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-object",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax需要两项层号列",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2056871659588069,
+      "input_sha256": "51bd6a73828f7d6b7ad9d5cead7cc021ac988d97cd71801478cead0be7694087",
+      "stdout_sha256": "ffd199215690cdf55e77f8797b8f76063691c3f6de5ab85ced4581fe9e77a1c8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-number",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax需要两项层号列",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1874157499987632,
+      "input_sha256": "6f3706332e753c670f8d3b8d34ed1ca14370a91acdd8c147d5a8a4e32b056ea3",
+      "stdout_sha256": "ffd199215690cdf55e77f8797b8f76063691c3f6de5ab85ced4581fe9e77a1c8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-short",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.13108504191041,
+      "input_sha256": "0c742d4a700341891c20181022de051c09f245f57d9643193a484c31841674fc",
+      "stdout_sha256": "f87e21e2f719a0e0c798d678fb788eaaa6d8ec0109650eadfd9ed2f809a3ba97",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-long",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1293724169954658,
+      "input_sha256": "583436d6da36cb0717543eab9d8ecea3cc693fcaa126c663862893ebdd6a7ba2",
+      "stdout_sha256": "f87e21e2f719a0e0c798d678fb788eaaa6d8ec0109650eadfd9ed2f809a3ba97",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-bool-item",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1644764998927712,
+      "input_sha256": "01e36546633f3ebe4fa1ef1d758ccc98735dee468f9dabc7ab4c48e4cc4cc696",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-negative-item",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1685131250414997,
+      "input_sha256": "592ea723c7ec31abc3a57e6da5e75bf98904db9e1058384f8618332d110b6e87",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-float-item",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0656272920314223,
+      "input_sha256": "c2e6bbfeed72d788f6f227d71fa2385463e08cb308fccd220ec9742f57cd3dd3",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-string-item",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1150492921005934,
+      "input_sha256": "24d2693cec6cf52ccce8d860898a72a592daa2680499070f225f05d6be19c853",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-missing-right",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1478915410116315,
+      "input_sha256": "866f188495b07dacdb51640f29f88b64f7df79ccdf6a8d6bfb4f865934a28cff",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "imax-missing-left",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.3348393749911338,
+      "input_sha256": "8ac97f0e433c1dca2c94a9a3a11039cafddcb5887917705e7aea16e6bf16b13a",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "level-param-unimplemented",
+      "expected": 2,
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "层参数或此层构造尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2147686248645186,
+      "input_sha256": "7981953f8b85b3f0961ab147b65c82eb12f6f68a5028bd4c5bc7354ff0bd2256",
+      "stdout_sha256": "01df0a6e78821e81a1ed56a4144048e97412c74a5e667cd97515adcfe2774abc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "levels-256",
+      "expected": 0,
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "首段声明均通过",
+        "line": 268,
+        "checked": 1,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2452900421340019,
+      "input_sha256": "5dd85612ee89f8295ed074b5ea2182a77a04297c068e72e060b167a025b61fba",
+      "stdout_sha256": "5f3f0c2bea8df8a2715e32c693e28a6857b6cbafa5141ea0b616679c70a20a24",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "levels-257",
+      "expected": 3,
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "层记录超256",
+        "line": 268,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2481812501791865,
+      "input_sha256": "9cb1940711038b48472b2bd7cd5b11ec9cd92f1c56a829a4146dae64cef04d96",
+      "stdout_sha256": "f11508314653c3318ce91564b05e3910e744df93d3dd1a4a5ea575ba32a8f602",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "level-value-32",
+      "expected": 0,
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "首段声明均通过",
+        "line": 44,
+        "checked": 1,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.205104833934456,
+      "input_sha256": "4dfe149efdbe2df38d88d25e9ad43c4c39e63aabd6303777b860099e8b4825ac",
+      "stdout_sha256": "85ccc10d7d2e7d038ab05fb54dee3b5008d3ef9efa816aafeb5593f19b542483",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "level-value-33",
+      "expected": 3,
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "具体宇宙层超32",
+        "line": 44,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0734270419925451,
+      "input_sha256": "2d8ec81c35eae8335a1bc5762fc83c3f728a85ebdb28c5086cb5dfc3c5692ce1",
+      "stdout_sha256": "97c772b9b86b0cf77003b08313b29d24e33328d6058ab0898f988ba275e0f61c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "sort-bool",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9204592918977141,
+      "input_sha256": "04e6982256506fb1def6f9b9f242079a2d19fec88b41937764e8cd4fca9e915f",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "sort-negative",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.8675427089910954,
+      "input_sha256": "3abf277bbb93d4a2aa91e044ac1427d1fbf3836ab3b522666c00c209278bf34e",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "sort-float",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9225982499774545,
+      "input_sha256": "6ee99d31f17f6633e40af3bcac6aa840387cddec76476e4ae0b12956ea3bd53c",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "sort-string",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9971596251707524,
+      "input_sha256": "a8c41aa2b74de9e10e588cbfe212aaf6e43e2e4dfb7c75f7110b2660e0861618",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "sort-missing",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9587411668617278,
+      "input_sha256": "a818630f2f989583763372caf98ffed63f59d2d6c4e702d7f4a19f8dcfbc3d67",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "sort-level-32",
+      "expected": 0,
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "首段声明均通过",
+        "line": 45,
+        "checked": 1,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.923702250001952,
+      "input_sha256": "9c50e9760db3fef3c1933b1aa283b47cf0ffda5c67abc8f09e94ed01056dbb68",
+      "stdout_sha256": "83eb0b24d9e3b69507bf21b98a8a4f5104e376baeb88ddae901e0bc21b42e235",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-valid-unused",
+      "expected": 0,
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "首段声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.8894136669114232,
+      "input_sha256": "4091df0c4a593bf822460fd46c90884039cd5f3a85be4bba0d7d0ae02c89de13",
+      "stdout_sha256": "696eed84b064e8fe7eeda61a2275f9c540684f581f5856c80c85f9bf1c68d291",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-missing-arg",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.8905881668906659,
+      "input_sha256": "32ba0f9291f10246ad29b3d881256a960486d87a877996ecb2e7e77caafa4ecb",
+      "stdout_sha256": "c5caf1718236af240619d79b86af1741e54605ab95e9dfbb614709d59f75c10d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-missing-fn",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9104662500321865,
+      "input_sha256": "1071736243e2d03472491af5c2baea3538e5259aaa5234eb717dc14bff4d0145",
+      "stdout_sha256": "c5caf1718236af240619d79b86af1741e54605ab95e9dfbb614709d59f75c10d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-extra",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.919741083169356,
+      "input_sha256": "54295ca5f0ab6d50e626241502821ea8efe5d048ed786e2149962cb3d5fcd271",
+      "stdout_sha256": "c5caf1718236af240619d79b86af1741e54605ab95e9dfbb614709d59f75c10d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-bool-fn",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.8800828331150115,
+      "input_sha256": "743dc0b8e856087aee01f55d998e6ead8fd82af579678062094e369899ad93f8",
+      "stdout_sha256": "c5caf1718236af240619d79b86af1741e54605ab95e9dfbb614709d59f75c10d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-float-arg",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.8505113748833537,
+      "input_sha256": "c98eaee51f2675f6d422eff1ca54f8ced7887d914c8a6b5a2cec0c04857faa4f",
+      "stdout_sha256": "2abf408fd52c350f403d5e8610b2e3849c2e42a63984376518ad23a2e9fb208e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-forward-fn",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9605354580562562,
+      "input_sha256": "201f77ad9f07e5b38fa30ff80c745a60e9624e02f34963d7e4e356d2d6ffd3bd",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-forward-arg",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9290708750486374,
+      "input_sha256": "3b7aff2e6a2c27da1b22064fc6e8f80351afd2d93a5a9d14582b00c1d9873e82",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-self-fn",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.881864916998893,
+      "input_sha256": "7d842c2aa3d5c8c29ae97d1461c23353d7667f28931707115301eb6c96865641",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-self-arg",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9026913749985397,
+      "input_sha256": "5b4e66bc60e282662927d3574949c6f1ebc33ec541eac480f94f209b0a35a73f",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-duplicate-ie",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "表达式号重复",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0775460829026997,
+      "input_sha256": "91e0bc9ceb10477f65082d92bc5d344f306685d64fc4f74b854e97763049d12d",
+      "stdout_sha256": "23248d9993d409b9600a34ccc962aec3444d37cda3be1f03df16e9a02ab52a16",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-valid-unused-false",
+      "expected": 0,
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "首段声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1590388340409845,
+      "input_sha256": "b67f90d0eac1cc24aa6f9695dbdbb7990b4cef79471bba51aac6a5adecab98c6",
+      "stdout_sha256": "696eed84b064e8fe7eeda61a2275f9c540684f581f5856c80c85f9bf1c68d291",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-valid-unused-true",
+      "expected": 0,
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "首段声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0735602502245456,
+      "input_sha256": "db1677ce4a3d9a0ae7c15310ea580e1fa3332a74270640b3d2db316b8031ea1b",
+      "stdout_sha256": "696eed84b064e8fe7eeda61a2275f9c540684f581f5856c80c85f9bf1c68d291",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-missing-name",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1056717501487583,
+      "input_sha256": "635be8d13edb3c2ae9c75cfb7d63aaa622994c3f22325e785b3fe862e2fcaf68",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-missing-type",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1466862498782575,
+      "input_sha256": "0adc3c906ed52b65da8187ccc9a4e8ff77c2a338ca00315a049763231fc78b86",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-missing-value",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0687343329191208,
+      "input_sha256": "9b4e3914f3bff2f5ef5399d2310879fbe0df954e391a9e4e0dc9375b0e3d33e5",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-missing-body",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1794522921554744,
+      "input_sha256": "273dc8d021bdda2f045afb6f8d91f7f3539e2dfd220979edeeee2efa6360dbb2",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-missing-nondep",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2089506250340492,
+      "input_sha256": "8b2fa1f59e5cdc52fd517b414811a67ad3506dfff4ab8e81ab0839291e4fa5c2",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-nondep-zero",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.109581750119105,
+      "input_sha256": "9102c20acc7b482ea52483331cd75660e92d28ae0d1bc51893cc11c898ba13d5",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-nondep-one",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1811088749673218,
+      "input_sha256": "f5cb97e44cb54e4167f7945e935b404f9e8aa6c830e1f570fcb9079f94b04ba6",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-nondep-string",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2253149170428514,
+      "input_sha256": "60915d5763337e2094c512c2376844b73898a07757124231dce850de1c295501",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-nondep-null",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1237402919214219,
+      "input_sha256": "1ec2bc9a1725133dc0f87123e8e2bc33ea1b2ecf365b5416ed9e1fd2ad3b2b88",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-nondep-array",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1412765830755234,
+      "input_sha256": "ae12341f21ca8fe4fc8917ad4cf48f49a49a366268e1a44534349efed6897215",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-extra",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9502091670874506,
+      "input_sha256": "1078f26c6f755d320de329183b232ffc9a7ef74cf3305078c85ccc42d7bcdacf",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-bool-name",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.03560541709885,
+      "input_sha256": "110acb248bde584006093e65b2085b5271e44c995d607df27ccb1fae5a6aff22",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-missingref-name",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1039803749881685,
+      "input_sha256": "b31a960c629dffb0619abec9b2596e803c4741e2456afe273546c499b86b23a9",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-bool-type",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0636449998710304,
+      "input_sha256": "c15b7b7f4ff29c93279f44cdb7f6c7475ae7391334362a891e780f2fab0688a0",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-missingref-type",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1262752921320498,
+      "input_sha256": "b051f17d367db739e77282152053bd5978c6d8084421968facadaa929598059b",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-self-type",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9889622919727117,
+      "input_sha256": "0f020f33882a96f74502ee4ec687f7787d91dbfb3012b186d514acb5d4b8217b",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-bool-value",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0803354589734226,
+      "input_sha256": "9b323ff72413d39d85aa418a1c58feefb301e73fa6b8518d32a45074551a5578",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-missingref-value",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1066224169917405,
+      "input_sha256": "ddf332668ad3c4f1be9b54aeda8363c853a72a89f3d911b7dc162c967022d752",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-self-value",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 0.9978693330194801,
+      "input_sha256": "300eb09257f4c156674871aa130dacc55e7f4f13c9f3bb378cf555a9af64d254",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-bool-body",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0404423328582197,
+      "input_sha256": "aca7f9ca8f06d6ac668aab431875a1add6ae4336b92b225c9d0f440daa6306ac",
+      "stdout_sha256": "0564a64878135c03912f293264c48a385a041588ce3473a7b1eee4e97f3832b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-missingref-body",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0462983748875558,
+      "input_sha256": "497a1eaf562d0c004fde4607b973fd298f227f301f83bfbe14734643ed71054f",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-self-body",
+      "expected": 4,
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.0343215831089765,
+      "input_sha256": "0873b5d3c9e881258085a6e79e43ac9dd1ce923402a71b27f5786801474e53bf",
+      "stdout_sha256": "0710de37c3fea7a2fde1d727d0c5bafd887b2847f00f004805ec04d7af0b4437",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-expansion-overflow",
+      "expected": 3,
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 23,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2123386249877512,
+      "input_sha256": "709aad2b3d930dfca55e861255348510e701dd9c49909ca84ed66f15a145597a",
+      "stdout_sha256": "ec7203c02dd4bdcc7be9912f8042e728d537d24c12b0a320bfdc545b9a16c8ca",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-depth-32-unused",
+      "expected": 0,
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "首段声明均通过",
+        "line": 43,
+        "checked": 1,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.1979797079693526,
+      "input_sha256": "abb620087639630c08133ceb7e2ea0ecff461c891fc5ee4613856d69e4401fea",
+      "stdout_sha256": "6c7efc2da4c4beb6e94e10ccf5a53652643b43bb103483f4d963e4f05aca9f55",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "app-depth-33",
+      "expected": 3,
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项深度超32",
+        "line": 43,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2040481250733137,
+      "input_sha256": "102d526520ac701bccef7c5c78a93e6a4e625ef13f68f90ab7192454a2e011d0",
+      "stdout_sha256": "ef3a4d36198258947ca1d58ae3f0c47751f1791b530851bcbb0c70c4f40d3f00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    },
+    {
+      "name": "let-expansion-overflow",
+      "expected": 3,
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 19,
+        "checked": 0,
+        "fragment": "concrete-level-app-let-v2"
+      },
+      "process_exit": 0,
+      "stderr_empty": true,
+      "seconds": 1.2647622919175774,
+      "input_sha256": "12f86b850d99d9bd9debd908fb5251bf50be374ac3dd55dc26a2b2e008fad15b",
+      "stdout_sha256": "9f0514108b730523d6f49bd91b5bd9e4bbb231f81a42e30087dc1c855d87e537",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "match": true
+    }
+  ]
+}

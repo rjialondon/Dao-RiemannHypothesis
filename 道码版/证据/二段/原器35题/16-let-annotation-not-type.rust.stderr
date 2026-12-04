@@ -1,0 +1,4 @@
+
+thread 'thread_0' (215515245) panicked at src/tc.rs:315:18:
+infer_sort_of could not infer a sort
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

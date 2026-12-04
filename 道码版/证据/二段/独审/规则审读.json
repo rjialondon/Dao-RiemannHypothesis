@@ -1,0 +1,159 @@
+{
+  "scope": "第二段只读规则审查：App/Let、开放deBruijn代入、βζ弱头规约、子集定义相等及非参数宇宙层；未运行构建或改业务。",
+  "sources": {
+    "nanoda": {
+      "commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+      "references": [
+        "src/parser.rs:237-288,680-813",
+        "src/expr.rs:217-265",
+        "src/tc.rs:590-628,706-722,819-876,894-931,979-1058,1221-1250,1387-1415",
+        "src/level.rs:1-78,229-237"
+      ]
+    },
+    "con-leche": {
+      "commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78",
+      "references": [
+        "ConLeche/Frontend/ExportC.lean:120-150",
+        "ConLeche/Kernel/ExprOps.lean:11-40",
+        "ConLeche/Kernel/Core.lean:264-280,1038-1077,1262-1324,1454-1510,1790-1845",
+        "ConLeche/Kernel/Level.lean:1-93"
+      ]
+    }
+  },
+  "export": {
+    "implicit_zero": "il=0是隐含Level.zero，不可被后续记录覆写；Name匿名根也隐含0。",
+    "app": {
+      "ie": "fresh expression id",
+      "app": {
+        "fn": "earlier expression id",
+        "arg": "earlier expression id"
+      }
+    },
+    "letE": {
+      "ie": "fresh expression id",
+      "letE": {
+        "name": "name id",
+        "type": "earlier expression id",
+        "value": "earlier expression id",
+        "body": "earlier expression id",
+        "nondep": "boolean"
+      }
+    },
+    "levels": [
+      {
+        "il": "fresh level id",
+        "succ": "earlier level id"
+      },
+      {
+        "il": "fresh level id",
+        "max": [
+          "earlier level id",
+          "earlier level id"
+        ]
+      },
+      {
+        "il": "fresh level id",
+        "imax": [
+          "earlier level id",
+          "earlier level id"
+        ]
+      }
+    ],
+    "nondep": "两锁版核验规则忽略nondep提示；仍核验type/value/body。不可据此跳过value核验。",
+    "binder_names": "nanoda解析引用并存名字，con-leche显示属性不参与内部相等；本项目现有名称表严格政策可延续。"
+  },
+  "substitution": {
+    "contract": "S(t,v,d)移除一个binder并以v替换bvar d；v在原上下文中可含loose bvar。",
+    "variable": [
+      "i<d：原变量不动",
+      "i=d：用shift(v,d,cutoff0)",
+      "i>d：变量号减一"
+    ],
+    "children": {
+      "app": "fn,arg均在d",
+      "pi/lam": "domain在d；body在d+1",
+      "let": "type,value在d；body在d+1",
+      "sort": "不动"
+    },
+    "warning": "原器先把binder打开成闭合fvar，所以代码可不shift替换项。本项目保留开放deBruijn表示，不能逐字抄这项假设。nanoda的inst多元替换也不要误当通用open-term单binder消除。"
+  },
+  "inference": {
+    "app": [
+      "先infer(fn)，对结果取WHNF",
+      "必须为Pi(A,B)",
+      "独立infer(arg)=T，并要求defeq(T,A)",
+      "返回S(B,arg,0)；不可仅对结果β化后推型而跳过arg核验"
+    ],
+    "let": [
+      "infer(annotation)取WHNF须为Sort",
+      "infer(value)与annotation定义相等",
+      "再对body以value作单binder代入并infer"
+    ],
+    "pi": "域和体的型都须WHNF为Sort；域在Γ，体在Γ,A；结果层为imax(u,v)。",
+    "lambda": "域须为类型；于Γ,A infer(body)=B，返回Pi(A,B)。",
+    "theorem": "仍保留声明型推得Sort0的Prop门；非Prop不能因proof:type成立而充作thm。"
+  },
+  "whnf": {
+    "app": "先WHNF(fn)，若为lambda就单binder代入body并继续WHNF；否则保持App(fnWHNF,arg)，不必先normalize参数。",
+    "let": "以value代入body继续WHNF。",
+    "binder": "Pi/Lambda留作头正常形，不在WHNF本体里无条件遍历body。",
+    "safety": "真正核验时，类型/参数/let值检查不能被WHNF提前删除。规约或结构展开到预算记incomplete，不能假定不等。"
+  },
+  "levels": {
+    "evaluation": "只含Zero/Succ/Max/IMax且无Param的层，可精确计算成有界自然数；Zero=0,Succ=u+1,Max=max,IMax(u,0)=0,IMax(u,v>0)=max(u,v)。",
+    "equality": "具体层等价用计算值相等。Sort u 与 Sort v不能用u<=v冒充等型；这里没有加入累积子类型规则。",
+    "unsupported": "Param或带levelParams声明继续unsupported，不能填0；层值太大记incomplete。输入上限与推型生成的succ层须区分，避免输入max值一推型就误作坏结构。"
+  },
+  "defeq": {
+    "required": "此六形子集内也可能需要证明无关性及函数η，仅βζ后结构相等不完备。",
+    "strategy": [
+      "输入必须已核合或保持原器check-first纪律；先原结构相等，再WHNF βζ。",
+      "Sort按层值等；Pi/Lambda可比较域，再在扩展上下文比较body。",
+      "证明无关性取nanoda保守门：infer(x)=A且infer(A)WHNF为Sort0，再infer(y)=B，且defeq(A,B)成立才等。",
+      "App按函数和参数作递归congruence（所有子判断同一fuel）；neutral函数不相等时不可只忽略函数核参数。",
+      "λ A.body 对 neutral y 的η：确认infer(y)WHNF为Pi且domain与A等；在Γ,A比较body与App(shift(y,1),Var0)。方向对称。",
+      "每次infer、shift、代入、WHNF、defeq共享下降fuel。用尽状态必须传播，不能当false后切另一分支继续当invalid。"
+    ],
+    "conleche_warning": "其proofIrrel只分别确认两边各为proof，靠已证明check-first与congruence不变量避免heterogeneous比较；道码版未继承这些证明，不能直接搬此简化。",
+    "if_partial": "若暂不实现PI/η，应把无法裁断的规范化失配记unsupported，而不是把有效原证明误判invalid。能明确证实的Sort层不等/作用域错/非函数等仍可invalid。"
+  },
+  "must_have_examples": [
+    {
+      "name": "capture-avoidance",
+      "description": "Γ含p:Prop,h:p；App(λx:p.λy:p.x,h)返回的内λ应指外h，不能被y捕获。"
+    },
+    {
+      "name": "bad-unused-let",
+      "description": "let annotation/value类型不合，即使body不引用该binder也必须拒绝。"
+    },
+    {
+      "name": "bad-unused-app-arg",
+      "description": "(λx:A.t) a 的a类型错，即使x不出现在t也拒绝。"
+    },
+    {
+      "name": "proof-irrelevance",
+      "statement": "∀p:Prop ∀h1 h2:p ∀F:p→Prop, F h1 → F h2",
+      "proof": "λp h1 h2 F h.h",
+      "reason": "h1/h2同一命题的证明，F h1 与F h2定义相等。没有Const或归纳。"
+    },
+    {
+      "name": "function-eta",
+      "statement": "∀A:Type ∀f:A→A ∀P:(A→A)→Prop, P f → P(λx:A.f x)",
+      "proof": "λA f P h.h",
+      "reason": "A:Type使函数不是Prop中的证明，防PI掩盖η。"
+    },
+    {
+      "name": "not-proof-irrelevant",
+      "description": "p与q是不同命题时，p的证明和q的证明不可因为两者都是proof就无条件认作同型。"
+    },
+    {
+      "name": "sort-noncumulative",
+      "description": "精确层不等必须拒绝，不能把Sort0当Sort1的可直接替代品。"
+    },
+    {
+      "name": "let-nondep-flag",
+      "description": "true/false只作导出元信息；都要检查类型和值，开关不能改变数学判定。"
+    }
+  ],
+  "privacy": "只读本地固定原器源码；未接触、复制或公开四方源码/成品。"
+}

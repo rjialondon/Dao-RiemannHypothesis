@@ -362,13 +362,13 @@
   },
   {
     "name": "unknown-app",
-    "code": 2,
+    "code": 1,
     "inferred": null,
     "arity": 3
   },
   {
     "name": "unknown-let",
-    "code": 2,
+    "code": 1,
     "inferred": null,
     "arity": 3
   },

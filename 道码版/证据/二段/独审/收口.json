@@ -1,0 +1,21 @@
+{
+  "errors": [],
+  "public_files": 1100,
+  "file_cases_each": 125,
+  "file_outputs_identical": true,
+  "unit_cases_each": 192,
+  "oracle_executions": 70,
+  "old_file_expected_changes": [
+    "nonzero-sort-level",
+    "unsupported-app",
+    "unsupported-level-record"
+  ],
+  "old_kernel_expected_changes": [
+    "unknown-app",
+    "unknown-let"
+  ],
+  "old_evidence_changed": [],
+  "path_or_credential_hits": [],
+  "static_scripts": "only orchestration/compilation/hash/compare, no proof-rule implementation",
+  "summary_sha256": "9e0f1b9f857527fa670db987a8e534b79e5538e1f9f8f8b93a61f90a196ebac6"
+}

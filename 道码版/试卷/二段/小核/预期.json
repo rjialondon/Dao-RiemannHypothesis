@@ -1,0 +1,227 @@
+[
+  {
+    "name": "beta-identity",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "capture-inner-lambda",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "capture-two-apps",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "wrong-argument",
+    "entry": "核定理",
+    "code": 1,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "non-function",
+    "entry": "核定理",
+    "code": 1,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "let-local-type-alias",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "unused-bad-let-value",
+    "entry": "核定理",
+    "code": 1,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "let-bad-annotation",
+    "entry": "核定理",
+    "code": 1,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "let-function",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "nested-let-values",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "beta-in-declared-type",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "let-in-declared-type",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "dependent-type-substitution",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "proof-irrelevance",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "proof-irrelevance-not-all-propositions",
+    "entry": "核定理",
+    "code": 1,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "eta-right",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "eta-left",
+    "entry": "核定理",
+    "code": 0,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "eta-wrong-function",
+    "entry": "核定理",
+    "code": 1,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "distinct-proposition-proof",
+    "entry": "核定理",
+    "code": 1,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "unused-bad-app-argument",
+    "entry": "核定理",
+    "code": 1,
+    "arity": 3,
+    "inferred": null
+  },
+  {
+    "name": "substitution-capture",
+    "entry": "代入",
+    "code": 0,
+    "arity": 4,
+    "inferred": [
+      "lam",
+      [
+        "var",
+        0
+      ],
+      [
+        "var",
+        1
+      ]
+    ],
+    "remaining_steps_max": 1000
+  },
+  {
+    "name": "substitution-lowering",
+    "entry": "代入",
+    "code": 0,
+    "arity": 4,
+    "inferred": [
+      "app",
+      [
+        "var",
+        1
+      ],
+      [
+        "var",
+        4
+      ]
+    ],
+    "remaining_steps_max": 1000
+  },
+  {
+    "name": "substitution-let-cutoff",
+    "entry": "代入",
+    "code": 0,
+    "arity": 4,
+    "inferred": [
+      "let",
+      [
+        "var",
+        2
+      ],
+      [
+        "var",
+        2
+      ],
+      [
+        "var",
+        3
+      ]
+    ],
+    "remaining_steps_max": 1000
+  },
+  {
+    "name": "weakhead-budget",
+    "entry": "弱头",
+    "code": 3,
+    "arity": 4,
+    "inferred": null,
+    "remaining_steps_max": 0,
+    "remaining_steps": 0
+  },
+  {
+    "name": "substitution-budget",
+    "entry": "代入",
+    "code": 3,
+    "arity": 4,
+    "inferred": null,
+    "remaining_steps_max": 0,
+    "remaining_steps": 0
+  },
+  {
+    "name": "equality-budget",
+    "entry": "等型",
+    "code": 3,
+    "arity": 4,
+    "inferred": null,
+    "remaining_steps_max": 0,
+    "remaining_steps": 0
+  }
+]

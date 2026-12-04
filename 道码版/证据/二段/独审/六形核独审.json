@@ -1,0 +1,80 @@
+{
+  "scope": "六形小核独立静态规则审阅；未修改业务、未运行新测试。",
+  "initial_source_sha256": "298d5f41ce60ac2e97e2ef73ade88122837bbd31b625436ed188b9b3d7f0b5c3",
+  "observed_after_read_sha256": "298d5f41ce60ac2e97e2ef73ade88122837bbd31b625436ed188b9b3d7f0b5c3",
+  "source": "道码版/源码/核验/小核.dao",
+  "conclusion": "冻结稿规则复核通过；原审14项无语义改动，未发现需阻止本六形片段收口的问题。不是完整内核或形式正确性证明。",
+  "checks": [
+    {
+      "area": "App先核后入",
+      "result": "先推函数并WHNF到Pi，再推实参、等型对域，最后单binder实例化余域；未见跳过未用实参。"
+    },
+    {
+      "area": "Let先核后ζ",
+      "result": "域先确为类型，值先推型/比注型，再代入body且在原境推型，保留局部定义别名的可约性。"
+    },
+    {
+      "area": "开放deBruijn替换",
+      "result": "i<cutoff不变，i=cutoff替shift(value,cutoff)，i>cutoff降1；域和值不加cutoff，绑定体+1；App两子同cutoff。"
+    },
+    {
+      "area": "上下文变量",
+      "result": "取len-1-index的绑定前域并shift index+1，继续保留第一段约定。"
+    },
+    {
+      "area": "βζ弱头",
+      "result": "只规约头部应用/let；无法规约App保留函数WHNF与原参。推型调用时检查先行，未直接用弱头跳过类型校验。"
+    },
+    {
+      "area": "Pi宇宙",
+      "result": "域/体推得型均先WHNF为sort；imax体层零时零，正时max。具体Sort之间不等不会按≤接受。"
+    },
+    {
+      "area": "结构等型",
+      "result": "两Pi/λ先比域，在加入左域的共同境比body；只有已证明两域等型才共用该境。"
+    },
+    {
+      "area": "证明无关性",
+      "result": "明确推左型及左型的型，要求其WHNF是Sort0；再推右型并要求左右型定义相等，未把不同命题证明无条件混同。"
+    },
+    {
+      "area": "函数η",
+      "result": "仅一侧lambda时双向选择；别项型须WHNF为Pi，域相等后将别项shift1并应用Var0，在扩展境中比较body。"
+    },
+    {
+      "area": "App等型",
+      "result": "先比较函数，再比较实参，函数不等不会仅因实参相同接受。"
+    },
+    {
+      "area": "incomplete传播",
+      "result": "所有已审递归非零码立即返回，不把3改为false或清零去试下一个语义分支。"
+    },
+    {
+      "area": "燃料",
+      "result": "推型/移位/代入/弱头/等型/生成项计数共享余步；顶层核定理另次最多65536查Prop门，文首说明分别预算。"
+    },
+    {
+      "area": "生成物限制",
+      "result": "代入合成后和新Pi/App构造经计内拒深>64及节点>4096；输入查项另有深32、型+证合计4096及输入层32。"
+    },
+    {
+      "area": "Prop门",
+      "result": "核声明成功后核定理另推声明型并WHNF，仍须Sort0，没将一般有型项当定理。"
+    }
+  ],
+  "notes": [
+    {
+      "severity": "documentation",
+      "text": "4096是被接受生成结果的节点上限。实现先合成若干已限子项再计内，瞬时构造可高于4096，不能称全过程内存绝对不超过4096节点。",
+      "communicated_to": "riemann_app_kernel"
+    }
+  ],
+  "limitations": [
+    "这里只读源码规则审阅；实际正反例与编译/运行矩阵由根席和作者记录。",
+    "稠密/稀疏ID、Level表和Let nondep字段检查属于输入模块，不在本次小核复核范围。",
+    "proofirrelevance及eta仍依赖类型校验先行和统一预算；未宣称继承上游形式证明。"
+  ],
+  "frozen_source_sha256": "2fcabddc08a53662fde0461cd1b1ed24df70b8ea04c7ef9760ccbeacda901ad8",
+  "frozen_diff": "仅行首缩进变化，逐行strip后与完整审读稿相同；未重复运行测试。",
+  "documentation_note_resolved": "作者在kernel-new-tests/README中说明4096指生成结果，非瞬时内存峰值。"
+}

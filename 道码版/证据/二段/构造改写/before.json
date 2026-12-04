@@ -1,0 +1,18 @@
+{
+  "道码版/试卷/首段/小核/小核.dao": {
+    "sha256": "4d1df085a39d38ba671fba9c53062363ca394e5c76c6d5887fb679bfc8df702f",
+    "bytes": 273957
+  },
+  "道码版/试卷/首段/小核/cases.json": {
+    "sha256": "f32861ccde5c440f0e4be51ae0793dac1268be953339d0c1324cfedf6b5a0c58",
+    "bytes": 911444
+  },
+  "道码版/试卷/首段/小核/预期.json": {
+    "sha256": "6934bc58c1f51883b5476732851478bf73e37c18191645ece64b32f3c008f940",
+    "bytes": 7127
+  },
+  "compact-work/frozen/道码版/源码/核验/小核.dao": {
+    "sha256": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6",
+    "bytes": 9586
+  }
+}
