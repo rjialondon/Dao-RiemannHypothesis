@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "role": "本项目冻结的香炉发行成品；非观根日常器逐字复制",
+  "platform": "macos-arm64",
+  "collected_utc": "2026-12-04T13:47:02.275068+00:00",
+  "source_repository": "https://github.com/rjialondon/WangTian",
+  "source_commit": "8bb5d36b2d1cede499923c2e10f3e4440dd10d92",
+  "source_path": "香炉成品/香炉-macos-arm64.tgz",
+  "source_git_blob_sha1": "59e7a5145889de9e9efab7172491aa095649dac6",
+  "built_from_daoma_commit": "dddface150ad42fb837cac3458299ab05cd2b83d",
+  "archive": {
+    "path": "包/香炉-macos-arm64.tgz",
+    "bytes": 1541588,
+    "sha256": "aff7ea07dd6292bf072fa1605c00b542de95735ec1f6fe8a349591e40fd938d2"
+  },
+  "extraction_root": "解/香炉-macos-arm64",
+  "files": [
+    {
+      "path": "庖丁刀/刀器",
+      "bytes": 1074960,
+      "sha256": "6890f1a3ad88e9df4f7492a3e7d1d5be3f254ad1e961da74c5d6445c608f71c2",
+      "executable": true
+    },
+    {
+      "path": "庖丁刀/刀器.印",
+      "bytes": 65,
+      "sha256": "044ae8f86183361aaa99575bbe56ed8eef33c82aa719b44f3f02a8f552978c7d",
+      "executable": false
+    },
+    {
+      "path": "画皮/画皮器",
+      "bytes": 565904,
+      "sha256": "3cf97d7f088ec9b0328c67512a5cc0f748121e5878f3d188d44a4d7db8b1cf3d",
+      "executable": true
+    },
+    {
+      "path": "画皮/画皮器.印",
+      "bytes": 65,
+      "sha256": "fd625c59f0ca398c827a9b26ea3a2a01f7fe8720c847557753935be0013c5144",
+      "executable": false
+    },
+    {
+      "path": "说明.txt",
+      "bytes": 418,
+      "sha256": "6ed3ac9bc7b3a5773596025b60d67b4d7b37390963de52d6d0701b01a34af692",
+      "executable": false
+    },
+    {
+      "path": "香炉",
+      "bytes": 2390336,
+      "sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+      "executable": true
+    }
+  ],
+  "official_workspace_interpreter_sha256_observed": "89a63babb5c7dd148d513221f652a06389f95d5bcb95a5e4558a3a480df5388f",
+  "same_bytes_as_official_workspace": false,
+  "runtime_validation": "2026-12-04：独立副本首次解包/再次启动与项目正式目录自检均输出42、退出0；完整性反例拒跑。证据见 ../证据/器件就位.json。证明核验业务、完整卦口及四方鼎未验证。",
+  "license": "许可.txt；不得以本项目第三方 Apache-2.0 覆盖此成品许可"
+}

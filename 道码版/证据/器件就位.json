@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "scope": "成套器件取用与最小启动；未核验证明、四方鼎或完整卦口",
+  "source_sha256": "8c689947b508cb284ce0cee174c903018513d51955d1850dd72b45c20c5475e3",
+  "archive_sha256": "aff7ea07dd6292bf072fa1605c00b542de95735ec1f6fe8a349591e40fd938d2",
+  "interpreter_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "case_count": 4,
+  "all_expected": true,
+  "results": [
+    {
+      "name": "cold_unpack",
+      "exit_code": 0,
+      "stdout": "42\n",
+      "stderr": "",
+      "seconds": 0.868487
+    },
+    {
+      "name": "warm_run",
+      "exit_code": 0,
+      "stdout": "42\n",
+      "stderr": "",
+      "seconds": 0.07952
+    },
+    {
+      "name": "usage",
+      "exit_code": 2,
+      "stdout": "",
+      "stderr": "用法：sh 道码版/运行.sh 道码文件.dao [香炉参数]\n",
+      "seconds": 0.007082
+    },
+    {
+      "name": "changed_install_refused",
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "shasum: WARNING: 1 computed checksum did NOT match\n已有解包与登记不符，停止；请保留差异另行处理。\n"
+    }
+  ],
+  "installed_project_run": {
+    "command": [
+      "sh",
+      "道码版/运行.sh",
+      "道码版/试卷/器件自检.dao"
+    ],
+    "cwd": "<PROJECT_ROOT>",
+    "exit_code": 0,
+    "stdout": "42\n",
+    "stderr": "",
+    "seconds": 0.601317,
+    "checked_utc": "2026-12-04T13:50:41.461941+00:00",
+    "system": "Darwin",
+    "machine": "arm64",
+    "launcher_sha256": "1c8615cfa03b0b4a49bc6b02df654a18807cd184e72798525cdece8af817f29a",
+    "unpacker_sha256": "f39f900d1f4bb786269baa51a5134688daff46c82cc6d9703dd773d40b270529"
+  }
+}

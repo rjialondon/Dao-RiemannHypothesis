@@ -32,3 +32,9 @@
 `identity-good.jsonl` 是本项目手写的序列化恒等证明；`identity-bad-proof.jsonl` 仅修改其证明值引用；`identity-unpermitted-axiom.jsonl` 在正例后增加一个未许可公理。三者的元数据明确标记手写身份。
 
 `identity-reference.lean` 仅解释恒等证明的含义，没有被用来导出这些 JSONL 文件。日志与复跑脚本属于本项目实验记录；第三方许可证不据此自动扩大到本仓所有自写内容。
+
+## 香炉发行成品
+
+`道码版/香炉成品/包/香炉-macos-arm64.tgz` 原字节取自作者公开仓 [WangTian 固定提交](https://github.com/rjialondon/WangTian/tree/8bb5d36b2d1cede499923c2e10f3e4440dd10d92/香炉成品)，本轮按项目作者要求独立收进本仓，不附其源码。
+
+版权归 Jia Runzhang，成品使用原有独立许可，见 [许可原文](道码版/香炉成品/许可.txt)。本仓所附两份 Apache-2.0 不扩大到香炉，也不因其随仓而改变下游使用条款。出处、原包及逐件摘要见 [来源登记](道码版/香炉成品/来源.json)。
