@@ -1,0 +1,28 @@
+{
+  "sources": {
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "<entry>": "5ae202a5016947f74e8a8cac3ab988ad123eb9aab366b749690ed8cbf9fb8f5b"
+  },
+  "sources_after": {
+    "源码/核验导出.dao": "97b21516cef0ece50681f3bce04a09b8eeb82fecea142a7d0ab85d79189ce832",
+    "源码/表示/导出.dao": "b67449424146df62a61f3671899d0e224924f74adb98647f251a58ac136e14e5",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "<entry>": "5ae202a5016947f74e8a8cac3ab988ad123eb9aab366b749690ed8cbf9fb8f5b"
+  },
+  "sources_unchanged": true,
+  "source_scope": "project source tree plus explicit entry; arbitrary external imports not enumerated",
+  "source_sha256": "5ae202a5016947f74e8a8cac3ab988ad123eb9aab366b749690ed8cbf9fb8f5b",
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "exit_code": 4,
+  "timed_out": false,
+  "timeout_seconds": 120,
+  "seconds": 0.029420875012874603,
+  "stdout": "",
+  "stderr": "\n[召·第30行] 「非极点入析取右支」无其益——召益必有其益（家人所载之卷 /Users/john/Desktop/道-黎曼猜想/道码-正文/试卷/../源码/手抄/临界线正文篇.dao 中看不到此益）\n",
+  "binary_sha256": null
+}
