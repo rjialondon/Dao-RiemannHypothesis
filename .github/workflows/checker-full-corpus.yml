@@ -1,0 +1,230 @@
+name: 完整正文 · 双原器核验
+
+'on':
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checker-full-corpus-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  linux-full-corpus:
+    name: Build frozen checkers and verify the complete proof corpus
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    defaults:
+      run:
+        shell: bash
+    env:
+      CI_EVIDENCE: ${{ github.workspace }}/ci-full-corpus-evidence
+      LEAN_NUM_THREADS: '1'
+      LAKE_CACHE_DIR: ''
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Test full-corpus result classification
+        run: python3 -m unittest discover -s tools -p test_replay_full_corpus.py -v
+
+      - name: Read fixed versions and record the runner
+        run: |
+          set -euo pipefail
+          export CI_WORK="$RUNNER_TEMP/riemann-full-corpus"
+          printf 'CI_WORK=%s\n' "$CI_WORK" >> "$GITHUB_ENV"
+          mkdir -p "$CI_WORK" "$CI_EVIDENCE"
+          cp upstream/lock.json "$CI_EVIDENCE/upstream-lock.json"
+          cp '证明正文/发布索引.json' "$CI_EVIDENCE/corpus-publication-lock.json"
+          cp '证明正文/来源锁.json' "$CI_EVIDENCE/corpus-source-lock.json"
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          lock = json.loads(Path('upstream/lock.json').read_text())
+          linux = lock['ci_linux_x86_64']
+          for engine in ('rust', 'lean'):
+              if not re.fullmatch(r'[0-9a-f]{40}', lock[engine]['commit']):
+                  raise ValueError('Checker source revision is not a fixed commit')
+          if not re.fullmatch(r'[0-9a-f]{64}', linux['lean_archive_sha256']):
+              raise ValueError('Lean archive digest is not a SHA256')
+          values = {
+              'RUST_TOOLCHAIN': linux['rust_toolchain'],
+              'LEAN_URL': linux['lean_archive_url'],
+              'LEAN_SHA256': linux['lean_archive_sha256'],
+              'LEAN_DIR': linux['lean_directory'],
+              'LEAN_TOOLCHAIN': lock['lean']['toolchain'],
+              'NANODA_REPOSITORY': lock['rust']['repository'],
+              'NANODA_COMMIT': lock['rust']['commit'],
+              'CON_LECHE_REPOSITORY': lock['lean']['repository'],
+              'CON_LECHE_COMMIT': lock['lean']['commit'],
+          }
+          with open(os.environ['GITHUB_ENV'], 'a') as env:
+              for key, value in values.items():
+                  if not isinstance(value, str) or not value or '\n' in value or '\r' in value:
+                      raise ValueError(f'Invalid single-line lock: {key}')
+                  env.write(f'{key}={value}\n')
+          PY
+          {
+            date --utc --iso-8601=seconds
+            uname -a
+            cat /etc/os-release
+            git rev-parse HEAD
+            python3 --version
+            rustup --version
+            zstd --version
+            cc --version
+            /usr/bin/time --version
+            free -h
+            df -h "$CI_WORK" "$GITHUB_WORKSPACE"
+          } > "$CI_EVIDENCE/runner-before.txt" 2>&1
+
+      - name: Fetch and verify both pinned checker source commits
+        run: |
+          set -euo pipefail
+          fetch_source() {
+            local name="$1" repository="$2" commit="$3"
+            git init -q "$CI_WORK/$name"
+            git -C "$CI_WORK/$name" remote add origin "$repository.git"
+            git -C "$CI_WORK/$name" fetch --depth=1 origin "$commit"
+            git -C "$CI_WORK/$name" checkout --detach "$commit"
+            test "$(git -C "$CI_WORK/$name" rev-parse HEAD)" = "$commit"
+            printf '%s %s\n' "$name" "$commit" >> "$CI_EVIDENCE/source-commits.txt"
+          }
+          {
+            fetch_source nanoda "$NANODA_REPOSITORY" "$NANODA_COMMIT"
+            fetch_source con-leche "$CON_LECHE_REPOSITORY" "$CON_LECHE_COMMIT"
+            test "$(cat "$CI_WORK/con-leche/lean-toolchain")" = "$LEAN_TOOLCHAIN"
+          } 2>&1 | tee "$CI_EVIDENCE/fetch.log"
+
+      - name: Install fixed Rust and checksum-verified Lean toolchains
+        run: |
+          set -euo pipefail
+          ulimit -c 0
+          {
+            rustup toolchain install "$RUST_TOOLCHAIN" --profile minimal --no-self-update
+            curl --fail --location --retry 2 --connect-timeout 30 --max-time 180 --proto '=https' --proto-redir '=https' --tlsv1.2 \
+              "$LEAN_URL" -o "$CI_WORK/lean.tar.zst"
+            printf '%s  %s\n' "$LEAN_SHA256" "$CI_WORK/lean.tar.zst" \
+              > "$CI_EVIDENCE/lean-archive.sha256"
+            sha256sum --check "$CI_EVIDENCE/lean-archive.sha256"
+            tar --zstd -xf "$CI_WORK/lean.tar.zst" -C "$CI_WORK"
+            test -x "$CI_WORK/$LEAN_DIR/bin/lean"
+            test -x "$CI_WORK/$LEAN_DIR/bin/lake"
+            # Only remove this job's verified, already-extracted download.
+            rm -- "$CI_WORK/lean.tar.zst"
+          } 2>&1 | tee "$CI_EVIDENCE/toolchain-install.log"
+          {
+            rustup run "$RUST_TOOLCHAIN" rustc --version
+            rustup run "$RUST_TOOLCHAIN" cargo --version
+            "$CI_WORK/$LEAN_DIR/bin/lean" --version
+            "$CI_WORK/$LEAN_DIR/bin/lake" --version
+          } 2>&1 | tee "$CI_EVIDENCE/toolchain-versions.txt"
+
+      - name: Build original nanoda from locked source
+        run: |
+          set -euo pipefail
+          ulimit -c 0
+          export CARGO_HOME="$CI_WORK/cargo-home"
+          export CARGO_TARGET_DIR="$CI_WORK/nanoda-target"
+          /usr/bin/time -v rustup run "$RUST_TOOLCHAIN" cargo build \
+            --manifest-path "$CI_WORK/nanoda/Cargo.toml" \
+            --release --locked --jobs 1 2>&1 | tee "$CI_EVIDENCE/build-rust.log"
+          test -z "$(git -C "$CI_WORK/nanoda" status --porcelain --untracked-files=no)"
+
+      - name: Build original con-leche from locked source
+        run: |
+          set -euo pipefail
+          ulimit -c 0
+          cd "$CI_WORK/con-leche"
+          /usr/bin/time -v "$CI_WORK/$LEAN_DIR/bin/lake" --no-cache --no-ansi --fail-fast \
+            build con-leche 2>&1 | tee "$CI_EVIDENCE/build-lean.log"
+          test -z "$(git status --porcelain --untracked-files=no)"
+
+      - name: Record built binaries and check remaining disk space
+        run: |
+          set -euo pipefail
+          sha256sum "$CI_WORK/nanoda-target/release/nanoda_bin" \
+            "$CI_WORK/con-leche/.lake/build/bin/con-leche" > "$CI_EVIDENCE/binaries.sha256"
+          python3 - <<'PY'
+          import json, os, shutil
+          from pathlib import Path
+          source = json.loads(Path('证明正文/发布索引.json').read_text())
+          compressed = sum(item['bytes'] for item in source['exports'])
+          uncompressed = sum(item['uncompressed']['bytes'] for item in source['exports'])
+          required = compressed + uncompressed + 512 * 1024**2
+          free = shutil.disk_usage(os.environ['CI_WORK']).free
+          report = {'compressed_bytes': compressed, 'uncompressed_bytes': uncompressed,
+                    'required_free_bytes_with_margin': required, 'observed_free_bytes': free,
+                    'enough_disk': free >= required}
+          out = Path(os.environ['CI_EVIDENCE']) / 'disk-preflight.json'
+          out.write_text(json.dumps(report, indent=2) + '\n')
+          if not report['enough_disk']:
+              raise SystemExit('Insufficient free disk for locked corpus; no checker verdict')
+          PY
+          {
+            free -h
+            df -h "$CI_WORK" "$GITHUB_WORKSPACE"
+          } > "$CI_EVIDENCE/runner-before-replay.txt" 2>&1
+
+      - name: Check the entire corpus with both original checkers
+        run: |
+          set -euo pipefail
+          ulimit -c 0
+          python3 tools/replay_full_corpus.py \
+            --nanoda "$CI_WORK/nanoda-target/release/nanoda_bin" \
+            --con-leche "$CI_WORK/con-leche/.lake/build/bin/con-leche" \
+            --work "$CI_WORK/corpus" \
+            --out "$CI_EVIDENCE/replay" 2>&1 | tee "$CI_EVIDENCE/replay.log"
+
+      - name: Summarize complete or partial results
+        if: always()
+        run: |
+          mkdir -p "$CI_EVIDENCE"
+          {
+            date --utc --iso-8601=seconds
+            free -h
+            df -h "$RUNNER_TEMP" "$GITHUB_WORKSPACE"
+          } > "$CI_EVIDENCE/runner-after.txt" 2>&1
+          python3 - <<'PY'
+          import json, os
+          from pathlib import Path
+          report = Path(os.environ['CI_EVIDENCE']) / 'replay/results.json'
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('## Complete proof corpus: original checkers\n\n')
+              if report.is_file():
+                  try:
+                      data = json.loads(report.read_text())
+                  except (OSError, ValueError) as error:
+                      summary.write(f'Unable to read replay receipt: {error}\n\n')
+                  else:
+                      summary.write(f"Completed: {data.get('completed', False)}; "
+                                    f"both accepted: {data.get('all_accepted', False)}.\n\n")
+                      if data.get('setup_error'):
+                          summary.write(f"Setup failed: {data['setup_error']}\n\n")
+                      summary.write('| Checker | Status | Exit | Seconds |\n|---|---|---:|---:|\n')
+                      for result in data.get('results', []):
+                          summary.write(f"| {result.get('engine')} | {result.get('status')} | "
+                                        f"{result.get('exit_code')} | {result.get('elapsed_seconds')} |\n")
+                      summary.write('\n')
+              else:
+                  summary.write('Build/setup did not reach full replay. This is not a mathematical verdict.\n\n')
+              summary.write('con-leche checks the solution and compares five challenge targets; '
+                            'nanoda independently checks the complete solution. '
+                            'These are original checker results, not DaoCode full-proof verification.\n')
+          PY
+
+      - name: Preserve only small evidence files
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: checker-full-corpus-linux-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ci-full-corpus-evidence/**/*.json
+            ci-full-corpus-evidence/**/*.jsonl
+            ci-full-corpus-evidence/**/*.log
+            ci-full-corpus-evidence/**/*.txt
+            ci-full-corpus-evidence/**/*.sha256
+          if-no-files-found: error
+          retention-days: 14
