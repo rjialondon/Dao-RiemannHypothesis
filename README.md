@@ -10,6 +10,10 @@ This repository starts with a reproducible upstream-checker baseline for a futur
 
 ## Base：2026-12-04
 
+固定对照保留在 [`baseline` 分支](https://github.com/rjialondon/Dao-RiemannHypothesis/tree/baseline)，`main` 用于后续开发。两者从同一基线分出，主支的新提交不会自动改变基线分支，后续不将主支日常改动合回基线。
+
+此分支基于已通过云端核验的 `081ca92`，只调整 Actions 触发方式和说明；源码锁、五题输入、预期与复跑器保持原样。原始标签 `base-2026-12-04` 继续保留。
+
 | 输入 | Rust / nanoda | Lean / con-leche |
 |---|---|---|
 | 正确恒等证明 `∀ p : Prop, p → p` | 接受，退出 0 | 接受，退出 0 |
@@ -47,7 +51,7 @@ python3 tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-leche /path/
 
 ## 云端持续复验
 
-[GitHub Actions](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-baseline.yml) 在推送 `main`、提交 PR 或手动触发时，从锁定源码构建两器，再跑五题、十次检查。Ubuntu 24.04 x86_64 使用 Rust 1.98.1 与摘要核对过的 Lean 4.36.0；每轮保存构建日志、工具版本和测试回单，保留 14 天。
+[GitHub Actions](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-baseline.yml) 仅在手动触发时，从锁定源码构建两器，再跑五题、十次检查。Ubuntu 24.04 x86_64 使用 Rust 1.98.1 与摘要核对过的 Lean 4.36.0；每轮保存构建日志、工具版本和测试回单，保留 14 天。
 
 云端结果单独保存，不覆盖 `base-2026-12-04` 的 Mac 实测。工作流绿色表示这十次退出码与诊断符合基线，未增加题目覆盖范围。
 

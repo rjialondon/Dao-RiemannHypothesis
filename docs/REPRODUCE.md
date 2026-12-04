@@ -65,7 +65,9 @@ Rust 使用空公理许可表、`unsafe_permit_all_axioms=false`、`unpermitted_
 
 ## 5. GitHub Actions 云端构建
 
-工作流为 [checker-baseline.yml](../.github/workflows/checker-baseline.yml)，支持 `main` 推送、PR 和手动触发。进入仓库 **Actions → Upstream checker baseline → Run workflow** 可手动复验。
+工作流为 [checker-baseline.yml](../.github/workflows/checker-baseline.yml)，只保留手动触发，不随提交或 PR 自动运行。进入仓库 **Actions → Upstream checker baseline → Run workflow**，选择 `baseline` 可复验固定基线，选择 `main` 可复验主支当前状态。
+
+`baseline` 独立保留本轮对照，`main` 继续开发；主支提交不会自动同步到基线。基线题目、预期、源码版本锁和复跑器与云端已验证的 `081ca92` 相同，本次只改触发方式和说明。
 
 每轮在 Ubuntu 24.04 x86_64 的新环境中：
 
@@ -73,7 +75,7 @@ Rust 使用空公理许可表、`unsafe_permit_all_axioms=false`、`unpermitted_
 2. 用 rustup 安装明确版本 `1.98.1-x86_64-unknown-linux-gnu`；下载官方 Lean 4.36.0 Linux 压缩包，核对 SHA256 后解包。
 3. 依次从源码编译 nanoda、con-leche，仅构建检查器目标，核对受版本管理的源码没有改动。不会把工具链内附的成品 con-leche 当成本次构建结果。
 4. 调用同一复跑器，输入摘要、严格配置、退出码、关键诊断均不放宽；总工作流限时 30 分钟，单案仍限时 30 秒。
-5. 无论成功失败，都尝试上传现有日志与回单，命名 `checker-baseline-linux-运行号-尝试号`，保留 14 天。未完成的构建不能算作十题通过。
+5. 无论成功失败，都尝试上传现有日志与回单，命名 `checker-baseline-linux-运行号-尝试号`，保留 14 天。未完成的构建不能算作十次检查符合预期。
 
 下载该轮 artifact 后查看 `replay/results.json`：要求 `completed=true`、`all_expected=true`、共 10 条结果。其余包括 `runner.txt`、`toolchain-versions.txt`、`source-commits.txt`、原版本锁、安装/构建日志、每题原始输出及可执行文件哈希。这里只上传小证据，不上传编译器、二进制、完整源码或缓存。
 
