@@ -1,0 +1,58 @@
+[
+  {
+    "name": "sparse-expression-id",
+    "engine": "rust",
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7). Back-refs must be continuous.\n"
+  },
+  {
+    "name": "sparse-expression-id",
+    "engine": "lean",
+    "exit_code": 0,
+    "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+    "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 12 records, busy 0.001s (95.4%)\n"
+  },
+  {
+    "name": "sparse-name-id",
+    "engine": "rust",
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "Declined: Name back-reference mismatch, expected In(1), found In(4). Back-refs must be continuous.\n"
+  },
+  {
+    "name": "sparse-name-id",
+    "engine": "lean",
+    "exit_code": 0,
+    "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+    "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.8%)\n"
+  },
+  {
+    "name": "duplicate-expression-different-id",
+    "engine": "rust",
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "Attempted to insert duplicate Expr; not supported by this checker\n"
+  },
+  {
+    "name": "duplicate-expression-different-id",
+    "engine": "lean",
+    "exit_code": 0,
+    "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+    "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.8%)\n"
+  },
+  {
+    "name": "duplicate-name-different-id",
+    "engine": "rust",
+    "exit_code": 2,
+    "stdout": "",
+    "stderr": "Attempted to insert duplicate Name; not supported by this checker\n"
+  },
+  {
+    "name": "duplicate-name-different-id",
+    "engine": "lean",
+    "exit_code": 0,
+    "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+    "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.8%)\n"
+  }
+]

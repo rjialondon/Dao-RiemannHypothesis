@@ -1,0 +1,12 @@
+{
+  "export_file_path": "<scratch>/\u72ec\u7acb\u8bd5\u5377/fixtures/21-theorem-non-proposition.jsonl",
+  "num_threads": 1,
+  "permitted_axioms": [],
+  "unpermitted_axiom_hard_error": true,
+  "unsafe_permit_all_axioms": false,
+  "nat_extension": false,
+  "string_extension": false,
+  "print_success_message": true,
+  "pp_to_stdout": true,
+  "print_axioms": true
+}

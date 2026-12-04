@@ -1,0 +1,739 @@
+{
+  "copied_at": "2026-12-04T14:17:20.352529+00:00",
+  "files": [
+    {
+      "source": "道码/不周宫2.0/古蜀草舍/升/四方鼎",
+      "dest": "toolchain/升/四方鼎",
+      "sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+      "bytes": 9015608
+    },
+    {
+      "source": "道码/不周宫2.0/古蜀草舍/升/四方鼎.印",
+      "dest": "toolchain/升/四方鼎.印",
+      "sha256": "c257b6e28a7572cc48052168897a15203482236cd25989625370c5fa55682508",
+      "bytes": 206
+    },
+    {
+      "source": "道码/不周宫2.0/古蜀草舍/升/刀器",
+      "dest": "toolchain/升/刀器",
+      "sha256": "0a56e2814f7241de252c2984a21c9fb4098fe538e73d859f0b12392449845da5",
+      "bytes": 1457056
+    },
+    {
+      "source": "道码/不周宫2.0/古蜀草舍/升/刀器.印",
+      "dest": "toolchain/升/刀器.印",
+      "sha256": "b8a9028cfdb89a6f50cd7d141963a75b1783da893019f50ade0c3e5c151c54a1",
+      "bytes": 138
+    },
+    {
+      "source": "道码/不周宫2.0/古蜀草舍/升/画皮器",
+      "dest": "toolchain/升/画皮器",
+      "sha256": "6e44041c50146c46990c59216e557ed3efdd568f72bd3bc67934af671bac9098",
+      "bytes": 748064
+    },
+    {
+      "source": "道码/不周宫2.0/古蜀草舍/升/画皮器.印",
+      "dest": "toolchain/升/画皮器.印",
+      "sha256": "7f77501a386f7a52b88bba52a172fc50a2335430ebd81d10c4d15093f452ce14",
+      "bytes": 138
+    },
+    {
+      "source": "道码/不周宫2.0/古蜀草舍/升/升运行时.o",
+      "dest": "toolchain/升/升运行时.o",
+      "sha256": "6a6f462988b3a55fb32de1ea57d3c5a2156e03f0e3bf66184e0ce63ef8666ff3",
+      "bytes": 726936
+    },
+    {
+      "source": "道码/不周宫2.0/古蜀草舍/升/藕丝",
+      "dest": "toolchain/升/藕丝",
+      "sha256": "46dbfa903b8bf1d7c36200de2809fdef555dda66d7ad1dbae5de61946b5fa7ce",
+      "bytes": 51816
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/三二编.o",
+      "dest": "toolchain/药包/习坎卦/三二编.o",
+      "sha256": "fe67206aa5df06750837c2a8c38654de7094f615c0869b5207d498a502dcaa53",
+      "bytes": 45128
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/三二解.o",
+      "dest": "toolchain/药包/习坎卦/三二解.o",
+      "sha256": "ee38558f6acedb667b2936770589c797ff19e12565b53035b2c027d7ccf52afb",
+      "bytes": 79392
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/六四编.o",
+      "dest": "toolchain/药包/习坎卦/六四编.o",
+      "sha256": "6765abf751fc11b9d0816db3ad44f6487ea850c9606fda87da179ac939130650",
+      "bytes": 64184
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/六四解.o",
+      "dest": "toolchain/药包/习坎卦/六四解.o",
+      "sha256": "f3a5940f043e15794bbcf9f12e5406f4d3fc89589494c7a6eae779de68674370",
+      "bytes": 34600
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/摘要.o",
+      "dest": "toolchain/药包/习坎卦/摘要.o",
+      "sha256": "e76c0949500f1f4b37645d6288322d3bd8e1776da3938db194627befd35d08d8",
+      "bytes": 193064
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/生时标.o",
+      "dest": "toolchain/药包/习坎卦/生时标.o",
+      "sha256": "7bbc9ec77abff0ab417180b64eb2a9bb75c19e74be4c9f894304acea08764c59",
+      "bytes": 47512
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/生标识.o",
+      "dest": "toolchain/药包/习坎卦/生标识.o",
+      "sha256": "2db83882c00076bfb704a1bda45455653d01cf2fbc7931e3cb3f7723c199be14",
+      "bytes": 40096
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/签摘要.o",
+      "dest": "toolchain/药包/习坎卦/签摘要.o",
+      "sha256": "b09db14db6d9bfec39eb1f36480ca334bd03fd342aa15c09de9763511ee63882",
+      "bytes": 216480
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/网址编.o",
+      "dest": "toolchain/药包/习坎卦/网址编.o",
+      "sha256": "60ad2f6b2605d855f66328fec9bb95e0b129d67560a26f86c37b31099c8bd88f",
+      "bytes": 40944
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/习坎卦/网址解.o",
+      "dest": "toolchain/药包/习坎卦/网址解.o",
+      "sha256": "d7b44962613948675fa20068e96634268b7bd3ad211a97a5c67c72af4e3f4732",
+      "bytes": 55936
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/地天泰卦/劈行.o",
+      "dest": "toolchain/药包/地天泰卦/劈行.o",
+      "sha256": "b179647da4441c920781e4b0833fe2571cfd2152484ef51317664335b2c83aaa",
+      "bytes": 78744
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/地天泰卦/汇.o",
+      "dest": "toolchain/药包/地天泰卦/汇.o",
+      "sha256": "31e297f8755030eb1cfb9393aeaf86c49be0e47aff593a973b10aaaed7a01cc5",
+      "bytes": 84384
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/坤为地卦/存配.o",
+      "dest": "toolchain/药包/坤为地卦/存配.o",
+      "sha256": "2c1b58cd2b730f0bd11e24eaa9bb367e46f4470c3fd924a87618365361b4ffcf",
+      "bytes": 68208
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/坤为地卦/载配.o",
+      "dest": "toolchain/药包/坤为地卦/载配.o",
+      "sha256": "87821d57ad27a9ad0073dc51c598b430be37d80ad0f59e46f127bf0d77ea5b10",
+      "bytes": 119640
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山火贲卦/序列化.o",
+      "dest": "toolchain/药包/山火贲卦/序列化.o",
+      "sha256": "31ebfb32895f99b145b943a652b25a457a9c421c5b437502771488495d23ee0c",
+      "bytes": 75224
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山火贲卦/查.o",
+      "dest": "toolchain/药包/山火贲卦/查.o",
+      "sha256": "56dee7f85fbeeb4766df6bfd7c1782510f4ca30f89246c029ec16a70426775fc",
+      "bytes": 446760
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山火贲卦/转简.o",
+      "dest": "toolchain/药包/山火贲卦/转简.o",
+      "sha256": "2878a50597a8b9f58856b3269304b78861d5df875960da0e9b3f779c6c926ccd",
+      "bytes": 89232
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山火贲卦/转繁.o",
+      "dest": "toolchain/药包/山火贲卦/转繁.o",
+      "sha256": "5a3bc591a88ab0f68d6bebc28c72d78e916038738328e6eba5585c3972389ff6",
+      "bytes": 89168
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山火贲卦/近.o",
+      "dest": "toolchain/药包/山火贲卦/近.o",
+      "sha256": "b4cd3ed73762c84bb36369b33c6395811f180e3870d812c6736b2be78eeba083",
+      "bytes": 311872
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山雷颐卦/串转整.o",
+      "dest": "toolchain/药包/山雷颐卦/串转整.o",
+      "sha256": "0889bc6753590bd7dbb765b4928e866d91ebfca9438d362fe4b395e3a598e0aa",
+      "bytes": 87936
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山雷颐卦/整转串.o",
+      "dest": "toolchain/药包/山雷颐卦/整转串.o",
+      "sha256": "1ee2587b560df4e16799e9d5308e3e310f5e13f9c6f2a0739a9896cffb1f3208",
+      "bytes": 65472
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山雷颐卦/最大公因.o",
+      "dest": "toolchain/药包/山雷颐卦/最大公因.o",
+      "sha256": "0d7ea1a494cdd6b364a0611a50160ead8e6358d0b751e87dcee6cd7513373200",
+      "bytes": 29192
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山雷颐卦/线性插值.o",
+      "dest": "toolchain/药包/山雷颐卦/线性插值.o",
+      "sha256": "2ea8359425dc42c012abf0f43f1f8b33a21180fec1418bc37a5e9a68b98a3f54",
+      "bytes": 8552
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/山雷颐卦/阶乘.o",
+      "dest": "toolchain/药包/山雷颐卦/阶乘.o",
+      "sha256": "74f54a8e3a69dafe2acded34a8783f0a2c108b06e8a813fdaa1290eb8c4b9cd9",
+      "bytes": 17656
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/巽为风卦/去空.o",
+      "dest": "toolchain/药包/巽为风卦/去空.o",
+      "sha256": "3a2fcb9fff1982ad9544506db8735c3714d2447189d57e385749b1e66a65952a",
+      "bytes": 21800
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/巽为风卦/展.o",
+      "dest": "toolchain/药包/巽为风卦/展.o",
+      "sha256": "b371afd06850298f29e6bc96d38e2f8a1121aa6e9ec6420c7eea64d32f7570ef",
+      "bytes": 44200
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/巽为风卦/截.o",
+      "dest": "toolchain/药包/巽为风卦/截.o",
+      "sha256": "f968acdd95db1fdabee382065a4023ee27c77c490d6ba5fddadeb34d6106220c",
+      "bytes": 49776
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/巽为风卦/打标.o",
+      "dest": "toolchain/药包/巽为风卦/打标.o",
+      "sha256": "01409cf22f6e50ee646066c47d56b3a99796c3e98981f786818321dc132bf8d2",
+      "bytes": 33048
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/巽为风卦/步截.o",
+      "dest": "toolchain/药包/巽为风卦/步截.o",
+      "sha256": "0e9858d2eb020c0bcb583977cd0a07a29ea83d0d16f0d2541ee0f8dd6e0c4655",
+      "bytes": 63816
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/巽为风卦/跳.o",
+      "dest": "toolchain/药包/巽为风卦/跳.o",
+      "sha256": "1e1383bf34f00d483ef1388fc9ca8a772563b2cca157603d48d9a7f2ca7197c6",
+      "bytes": 39168
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/巽为风卦/连.o",
+      "dest": "toolchain/药包/巽为风卦/连.o",
+      "sha256": "0ec0e7e051c7c266979696f1501b92318fa26e6dcdc652f6c130c8136a1c8767",
+      "bytes": 7336
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/水雷屯卦/可变编.o",
+      "dest": "toolchain/药包/水雷屯卦/可变编.o",
+      "sha256": "1cbdb2dc6d7e19c7acc215afc3eb437683335051e406e98b879de684a69a6863",
+      "bytes": 20040
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/水雷屯卦/可变解.o",
+      "dest": "toolchain/药包/水雷屯卦/可变解.o",
+      "sha256": "6a92547d61addd578cc636f03db035573babcdf9984e57e19a025a3a017e3ba2",
+      "bytes": 31120
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/水雷屯卦/字节置.o",
+      "dest": "toolchain/药包/水雷屯卦/字节置.o",
+      "sha256": "6f7a43e5bdd92e7630bc0b4dfac6aa93c43f2ca8f0788f9648a3a3315ca703c3",
+      "bytes": 55200
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/水雷屯卦/字节转串.o",
+      "dest": "toolchain/药包/水雷屯卦/字节转串.o",
+      "sha256": "34e1d3186a19386f264a745fec474199beb2b3781483e0c0c70d4b282e1ed9a9",
+      "bytes": 21960
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/水雷屯卦/打包.o",
+      "dest": "toolchain/药包/水雷屯卦/打包.o",
+      "sha256": "8b633709861eac233386c8969674ab1165d1f351a6946074a4020407ce1bfb6a",
+      "bytes": 237872
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/水雷屯卦/解包.o",
+      "dest": "toolchain/药包/水雷屯卦/解包.o",
+      "sha256": "12378bfd5b0b56f1984b91480a33e649c48b25e437313ab12603489193c06737",
+      "bytes": 160696
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/水雷屯卦/零填.o",
+      "dest": "toolchain/药包/水雷屯卦/零填.o",
+      "sha256": "a90b05ba0fb25b17823d3c3935ad51d2502ffb40c62f4d1da180844e51f08b9a",
+      "bytes": 27488
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/泽天夬卦/浮比.o",
+      "dest": "toolchain/药包/泽天夬卦/浮比.o",
+      "sha256": "e665b9ba6f92571c1b903a281e4b7c0b848c4bbf11a18006079b791eae30b4b8",
+      "bytes": 249560
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火地晋卦/列目录.o",
+      "dest": "toolchain/药包/火地晋卦/列目录.o",
+      "sha256": "2abf0c9e69de51743dd5bf2df2a5b3cd99adb782299b5f98b4cda44b31c63645",
+      "bytes": 78024
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火地晋卦/列目录·全路径.o",
+      "dest": "toolchain/药包/火地晋卦/列目录·全路径.o",
+      "sha256": "a88f2d423e69a5bd2b9272f6d6a12fe6b9204049cd2b060087d9f9162ffa1199",
+      "bytes": 86240
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火地晋卦/删除.o",
+      "dest": "toolchain/药包/火地晋卦/删除.o",
+      "sha256": "12b87b0ec4160bcdc30490b66e38cde6fb49f32c77e74d3c0cb67ef90e09a8b3",
+      "bytes": 70360
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火地晋卦/建目录.o",
+      "dest": "toolchain/药包/火地晋卦/建目录.o",
+      "sha256": "551c97505bcddfd5f48e661b2443dd687129529f0321cadbe1657b948cc3ea7a",
+      "bytes": 70096
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火天大有卦/含筛.o",
+      "dest": "toolchain/药包/火天大有卦/含筛.o",
+      "sha256": "09f4ebdfbb171ea9d94d2c408472aa8c16674986021cd981a8b3c6a477ae3097",
+      "bytes": 69520
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火天大有卦/均值.o",
+      "dest": "toolchain/药包/火天大有卦/均值.o",
+      "sha256": "4bf219c9c5f28d7573941d90d7f659ab0bc658cfa84de259fb5781b2dd2bf251",
+      "bytes": 171800
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火天大有卦/总.o",
+      "dest": "toolchain/药包/火天大有卦/总.o",
+      "sha256": "17894fd25d2da1aaf76925c16f1444cacadff36d6bb608ce0f8fc4b0f7e5c467",
+      "bytes": 85464
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火天大有卦/极大.o",
+      "dest": "toolchain/药包/火天大有卦/极大.o",
+      "sha256": "5994e01ac5dea318a89389828795957e607501d6d91e2e31b8fb75e2f96b3ae1",
+      "bytes": 78832
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火天大有卦/极小.o",
+      "dest": "toolchain/药包/火天大有卦/极小.o",
+      "sha256": "f5eea261b2a3dca59cad17f32e85abc8e4cc344268a8a43febecc478ef60db61",
+      "bytes": 78832
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火天大有卦/积.o",
+      "dest": "toolchain/药包/火天大有卦/积.o",
+      "sha256": "b9297b39035029bd0c480a10a95e2a3092abbb6b7d21be946422c1b68c110643",
+      "bytes": 121072
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火天大有卦/等筛.o",
+      "dest": "toolchain/药包/火天大有卦/等筛.o",
+      "sha256": "945274a4267c91d12a23cb04df2df9c646bd5373aad09710c46bbed33c8ced2b",
+      "bytes": 68768
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火雷噬嗑卦/分词.o",
+      "dest": "toolchain/药包/火雷噬嗑卦/分词.o",
+      "sha256": "f1d45c6109840f43d0d6dbc96862933583c21f0b200c9e4ca37998b25e73a0b0",
+      "bytes": 178600
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火雷噬嗑卦/匹配.o",
+      "dest": "toolchain/药包/火雷噬嗑卦/匹配.o",
+      "sha256": "3be96bca7082833c6c08dd11323b0eb8211e044c10bf7810da69104cfcf8308b",
+      "bytes": 2018264
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火雷噬嗑卦/字词句数.o",
+      "dest": "toolchain/药包/火雷噬嗑卦/字词句数.o",
+      "sha256": "113df22d2adf53f46dd1421bccc275983a6378c67773c219da26a1243742d8c1",
+      "bytes": 189536
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火雷噬嗑卦/搜寻.o",
+      "dest": "toolchain/药包/火雷噬嗑卦/搜寻.o",
+      "sha256": "419d7aae401282cb06377225f90b68df73c6f5f7a638f5685eac2e47bbbe01af",
+      "bytes": 2039720
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火雷噬嗑卦/断句.o",
+      "dest": "toolchain/药包/火雷噬嗑卦/断句.o",
+      "sha256": "f8884ebf1f94a564d4c3a0703ad8b5130e894412376747b6a8c74d159643d120",
+      "bytes": 144072
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火雷噬嗑卦/替换.o",
+      "dest": "toolchain/药包/火雷噬嗑卦/替换.o",
+      "sha256": "0731ae3b81ada54b5dac850262f6f0c3eddfddf3a21734dbc6b3a56b36729fb9",
+      "bytes": 2097944
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/二进.o",
+      "dest": "toolchain/药包/火风鼎卦/二进.o",
+      "sha256": "70cc67ea15f64358b238dddc226a84ec25579641524b6c8bc81f378a92ece928",
+      "bytes": 31936
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/八进.o",
+      "dest": "toolchain/药包/火风鼎卦/八进.o",
+      "sha256": "977465b0a584a5e4f7267002305131635788c1e90b4a4d4dee6569fbbf6f034f",
+      "bytes": 24040
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/十六进.o",
+      "dest": "toolchain/药包/火风鼎卦/十六进.o",
+      "sha256": "89902278e0acc46dc14b8d8fb1d1b9e7c64df6c1038eadf7114603206809f405",
+      "bytes": 24040
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/字节合.o",
+      "dest": "toolchain/药包/火风鼎卦/字节合.o",
+      "sha256": "dbddd52a4fc29bd4742bcb1fef816cd1f025d7ec3b7f442802825bd472040363",
+      "bytes": 39144
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/字节大端.o",
+      "dest": "toolchain/药包/火风鼎卦/字节大端.o",
+      "sha256": "02d36f4786d283a048e64dd0c1c6b93b014f59c2f3e3a2ebe6070e822efd9540",
+      "bytes": 37152
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/字节小端.o",
+      "dest": "toolchain/药包/火风鼎卦/字节小端.o",
+      "sha256": "78fcb6b7bd0b8dfcc313f7a7b2038a4c2bfed60e3dfb0b7a152b160bc27650f9",
+      "bytes": 36592
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/字节序反转.o",
+      "dest": "toolchain/药包/火风鼎卦/字节序反转.o",
+      "sha256": "58cfe93350d37627cbe28aa2340f545377d31937340ebc394ef09f93309bcc4c",
+      "bytes": 32936
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/字节浮点.o",
+      "dest": "toolchain/药包/火风鼎卦/字节浮点.o",
+      "sha256": "0ee17950945b2b3f2a1b8ec098fb35b60177a476a24c6e3bb1d3aa809ab10951",
+      "bytes": 61296
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/浮点字节.o",
+      "dest": "toolchain/药包/火风鼎卦/浮点字节.o",
+      "sha256": "299408f3814912402feae67e8bcbf5ddc5fc09be6bb88a8eeb6be0dbc4be7a7a",
+      "bytes": 108056
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/解二进.o",
+      "dest": "toolchain/药包/火风鼎卦/解二进.o",
+      "sha256": "6c5c94e7dc584337148fb1beac4eadb4246136d4be07857ec71f0b241d912fff",
+      "bytes": 43696
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/解八进.o",
+      "dest": "toolchain/药包/火风鼎卦/解八进.o",
+      "sha256": "f929f0ba68e7ad62da604003c34b3f931f8cd39bd4c22d43b57c4edf1eb4de01",
+      "bytes": 43696
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/火风鼎卦/解十六进.o",
+      "dest": "toolchain/药包/火风鼎卦/解十六进.o",
+      "sha256": "80d1e5a5f78e8cc8a8b21ce2cf418e8a7911d70d875d38d54063b0e5e8037d17",
+      "bytes": 43696
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/离为火卦/字元数.o",
+      "dest": "toolchain/药包/离为火卦/字元数.o",
+      "sha256": "ed3a9fd691d9cfcf3d37f5e4890ccd466d4931b0c82643be7be205ee5661d692",
+      "bytes": 52648
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/离为火卦/截.o",
+      "dest": "toolchain/药包/离为火卦/截.o",
+      "sha256": "7e82cdb7b2bf11bbf360561be1b028295c45800ab712d400cdc044d07da9dfdd",
+      "bytes": 96344
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/离为火卦/所在.o",
+      "dest": "toolchain/药包/离为火卦/所在.o",
+      "sha256": "92cad0945c0e651d9808734593e65e8e55dfeba7e86d73f4a6a0672c4d643e47",
+      "bytes": 56872
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/离为火卦/解转义.o",
+      "dest": "toolchain/药包/离为火卦/解转义.o",
+      "sha256": "85b0fec75e03b8b2bf37501b3d695b83df58ec49b0dc63f2f46aeb94dbcf0f38",
+      "bytes": 202920
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/离为火卦/首字节.o",
+      "dest": "toolchain/药包/离为火卦/首字节.o",
+      "sha256": "76f7c3550799ffe41a9cf3bae409426288ce96e8bfa314a5c593207f1014ca90",
+      "bytes": 63336
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/艮为山卦/刻石记录.o",
+      "dest": "toolchain/药包/艮为山卦/刻石记录.o",
+      "sha256": "cbfd96cebc34df85cb67024025777b28c9f8802496434a7e735121ebfb7d7d76",
+      "bytes": 76536
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/艮为山卦/记忆写.o",
+      "dest": "toolchain/药包/艮为山卦/记忆写.o",
+      "sha256": "ab4c6ad4b767acb4d48f263433de8eed578cc854caf7be9b4f010d0ec063dbd7",
+      "bytes": 65104
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/艮为山卦/记忆删.o",
+      "dest": "toolchain/药包/艮为山卦/记忆删.o",
+      "sha256": "04f073a08bcec892fb69e54a7cf95b5dd5726e4ff45131a1bee6c552ee529800",
+      "bytes": 62704
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/艮为山卦/记忆存.o",
+      "dest": "toolchain/药包/艮为山卦/记忆存.o",
+      "sha256": "51173194a7ef84118730967841701b18731459d4ca95e44b60fe6122a008b1a9",
+      "bytes": 2208
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/艮为山卦/记忆有.o",
+      "dest": "toolchain/药包/艮为山卦/记忆有.o",
+      "sha256": "07be9b0e0d79d71e0d29b20d6847310932cd9adaecd28a6850479f5dd5634d6a",
+      "bytes": 62624
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/艮为山卦/记忆读.o",
+      "dest": "toolchain/药包/艮为山卦/记忆读.o",
+      "sha256": "f0916b6c593c8466e0df9528b442a325cdc8c59363d1bdff02e951c44320be81",
+      "bytes": 65320
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/艮为山卦/记忆载.o",
+      "dest": "toolchain/药包/艮为山卦/记忆载.o",
+      "sha256": "c2cf375f57348ae3df6a4674120da8f4dce68049cb608adac3481ef39b361711",
+      "bytes": 2208
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/成表.o",
+      "dest": "toolchain/药包/雷水解卦/成表.o",
+      "sha256": "58198d54b456945906c9b126b128e784a2f0200dbcbb24cf07d6633bc740827a",
+      "bytes": 89720
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/解余.o",
+      "dest": "toolchain/药包/雷水解卦/解余.o",
+      "sha256": "afae87374a0dd981f89ab653356bbfbc796c5d6f5d803355332c7e099e9e0508",
+      "bytes": 94280
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/解分.o",
+      "dest": "toolchain/药包/雷水解卦/解分.o",
+      "sha256": "404422039b3994fd3c243f30b716c6770c6cfdd181f2d2b3b61efa700378128c",
+      "bytes": 51400
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/解参.o",
+      "dest": "toolchain/药包/雷水解卦/解参.o",
+      "sha256": "9eeb7ac258c25eb9f652c75055e2ef2a7cf632c04d978f78a4b9107fdebda850",
+      "bytes": 83872
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/解头.o",
+      "dest": "toolchain/药包/雷水解卦/解头.o",
+      "sha256": "6534afbb197464dc3d930b5084e343890bcc8df676fdad070852cd8dc2fa77df",
+      "bytes": 54768
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/解行.o",
+      "dest": "toolchain/药包/雷水解卦/解行.o",
+      "sha256": "abc75cebc2ca3e29666ae9b1b2d8d8c58fc1719200826b0dc85df10b861131f0",
+      "bytes": 93696
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/解表.o",
+      "dest": "toolchain/药包/雷水解卦/解表.o",
+      "sha256": "7b09224ab59d5e12d5f26912556a88e2f4c3c6f2c85e3b390f9410b71d290268",
+      "bytes": 131352
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/解请.o",
+      "dest": "toolchain/药包/雷水解卦/解请.o",
+      "sha256": "22053e37e21ea435349db9d18a534ffb42366cb6d8e2c0b0ef8a6dcb3d2a5968",
+      "bytes": 96136
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/解诸参.o",
+      "dest": "toolchain/药包/雷水解卦/解诸参.o",
+      "sha256": "086ce899a62bfb5ec91bdd766a7d3dccb688f8b48080b901ebceb181b16ed3a2",
+      "bytes": 79416
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/雷水解卦/解路.o",
+      "dest": "toolchain/药包/雷水解卦/解路.o",
+      "sha256": "cca3237b514769a8edc7fd5686b2a7e7abd7a3231e1d9fd4f705d0cbe7aea5e4",
+      "bytes": 42840
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风山渐卦/斐.o",
+      "dest": "toolchain/药包/风山渐卦/斐.o",
+      "sha256": "0c8fa5d330bc05703b75bd116241ed9aaa53631f13c0d59f3791955a9cb27298",
+      "bytes": 38504
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风山渐卦/步.o",
+      "dest": "toolchain/药包/风山渐卦/步.o",
+      "sha256": "b15e0d3be4d297e29f483c78a4b982731e47fec0b61dbaaf5bd61e81f7514815",
+      "bytes": 33304
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风山渐卦/等差.o",
+      "dest": "toolchain/药包/风山渐卦/等差.o",
+      "sha256": "6b474a01398077e3f966d11c235aaa95bfdb38e47f68e09ed1f72e06709f1de0",
+      "bytes": 98032
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风山渐卦/等比.o",
+      "dest": "toolchain/药包/风山渐卦/等比.o",
+      "sha256": "1cad3a5762e85ebe27988cca2cf68bac9ddba00868f974097a0cc9bd9516d5ae",
+      "bytes": 95704
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风山渐卦/素数.o",
+      "dest": "toolchain/药包/风山渐卦/素数.o",
+      "sha256": "0e524f661b55779bedbb284bca1caedb9a29505156a8abe335f2a39ef1910e97",
+      "bytes": 34936
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风山渐卦/累加.o",
+      "dest": "toolchain/药包/风山渐卦/累加.o",
+      "sha256": "7302fa6a4ceac8071b6591f3b4da165761bea1368a15ecdfab2e6fd0314dc03f",
+      "bytes": 103424
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风山渐卦/转.o",
+      "dest": "toolchain/药包/风山渐卦/转.o",
+      "sha256": "9f3c6ed1c8d8c56d0f1d07ccf7cd2a9b888a6e3763fdcc884ed91da0b6d74ed4",
+      "bytes": 42408
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风山渐卦/轮.o",
+      "dest": "toolchain/药包/风山渐卦/轮.o",
+      "sha256": "36ce0bd298383c279d7813f1e6911c1baaa5643471c5383f21d9c85fca3ec481",
+      "bytes": 38520
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风山渐卦/重.o",
+      "dest": "toolchain/药包/风山渐卦/重.o",
+      "sha256": "5e9b3b64af90d91a75ee695371f72c22066e2c68c3d7b93469b77c9954d720d7",
+      "bytes": 26264
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风泽中孚卦/十六编.o",
+      "dest": "toolchain/药包/风泽中孚卦/十六编.o",
+      "sha256": "058165c0b2868d7847464881d6a96e4a039a9fcdb8963e2cecdc94b8963f1427",
+      "bytes": 26528
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风泽中孚卦/和校三二.o",
+      "dest": "toolchain/药包/风泽中孚卦/和校三二.o",
+      "sha256": "d2a37fa190a2976aa7742fa92f344773c232c4affc4fd928028ac667ab33fe0a",
+      "bytes": 26432
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风泽中孚卦/奇偶.o",
+      "dest": "toolchain/药包/风泽中孚卦/奇偶.o",
+      "sha256": "19f96ea7b8c924c9e7afe212a95a29eac1ef2a6b49cda7751a19b4f5d5e6dfd8",
+      "bytes": 22608
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风泽中孚卦/字节和.o",
+      "dest": "toolchain/药包/风泽中孚卦/字节和.o",
+      "sha256": "70aece71826ac24367092f11ce10b4e3853072b74b9b572dc5d7ffc5e3f4040e",
+      "bytes": 22168
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风泽中孚卦/异或和.o",
+      "dest": "toolchain/药包/风泽中孚卦/异或和.o",
+      "sha256": "4b6e9cbeabf96106a81a1c15fabda0f6716bfafb25e6d3277165990a5ce84e0b",
+      "bytes": 21424
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风泽中孚卦/校验.o",
+      "dest": "toolchain/药包/风泽中孚卦/校验.o",
+      "sha256": "31cadbc95d9c28483e4aefee295be57de5a6660054cce9e6b253ef671413cb83",
+      "bytes": 35472
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风泽中孚卦/环校三二.o",
+      "dest": "toolchain/药包/风泽中孚卦/环校三二.o",
+      "sha256": "dd84d9e87451e7789df634039b421a007cd3b4fa803626c7929db46b368f6c22",
+      "bytes": 25464
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风泽中孚卦/环校八.o",
+      "dest": "toolchain/药包/风泽中孚卦/环校八.o",
+      "sha256": "0c8a29005d20591da26aba793badb0f89518e7a04263b952a2fc17beb7bb47cd",
+      "bytes": 23864
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风泽中孚卦/环校十六.o",
+      "dest": "toolchain/药包/风泽中孚卦/环校十六.o",
+      "sha256": "141c240fac0fd66b43d49a4d85cbc46537f7bd19d1f0da3772b4aba79df32f22",
+      "bytes": 24496
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/风雷益卦/子集.o",
+      "dest": "toolchain/药包/风雷益卦/子集.o",
+      "sha256": "977a3c4fa97b229d36e30c43f444a014ca888cdeda70d25e9f5c89bcecda98b1",
+      "bytes": 86288
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/册.tsv",
+      "dest": "toolchain/药包/册.tsv",
+      "sha256": "023e90f683e6f3a36b8d5767f1c240bd060ed9b8f63a1df9b716e7d9de418221",
+      "bytes": 12276
+    },
+    {
+      "source": "道码/西院/药柴殿/药殿/四方鼎/殿册.tsv",
+      "dest": "toolchain/药包/殿册.tsv",
+      "sha256": "2784451dec8eb9c17b799a1839bbe6b0cab6d5316bb345952505ef0b9c7a389a",
+      "bytes": 27045
+    }
+  ],
+  "expected_table": "应有.tsv derived from all non-comment 殿册.tsv rows; no omission for missing libraries",
+  "expected_entries": 109,
+  "compile_env": {
+    "SIFANG_KU": "<toolchain>/药包/",
+    "SIFANG_SHENG": "1",
+    "DAOMA_CLANG": "<matching-clang>"
+  },
+  "generated_files": [
+    {
+      "dest": "toolchain/药包/应有.tsv",
+      "sha256": "96df80fc3edff6ee603d6defd741d9c358669af765dd8c7f249b1cf9e2fb1c0b",
+      "bytes": 2377,
+      "source": "由殿册109行在隔离副本生成"
+    }
+  ],
+  "clang": {
+    "path": "<matching-clang>",
+    "sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+    "version": "Homebrew clang version 22.1.8\nTarget: arm64-apple-darwin25.6.0\nThread model: posix"
+  }
+}

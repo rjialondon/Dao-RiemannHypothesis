@@ -1,0 +1,777 @@
+[
+  {
+    "name": "json-01",
+    "code": 0,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-02",
+    "code": 0,
+    "node": [
+      "bool",
+      1
+    ]
+  },
+  {
+    "name": "json-03",
+    "code": 0,
+    "node": [
+      "bool",
+      0
+    ]
+  },
+  {
+    "name": "json-04",
+    "code": 0,
+    "node": [
+      "number",
+      "0"
+    ]
+  },
+  {
+    "name": "json-05",
+    "code": 0,
+    "node": [
+      "number",
+      "-0"
+    ]
+  },
+  {
+    "name": "json-06",
+    "code": 0,
+    "node": [
+      "number",
+      "123"
+    ]
+  },
+  {
+    "name": "json-07",
+    "code": 0,
+    "node": [
+      "number",
+      "-123"
+    ]
+  },
+  {
+    "name": "json-08",
+    "code": 0,
+    "node": [
+      "number",
+      "0.0"
+    ]
+  },
+  {
+    "name": "json-09",
+    "code": 0,
+    "node": [
+      "number",
+      "1e0"
+    ]
+  },
+  {
+    "name": "json-10",
+    "code": 0,
+    "node": [
+      "number",
+      "1E+009"
+    ]
+  },
+  {
+    "name": "json-11",
+    "code": 0,
+    "node": [
+      "number",
+      "-1.3000e-2"
+    ]
+  },
+  {
+    "name": "json-12",
+    "code": 0,
+    "node": [
+      "number",
+      "1e9999999999999999999999999"
+    ]
+  },
+  {
+    "name": "json-13",
+    "code": 0,
+    "node": [
+      "number",
+      "999999999999999999999999999999999999"
+    ]
+  },
+  {
+    "name": "json-14",
+    "code": 0,
+    "node": [
+      "string",
+      ""
+    ]
+  },
+  {
+    "name": "json-15",
+    "code": 0,
+    "node": [
+      "string",
+      "普通中文😀"
+    ]
+  },
+  {
+    "name": "json-16",
+    "code": 0,
+    "node": [
+      "string",
+      "\"\\/\b\f\n\r\t"
+    ]
+  },
+  {
+    "name": "json-17",
+    "code": 0,
+    "node": [
+      "string",
+      "A中😀"
+    ]
+  },
+  {
+    "name": "json-18",
+    "code": 0,
+    "node": [
+      "string",
+      "\u0001\u001f"
+    ]
+  },
+  {
+    "name": "json-19",
+    "code": 0,
+    "node": [
+      "object",
+      {}
+    ]
+  },
+  {
+    "name": "json-20",
+    "code": 0,
+    "node": [
+      "array",
+      []
+    ]
+  },
+  {
+    "name": "json-21",
+    "code": 0,
+    "node": [
+      "array",
+      [
+        [
+          "object",
+          {}
+        ],
+        [
+          "array",
+          []
+        ],
+        [
+          "number",
+          "1"
+        ],
+        [
+          "string",
+          "x"
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "json-22",
+    "code": 0,
+    "node": [
+      "object",
+      {
+        "": [
+          "number",
+          "1"
+        ],
+        "a": [
+          "number",
+          "2"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "json-23",
+    "code": 0,
+    "node": [
+      "object",
+      {
+        "a": [
+          "bool",
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "name": "json-24",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-25",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-26",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-27",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-28",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-29",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-30",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-31",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-32",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-33",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-34",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-35",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-36",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-37",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-38",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-39",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-40",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-41",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-42",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-43",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-44",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-45",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-46",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-47",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-48",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-49",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-50",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-51",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-52",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-53",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-54",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-55",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-56",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-57",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-58",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-59",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-60",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-61",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-62",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-63",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-64",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-65",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-66",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-67",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-68",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-69",
+    "code": 4,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-70",
+    "code": 2,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-71",
+    "code": 0,
+    "node": [
+      "array",
+      [
+        [
+          "array",
+          [
+            [
+              "array",
+              [
+                [
+                  "array",
+                  [
+                    [
+                      "array",
+                      [
+                        [
+                          "array",
+                          [
+                            [
+                              "array",
+                              [
+                                [
+                                  "array",
+                                  [
+                                    [
+                                      "array",
+                                      [
+                                        [
+                                          "array",
+                                          [
+                                            [
+                                              "array",
+                                              [
+                                                [
+                                                  "array",
+                                                  [
+                                                    [
+                                                      "array",
+                                                      [
+                                                        [
+                                                          "array",
+                                                          [
+                                                            [
+                                                              "array",
+                                                              [
+                                                                [
+                                                                  "array",
+                                                                  [
+                                                                    [
+                                                                      "array",
+                                                                      [
+                                                                        [
+                                                                          "array",
+                                                                          [
+                                                                            [
+                                                                              "array",
+                                                                              [
+                                                                                [
+                                                                                  "array",
+                                                                                  [
+                                                                                    [
+                                                                                      "array",
+                                                                                      [
+                                                                                        [
+                                                                                          "array",
+                                                                                          [
+                                                                                            [
+                                                                                              "array",
+                                                                                              [
+                                                                                                [
+                                                                                                  "array",
+                                                                                                  [
+                                                                                                    [
+                                                                                                      "array",
+                                                                                                      [
+                                                                                                        [
+                                                                                                          "array",
+                                                                                                          [
+                                                                                                            [
+                                                                                                              "array",
+                                                                                                              [
+                                                                                                                [
+                                                                                                                  "array",
+                                                                                                                  [
+                                                                                                                    [
+                                                                                                                      "array",
+                                                                                                                      [
+                                                                                                                        [
+                                                                                                                          "array",
+                                                                                                                          [
+                                                                                                                            [
+                                                                                                                              "array",
+                                                                                                                              [
+                                                                                                                                [
+                                                                                                                                  "array",
+                                                                                                                                  [
+                                                                                                                                    [
+                                                                                                                                      "number",
+                                                                                                                                      "0"
+                                                                                                                                    ]
+                                                                                                                                  ]
+                                                                                                                                ]
+                                                                                                                              ]
+                                                                                                                            ]
+                                                                                                                          ]
+                                                                                                                        ]
+                                                                                                                      ]
+                                                                                                                    ]
+                                                                                                                  ]
+                                                                                                                ]
+                                                                                                              ]
+                                                                                                            ]
+                                                                                                          ]
+                                                                                                        ]
+                                                                                                      ]
+                                                                                                    ]
+                                                                                                  ]
+                                                                                                ]
+                                                                                              ]
+                                                                                            ]
+                                                                                          ]
+                                                                                        ]
+                                                                                      ]
+                                                                                    ]
+                                                                                  ]
+                                                                                ]
+                                                                              ]
+                                                                            ]
+                                                                          ]
+                                                                        ]
+                                                                      ]
+                                                                    ]
+                                                                  ]
+                                                                ]
+                                                              ]
+                                                            ]
+                                                          ]
+                                                        ]
+                                                      ]
+                                                    ]
+                                                  ]
+                                                ]
+                                              ]
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "json-72",
+    "code": 3,
+    "node": [
+      "null",
+      0
+    ]
+  },
+  {
+    "name": "json-73",
+    "code": 3,
+    "node": [
+      "null",
+      0
+    ]
+  }
+]

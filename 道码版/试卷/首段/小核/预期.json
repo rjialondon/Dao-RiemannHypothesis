@@ -1,0 +1,518 @@
+[
+  {
+    "name": "identity",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        0
+      ],
+      [
+        "pi",
+        [
+          "var",
+          0
+        ],
+        [
+          "var",
+          1
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "bad-sort-proof",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "wrong-variable-returned",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "polymorphic-type-identity",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        1
+      ],
+      [
+        "pi",
+        [
+          "var",
+          0
+        ],
+        [
+          "var",
+          1
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "three-binders-first",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        0
+      ],
+      [
+        "pi",
+        [
+          "var",
+          0
+        ],
+        [
+          "pi",
+          [
+            "var",
+            1
+          ],
+          [
+            "var",
+            2
+          ]
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "three-binders-second",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        0
+      ],
+      [
+        "pi",
+        [
+          "var",
+          0
+        ],
+        [
+          "pi",
+          [
+            "var",
+            1
+          ],
+          [
+            "var",
+            2
+          ]
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "three-binders-wrong-type",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "shift-open-function-domain",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        0
+      ],
+      [
+        "pi",
+        [
+          "pi",
+          [
+            "var",
+            0
+          ],
+          [
+            "var",
+            1
+          ]
+        ],
+        [
+          "pi",
+          [
+            "var",
+            1
+          ],
+          [
+            "var",
+            2
+          ]
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "shift-closed-function-domain",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "pi",
+        [
+          "sort",
+          0
+        ],
+        [
+          "pi",
+          [
+            "var",
+            0
+          ],
+          [
+            "var",
+            1
+          ]
+        ]
+      ],
+      [
+        "pi",
+        [
+          "sort",
+          0
+        ],
+        [
+          "pi",
+          [
+            "var",
+            0
+          ],
+          [
+            "var",
+            1
+          ]
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "prop-imax",
+    "code": 0,
+    "inferred": [
+      "sort",
+      0
+    ],
+    "arity": 3
+  },
+  {
+    "name": "pi-max-nonprop",
+    "code": 0,
+    "inferred": [
+      "sort",
+      2
+    ],
+    "arity": 3
+  },
+  {
+    "name": "sort-successor",
+    "code": 0,
+    "inferred": [
+      "sort",
+      2
+    ],
+    "arity": 3
+  },
+  {
+    "name": "sort-wrong-level",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "sort-upper-input",
+    "code": 0,
+    "inferred": [
+      "sort",
+      32
+    ],
+    "arity": 3
+  },
+  {
+    "name": "level-incomplete",
+    "code": 3,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "unbound",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "unbound-in-body",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "huge-unbound",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "declaration-is-term",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "domain-is-term",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "pi-body-is-term",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "negative-index",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "string-index",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "fraction-index",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "negative-level",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "string-level",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "empty-term",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "scalar-term",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "numeric-tag",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "missing-leaf-value",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "extra-leaf-value",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "missing-body",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "extra-body",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "unknown-app",
+    "code": 2,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "unknown-let",
+    "code": 2,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "unknown-const",
+    "code": 2,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "malformed-nested",
+    "code": 4,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "depth-incomplete",
+    "code": 3,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "total-nodes-incomplete",
+    "code": 3,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "shift-cutoff",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "var",
+        2
+      ],
+      [
+        "pi",
+        [
+          "var",
+          0
+        ],
+        [
+          "pi",
+          [
+            "var",
+            1
+          ],
+          [
+            "var",
+            5
+          ]
+        ]
+      ]
+    ],
+    "arity": 4,
+    "remaining_steps": 93
+  },
+  {
+    "name": "shift-lambda-cutoff",
+    "code": 0,
+    "inferred": [
+      "lam",
+      [
+        "var",
+        3
+      ],
+      [
+        "lam",
+        [
+          "var",
+          0
+        ],
+        [
+          "var",
+          5
+        ]
+      ]
+    ],
+    "arity": 4,
+    "remaining_steps": 95
+  },
+  {
+    "name": "step-incomplete",
+    "code": 3,
+    "inferred": null,
+    "arity": 4,
+    "remaining_steps": 0
+  },
+  {
+    "name": "nonprop-generic-witness",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        0
+      ],
+      [
+        "sort",
+        0
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "nonprop-witness",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "identity-theorem",
+    "code": 0,
+    "inferred": [
+      "pi",
+      [
+        "sort",
+        0
+      ],
+      [
+        "pi",
+        [
+          "var",
+          0
+        ],
+        [
+          "var",
+          1
+        ]
+      ]
+    ],
+    "arity": 3
+  },
+  {
+    "name": "bad-proof-theorem",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  },
+  {
+    "name": "sort-witness-not-theorem",
+    "code": 1,
+    "inferred": null,
+    "arity": 3
+  }
+]

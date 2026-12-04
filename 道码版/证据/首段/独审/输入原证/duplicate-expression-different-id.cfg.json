@@ -1,0 +1,1 @@
+{"export_file_path": "<scratch>/scratch/audit-input/duplicate-expression-different-id.jsonl", "num_threads": 1, "permitted_axioms": [], "unsafe_permit_all_axioms": false, "unpermitted_axiom_hard_error": true, "nat_extension": false, "string_extension": false, "print_success_message": true, "pp_to_stdout": true, "print_axioms": true}

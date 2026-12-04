@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "date": "2026-12-04",
+  "scope": "首段Sort0/BVar/Pi/Lambda；不是完整Lean内核或黎曼猜想证明",
+  "sources": {
+    "源码/核验/小核.dao": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6",
+    "源码/核验导出.dao": "2459cd23d7196e58c776113b805579acea2e610cdb353efa97d2a361522dccef",
+    "源码/表示/导出.dao": "4dda778568d724f5db0df4a244b3fbb5dae24bd9bb3f32fb64867133a5a75db7",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "file_matrix": {
+    "cases": 61,
+    "xianglu_passed": true,
+    "sifang_passed": true,
+    "stdout_pairs_equal": 61,
+    "distribution": {
+      "accepted": 12,
+      "invalid": 9,
+      "input-error": 24,
+      "incomplete": 6,
+      "unsupported": 8,
+      "policy-rejected": 2
+    },
+    "xianglu_receipt": "final-xianglu/回单.json",
+    "sifang_receipt": "final-sifang/回单.json"
+  },
+  "unit_matrix": {
+    "xianglu": {
+      "json": 119,
+      "kernel": 47,
+      "passed": 166,
+      "receipt": "小尺-香炉/回单.json"
+    },
+    "sifang": {
+      "json_passed": 119,
+      "kernel_executed": 0,
+      "kernel_pending": 47,
+      "kernel_status": "compile-budget-exhausted",
+      "compile_limit_seconds": 90,
+      "receipt": "小尺-四方/回单.json",
+      "compile_receipt": "编译/小尺编译回单.json"
+    },
+    "note": "四方小尺总回单passed=false为真实未完成；不得将47未运行算通过。首段业务同源核验器已编成并运行61题。"
+  },
+  "original_oracles": {
+    "theorem_cases": 21,
+    "executions": 42,
+    "all_as_expected": true,
+    "first20": "原器21题/results.json",
+    "extra": "原器21题/21-theorem-non-proposition.results.json"
+  },
+  "fixes": [
+    "thm必须为Prop门遗漏已补，21号反例固化",
+    "执行错误报告不再转抄含控制字的外部路径或异常"
+  ],
+  "known_dialect": "稀疏ID/重复内容不同ID：Rust拒，Lean与本实现收；重复ID及重复定理全名仍拒",
+  "reviews": [
+    "独审/核审阅.json",
+    "独审/输入审阅.json"
+  ],
+  "unimplemented": [
+    "App/Let/Const",
+    "一般Level及层参数",
+    "替换与归约",
+    "一般定义相等",
+    "归纳/投影/商类型",
+    "大型真实数学导出"
+  ],
+  "baseline_branch": "d45d59a1d6d21ec5a4e5b6409921c3d1b6b36942",
+  "actions": "manual-only; upstream baseline workflow unchanged"
+}

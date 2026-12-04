@@ -1,0 +1,40 @@
+{
+  "case": "21-theorem-non-proposition",
+  "fixture": "fixtures/21-theorem-non-proposition.jsonl",
+  "fixture_sha256": "0aaead206d9b9c8d4f3a7619f0be9944e8bc7b6a7f7be2518b33d46c81ada91c",
+  "statement": "forall p : Prop, Prop",
+  "value": "fun p : Prop => p",
+  "classification": "semantic-negative: theorem declaration has a type above Prop; both locked originals reject",
+  "originals": {
+    "rust": {
+      "command": [
+        "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+        "<scratch>/独立试卷/原器对照原证/21-theorem-non-proposition.config.json"
+      ],
+      "exit_code": 101,
+      "elapsed_seconds": 0.006695208139717579,
+      "stdout": "21-theorem-non-proposition.rust.stdout.txt",
+      "stderr": "21-theorem-non-proposition.rust.stderr.txt",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "dcd2190d4e20d0c2840b2bdf97b5b28f27de0fb1c1dfaf5486250362d12418de",
+      "binary_sha256": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0"
+    },
+    "lean": {
+      "command": [
+        "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+        "--verified",
+        "--jobs=1",
+        "<scratch>/独立试卷/fixtures/21-theorem-non-proposition.jsonl"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 0.025763000128790736,
+      "stdout": "21-theorem-non-proposition.lean.stdout.txt",
+      "stderr": "21-theorem-non-proposition.lean.stderr.txt",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "09d62194b4e65bf41c98f75d36594ffe8125611a6e2e98635bd73c5a955f82d4",
+      "binary_sha256": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+    }
+  },
+  "expected_dao_status": "invalid",
+  "correction_note": "Initial review suspected an upstream difference before checking nanoda check_declar_info; fixed source and actual runs show both originals require theorem type to be Prop. Existing 20-case expected.json remains unchanged."
+}

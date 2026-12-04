@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-04T14:27:15.192658+00:00",
+  "command": [
+    "bash",
+    "sifang-probe/编.sh",
+    "道码版/源码/核验导出.dao",
+    "sifang-probe/首段核验器"
+  ],
+  "cwd": "<scratch>",
+  "sources": {
+    "道码版/源码/核验/小核.dao": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6",
+    "道码版/源码/核验导出.dao": "2459cd23d7196e58c776113b805579acea2e610cdb353efa97d2a361522dccef",
+    "道码版/源码/表示/导出.dao": "4dda778568d724f5db0df4a244b3fbb5dae24bd9bb3f32fb64867133a5a75db7",
+    "道码版/源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "sources_unchanged": true,
+  "compile": {
+    "exit_code": 0,
+    "timed_out": false,
+    "seconds": 4.38667554105632,
+    "stdout": "logs/first-final-compile.stdout",
+    "stderr": "logs/first-final-compile.stderr",
+    "stdout_sha256": "eb7f7f0fe70f4b24b0d4fcbd6b9b0c22628b5d248ca550ef0382a07534cd66b0",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "copied_toolchain_manifest": "frozen-tools.json",
+  "artifacts": {
+    "首段核验器": {
+      "sha256": "9dbd2ba5ca4e008c03a91eabe74cefba2e9fab451e330b20aeec1c8540f8ae23",
+      "bytes": 783104
+    },
+    "首段核验器.o": {
+      "sha256": "a87b1f10cc9728478221bcba63e11adf9064d6226cbac4ab6875560657fa4df3",
+      "bytes": 721712
+    },
+    "首段核验器.ll": {
+      "sha256": "73134d56ddb876594fd045a0c81162bae08d145f42712c09fc6aefccc3a88697",
+      "bytes": 3834379
+    }
+  },
+  "validation": {
+    "report": "../final-sifang/回单.json",
+    "sha256": "c86e989caf159ab04faf36874c68bd38fb2f1173d615d8ef22b713dff7261a6e",
+    "total": 61,
+    "passed": true,
+    "source_hashes_match": true,
+    "stdout_stderr_sha256_checked": 122
+  }
+}

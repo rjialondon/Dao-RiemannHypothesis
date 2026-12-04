@@ -1,0 +1,1807 @@
+{
+  "schema_version": 1,
+  "scope": "JSON 119 案 + 四形小核 47 案；非全 Lean、非黎曼证明",
+  "backend": {
+    "kind": "precompiled",
+    "directory": "<scratch>/sifang-probe/small-bin"
+  },
+  "module_sha256": {
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6"
+  },
+  "modules_unchanged": true,
+  "passed": false,
+  "expected_total": 166,
+  "matching": 119,
+  "complete_output_manifest_sha256": "ba4a67227af04c4500344d1886e32272fda5cb0a5c5c9df633c2e5a056ddf199",
+  "jobs": [
+    {
+      "name": "正反例",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "seconds": 0.328,
+      "launch_error": null,
+      "source": "JSON/正反例.dao",
+      "source_sha256": "3c35a7ab3b15231b3ccae36b7298912ca25d4c6fb3ae468a0ee78eb377d5e5b4",
+      "expected": "JSON/正反期望.json",
+      "expected_sha256": "e71d2ee24ee42ca3c5b9b11361acb1a0ff341f55271fc05e23fcab211bb26794",
+      "executable_sha256": "8da0927443a18a6696e37abdc954f98100f8949c7da99c4cfdad263cc6357a60",
+      "stdout_sha256": "7f8ec07fb2b698d9425ad2062bcf0088ba324e23bd360e91a434aa9bb9973b84",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "cb68c7ab1a8badb2192576ac7235cdf74dc37533dd8600cb43ae7cf9685015c5",
+      "actual_count": 73,
+      "expected_count": 73,
+      "matching": 73,
+      "results": [
+        {
+          "name": "json-01",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "null",
+              0
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-02",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "bool",
+              1
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-03",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "bool",
+              0
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-04",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "0"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-05",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "-0"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-06",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "123"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-07",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "-123"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-08",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "0.0"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-09",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "1e0"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-10",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "1E+009"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-11",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "-1.3000e-2"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-12",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "1e9999999999999999999999999"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-13",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "number",
+              "999999999999999999999999999999999999"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-14",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              ""
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-15",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              "普通中文😀"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-16",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              "\"\\/\b\f\n\r\t"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-17",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              "A中😀"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-18",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "string",
+              "\u0001\u001f"
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-19",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "object",
+              {}
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-20",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "array",
+              []
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-21",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "array",
+              [
+                [
+                  "object",
+                  {}
+                ],
+                [
+                  "array",
+                  []
+                ],
+                [
+                  "number",
+                  "1"
+                ],
+                [
+                  "string",
+                  "x"
+                ]
+              ]
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-22",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "object",
+              {
+                "": [
+                  "number",
+                  "1"
+                ],
+                "a": [
+                  "number",
+                  "2"
+                ]
+              }
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-23",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "object",
+              {
+                "a": [
+                  "bool",
+                  1
+                ]
+              }
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-24",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-25",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-26",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-27",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "数字不许前导零"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-28",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "数字不许前导零"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-29",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "数字不许前导零"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-30",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "非法数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-31",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "小数点后缺数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-32",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-33",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "指数缺数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-34",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "指数缺数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-35",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "指数缺数字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-36",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-37",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-38",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-39",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-40",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-41",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-42",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-43",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-44",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器不许尾随逗号"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-45",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-46",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-47",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器项后须逗号或闭合符"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-48",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器项后须逗号或闭合符"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-49",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象键须是字符串"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-50",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象键后缺冒号"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-51",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-52",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器不许尾随逗号"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-53",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象键后缺冒号"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-54",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象键须是字符串"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-55",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "容器项后须逗号或闭合符"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-56",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象出现重复键"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-57",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "对象出现重复键"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-58",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "字符串未闭合"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-59",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "非法字符串转义"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-60",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 转义须四个十六进字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-61",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 转义须四个十六进字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-62",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "字符串含未转义控制字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-63",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 高代理未配低代理"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-64",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 高代理未配低代理"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-65",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "Unicode 孤立低代理"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-66",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-67",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-68",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "完整 JSON 值后仍有尾随内容"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-69",
+          "expected_code": 4,
+          "actual": [
+            4,
+            [
+              "null",
+              0
+            ],
+            "此处需要 JSON 值"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-70",
+          "expected_code": 2,
+          "actual": [
+            2,
+            [
+              "null",
+              0
+            ],
+            "NUL 不能表示为道码文字"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-71",
+          "expected_code": 0,
+          "actual": [
+            0,
+            [
+              "array",
+              [
+                [
+                  "array",
+                  [
+                    [
+                      "array",
+                      [
+                        [
+                          "array",
+                          [
+                            [
+                              "array",
+                              [
+                                [
+                                  "array",
+                                  [
+                                    [
+                                      "array",
+                                      [
+                                        [
+                                          "array",
+                                          [
+                                            [
+                                              "array",
+                                              [
+                                                [
+                                                  "array",
+                                                  [
+                                                    [
+                                                      "array",
+                                                      [
+                                                        [
+                                                          "array",
+                                                          [
+                                                            [
+                                                              "array",
+                                                              [
+                                                                [
+                                                                  "array",
+                                                                  [
+                                                                    [
+                                                                      "array",
+                                                                      [
+                                                                        [
+                                                                          "array",
+                                                                          [
+                                                                            [
+                                                                              "array",
+                                                                              [
+                                                                                [
+                                                                                  "array",
+                                                                                  [
+                                                                                    [
+                                                                                      "array",
+                                                                                      [
+                                                                                        [
+                                                                                          "array",
+                                                                                          [
+                                                                                            [
+                                                                                              "array",
+                                                                                              [
+                                                                                                [
+                                                                                                  "array",
+                                                                                                  [
+                                                                                                    [
+                                                                                                      "array",
+                                                                                                      [
+                                                                                                        [
+                                                                                                          "array",
+                                                                                                          [
+                                                                                                            [
+                                                                                                              "array",
+                                                                                                              [
+                                                                                                                [
+                                                                                                                  "array",
+                                                                                                                  [
+                                                                                                                    [
+                                                                                                                      "array",
+                                                                                                                      [
+                                                                                                                        [
+                                                                                                                          "array",
+                                                                                                                          [
+                                                                                                                            [
+                                                                                                                              "array",
+                                                                                                                              [
+                                                                                                                                [
+                                                                                                                                  "array",
+                                                                                                                                  [
+                                                                                                                                    [
+                                                                                                                                      "array",
+                                                                                                                                      [
+                                                                                                                                        [
+                                                                                                                                          "array",
+                                                                                                                                          [
+                                                                                                                                            [
+                                                                                                                                              "number",
+                                                                                                                                              "0"
+                                                                                                                                            ]
+                                                                                                                                          ]
+                                                                                                                                        ]
+                                                                                                                                      ]
+                                                                                                                                    ]
+                                                                                                                                  ]
+                                                                                                                                ]
+                                                                                                                              ]
+                                                                                                                            ]
+                                                                                                                          ]
+                                                                                                                        ]
+                                                                                                                      ]
+                                                                                                                    ]
+                                                                                                                  ]
+                                                                                                                ]
+                                                                                                              ]
+                                                                                                            ]
+                                                                                                          ]
+                                                                                                        ]
+                                                                                                      ]
+                                                                                                    ]
+                                                                                                  ]
+                                                                                                ]
+                                                                                              ]
+                                                                                            ]
+                                                                                          ]
+                                                                                        ]
+                                                                                      ]
+                                                                                    ]
+                                                                                  ]
+                                                                                ]
+                                                                              ]
+                                                                            ]
+                                                                          ]
+                                                                        ]
+                                                                      ]
+                                                                    ]
+                                                                  ]
+                                                                ]
+                                                              ]
+                                                            ]
+                                                          ]
+                                                        ]
+                                                      ]
+                                                    ]
+                                                  ]
+                                                ]
+                                              ]
+                                            ]
+                                          ]
+                                        ]
+                                      ]
+                                    ]
+                                  ]
+                                ]
+                              ]
+                            ]
+                          ]
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            ""
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-72",
+          "expected_code": 3,
+          "actual": [
+            3,
+            [
+              "null",
+              0
+            ],
+            "JSON 容器嵌套超过 32 层"
+          ],
+          "matched": true
+        },
+        {
+          "name": "json-73",
+          "expected_code": 3,
+          "actual": [
+            3,
+            [
+              "null",
+              0
+            ],
+            "JSON 原文超过 65536 字节"
+          ],
+          "matched": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "字节例",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "seconds": 0.505,
+      "launch_error": null,
+      "source": "JSON/字节例.dao",
+      "source_sha256": "9dbd83f22051ff695f58ac9b6e0c21471ad8571d283ee0385e27b3af6d972d62",
+      "expected": "JSON/字节期望.json",
+      "expected_sha256": "21dcd9435659f28f274ef7288ba2f143c90ed3cbe02b682bf1496d66e39c7b9e",
+      "executable_sha256": "06dba4fc47e2e75ed140af8368f52fd731a04a1ed3b04d3015cf604f8a4d8019",
+      "stdout_sha256": "8e49d9ccb90d60fdcf9137a02a45f4266b95d6d3d86f92d121209b8a9ec97a39",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "e9e85122f4b9f4cb8217327b324dc4355c9db1689a2d9b188987139d64be961f",
+      "actual_count": 45,
+      "expected_count": 45,
+      "matching": 45,
+      "results": [
+        {
+          "name": "byte-01",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-02",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-03",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-04",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-05",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-06",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-07",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-08",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-09",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-10",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-11",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-12",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-13",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-14",
+          "expected_code": 0,
+          "actual": "0",
+          "matched": true
+        },
+        {
+          "name": "byte-15",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-16",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-17",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-18",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-19",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-20",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-21",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-22",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-23",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-24",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-25",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-26",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-27",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-28",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-29",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-30",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-31",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-32",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-33",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-34",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-35",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-36",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-37",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-38",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-39",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-40",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-41",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-42",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-43",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-44",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        },
+        {
+          "name": "byte-45",
+          "expected_code": 4,
+          "actual": "4",
+          "matched": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "满额",
+      "exit_code": 0,
+      "stderr_empty": true,
+      "seconds": 1.295,
+      "launch_error": null,
+      "source": "JSON/满额.dao",
+      "source_sha256": "56127d9f25ad17cd45193f011c2cc098acf15b704861a33b041716983c79c837",
+      "expected": "JSON/满额期望.json",
+      "expected_sha256": "e61d7e737ecb56fe1bcce34d9f4deb634c9bc9f29e333bb882511e23a26220fc",
+      "executable_sha256": "2051643c32d9318238730dfdfe5bb308ecb3a4ebde36e8f4af499a799d41161d",
+      "stdout_sha256": "ac3596652edb286f78205c17452c8d67d5a4bca947aecd204a4be2b70f4ac4e7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "5192002522e0fb317f6c78b34ba9931206e118b509e69888800f148136ca1bfb",
+      "actual_count": 1,
+      "expected_count": 1,
+      "matching": 1,
+      "results": [
+        {
+          "name": "full-65536-bytes",
+          "expected": [
+            "0",
+            "65534"
+          ],
+          "actual": [
+            "0",
+            "65534"
+          ],
+          "matched": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "name": "小核",
+      "exit_code": null,
+      "stderr_empty": true,
+      "seconds": 0.002,
+      "launch_error": "[Errno 2] No such file or directory: '<scratch>/sifang-probe/small-bin/小核'",
+      "source": "小核/小核.dao",
+      "source_sha256": "4d1df085a39d38ba671fba9c53062363ca394e5c76c6d5887fb679bfc8df702f",
+      "expected": "小核/预期.json",
+      "expected_sha256": "6934bc58c1f51883b5476732851478bf73e37c18191645ece64b32f3c008f940",
+      "executable_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "complete_output_sha256": "92ba4a91601d3fd85152d1d782aa28b7171111d90a22ab52a60d447bbd31e475",
+      "actual_count": 0,
+      "expected_count": 47,
+      "matching": 0,
+      "results": [
+        {
+          "name": "identity",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "bad-sort-proof",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "wrong-variable-returned",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "polymorphic-type-identity",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "three-binders-first",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "three-binders-second",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "three-binders-wrong-type",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "shift-open-function-domain",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "shift-closed-function-domain",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "prop-imax",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "pi-max-nonprop",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "sort-successor",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "sort-wrong-level",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "sort-upper-input",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "level-incomplete",
+          "expected_code": 3,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "unbound",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "unbound-in-body",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "huge-unbound",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "declaration-is-term",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "domain-is-term",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "pi-body-is-term",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "negative-index",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "string-index",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "fraction-index",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "negative-level",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "string-level",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "empty-term",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "scalar-term",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "numeric-tag",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "missing-leaf-value",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "extra-leaf-value",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "missing-body",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "extra-body",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "unknown-app",
+          "expected_code": 2,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "unknown-let",
+          "expected_code": 2,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "unknown-const",
+          "expected_code": 2,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "malformed-nested",
+          "expected_code": 4,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "depth-incomplete",
+          "expected_code": 3,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "total-nodes-incomplete",
+          "expected_code": 3,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "shift-cutoff",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "shift-lambda-cutoff",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "step-incomplete",
+          "expected_code": 3,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "nonprop-generic-witness",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "nonprop-witness",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "identity-theorem",
+          "expected_code": 0,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "bad-proof-theorem",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        },
+        {
+          "name": "sort-witness-not-theorem",
+          "expected_code": 1,
+          "actual": null,
+          "matched": false
+        }
+      ],
+      "passed": false
+    }
+  ]
+}

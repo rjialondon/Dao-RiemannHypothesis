@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "scope": "Sort0/BVar/ForallE/Lam only; empty theorem levelParams; no App/Let/Const.",
+  "expected_outcomes_authored_before_original_execution": true,
+  "notes": "The generator constructs data only, never evaluates types or proves validity. Negatives are syntactically valid JSONL with ill-typed or ill-scoped proof declarations.",
+  "cases": [
+    {
+      "name": "01-frozen-identity-good",
+      "fixture": "fixtures/01-frozen-identity-good.jsonl",
+      "sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "purpose": "Original frozen identity input, byte for byte.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "baseline/fixtures/identity-good.jsonl"
+    },
+    {
+      "name": "02-frozen-identity-bad",
+      "fixture": "fixtures/02-frozen-identity-bad.jsonl",
+      "sha256": "bdc29fc60b14bcee37ad29404c91282769889ac3e7f95c8893549dd3655c30ab",
+      "purpose": "Original frozen wrong-value input, byte for byte.",
+      "expected_dao_status": "invalid",
+      "expected_declarations_if_accepted": null,
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative",
+      "source": "baseline/fixtures/identity-bad-proof.jsonl"
+    },
+    {
+      "name": "03-中文改名恒等",
+      "fixture": "fixtures/03-中文改名恒等.jsonl",
+      "sha256": "4992ab5cd9d95d51a206f03790e13e018d0617d3aa39fcd46b1d79c5cd3799b9",
+      "purpose": "All binder names changed to Chinese; indices retain their meaning.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "04-whitespace-key-order",
+      "fixture": "fixtures/04-whitespace-key-order.jsonl",
+      "sha256": "a32e66f8d671cf668b9015124ca91abda723558d8a999a0d7efce956a5debe05",
+      "purpose": "Object key order and insignificant whitespace change; same grammar.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "05-shadowed-binder-names",
+      "fixture": "fixtures/05-shadowed-binder-names.jsonl",
+      "sha256": "46b01b5e0d0c9f301b16bd13a365de2c5aafbbb0d0a47defa56edd74e4e97477",
+      "purpose": "Identical binder names; de Bruijn indices govern scope.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "06-two-hypotheses-outer",
+      "fixture": "fixtures/06-two-hypotheses-outer.jsonl",
+      "sha256": "7a814239968591e79b8d9a37a6f1fff218aa89259ba9bcd9e21e07590dd73946",
+      "purpose": "Choose the outer of two proof assumptions.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "07-two-hypotheses-inner",
+      "fixture": "fixtures/07-two-hypotheses-inner.jsonl",
+      "sha256": "2b347e88df6e78df0d2bd0641b92f7eb576b45a5244489f0b1542076525b150d",
+      "purpose": "Choose the inner of two proof assumptions.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "08-two-hypotheses-proposition",
+      "fixture": "fixtures/08-two-hypotheses-proposition.jsonl",
+      "sha256": "7d0201c7d33eec96d923528f1a36249d801321fc3efcff6ca155bc5ff2ebd5d0",
+      "purpose": "Return proposition p itself where a proof of p is required.",
+      "expected_dao_status": "invalid",
+      "expected_declarations_if_accepted": null,
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "09-three-hypotheses-outer",
+      "fixture": "fixtures/09-three-hypotheses-outer.jsonl",
+      "sha256": "c77cb28fd4d781f379e2a21b7a91bb996d08d0bb7be98774d6ba400938d448a2",
+      "purpose": "Choose the outer of three proof assumptions.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "10-three-hypotheses-middle",
+      "fixture": "fixtures/10-three-hypotheses-middle.jsonl",
+      "sha256": "fb3c696a513af4f9694891d07c3c216b715bf447bd853b343b7a7ced3c7529e8",
+      "purpose": "Choose the middle of three proof assumptions.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "11-three-hypotheses-inner",
+      "fixture": "fixtures/11-three-hypotheses-inner.jsonl",
+      "sha256": "464f038230a8d6fbd13416e97918c954058f1224388fd0cc7e727b2c127570cd",
+      "purpose": "Choose the inner of three proof assumptions.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "12-three-hypotheses-proposition",
+      "fixture": "fixtures/12-three-hypotheses-proposition.jsonl",
+      "sha256": "111d4bfbc0e6a6f61de7225b887d796843dde7332436719fb8b245f7619ed6ca",
+      "purpose": "Return p instead of one of its three proofs.",
+      "expected_dao_status": "invalid",
+      "expected_declarations_if_accepted": null,
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "13-mixed-propositions-return-p",
+      "fixture": "fixtures/13-mixed-propositions-return-p.jsonl",
+      "sha256": "16d5e8d29fdd8eea9c4f0f9be0a8bd4100541446e5dbe52264234a18a74e8cf4",
+      "purpose": "p and q differ; return the proof of p with target p.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "14-mixed-propositions-return-q",
+      "fixture": "fixtures/14-mixed-propositions-return-q.jsonl",
+      "sha256": "e8d728b5b9c128b8a4464026e07d47b9f97703f485fff3a7e34ec772d1a114c2",
+      "purpose": "p and q differ; return the proof of q with target q.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 1,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "15-mixed-propositions-wrong-target",
+      "fixture": "fixtures/15-mixed-propositions-wrong-target.jsonl",
+      "sha256": "c9aa318add8a42d05c172bfad2740e3f2a8b147b606b626335a61531fea6b228",
+      "purpose": "Return proof of p but declare q; position-only acceptance would be wrong.",
+      "expected_dao_status": "invalid",
+      "expected_declarations_if_accepted": null,
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "16-unbound-proof-variable",
+      "fixture": "fixtures/16-unbound-proof-variable.jsonl",
+      "sha256": "0ab1bdb0cc689b43432e7cd618111ae3c166e7bae80fe22cc5d0963880f36856",
+      "purpose": "The entire proof is a loose variable with no enclosing binder.",
+      "expected_dao_status": "invalid",
+      "expected_declarations_if_accepted": null,
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "17-wrong-binder-type",
+      "fixture": "fixtures/17-wrong-binder-type.jsonl",
+      "sha256": "3d62537d7e0a0150f7ec6e6ea19a1dda946c0ac752d843506159b55dd0b3328d",
+      "purpose": "The second proof binder has Prop as its type instead of p.",
+      "expected_dao_status": "invalid",
+      "expected_declarations_if_accepted": null,
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "18-second-declaration-invalid",
+      "fixture": "fixtures/18-second-declaration-invalid.jsonl",
+      "sha256": "1d955211b811bbc384347361dcef92fd85e73790a00efc9fa521135d3381bb84",
+      "purpose": "First theorem valid, second wrong; do not return success after first.",
+      "expected_dao_status": "invalid",
+      "expected_declarations_if_accepted": null,
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "19-two-declarations-valid",
+      "fixture": "fixtures/19-two-declarations-valid.jsonl",
+      "sha256": "7e6ae8cf61cc7bd313a64edaad6389dd6eed77ea66ec781c6a3c4eec876b4dfc",
+      "purpose": "Both theorem declarations valid; inspect the entire file.",
+      "expected_dao_status": "accept",
+      "expected_declarations_if_accepted": 2,
+      "expected_original_exit": {
+        "rust": 0,
+        "lean": 0
+      },
+      "classification": "positive",
+      "source": "independent-hand-authored-AST"
+    },
+    {
+      "name": "20-unbound-statement-variable",
+      "fixture": "fixtures/20-unbound-statement-variable.jsonl",
+      "sha256": "79d7741245d7f934cf14a71bd4602b3fb5b7d8a7cd1d0022606d139f45b7686d",
+      "purpose": "The declared theorem type has a loose bound variable.",
+      "expected_dao_status": "invalid",
+      "expected_declarations_if_accepted": null,
+      "expected_original_exit": {
+        "rust": 101,
+        "lean": 1
+      },
+      "classification": "semantic-negative",
+      "source": "independent-hand-authored-AST"
+    }
+  ]
+}

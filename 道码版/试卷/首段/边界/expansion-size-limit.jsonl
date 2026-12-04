@@ -1,0 +1,17 @@
+{"meta":{"exporter":{"name":"manual-proof-fixture","version":"1.0.0"},"format":{"version":"3.1.0"},"lean":{"version":"not-generated-by-Lean","githash":"not-applicable"}}}
+{"in":1,"str":{"pre":0,"str":"identity"}}
+{"in":2,"str":{"pre":0,"str":"p"}}
+{"in":3,"str":{"pre":0,"str":"h"}}
+{"ie":0,"sort":0}
+{"ie":1,"forallE":{"binderInfo":"default","name":2,"type":0,"body":0}}
+{"ie":2,"forallE":{"binderInfo":"default","name":2,"type":1,"body":1}}
+{"ie":3,"forallE":{"binderInfo":"default","name":2,"type":2,"body":2}}
+{"ie":4,"forallE":{"binderInfo":"default","name":2,"type":3,"body":3}}
+{"ie":5,"forallE":{"binderInfo":"default","name":2,"type":4,"body":4}}
+{"ie":6,"forallE":{"binderInfo":"default","name":2,"type":5,"body":5}}
+{"ie":7,"forallE":{"binderInfo":"default","name":2,"type":6,"body":6}}
+{"ie":8,"forallE":{"binderInfo":"default","name":2,"type":7,"body":7}}
+{"ie":9,"forallE":{"binderInfo":"default","name":2,"type":8,"body":8}}
+{"ie":10,"forallE":{"binderInfo":"default","name":2,"type":9,"body":9}}
+{"ie":11,"forallE":{"binderInfo":"default","name":2,"type":10,"body":10}}
+{"ie":12,"forallE":{"binderInfo":"default","name":2,"type":11,"body":11}}

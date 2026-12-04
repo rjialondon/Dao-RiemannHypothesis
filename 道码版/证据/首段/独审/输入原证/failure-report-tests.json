@@ -1,0 +1,52 @@
+[
+  {
+    "name": "missing-file",
+    "process_exit": 0,
+    "stdout": "{\"status\":\"execution-error\",\"code\":6,\"reason\":\"艮为山卦：无法打开读取：<scratch>/scratch/audit-input/missing-file.jsonl\",\"line\":0,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+    "stderr": "",
+    "strict_json": true,
+    "json_error": null,
+    "result": {
+      "status": "execution-error",
+      "code": 6,
+      "reason": "艮为山卦：无法打开读取：<scratch>/scratch/audit-input/missing-file.jsonl",
+      "line": 0,
+      "checked": 0,
+      "fragment": "sort0-bvar-pi-lambda-v1"
+    }
+  },
+  {
+    "name": "missing-\f-file",
+    "process_exit": 0,
+    "stdout": "{\"status\":\"execution-error\",\"code\":6,\"reason\":\"艮为山卦：无法打开读取：<scratch>/scratch/audit-input/missing-\f-file.jsonl\",\"line\":0,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+    "stderr": "",
+    "strict_json": false,
+    "json_error": "Invalid control character at: line 1 column 127 (char 126)",
+    "result": null
+  },
+  {
+    "name": "missing-\b-file",
+    "process_exit": 0,
+    "stdout": "{\"status\":\"execution-error\",\"code\":6,\"reason\":\"艮为山卦：无法打开读取：<scratch>/scratch/audit-input/missing-\b-file.jsonl\",\"line\":0,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+    "stderr": "",
+    "strict_json": false,
+    "json_error": "Invalid control character at: line 1 column 127 (char 126)",
+    "result": null
+  },
+  {
+    "name": "missing-\n-file",
+    "process_exit": 0,
+    "stdout": "{\"status\":\"execution-error\",\"code\":6,\"reason\":\"艮为山卦：无法打开读取：<scratch>/scratch/audit-input/missing-\\n-file.jsonl\",\"line\":0,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+    "stderr": "",
+    "strict_json": true,
+    "json_error": null,
+    "result": {
+      "status": "execution-error",
+      "code": 6,
+      "reason": "艮为山卦：无法打开读取：<scratch>/scratch/audit-input/missing-\n-file.jsonl",
+      "line": 0,
+      "checked": 0,
+      "fragment": "sort0-bvar-pi-lambda-v1"
+    }
+  }
+]

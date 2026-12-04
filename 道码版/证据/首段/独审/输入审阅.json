@@ -1,0 +1,128 @@
+{
+  "reviewer": "riemann_bundle_review",
+  "scope": "只读审查严格JSON、Export 3.1.0首段前端、核验入口；Sort0/BVar/Pi/Lambda，无参数、default绑定，非完整Lean内核审计。未修改生产源或主仓。",
+  "review_finished_utc": "2026-12-04T14:28:35.855109+00:00",
+  "conclusion": "所审范围与所跑反例中，未发现仍开放的错误证明接受。发现主入口异常报告的控制字符序列化缺口，根席已用固定原因文字封口，四例复验通过。输入ID方言存在预期差异，须显式注明，不能宣称与Rust nanoda所有输入约束完全相同。",
+  "current_hashes": {
+    "道码版/源码/核验导出.dao": "2459cd23d7196e58c776113b805579acea2e610cdb353efa97d2a361522dccef",
+    "道码版/源码/表示/导出.dao": "4dda778568d724f5db0df4a244b3fbb5dae24bd9bb3f32fb64867133a5a75db7",
+    "道码版/源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "道码版/源码/核验/小核.dao": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6",
+    "道码版/香炉成品/解/香炉-macos-arm64/香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+  },
+  "snapshot_note": "首轮56题与根席集成同期运行，不冒称每一题对应最终同一源哈希；初次异常路径用frozen副本留旧现场，最终四例按current_hashes复验。",
+  "findings": [
+    {
+      "id": "INPUT-001",
+      "severity": "medium",
+      "status": "fixed_and_rechecked",
+      "title": "不受控异常串经宿主序列化可能产出非法JSON",
+      "original": "不存在文件路径包含U+0008/U+000C时，执行状态虽为execution-error，stdout含未转义控制字，不能作为JSON解析。",
+      "resolution": "入口不再转抄异常或外部路径，固定reason为器件或文件读取异常；本次未完成核验。",
+      "evidence_before": "scratch/audit-input/failure-report-tests.json",
+      "evidence_after": "scratch/audit-input/failure-report-recheck.json",
+      "verified_cases": 4,
+      "remaining_boundary": "宿主序列化的一般控制字行为未修改；本项目报告只输出固定文字、固定标签和数字，当前未发现输入字符串进入报告。"
+    },
+    {
+      "id": "INPUT-002",
+      "severity": "info",
+      "status": "documented_dialect",
+      "title": "稀疏ID与重复内容别名：Rust拒，Lean与道码收",
+      "detail": "四例分别为稀疏表达式ID、稀疏名称ID、不同ID但重复表达式内容、不同ID但重复名称内容。道码都接受，Rust nanoda均exit2，Lean con-leche均接受。此处是输入表示规则差异，不是无效证明获准。",
+      "required_wording": "首段接受稀疏号及重复内容别名；重复数值ID和重复定理全名仍拒。不得笼统宣称所有输入与nanoda完全一致。",
+      "evidence": "scratch/audit-input/oracle-dialects.json"
+    },
+    {
+      "id": "INPUT-003",
+      "severity": "info",
+      "status": "test_harness_boundary",
+      "title": "合法JSON全转义串通过解码，宿主序列化探针不能完整回写",
+      "detail": "首轮escape-all合法串由纯道码解码通过，探针再用宿主序列化时裸写backspace/formfeed，Python读取探针回单失败。不能将此归因为解析器误拒，也不能把该行伪写成完整往返通过。",
+      "evidence": "scratch/audit-input/results.json"
+    }
+  ],
+  "checks": [
+    {
+      "area": "严格JSON",
+      "cases": 44,
+      "coverage": [
+        "类型与完整文本",
+        "十进数字原词及非法数字",
+        "逗号/冒号/尾逗号/尾随内容",
+        "重复键含转义同名",
+        "Unicode与代理对",
+        "非法UTF-8",
+        "层深32/33",
+        "65537字节拒绝",
+        "NUL明确unsupported"
+      ],
+      "outcome": "43例预期成立；1例合法全转义串受探针宿主输出缺口影响，详INPUT-003。未发现非法JSON被接受。"
+    },
+    {
+      "area": "Export第一轮",
+      "cases": 12,
+      "coverage": [
+        "正常证明与错误证明",
+        "未定义引用",
+        "ID上限和小数字面",
+        "四种ID方言",
+        "重复声明全名",
+        "两独立声明",
+        "513非空行"
+      ],
+      "outcome": "8例按初始预期；4种ID方言经两原器核实后归入已说明行为差异。"
+    },
+    {
+      "area": "声明追加反例",
+      "cases": 3,
+      "coverage": [
+        "第一声明好第二声明坏时checked=1/code=1",
+        "重复名称ID拒绝",
+        "重复表达式ID拒绝"
+      ],
+      "outcome": "3/3符合预期",
+      "evidence": "scratch/audit-input/declaration-additional-tests.json"
+    },
+    {
+      "area": "异常回单修复复验",
+      "cases": 4,
+      "coverage": [
+        "普通缺文件",
+        "路径含backspace",
+        "路径含formfeed",
+        "路径含换行"
+      ],
+      "outcome": "4/4合法JSON、code6、checked0，原因固定，无路径泄入",
+      "evidence": "scratch/audit-input/failure-report-recheck.json"
+    },
+    {
+      "area": "静态数据流",
+      "coverage": [
+        "原因文字只来自固定文本或固定错误回传",
+        "数值ID精确十进累积且上界先限",
+        "全部声明核完才accepted",
+        "空声明不能accepted",
+        "同ID和同定理全名重复拒绝",
+        "前向/缺失表达式引用拒绝",
+        "全文字节上界明确在读取后"
+      ],
+      "outcome": "未发现额外误接受路径。全文读取前内存上限、宿主执行时间及进程退出码另由运行护栏负责，不能把业务JSON码与进程退出码混为一谈。"
+    }
+  ],
+  "evidence": [
+    "scratch/audit-input/run.py",
+    "scratch/audit-input/results.json",
+    "scratch/audit-input/json-probe.dao",
+    "scratch/audit-input/oracle-dialects.json",
+    "scratch/audit-input/declaration-additional-tests.json",
+    "scratch/audit-input/frozen-source-sha256.json",
+    "scratch/audit-input/failure-report-tests.json",
+    "scratch/audit-input/failure-report-recheck.json"
+  ],
+  "limitations": [
+    "本报告不代替小核证明规则独立审阅或所有Export构造覆盖。",
+    "不支持项与资源限额应明确报告，不能据本首段声称黎曼猜想已被证明。",
+    "运行中源集成变化已如实记载；最终主集成矩阵由根席统一留证。"
+  ]
+}

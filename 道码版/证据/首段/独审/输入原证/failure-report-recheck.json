@@ -1,0 +1,75 @@
+{
+  "hashes": {
+    "道码版/源码/核验导出.dao": "2459cd23d7196e58c776113b805579acea2e610cdb353efa97d2a361522dccef",
+    "道码版/源码/表示/导出.dao": "4dda778568d724f5db0df4a244b3fbb5dae24bd9bb3f32fb64867133a5a75db7",
+    "道码版/源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "道码版/源码/核验/小核.dao": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6",
+    "道码版/香炉成品/解/香炉-macos-arm64/香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+  },
+  "cases": [
+    {
+      "case": "ordinary",
+      "path": "<scratch>/scratch/audit-input/missing",
+      "exit": 0,
+      "stdout": "{\"status\":\"execution-error\",\"code\":6,\"reason\":\"器件或文件读取异常；本次未完成核验\",\"line\":0,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+      "stderr": "",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "sort0-bvar-pi-lambda-v1"
+      },
+      "match": true
+    },
+    {
+      "case": "backspace",
+      "path": "<scratch>/scratch/audit-input/missing\bfile",
+      "exit": 0,
+      "stdout": "{\"status\":\"execution-error\",\"code\":6,\"reason\":\"器件或文件读取异常；本次未完成核验\",\"line\":0,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+      "stderr": "",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "sort0-bvar-pi-lambda-v1"
+      },
+      "match": true
+    },
+    {
+      "case": "formfeed",
+      "path": "<scratch>/scratch/audit-input/missing\ffile",
+      "exit": 0,
+      "stdout": "{\"status\":\"execution-error\",\"code\":6,\"reason\":\"器件或文件读取异常；本次未完成核验\",\"line\":0,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+      "stderr": "",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "sort0-bvar-pi-lambda-v1"
+      },
+      "match": true
+    },
+    {
+      "case": "newline",
+      "path": "<scratch>/scratch/audit-input/missing\nfile",
+      "exit": 0,
+      "stdout": "{\"status\":\"execution-error\",\"code\":6,\"reason\":\"器件或文件读取异常；本次未完成核验\",\"line\":0,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+      "stderr": "",
+      "result": {
+        "status": "execution-error",
+        "code": 6,
+        "reason": "器件或文件读取异常；本次未完成核验",
+        "line": 0,
+        "checked": 0,
+        "fragment": "sort0-bvar-pi-lambda-v1"
+      },
+      "match": true
+    }
+  ]
+}

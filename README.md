@@ -4,9 +4,9 @@
 
 逐步探索用道码（DaoCode）承接形式化证明核验：先核清一条小证明，固化源码、正反例和实测记录，再扩大规则与依赖。
 
-**当前基线：两份未改动的上游核验器已经在 macOS arm64 从源码构建，并检查了同一组五份小输入。道码核验器尚未实现，完整黎曼猜想证明尚未在本项目复跑。**
+**当前进度：道码已能自行核验 Sort0/BVar/Pi/Lambda 首段证明。61 个文件场景在冻结香炉与四方鼎编译产物上均符合预期；原 Rust/Lean 基准保留不动。尚未实现完整 Lean 内核，本项目没有验证或证明黎曼猜想。**
 
-This repository starts with a reproducible upstream-checker baseline for a future DaoCode implementation. It does not yet contain a DaoCode proof checker or a local verification of the complete Riemann Hypothesis proof.
+This repository now includes a bounded DaoCode proof-checker fragment for Sort0/BVar/Pi/Lambda, alongside the frozen upstream-checker baseline. It does not implement the complete Lean kernel or claim a proof or verification of the Riemann Hypothesis.
 
 ## Base：2026-12-04
 
@@ -53,15 +53,16 @@ python3 tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-leche /path/
 
 ## 改写从哪里开始
 
-现计划以 nanoda 核验核心为第一主线、con-leche 为独立对照：香炉用于日常开发，四方鼎从小切片起同源试编、运行并分别记账。第一批目标是让道码自己核验原恒等证明正反两题；任务、依赖与验收见[改写计划](docs/PORTING_PLAN.md)。目前目录与 macOS arm64 香炉成套成品已就位，最小器件自检通过；证明核验器的道码业务尚未开始。
+现计划以 nanoda 核验核心为第一主线、con-leche 为独立对照：香炉用于日常开发，四方鼎从小切片起同源试编、运行并分别记账。第一批目标是让道码自己核验原恒等证明正反两题；任务、依赖与验收见[改写计划](docs/PORTING_PLAN.md)。首段已由道码自己完成严格 JSON、名称/表达式表、变量位移和类型推导；21 个定理正反例另经两原器独立对照。具体规则、已知输入差异和未接能力见[首段说明](道码版/说明/首段.md)。
 
 ## 仓内道码入口
 
 ```sh
-sh 道码版/运行.sh 道码版/试卷/器件自检.dao
+sh 道码版/运行.sh 道码版/源码/核验导出.dao baseline/fixtures/identity-good.jsonl
+python3 道码版/工具/验首段.py
 ```
 
-从仓根执行，预期输出 `42`、退出 0。源码放 `道码版/源码/`，试卷与证据分放旁边，香炉原包与指纹在 `道码版/香炉成品/`。成品仅适用于 macOS arm64，使用原有独立许可；四方鼎尚未收件。
+从仓根执行，首条预期 JSON `status=accepted`。结论必须读 JSON，不能只看进程退出 0。源码放 `道码版/源码/`，试卷与[阶段证据](道码版/证据/首段/汇总.json)分放旁边；香炉原包在 `道码版/香炉成品/`。成品仅适用于 macOS arm64，使用原有独立许可。四方鼎只在隔离副本同源验证，仓内收其指纹和回单，不收编译器或产物。
 
 ## 云端持续复验
 

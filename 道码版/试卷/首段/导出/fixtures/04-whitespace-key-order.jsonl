@@ -1,0 +1,12 @@
+ 	{"meta" : {"lean" : {"githash" : "not-applicable" , "version" : "not-generated-by-Lean"} , "format" : {"version" : "3.1.0"} , "exporter" : {"version" : "1.0.0" , "name" : "independent-manual-fixtures"}}} 	
+ 	{"str" : {"str" : "04-whitespace-key-order" , "pre" : 0} , "in" : 1} 	
+ 	{"str" : {"str" : "p" , "pre" : 0} , "in" : 2} 	
+ 	{"sort" : 0 , "ie" : 0} 	
+ 	{"str" : {"str" : "h" , "pre" : 0} , "in" : 3} 	
+ 	{"bvar" : 0 , "ie" : 1} 	
+ 	{"bvar" : 1 , "ie" : 2} 	
+ 	{"forallE" : {"binderInfo" : "default" , "body" : 2 , "type" : 1 , "name" : 3} , "ie" : 3} 	
+ 	{"forallE" : {"binderInfo" : "default" , "body" : 3 , "type" : 0 , "name" : 2} , "ie" : 4} 	
+ 	{"lam" : {"binderInfo" : "default" , "body" : 1 , "type" : 1 , "name" : 3} , "ie" : 5} 	
+ 	{"lam" : {"binderInfo" : "default" , "body" : 5 , "type" : 0 , "name" : 2} , "ie" : 6} 	
+ 	{"thm" : {"value" : 6 , "type" : 4 , "levelParams" : [] , "name" : 1}} 	

@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "reviewed_utc": "2026-12-04T14:24:07.637872+00:00",
+  "scope": "Static rule review of the four-constructor fragment; not a formal soundness proof and not a full kernel audit.",
+  "reviewed_files": {
+    "<scratch>/道码版/源码/核验/小核.dao": "a89e33946fb41edf9b4b274b55e92b092a96714ff90e39ed46de083c00e867d2",
+    "<scratch>/道码版/源码/表示/导出.dao": "4dda778568d724f5db0df4a244b3fbb5dae24bd9bb3f32fb64867133a5a75db7"
+  },
+  "upstream": {
+    "nanoda_commit": "7aa17cf6d5aca6a298db935f5a317076db2d1e25",
+    "nanoda_worktree_clean": true,
+    "con_leche_commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78"
+  },
+  "checks": [
+    {
+      "rule": "Sort",
+      "verdict": "matches restricted rule",
+      "implementation": "推型 sort: Sort u -> Sort (u+1)",
+      "source": "nanoda src/tc.rs::infer_sort",
+      "boundary": "Public export adapter only admits implicit level zero; numeric internal levels are not arbitrary Level expressions."
+    },
+    {
+      "rule": "Bound variables",
+      "verdict": "matches context convention",
+      "implementation": "Context stores binder domains before the binder. Lookup de Bruijn index k at length-1-k and shift its stored domain by k+1. Unbound index returns invalid.",
+      "source": "nanoda src/expr.rs::inst/abstr; src/tc.rs::infer_lambda uses local-variable opening instead of direct context lookup",
+      "boundary": "Different representation, same intended scope transformation; not a line-for-line port."
+    },
+    {
+      "rule": "Shifting",
+      "verdict": "matches positive de Bruijn shift",
+      "implementation": "Shift var i only when i>=cutoff; enter binder domain with same cutoff and body with cutoff+1.",
+      "source": "nanoda src/expr.rs::inst_aux/abstr_aux scope handling",
+      "boundary": "Internal callers only pass positive shifts, checked shapes, bounded indices. This helper is not a general negative shift/substitution implementation."
+    },
+    {
+      "rule": "Pi universe",
+      "verdict": "matches numeric imax specialization",
+      "implementation": "Require domain and body to have Sort types; result level is 0 when body level is 0, otherwise max(domain level,body level).",
+      "source": "nanoda src/tc.rs::infer_pi and src/level.rs::simplify(IMax)",
+      "boundary": "Valid for concrete natural universe levels. Param/Max/IMax symbolic input is not implemented."
+    },
+    {
+      "rule": "Lambda",
+      "verdict": "matches restricted rule",
+      "implementation": "Check domain is a type; infer body in extended context; inferred type is Pi(domain,body type).",
+      "source": "nanoda src/tc.rs::infer_lambda"
+    },
+    {
+      "rule": "Structural type comparison",
+      "verdict": "sufficient for the current validated type fragment, not general definitional equality",
+      "implementation": "Binder names are omitted; de Bruijn indices fix binding. Well-formed types in this input subset contain only Sort/Var/Pi and no reducible App/Let/Const or symbolic universe forms.",
+      "source": "nanoda src/tc.rs::def_eq and src/expr.rs::alpha_eq show the general implementation is broader",
+      "boundary": "Do not extend this claim to beta/delta/zeta/eta reduction, proof irrelevance in more expressive types, inductives, or arbitrary levels. It depends on Dao list equality recursively comparing elements and rejecting ill-shaped/ill-typed terms first."
+    }
+  ],
+  "findings": [
+    {
+      "id": "K01",
+      "severity": "must-fix",
+      "description": "A thm must have proposition-valued statement; original 核声明 checked only that its statement had some Sort type.",
+      "minimal_type": [
+        "pi",
+        [
+          "sort",
+          0
+        ],
+        [
+          "sort",
+          0
+        ]
+      ],
+      "minimal_value": [
+        "lam",
+        [
+          "sort",
+          0
+        ],
+        [
+          "var",
+          0
+        ]
+      ],
+      "fixture": "fixtures/21-theorem-non-proposition.jsonl",
+      "original_evidence": "原器对照原证/21-theorem-non-proposition.results.json",
+      "original_results": {
+        "rust": 101,
+        "lean": 1
+      },
+      "source": [
+        "nanoda src/tc.rs:200-221 check_declar_info",
+        "con-leche ConLeche/Kernel/Checker.lean checkThmVal"
+      ],
+      "status": "Root has added 核定理 and switched export thm to it; static correction observed, runtime regression remains root-owned."
+    },
+    {
+      "id": "K02",
+      "severity": "documentation",
+      "description": "核定理 performs another inference pass after 核声明. The opening comment saying inference/shifting total 65536 steps no longer describes total theorem checking. The wrapper can consume two separately limited passes.",
+      "recommendation": "Document the per-pass bound and total upper bound, or share remaining fuel through the wrapper. Do not describe this as unlimited or as one global 65536-step budget."
+    }
+  ],
+  "remaining_checks": [
+    "Run case 21 through both Dao engines after Prop gate change.",
+    "Add a higher-order-domain scope case, e.g. forall p:Prop,(p->p)->(p->p), to exercise shifting under a Pi inside a stored binder domain.",
+    "Current 20 original cases cover many scope choices but are not exhaustive or a soundness theorem."
+  ],
+  "no_implementation_changes_by_reviewer": true
+}

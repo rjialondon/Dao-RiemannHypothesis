@@ -1,0 +1,53 @@
+[
+  {
+    "name": "first-good-second-invalid",
+    "process_exit": 0,
+    "expected_code": 1,
+    "expected_checked": 1,
+    "result": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 14,
+      "checked": 1,
+      "fragment": "sort0-bvar-pi-lambda-v1"
+    },
+    "match": true,
+    "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":14,\"checked\":1,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "duplicate-id-name",
+    "process_exit": 0,
+    "expected_code": 4,
+    "expected_checked": 0,
+    "result": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "名称号重复或改写根名",
+      "line": 5,
+      "checked": 0,
+      "fragment": "sort0-bvar-pi-lambda-v1"
+    },
+    "match": true,
+    "stdout": "{\"status\":\"input-error\",\"code\":4,\"reason\":\"名称号重复或改写根名\",\"line\":5,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+    "stderr": ""
+  },
+  {
+    "name": "duplicate-id-expr",
+    "process_exit": 0,
+    "expected_code": 4,
+    "expected_checked": 0,
+    "result": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "表达式号重复",
+      "line": 12,
+      "checked": 0,
+      "fragment": "sort0-bvar-pi-lambda-v1"
+    },
+    "match": true,
+    "stdout": "{\"status\":\"input-error\",\"code\":4,\"reason\":\"表达式号重复\",\"line\":12,\"checked\":0,\"fragment\":\"sort0-bvar-pi-lambda-v1\"}\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-04T14:29:56.768643+00:00",
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "toolchain_manifest": "frozen-tools.json",
+  "modules": {
+    "道码版/源码/核验/小核.dao": "bb883861f7f92376721cf9aa8135c1853c4042ef6179979e8f57264ca00e77c6",
+    "道码版/源码/核验导出.dao": "2459cd23d7196e58c776113b805579acea2e610cdb353efa97d2a361522dccef",
+    "道码版/源码/表示/导出.dao": "4dda778568d724f5db0df4a244b3fbb5dae24bd9bb3f32fb64867133a5a75db7",
+    "道码版/源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "timeout_per_compile_seconds": 90,
+  "compilations": [
+    {
+      "name": "正反例",
+      "source": "道码版/试卷/首段/JSON/正反例.dao",
+      "source_sha256": "3c35a7ab3b15231b3ccae36b7298912ca25d4c6fb3ae468a0ee78eb377d5e5b4",
+      "source_unchanged": true,
+      "command": [
+        "bash",
+        "sifang-probe/编.sh",
+        "道码版/试卷/首段/JSON/正反例.dao",
+        "sifang-probe/small-bin/正反例"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 2.004859,
+      "stdout": "logs/small-正反例-compile.stdout",
+      "stderr": "logs/small-正反例-compile.stderr",
+      "stdout_sha256": "eb7f7f0fe70f4b24b0d4fcbd6b9b0c22628b5d248ca550ef0382a07534cd66b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        "正反例": {
+          "sha256": "8da0927443a18a6696e37abdc954f98100f8949c7da99c4cfdad263cc6357a60",
+          "bytes": 648808
+        },
+        "正反例.o": {
+          "sha256": "a6d7e5963c4008ba3d49af7e4f554f7d65138e3bb5491b3669cd3b70628d0ed0",
+          "bytes": 520672
+        },
+        "正反例.ll": {
+          "sha256": "e0b386c96c3b52c2df98379c33ba2b379187a3853566db97bd42e41114799df3",
+          "bytes": 2261807
+        }
+      }
+    },
+    {
+      "name": "字节例",
+      "source": "道码版/试卷/首段/JSON/字节例.dao",
+      "source_sha256": "9dbd83f22051ff695f58ac9b6e0c21471ad8571d283ee0385e27b3af6d972d62",
+      "source_unchanged": true,
+      "command": [
+        "bash",
+        "sifang-probe/编.sh",
+        "道码版/试卷/首段/JSON/字节例.dao",
+        "sifang-probe/small-bin/字节例"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 1.739612,
+      "stdout": "logs/small-字节例-compile.stdout",
+      "stderr": "logs/small-字节例-compile.stderr",
+      "stdout_sha256": "eb7f7f0fe70f4b24b0d4fcbd6b9b0c22628b5d248ca550ef0382a07534cd66b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        "字节例": {
+          "sha256": "06dba4fc47e2e75ed140af8368f52fd731a04a1ed3b04d3015cf604f8a4d8019",
+          "bytes": 515128
+        },
+        "字节例.o": {
+          "sha256": "86e2006c286e322f9e08a0afe65677623167b9cead00e5a2e509def2c048b05c",
+          "bytes": 448424
+        },
+        "字节例.ll": {
+          "sha256": "c1a3c68ef429d88c7f7fe805c774b147ec0d11a2f502156bfef767c097747b81",
+          "bytes": 2399388
+        }
+      }
+    },
+    {
+      "name": "满额",
+      "source": "道码版/试卷/首段/JSON/满额.dao",
+      "source_sha256": "56127d9f25ad17cd45193f011c2cc098acf15b704861a33b041716983c79c837",
+      "source_unchanged": true,
+      "command": [
+        "bash",
+        "sifang-probe/编.sh",
+        "道码版/试卷/首段/JSON/满额.dao",
+        "sifang-probe/small-bin/满额"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "seconds": 1.488086,
+      "stdout": "logs/small-满额-compile.stdout",
+      "stderr": "logs/small-满额-compile.stderr",
+      "stdout_sha256": "eb7f7f0fe70f4b24b0d4fcbd6b9b0c22628b5d248ca550ef0382a07534cd66b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {
+        "满额": {
+          "sha256": "2051643c32d9318238730dfdfe5bb308ecb3a4ebde36e8f4af499a799d41161d",
+          "bytes": 548152
+        },
+        "满额.o": {
+          "sha256": "93d64f58b685a9b985206c1e1ea02b12803df446356e6998b504a5afddd795bb",
+          "bytes": 415128
+        },
+        "满额.ll": {
+          "sha256": "53b55c9fbe816b266caea5af671eeb6e6306d786c19b1df80a7bd1a39eb12232",
+          "bytes": 1689661
+        }
+      }
+    },
+    {
+      "name": "小核",
+      "source": "道码版/试卷/首段/小核/小核.dao",
+      "source_sha256": "4d1df085a39d38ba671fba9c53062363ca394e5c76c6d5887fb679bfc8df702f",
+      "source_unchanged": true,
+      "command": [
+        "bash",
+        "sifang-probe/编.sh",
+        "道码版/试卷/首段/小核/小核.dao",
+        "sifang-probe/small-bin/小核"
+      ],
+      "exit_code": -9,
+      "timed_out": true,
+      "seconds": 90.023268,
+      "stdout": "logs/small-小核-compile.stdout",
+      "stderr": "logs/small-小核-compile.stderr",
+      "stdout_sha256": "eb7f7f0fe70f4b24b0d4fcbd6b9b0c22628b5d248ca550ef0382a07534cd66b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "artifacts": {},
+      "incomplete_artifacts": {
+        "小核-e05825ed.o.tmp": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0
+        },
+        "小核.ll": {
+          "sha256": "4fbc07afa29ddea545ee54ba337e35e11189ccf2c412586c79dd48fabcbe5656",
+          "bytes": 60290110
+        }
+      }
+    }
+  ],
+  "modules_unchanged": true,
+  "all_compiled": false,
+  "validation": {
+    "report": "<host-tmp>/dao-riemann-small-og30thx4/回单.json",
+    "report_sha256": "4430f3b76a6f463921dea828bb221c400881b089c47729cf5948a6be9c00f9c8",
+    "script_exit_code": 1,
+    "json_passed": 119,
+    "json_expected": 119,
+    "kernel_not_run": 47,
+    "kernel_reason": "274KB expanded resource test volume compilation reached 90-second budget; executable absent; not a language-defect finding",
+    "modules_unchanged": true,
+    "jobs": [
+      {
+        "name": "正反例",
+        "matching": 73,
+        "expected_count": 73,
+        "passed": true,
+        "exit_code": 0,
+        "stdout_sha256": "7f8ec07fb2b698d9425ad2062bcf0088ba324e23bd360e91a434aa9bb9973b84",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_output_sha256": "cb68c7ab1a8badb2192576ac7235cdf74dc37533dd8600cb43ae7cf9685015c5"
+      },
+      {
+        "name": "字节例",
+        "matching": 45,
+        "expected_count": 45,
+        "passed": true,
+        "exit_code": 0,
+        "stdout_sha256": "8e49d9ccb90d60fdcf9137a02a45f4266b95d6d3d86f92d121209b8a9ec97a39",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_output_sha256": "e9e85122f4b9f4cb8217327b324dc4355c9db1689a2d9b188987139d64be961f"
+      },
+      {
+        "name": "满额",
+        "matching": 1,
+        "expected_count": 1,
+        "passed": true,
+        "exit_code": 0,
+        "stdout_sha256": "ac3596652edb286f78205c17452c8d67d5a4bca947aecd204a4be2b70f4ac4e7",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_output_sha256": "5192002522e0fb317f6c78b34ba9931206e118b509e69888800f148136ca1bfb"
+      },
+      {
+        "name": "小核",
+        "matching": 0,
+        "expected_count": 47,
+        "passed": false,
+        "exit_code": null,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "complete_output_sha256": "92ba4a91601d3fd85152d1d782aa28b7171111d90a22ab52a60d447bbd31e475"
+      }
+    ]
+  },
+  "post_timeout_process_check": {
+    "time_utc": "2026-12-04T14:34:57.496841+00:00",
+    "scope": "only compiler commands whose args contain exact isolated sifang-probe path; no unrelated process details retained",
+    "remaining": []
+  }
+}

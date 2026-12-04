@@ -1,0 +1,824 @@
+{
+  "schema_version": 1,
+  "started_utc": "2026-12-04T14:18:44.225390+00:00",
+  "host": {
+    "system": "Darwin",
+    "machine": "arm64"
+  },
+  "binary_paths": {
+    "rust": "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+    "lean": "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche"
+  },
+  "binary_sha256": {
+    "rust": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "lean": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "expected_manifest_sha256": "0c55d425ed592f75c442859064526584fc655c2321277099c4851fd028217443",
+  "timeout_seconds": 10,
+  "sequential": true,
+  "cases": [
+    {
+      "name": "01-frozen-identity-good",
+      "fixture": "fixtures/01-frozen-identity-good.jsonl",
+      "fixture_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/01-frozen-identity-good.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0060356659814715385,
+          "stdout": "01-frozen-identity-good.rust.stdout.txt",
+          "stderr": "01-frozen-identity-good.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/01-frozen-identity-good.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.014353207778185606,
+          "stdout": "01-frozen-identity-good.lean.stdout.txt",
+          "stderr": "01-frozen-identity-good.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "84e4412e030936a9fca5ec3aa9a723f20380c790dc7be971fb896100f482f65e"
+        }
+      }
+    },
+    {
+      "name": "02-frozen-identity-bad",
+      "fixture": "fixtures/02-frozen-identity-bad.jsonl",
+      "fixture_sha256": "bdc29fc60b14bcee37ad29404c91282769889ac3e7f95c8893549dd3655c30ab",
+      "expected_dao_status": "invalid",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/02-frozen-identity-bad.config.json"
+          ],
+          "exit_code": 101,
+          "expected_exit": 101,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0036269589327275753,
+          "stdout": "02-frozen-identity-bad.rust.stdout.txt",
+          "stderr": "02-frozen-identity-bad.rust.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "fd18dae805e115daadb4eba5741325bdc09f658135d8f30056e710a2337a3f00"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/02-frozen-identity-bad.jsonl"
+          ],
+          "exit_code": 1,
+          "expected_exit": 1,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0075012920424342155,
+          "stdout": "02-frozen-identity-bad.lean.stdout.txt",
+          "stderr": "02-frozen-identity-bad.lean.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "c3b6a22196e920b34e2f25ff6e8547e0c51927bc49ccc034e6fea272d6054c6d"
+        }
+      }
+    },
+    {
+      "name": "03-中文改名恒等",
+      "fixture": "fixtures/03-中文改名恒等.jsonl",
+      "fixture_sha256": "4992ab5cd9d95d51a206f03790e13e018d0617d3aa39fcd46b1d79c5cd3799b9",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/03-中文改名恒等.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0034026671200990677,
+          "stdout": "03-中文改名恒等.rust.stdout.txt",
+          "stderr": "03-中文改名恒等.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/03-中文改名恒等.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.007398291025310755,
+          "stdout": "03-中文改名恒等.lean.stdout.txt",
+          "stderr": "03-中文改名恒等.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "8deded99da1cc480d5286e528bd32633aeb8715f41dccc0b4da46565da1d92c9"
+        }
+      }
+    },
+    {
+      "name": "04-whitespace-key-order",
+      "fixture": "fixtures/04-whitespace-key-order.jsonl",
+      "fixture_sha256": "a32e66f8d671cf668b9015124ca91abda723558d8a999a0d7efce956a5debe05",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/04-whitespace-key-order.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0031781659927219152,
+          "stdout": "04-whitespace-key-order.rust.stdout.txt",
+          "stderr": "04-whitespace-key-order.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/04-whitespace-key-order.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.007743082940578461,
+          "stdout": "04-whitespace-key-order.lean.stdout.txt",
+          "stderr": "04-whitespace-key-order.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "be801da30ae923d921f4e260b4464bca243a711a3d1b65e11493a03c87f9432d"
+        }
+      }
+    },
+    {
+      "name": "05-shadowed-binder-names",
+      "fixture": "fixtures/05-shadowed-binder-names.jsonl",
+      "fixture_sha256": "46b01b5e0d0c9f301b16bd13a365de2c5aafbbb0d0a47defa56edd74e4e97477",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/05-shadowed-binder-names.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0035405000671744347,
+          "stdout": "05-shadowed-binder-names.rust.stdout.txt",
+          "stderr": "05-shadowed-binder-names.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/05-shadowed-binder-names.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008139749988913536,
+          "stdout": "05-shadowed-binder-names.lean.stdout.txt",
+          "stderr": "05-shadowed-binder-names.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "39fe0a32b6d053e5569a09aa4b7907bab153e0ed950f8a522cee82851d7f831f"
+        }
+      }
+    },
+    {
+      "name": "06-two-hypotheses-outer",
+      "fixture": "fixtures/06-two-hypotheses-outer.jsonl",
+      "fixture_sha256": "7a814239968591e79b8d9a37a6f1fff218aa89259ba9bcd9e21e07590dd73946",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/06-two-hypotheses-outer.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.003490000031888485,
+          "stdout": "06-two-hypotheses-outer.rust.stdout.txt",
+          "stderr": "06-two-hypotheses-outer.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/06-two-hypotheses-outer.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.007528250105679035,
+          "stdout": "06-two-hypotheses-outer.lean.stdout.txt",
+          "stderr": "06-two-hypotheses-outer.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "39fe0a32b6d053e5569a09aa4b7907bab153e0ed950f8a522cee82851d7f831f"
+        }
+      }
+    },
+    {
+      "name": "07-two-hypotheses-inner",
+      "fixture": "fixtures/07-two-hypotheses-inner.jsonl",
+      "fixture_sha256": "2b347e88df6e78df0d2bd0641b92f7eb576b45a5244489f0b1542076525b150d",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/07-two-hypotheses-inner.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0032859579659998417,
+          "stdout": "07-two-hypotheses-inner.rust.stdout.txt",
+          "stderr": "07-two-hypotheses-inner.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/07-two-hypotheses-inner.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008752125082537532,
+          "stdout": "07-two-hypotheses-inner.lean.stdout.txt",
+          "stderr": "07-two-hypotheses-inner.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "f08935f0660a53a4e1a92c64424bcb3bab5c00644da0a111c78e29a150656a52"
+        }
+      }
+    },
+    {
+      "name": "08-two-hypotheses-proposition",
+      "fixture": "fixtures/08-two-hypotheses-proposition.jsonl",
+      "fixture_sha256": "7d0201c7d33eec96d923528f1a36249d801321fc3efcff6ca155bc5ff2ebd5d0",
+      "expected_dao_status": "invalid",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/08-two-hypotheses-proposition.config.json"
+          ],
+          "exit_code": 101,
+          "expected_exit": 101,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.004042540909722447,
+          "stdout": "08-two-hypotheses-proposition.rust.stdout.txt",
+          "stderr": "08-two-hypotheses-proposition.rust.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "38fd639fb337b9202b419bb593d66c4d2ac271e2371864338341b66eed0f4757"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/08-two-hypotheses-proposition.jsonl"
+          ],
+          "exit_code": 1,
+          "expected_exit": 1,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008925917092710733,
+          "stdout": "08-two-hypotheses-proposition.lean.stdout.txt",
+          "stderr": "08-two-hypotheses-proposition.lean.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "11d8e24ccdc80d2f868ecdf16caa3a7330b4d690b61e46e70635f4a65ffe676c"
+        }
+      }
+    },
+    {
+      "name": "09-three-hypotheses-outer",
+      "fixture": "fixtures/09-three-hypotheses-outer.jsonl",
+      "fixture_sha256": "c77cb28fd4d781f379e2a21b7a91bb996d08d0bb7be98774d6ba400938d448a2",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/09-three-hypotheses-outer.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0034258340019732714,
+          "stdout": "09-three-hypotheses-outer.rust.stdout.txt",
+          "stderr": "09-three-hypotheses-outer.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/09-three-hypotheses-outer.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008398249978199601,
+          "stdout": "09-three-hypotheses-outer.lean.stdout.txt",
+          "stderr": "09-three-hypotheses-outer.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "39fe0a32b6d053e5569a09aa4b7907bab153e0ed950f8a522cee82851d7f831f"
+        }
+      }
+    },
+    {
+      "name": "10-three-hypotheses-middle",
+      "fixture": "fixtures/10-three-hypotheses-middle.jsonl",
+      "fixture_sha256": "fb3c696a513af4f9694891d07c3c216b715bf447bd853b343b7a7ced3c7529e8",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/10-three-hypotheses-middle.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.00365245807915926,
+          "stdout": "10-three-hypotheses-middle.rust.stdout.txt",
+          "stderr": "10-three-hypotheses-middle.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/10-three-hypotheses-middle.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008606624789536,
+          "stdout": "10-three-hypotheses-middle.lean.stdout.txt",
+          "stderr": "10-three-hypotheses-middle.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "be801da30ae923d921f4e260b4464bca243a711a3d1b65e11493a03c87f9432d"
+        }
+      }
+    },
+    {
+      "name": "11-three-hypotheses-inner",
+      "fixture": "fixtures/11-three-hypotheses-inner.jsonl",
+      "fixture_sha256": "464f038230a8d6fbd13416e97918c954058f1224388fd0cc7e727b2c127570cd",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/11-three-hypotheses-inner.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.003448417177423835,
+          "stdout": "11-three-hypotheses-inner.rust.stdout.txt",
+          "stderr": "11-three-hypotheses-inner.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/11-three-hypotheses-inner.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008359333034604788,
+          "stdout": "11-three-hypotheses-inner.lean.stdout.txt",
+          "stderr": "11-three-hypotheses-inner.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "f08935f0660a53a4e1a92c64424bcb3bab5c00644da0a111c78e29a150656a52"
+        }
+      }
+    },
+    {
+      "name": "12-three-hypotheses-proposition",
+      "fixture": "fixtures/12-three-hypotheses-proposition.jsonl",
+      "fixture_sha256": "111d4bfbc0e6a6f61de7225b887d796843dde7332436719fb8b245f7619ed6ca",
+      "expected_dao_status": "invalid",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/12-three-hypotheses-proposition.config.json"
+          ],
+          "exit_code": 101,
+          "expected_exit": 101,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0037342498544603586,
+          "stdout": "12-three-hypotheses-proposition.rust.stdout.txt",
+          "stderr": "12-three-hypotheses-proposition.rust.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "04cdfdc664bcd3ac69721aeba15bd9764742d9c47147ef5c07cd0bf3e0f7f680"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/12-three-hypotheses-proposition.jsonl"
+          ],
+          "exit_code": 1,
+          "expected_exit": 1,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008489541942253709,
+          "stdout": "12-three-hypotheses-proposition.lean.stdout.txt",
+          "stderr": "12-three-hypotheses-proposition.lean.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "cbd828abceed1e6467aa34d284b3ee839db3e76d048b9db4c79b6d9b45d901c2"
+        }
+      }
+    },
+    {
+      "name": "13-mixed-propositions-return-p",
+      "fixture": "fixtures/13-mixed-propositions-return-p.jsonl",
+      "fixture_sha256": "16d5e8d29fdd8eea9c4f0f9be0a8bd4100541446e5dbe52264234a18a74e8cf4",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/13-mixed-propositions-return-p.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.003593290923163295,
+          "stdout": "13-mixed-propositions-return-p.rust.stdout.txt",
+          "stderr": "13-mixed-propositions-return-p.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/13-mixed-propositions-return-p.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008398582926020026,
+          "stdout": "13-mixed-propositions-return-p.lean.stdout.txt",
+          "stderr": "13-mixed-propositions-return-p.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "35fc8d4125d54117baa003d0d2a83ea92f18f73e7ccb637487839da04dc229d2"
+        }
+      }
+    },
+    {
+      "name": "14-mixed-propositions-return-q",
+      "fixture": "fixtures/14-mixed-propositions-return-q.jsonl",
+      "fixture_sha256": "e8d728b5b9c128b8a4464026e07d47b9f97703f485fff3a7e34ec772d1a114c2",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/14-mixed-propositions-return-q.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.003765250090509653,
+          "stdout": "14-mixed-propositions-return-q.rust.stdout.txt",
+          "stderr": "14-mixed-propositions-return-q.rust.stderr.txt",
+          "stdout_sha256": "a9afe4d37ecd98326f69a843a168ac994a12120107a93624db78671ab94b59c2",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/14-mixed-propositions-return-q.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008771250024437904,
+          "stdout": "14-mixed-propositions-return-q.lean.stdout.txt",
+          "stderr": "14-mixed-propositions-return-q.lean.stderr.txt",
+          "stdout_sha256": "0c3aca62dae0a01179064f4a6c26874437448eb5a9c95ef6f61329857c72a16a",
+          "stderr_sha256": "6cc148eb9e20a6af100be4bd485023e6a5d6c6a8dc3888f0e9d71e929c010e63"
+        }
+      }
+    },
+    {
+      "name": "15-mixed-propositions-wrong-target",
+      "fixture": "fixtures/15-mixed-propositions-wrong-target.jsonl",
+      "fixture_sha256": "c9aa318add8a42d05c172bfad2740e3f2a8b147b606b626335a61531fea6b228",
+      "expected_dao_status": "invalid",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/15-mixed-propositions-wrong-target.config.json"
+          ],
+          "exit_code": 101,
+          "expected_exit": 101,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.005782582797110081,
+          "stdout": "15-mixed-propositions-wrong-target.rust.stdout.txt",
+          "stderr": "15-mixed-propositions-wrong-target.rust.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "79f19117cd3307ac61169ca695d632e6cabf847841eba7c3005ccfe8b03085f9"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/15-mixed-propositions-wrong-target.jsonl"
+          ],
+          "exit_code": 1,
+          "expected_exit": 1,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.009042416932061315,
+          "stdout": "15-mixed-propositions-wrong-target.lean.stdout.txt",
+          "stderr": "15-mixed-propositions-wrong-target.lean.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "2852f0ce263bbf8a341d1ea0634130e95a775831e2f51d0ee3842013813a4212"
+        }
+      }
+    },
+    {
+      "name": "16-unbound-proof-variable",
+      "fixture": "fixtures/16-unbound-proof-variable.jsonl",
+      "fixture_sha256": "0ab1bdb0cc689b43432e7cd618111ae3c166e7bae80fe22cc5d0963880f36856",
+      "expected_dao_status": "invalid",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/16-unbound-proof-variable.config.json"
+          ],
+          "exit_code": 101,
+          "expected_exit": 101,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0037118340842425823,
+          "stdout": "16-unbound-proof-variable.rust.stdout.txt",
+          "stderr": "16-unbound-proof-variable.rust.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "1fa9f13235211e3958469a4fe0735484172b20392edc8e29f5722f91161404ab"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/16-unbound-proof-variable.jsonl"
+          ],
+          "exit_code": 1,
+          "expected_exit": 1,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008944374974817038,
+          "stdout": "16-unbound-proof-variable.lean.stdout.txt",
+          "stderr": "16-unbound-proof-variable.lean.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "f0d664aecef84bd9a2c57e9d06cc441632d353d7e1580c81e2326ec7f5d11c27"
+        }
+      }
+    },
+    {
+      "name": "17-wrong-binder-type",
+      "fixture": "fixtures/17-wrong-binder-type.jsonl",
+      "fixture_sha256": "3d62537d7e0a0150f7ec6e6ea19a1dda946c0ac752d843506159b55dd0b3328d",
+      "expected_dao_status": "invalid",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/17-wrong-binder-type.config.json"
+          ],
+          "exit_code": 101,
+          "expected_exit": 101,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.00378445815294981,
+          "stdout": "17-wrong-binder-type.rust.stdout.txt",
+          "stderr": "17-wrong-binder-type.rust.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "b5a41e3ab1fdc7363b309346fa5417e18bbbe51271705a1333dc6e9ac8342ed9"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/17-wrong-binder-type.jsonl"
+          ],
+          "exit_code": 1,
+          "expected_exit": 1,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008524459088221192,
+          "stdout": "17-wrong-binder-type.lean.stdout.txt",
+          "stderr": "17-wrong-binder-type.lean.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "a17cb487c5e90e79187e311d5c3161bc208fa038b6f9993ebaee64d650f74990"
+        }
+      }
+    },
+    {
+      "name": "18-second-declaration-invalid",
+      "fixture": "fixtures/18-second-declaration-invalid.jsonl",
+      "fixture_sha256": "1d955211b811bbc384347361dcef92fd85e73790a00efc9fa521135d3381bb84",
+      "expected_dao_status": "invalid",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/18-second-declaration-invalid.config.json"
+          ],
+          "exit_code": 101,
+          "expected_exit": 101,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.003727708011865616,
+          "stdout": "18-second-declaration-invalid.rust.stdout.txt",
+          "stderr": "18-second-declaration-invalid.rust.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "3b68186dc0905d255f4d5a6ec4af03748898cd4e752948ef760813f80b3fda60"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/18-second-declaration-invalid.jsonl"
+          ],
+          "exit_code": 1,
+          "expected_exit": 1,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.00794825004413724,
+          "stdout": "18-second-declaration-invalid.lean.stdout.txt",
+          "stderr": "18-second-declaration-invalid.lean.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "870a974a5e2d74593f7b3ce3a6aed64871c0b38e893a6ff3465a820a9ab57aef"
+        }
+      }
+    },
+    {
+      "name": "19-two-declarations-valid",
+      "fixture": "fixtures/19-two-declarations-valid.jsonl",
+      "fixture_sha256": "7e6ae8cf61cc7bd313a64edaad6389dd6eed77ea66ec781c6a3c4eec876b4dfc",
+      "expected_dao_status": "accept",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/19-two-declarations-valid.config.json"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.003371667116880417,
+          "stdout": "19-two-declarations-valid.rust.stdout.txt",
+          "stderr": "19-two-declarations-valid.rust.stderr.txt",
+          "stdout_sha256": "12b1707519947d66835885df60ceda075c73cbb71062245a6a7b1f73c6d5300d",
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/19-two-declarations-valid.jsonl"
+          ],
+          "exit_code": 0,
+          "expected_exit": 0,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008200041949748993,
+          "stdout": "19-two-declarations-valid.lean.stdout.txt",
+          "stderr": "19-two-declarations-valid.lean.stderr.txt",
+          "stdout_sha256": "d696c10de027276bdbf01861c5c5e5603137a87a23d6d4e39d7665234c37a548",
+          "stderr_sha256": "ee2a7a2727c6499b28ad265d0ee8be2fb1e6e4439db15d66fef1ba055e785192"
+        }
+      }
+    },
+    {
+      "name": "20-unbound-statement-variable",
+      "fixture": "fixtures/20-unbound-statement-variable.jsonl",
+      "fixture_sha256": "79d7741245d7f934cf14a71bd4602b3fb5b7d8a7cd1d0022606d139f45b7686d",
+      "expected_dao_status": "invalid",
+      "originals": {
+        "rust": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Rust-nanoda/bin/nanoda_bin",
+            "<scratch>/独立试卷/原器对照原证/20-unbound-statement-variable.config.json"
+          ],
+          "exit_code": 101,
+          "expected_exit": 101,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.0036000001709908247,
+          "stdout": "20-unbound-statement-variable.rust.stdout.txt",
+          "stderr": "20-unbound-statement-variable.rust.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "a305dc57caee7c83e2575a226069def4f17516b61dede83028f410cc2612ab80"
+        },
+        "lean": {
+          "command": [
+            "<project>/运行记录/2026-12-04-原器最小起跑/Lean-con-leche/bin/con-leche",
+            "--verified",
+            "--jobs=1",
+            "<scratch>/独立试卷/fixtures/20-unbound-statement-variable.jsonl"
+          ],
+          "exit_code": 1,
+          "expected_exit": 1,
+          "exit_matches": true,
+          "timeout": false,
+          "elapsed_seconds": 0.008583334041759372,
+          "stdout": "20-unbound-statement-variable.lean.stdout.txt",
+          "stderr": "20-unbound-statement-variable.lean.stderr.txt",
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stderr_sha256": "5bb88c8700d24fe58b51d2d231df50681f78f79d51ff10bdb31d81da4e4e7e06"
+        }
+      }
+    }
+  ],
+  "completed": true,
+  "ended_utc": "2026-12-04T14:18:44.497522+00:00",
+  "all_expected": true
+}

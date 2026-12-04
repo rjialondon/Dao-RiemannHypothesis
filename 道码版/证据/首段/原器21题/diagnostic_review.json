@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "case_count": 20,
+  "positive": 12,
+  "semantic_negative": 8,
+  "original_invocations": 40,
+  "all_exit_codes_expected": true,
+  "all_diagnostic_classes_expected": true,
+  "generator_sha256": "00bcae63614097cd8e04b1e3ca8d8c4b1b2bc70e81fd2e727967a5ad5432c886",
+  "notes": "Negative cases were classified from authored typing/scope expectations and checked against both originals; Rust panic alone is not interpreted as a mathematical refutation. No malformed JSON cases are included. The two loose-variable cases are scope-invalid proof declarations.",
+  "cases": [
+    {
+      "name": "01-frozen-identity-good",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "02-frozen-identity-bad",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "assertion failed: self.def_eq(u, v)",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: invalid: type mismatch in theorem",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "03-中文改名恒等",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "04-whitespace-key-order",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "05-shadowed-binder-names",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "06-two-hypotheses-outer",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "07-two-hypotheses-inner",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "08-two-hypotheses-proposition",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "assertion failed: self.def_eq(u, v)",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: invalid: type mismatch in theorem",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "09-three-hypotheses-outer",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "10-three-hypotheses-middle",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "11-three-hypotheses-inner",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "12-three-hypotheses-proposition",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "assertion failed: self.def_eq(u, v)",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: invalid: type mismatch in theorem",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "13-mixed-propositions-return-p",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "14-mixed-propositions-return-q",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 1 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 1 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "15-mixed-propositions-wrong-target",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "assertion failed: self.def_eq(u, v)",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: invalid: type mismatch in theorem",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "16-unbound-proof-variable",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "no loose bvars allowed in infer",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: invalid: loose bound variable in",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "17-wrong-binder-type",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "assertion failed: self.def_eq(u, v)",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: invalid: type mismatch in theorem",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "18-second-declaration-invalid",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "assertion failed: self.def_eq(u, v)",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: invalid: type mismatch in theorem",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "19-two-declarations-valid",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "Checked 2 declarations with no errors",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: accepted 2 declarations (--verified)",
+          "matches": true
+        }
+      }
+    },
+    {
+      "name": "20-unbound-statement-variable",
+      "diagnostics": {
+        "rust": {
+          "diagnostic_contains": "no loose bvars allowed in infer",
+          "matches": true
+        },
+        "lean": {
+          "diagnostic_contains": "con-leche: invalid: loose bound variable in",
+          "matches": true
+        }
+      }
+    }
+  ]
+}
