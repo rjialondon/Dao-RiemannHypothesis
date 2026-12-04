@@ -1,0 +1,90 @@
+{
+  "scope": "本夹文本证据锁，不含本锁自身",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4578,
+      "sha256": "dfbdc6973973bdb48776c5d7d224a71be8042eded0203686d921c36fd4410bb2"
+    },
+    {
+      "path": "下一层原体勘查.json",
+      "bytes": 2770,
+      "sha256": "c938266817eb11217322fb90ea96b5ded0ca6b946ab9571a24c0548f3588285f"
+    },
+    {
+      "path": "十八图原编号合并.json",
+      "bytes": 4017032,
+      "sha256": "17b6bd2c6b86a61615db4aeec6e3d67ce74f07a5625317fd56e0b3718838064e"
+    },
+    {
+      "path": "原流提取回单.json",
+      "bytes": 17549,
+      "sha256": "d704849654c4a392ad97161d524d08c8dc4d6a415b536d6b21b2e313e28cf7fa"
+    },
+    {
+      "path": "原项/指数处余项界.json",
+      "bytes": 541947,
+      "sha256": "1a8b8f97a64bb9d84f1c7694317e0a38a409b55c6243d507862bfba321c0deff"
+    },
+    {
+      "path": "原项/数据三项估计.json",
+      "bytes": 670789,
+      "sha256": "4cd56b9349d700d51578be5f9766294685bdb965b71f9c72e500118dd457bd03"
+    },
+    {
+      "path": "原项/数据尺度存在.json",
+      "bytes": 766603,
+      "sha256": "aa70d1c332938bf07297d1f04fe87a3addb2d1077392eef3a95af43396dd4bb0"
+    },
+    {
+      "path": "合订.stdout.json",
+      "bytes": 1466571,
+      "sha256": "77b59918e0d9a3aa017e2c64331eb321be797217c15fd89be489697b40ae6020"
+    },
+    {
+      "path": "合订复验配置.json",
+      "bytes": 6220,
+      "sha256": "487db754cb869f3cd0e159a7850a6072c8219f99f2745dd3699be53e9b2afc43"
+    },
+    {
+      "path": "回单.json",
+      "bytes": 462428,
+      "sha256": "2f79ee665641906e8e3bfef7d57006b5546e1e64713255bbde425746ed5756cc"
+    },
+    {
+      "path": "待迁常量.json",
+      "bytes": 933500,
+      "sha256": "30aadcd15963e5836af45d13edb9d7c35dc8896e301f6ab2836fa2825f4642e1"
+    },
+    {
+      "path": "独立构图与父调用.json",
+      "bytes": 20012,
+      "sha256": "892b7e80ef1bb4dcc050a9512218e4732092be0cc4c9d59c24dc1b1cac44d1d7"
+    },
+    {
+      "path": "编号/指数处余项界.json",
+      "bytes": 58777,
+      "sha256": "c0c8eaf7f2a063e712e4e432e81830fefa336c245cb75a37e008be8db0c3f65e"
+    },
+    {
+      "path": "编号/数据三项估计.json",
+      "bytes": 78708,
+      "sha256": "a2efba9b96e26d39b6c48d592ab757ca81058bab007a7f7d23ab7bcef4ddb774"
+    },
+    {
+      "path": "编号/数据尺度存在.json",
+      "bytes": 89782,
+      "sha256": "43bf695aa8d15f4057c56bffdef9ae824600e4a5400d8eb15c8f96a10b9ece52"
+    },
+    {
+      "path": "编译前源锁.json",
+      "bytes": 3013,
+      "sha256": "858f9bfa0141a0479827d77d216c7194d673cd4299bd2035ac0db573bf6f69eb"
+    },
+    {
+      "path": "编译回单.json",
+      "bytes": 1690,
+      "sha256": "0d831b0acf620af2e70b2879a7e14e5ce82734179ac457711e62a82fee60cc70"
+    }
+  ]
+}

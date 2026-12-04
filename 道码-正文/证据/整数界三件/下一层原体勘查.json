@@ -1,0 +1,138 @@
+[
+  {
+    "name": "New.eventually_exists_data",
+    "name_id": 793829,
+    "kind": "thm",
+    "source_record_sha256": "d0e366a926e76fe30c075012f1459b4d1a58f2e665c15fc68cdb4831dfcd1378",
+    "expr": 4632,
+    "names": 289,
+    "levels": 1,
+    "expression_kinds": [
+      "app",
+      "bvar",
+      "const",
+      "forallE",
+      "lam",
+      "letE",
+      "natVal",
+      "sort"
+    ],
+    "level_kinds": [
+      "succ"
+    ],
+    "direct_dependencies": 170
+  },
+  {
+    "name": "New.eventually_exists_data_scales.match_1_1",
+    "name_id": 793850,
+    "kind": "def",
+    "source_record_sha256": "6e8659e81ecc69f1e29e69b6d0316e40bc4d39c5c55be8d67be9a185a21227a1",
+    "expr": 2161,
+    "names": 164,
+    "levels": 1,
+    "expression_kinds": [
+      "app",
+      "bvar",
+      "const",
+      "forallE",
+      "lam",
+      "natVal",
+      "sort"
+    ],
+    "level_kinds": [
+      "succ"
+    ],
+    "direct_dependencies": 72
+  },
+  {
+    "name": "New.eventually_abs_primeRemainder_le",
+    "name_id": 464280,
+    "kind": "thm",
+    "source_record_sha256": "fdf8f33d423c9bfbf6b268113b898aea76b8824fb043d788ba65812c1894f02e",
+    "expr": 1118,
+    "names": 290,
+    "levels": 1,
+    "expression_kinds": [
+      "app",
+      "bvar",
+      "const",
+      "forallE",
+      "lam",
+      "letE",
+      "natVal",
+      "sort"
+    ],
+    "level_kinds": [
+      "succ"
+    ],
+    "direct_dependencies": 182
+  },
+  {
+    "name": "New.star_inequality",
+    "name_id": 1036923,
+    "kind": "thm",
+    "source_record_sha256": "966465c16a4214986742027d102d967b9165607612768a593b2a608b17e720d3",
+    "expr": 25846,
+    "names": 671,
+    "levels": 1,
+    "expression_kinds": [
+      "app",
+      "bvar",
+      "const",
+      "forallE",
+      "lam",
+      "letE",
+      "natVal",
+      "sort"
+    ],
+    "level_kinds": [
+      "succ"
+    ],
+    "direct_dependencies": 457
+  },
+  {
+    "name": "New.Data.totalRemainder_eq",
+    "name_id": 1424106,
+    "kind": "thm",
+    "source_record_sha256": "e9576345b3de8843be4a5b4ee4580c8c8c00fd3d86bb47c253dc8f2d9e1ce09e",
+    "expr": 566,
+    "names": 121,
+    "levels": 1,
+    "expression_kinds": [
+      "app",
+      "bvar",
+      "const",
+      "forallE",
+      "lam",
+      "natVal",
+      "sort"
+    ],
+    "level_kinds": [
+      "succ"
+    ],
+    "direct_dependencies": 88
+  },
+  {
+    "name": "New.abs_primeRemainder_sub_le",
+    "name_id": 462330,
+    "kind": "thm",
+    "source_record_sha256": "baced38e3172f404fd0a3a4ba2e9faa81c06a1b5e51fc104da32c01c52c4112e",
+    "expr": 2728,
+    "names": 427,
+    "levels": 1,
+    "expression_kinds": [
+      "app",
+      "bvar",
+      "const",
+      "forallE",
+      "lam",
+      "letE",
+      "natVal",
+      "sort"
+    ],
+    "level_kinds": [
+      "succ"
+    ],
+    "direct_dependencies": 302
+  }
+]

@@ -1,0 +1,664 @@
+{
+  "scope": "独立解析十八条道码构图源，逐字段对应固定原记录并追查三条新父调用",
+  "graphs": [
+    {
+      "name": "New.grh",
+      "source": "道码-正文/源码/新半平面项图篇.dao",
+      "source_sha256": "d81bf08e08ed52b867b90407f8f82e81c8ed91abde46a512c61e136165c6360e",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 1936,
+        "names_including_zero": 467,
+        "levels_including_zero": 2,
+        "constant_rows": 278,
+        "expression_kinds": {
+          "全称": 6,
+          "宇宙": 1,
+          "局部": 8,
+          "常量": 278,
+          "应用": 1566,
+          "抽象": 47,
+          "绑定": 21,
+          "自然字面": 9
+        },
+        "declaration_metadata": {
+          "all": [
+            360928
+          ],
+          "levelParams": [],
+          "name": 360928,
+          "type": 6352846,
+          "value": 80683112
+        },
+        "graph_canonical_sha256": "1c7d78ef9631ada7946d598c70fd9a8e66ab487cc1eb3a7d20aefe6aa32e8e09"
+      }
+    },
+    {
+      "name": "New.grh._proof_1_1",
+      "source": "道码-正文/源码/半平面辅助/辅助一项图篇.dao",
+      "source_sha256": "bb1a83c05e54c0d5cf46d7d601c03c3ff120f873379c3731b231a949c904645f",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 845,
+        "names_including_zero": 120,
+        "levels_including_zero": 2,
+        "constant_rows": 84,
+        "expression_kinds": {
+          "全称": 3,
+          "常量": 84,
+          "应用": 739,
+          "抽象": 10,
+          "绑定": 5,
+          "自然字面": 4
+        },
+        "declaration_metadata": {
+          "all": [
+            360929
+          ],
+          "levelParams": [],
+          "name": 360929,
+          "type": 6919465,
+          "value": 6919941
+        },
+        "graph_canonical_sha256": "4bdeaebf6d5134a12de76eaf525f93506f3d8353e08cb42b955897d881b13483"
+      }
+    },
+    {
+      "name": "New.grh._proof_1_2",
+      "source": "道码-正文/源码/半平面辅助/辅助二项图篇.dao",
+      "source_sha256": "ff879f9194b6f02764af4c76060f6b83ddbbf19fa16eecf103fada67f8cf98d6",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 1001,
+        "names_including_zero": 133,
+        "levels_including_zero": 2,
+        "constant_rows": 95,
+        "expression_kinds": {
+          "全称": 4,
+          "常量": 95,
+          "应用": 883,
+          "抽象": 8,
+          "绑定": 5,
+          "自然字面": 6
+        },
+        "declaration_metadata": {
+          "all": [
+            360945
+          ],
+          "levelParams": [],
+          "name": 360945,
+          "type": 6920128,
+          "value": 6920556
+        },
+        "graph_canonical_sha256": "4e5407047bca1a636e53066f024a95d29625c3c1aaaa6b971c8bd9b96b671f03"
+      }
+    },
+    {
+      "name": "New.grh._proof_1_3",
+      "source": "道码-正文/源码/半平面辅助/辅助三项图篇.dao",
+      "source_sha256": "bb964b1661c529b5c12a060d02b3387f6a38aceefe8e9c6986368aac0ce825e2",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 795,
+        "names_including_zero": 115,
+        "levels_including_zero": 2,
+        "constant_rows": 79,
+        "expression_kinds": {
+          "全称": 4,
+          "常量": 79,
+          "应用": 693,
+          "抽象": 8,
+          "绑定": 5,
+          "自然字面": 6
+        },
+        "declaration_metadata": {
+          "all": [
+            360948
+          ],
+          "levelParams": [],
+          "name": 360948,
+          "type": 6920569,
+          "value": 6920952
+        },
+        "graph_canonical_sha256": "233f2620beb13dd45d2bb0756fe44e205f36d14011ec8ed4564ca3b89c1ed593"
+      }
+    },
+    {
+      "name": "New.grh._proof_1_4",
+      "source": "道码-正文/源码/半平面辅助/辅助四项图篇.dao",
+      "source_sha256": "d274cc3efe0d035989f641856d449e7f23cae04f09053fc15ce6185e7410de77",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 1369,
+        "names_including_zero": 139,
+        "levels_including_zero": 2,
+        "constant_rows": 101,
+        "expression_kinds": {
+          "全称": 4,
+          "常量": 101,
+          "应用": 1240,
+          "抽象": 11,
+          "绑定": 6,
+          "自然字面": 7
+        },
+        "declaration_metadata": {
+          "all": [
+            369685
+          ],
+          "levelParams": [],
+          "name": 369685,
+          "type": 7080192,
+          "value": 7080917
+        },
+        "graph_canonical_sha256": "95fe2717eef8bfd3a14794acd8ebfb67e14073f96ee2191cc5b5662b47f138d9"
+      }
+    },
+    {
+      "name": "New.grh._proof_1_5",
+      "source": "道码-正文/源码/半平面辅助/辅助五项图篇.dao",
+      "source_sha256": "702b4796e14b072b170ee2e1a35debd9a70d1a623847a675d1132aaef42cce6c",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 693,
+        "names_including_zero": 120,
+        "levels_including_zero": 2,
+        "constant_rows": 85,
+        "expression_kinds": {
+          "全称": 3,
+          "常量": 85,
+          "应用": 590,
+          "抽象": 5,
+          "绑定": 3,
+          "自然字面": 7
+        },
+        "declaration_metadata": {
+          "all": [
+            1425840
+          ],
+          "levelParams": [],
+          "name": 1425840,
+          "type": 80681790,
+          "value": 80682106
+        },
+        "graph_canonical_sha256": "dd6c7cd6c52430c3c1bf24d1fda3a4341860a3518a5cf55c958db98c0d1ed0e5"
+      }
+    },
+    {
+      "name": "New.grh._proof_1_6",
+      "source": "道码-正文/源码/半平面辅助/辅助六项图篇.dao",
+      "source_sha256": "12f516de36a83c768347d885dc3ad739aac870fb0c947e5babfab5649ce08ccc",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 1059,
+        "names_including_zero": 134,
+        "levels_including_zero": 2,
+        "constant_rows": 96,
+        "expression_kinds": {
+          "全称": 4,
+          "常量": 96,
+          "应用": 935,
+          "抽象": 8,
+          "绑定": 5,
+          "自然字面": 11
+        },
+        "declaration_metadata": {
+          "all": [
+            1425842
+          ],
+          "levelParams": [],
+          "name": 1425842,
+          "type": 80682111,
+          "value": 80682585
+        },
+        "graph_canonical_sha256": "5d7862e2388b0c376a5ffd09797a1834ca5e316684827dfc641d414dd79a0ac6"
+      }
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow",
+      "source": "道码-正文/源码/半平面要件/最终单侧界项图篇.dao",
+      "source_sha256": "6aa4c0b238236b8813bf27ea3df85d82561d704a79247a7b46ff6b168545ba79",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 7805,
+        "names_including_zero": 495,
+        "levels_including_zero": 2,
+        "constant_rows": 342,
+        "expression_kinds": {
+          "全称": 20,
+          "宇宙": 1,
+          "局部": 10,
+          "常量": 342,
+          "应用": 7284,
+          "抽象": 86,
+          "绑定": 31,
+          "自然字面": 31
+        },
+        "declaration_metadata": {
+          "all": [
+            369725
+          ],
+          "levelParams": [],
+          "name": 369725,
+          "type": 80558020,
+          "value": 80561854
+        },
+        "graph_canonical_sha256": "5f7060376b910de110357bcb564634ac02dc781f6163dc061b3a71cbcc23b37b"
+      }
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le",
+      "source": "道码-正文/源码/半平面要件/零点判据项图篇.dao",
+      "source_sha256": "0d4d595f13434d0d1e88da8994983d8ed4eed3287e40953a20275cca05c8a059",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 4767,
+        "names_including_zero": 610,
+        "levels_including_zero": 2,
+        "constant_rows": 387,
+        "expression_kinds": {
+          "全称": 58,
+          "宇宙": 1,
+          "局部": 14,
+          "常量": 387,
+          "应用": 4162,
+          "抽象": 106,
+          "绑定": 34,
+          "自然字面": 5
+        },
+        "declaration_metadata": {
+          "all": [
+            1425814
+          ],
+          "levelParams": [],
+          "name": 1425814,
+          "type": 80679737,
+          "value": 80681784
+        },
+        "graph_canonical_sha256": "e721c71ab8fb0545cbf423ac72331b694d4b3aa5ff494a65c7f3469ac2f04a10"
+      }
+    },
+    {
+      "name": "New.eventually_primeRemainder_le_rpow._proof_1_1",
+      "source": "道码-正文/源码/半平面要件/辅助/二整除辅助项图篇.dao",
+      "source_sha256": "1474936c12c5c251f02caa9f2aa827be06ea49ef0da6f8286342334ba03c09f2",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 798,
+        "names_including_zero": 123,
+        "levels_including_zero": 2,
+        "constant_rows": 88,
+        "expression_kinds": {
+          "全称": 3,
+          "常量": 88,
+          "应用": 694,
+          "抽象": 5,
+          "绑定": 3,
+          "自然字面": 5
+        },
+        "declaration_metadata": {
+          "all": [
+            369726
+          ],
+          "levelParams": [],
+          "name": 369726,
+          "type": 7082400,
+          "value": 7082790
+        },
+        "graph_canonical_sha256": "f957f80419e87ae996bc4257a55956b4364e4be14bc321ef709c708af9724ab6"
+      }
+    },
+    {
+      "name": "New.LFunction_ne_zero_of_primeRemainder_le._simp_1_1",
+      "source": "道码-正文/源码/半平面要件/辅助/非零化简辅助项图篇.dao",
+      "source_sha256": "6d4edb17256beeb099827e020b4de44d479529dfcbd66622e80ce0e164e6dcf2",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 45,
+        "names_including_zero": 26,
+        "levels_including_zero": 4,
+        "constant_rows": 9,
+        "expression_kinds": {
+          "全称": 4,
+          "宇宙": 2,
+          "常量": 9,
+          "应用": 21,
+          "抽象": 4,
+          "绑定": 4,
+          "自然字面": 1
+        },
+        "declaration_metadata": {
+          "all": [
+            1425815
+          ],
+          "levelParams": [
+            2
+          ],
+          "name": 1425815,
+          "type": 13051867,
+          "value": 13051877
+        },
+        "graph_canonical_sha256": "6924450d9c1242f81aa66dd0b90272df808510386a7b46ec4e8aecae07293b21"
+      }
+    },
+    {
+      "name": "New.eventually_primeRemainder_natCast_le",
+      "source": "道码-正文/源码/半平面要件/整数与下取整/整数单侧界项图篇.dao",
+      "source_sha256": "8aea4506a164e5917c09ec48fbe1a34f1a85cbdd3a96ddfc9bf654d96ff30a6c",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 7187,
+        "names_including_zero": 487,
+        "levels_including_zero": 2,
+        "constant_rows": 341,
+        "expression_kinds": {
+          "全称": 33,
+          "宇宙": 1,
+          "局部": 6,
+          "常量": 341,
+          "应用": 6681,
+          "抽象": 79,
+          "绑定": 23,
+          "自然字面": 23
+        },
+        "declaration_metadata": {
+          "all": [
+            793902
+          ],
+          "levelParams": [],
+          "name": 793902,
+          "type": 80552679,
+          "value": 80556383
+        },
+        "graph_canonical_sha256": "5763c317e557d3599d6660b44c46ea2da8ba9fa8219552a96ba91d023f37c1bb"
+      }
+    },
+    {
+      "name": "New.primeRemainder_sub_primeRemainder_floor_le",
+      "source": "道码-正文/源码/半平面要件/整数与下取整/下取整差界项图篇.dao",
+      "source_sha256": "7051f0cf22053d34100d9da4c224c4da377a98e21decf632e1fbec5c9f25385c",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 2881,
+        "names_including_zero": 367,
+        "levels_including_zero": 2,
+        "constant_rows": 266,
+        "expression_kinds": {
+          "全称": 8,
+          "宇宙": 1,
+          "局部": 3,
+          "常量": 266,
+          "应用": 2568,
+          "抽象": 17,
+          "绑定": 9,
+          "自然字面": 9
+        },
+        "declaration_metadata": {
+          "all": [
+            1424115
+          ],
+          "levelParams": [],
+          "name": 1424115,
+          "type": 80556396,
+          "value": 80557421
+        },
+        "graph_canonical_sha256": "54b0f9183a718ac600823e5ddb2fb2cbc53040a674232fd183662d86603b9f4b"
+      }
+    },
+    {
+      "name": "New.natFloor_rpow_le_two_mul_rpow",
+      "source": "道码-正文/源码/半平面要件/整数与下取整/下取整幂界项图篇.dao",
+      "source_sha256": "0327821388c4b3801584ff9e1528fecae7eab9103bc5b8a9b1e3ecb0268dc08f",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 2096,
+        "names_including_zero": 349,
+        "levels_including_zero": 2,
+        "constant_rows": 258,
+        "expression_kinds": {
+          "全称": 7,
+          "宇宙": 1,
+          "局部": 2,
+          "常量": 258,
+          "应用": 1806,
+          "抽象": 11,
+          "绑定": 8,
+          "自然字面": 3
+        },
+        "declaration_metadata": {
+          "all": [
+            1424122
+          ],
+          "levelParams": [],
+          "name": 1424122,
+          "type": 80557431,
+          "value": 80558001
+        },
+        "graph_canonical_sha256": "5f8dacefd800df7ec5ee81c48ef27771d0236a320567c4007134795a379aa016"
+      }
+    },
+    {
+      "name": "New.eventually_primeRemainder_natCast_le.match_1_1",
+      "source": "道码-正文/源码/半平面要件/整数与下取整/整数界匹配定义项图篇.dao",
+      "source_sha256": "46ebb06d2c77af34d834459bd9523368cfee76df57dcff0d92be114b3f3d36d0",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "def",
+        "expressions": 607,
+        "names_including_zero": 105,
+        "levels_including_zero": 2,
+        "constant_rows": 36,
+        "expression_kinds": {
+          "全称": 12,
+          "宇宙": 1,
+          "常量": 36,
+          "应用": 513,
+          "抽象": 25,
+          "绑定": 14,
+          "自然字面": 6
+        },
+        "declaration_metadata": {
+          "all": [
+            793903
+          ],
+          "hints": "abbrev",
+          "levelParams": [],
+          "name": 793903,
+          "safety": "safe",
+          "type": 22329807,
+          "value": 22330005
+        },
+        "graph_canonical_sha256": "4239251173a3e3e968a2e9d1b5ccd49416f2eb1044a2acb3b5dce5b95055ae8b"
+      }
+    },
+    {
+      "name": "New.eventually_exists_data_scales",
+      "source": "道码-正文/源码/半平面要件/整数与下取整/数据尺度存在项图篇.dao",
+      "source_sha256": "d62ba8e5dbed7ab5c9ee67f91eeab905de451668b0d6e36b6b7dcbacc835883b",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 6235,
+        "names_including_zero": 540,
+        "levels_including_zero": 2,
+        "constant_rows": 332,
+        "expression_kinds": {
+          "全称": 21,
+          "宇宙": 1,
+          "局部": 4,
+          "常量": 332,
+          "应用": 5724,
+          "抽象": 108,
+          "绑定": 23,
+          "自然字面": 22
+        },
+        "declaration_metadata": {
+          "all": [
+            793849
+          ],
+          "levelParams": [],
+          "name": 793849,
+          "type": 22326447,
+          "value": 22329688
+        },
+        "graph_canonical_sha256": "71b8076c1684bfc0a8209690710fab77b3963d6d9f448a98647c0475035cb4df",
+        "closure": {
+          "exact_type_and_value_reachability": true,
+          "expressions": 6235,
+          "names_excluding_zero": 539,
+          "levels_excluding_zero": 1
+        }
+      }
+    },
+    {
+      "name": "New.eventually_abs_primeRemainder_exp_le",
+      "source": "道码-正文/源码/半平面要件/整数与下取整/指数处余项界项图篇.dao",
+      "source_sha256": "a6c8beaebebbe97a47b4ef275fedde1c9cb8332c73d646696b6634310121fd91",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 4215,
+        "names_including_zero": 464,
+        "levels_including_zero": 2,
+        "constant_rows": 334,
+        "expression_kinds": {
+          "全称": 32,
+          "宇宙": 1,
+          "局部": 7,
+          "常量": 334,
+          "应用": 3744,
+          "抽象": 63,
+          "绑定": 20,
+          "自然字面": 14
+        },
+        "declaration_metadata": {
+          "all": [
+            464288
+          ],
+          "levelParams": [],
+          "name": 464288,
+          "type": 9772489,
+          "value": 9774404
+        },
+        "graph_canonical_sha256": "062b5e83166acd88de7f92783d8c47ee7631e43284b48ee0af251510bf040d86",
+        "closure": {
+          "exact_type_and_value_reachability": true,
+          "expressions": 4215,
+          "names_excluding_zero": 463,
+          "levels_excluding_zero": 1
+        }
+      }
+    },
+    {
+      "name": "New.Data.primeRemainder_le",
+      "source": "道码-正文/源码/半平面要件/整数与下取整/数据三项估计项图篇.dao",
+      "source_sha256": "bbb74ca6312ba8a412b56b4a36d6f8b96767d48ab046e0f3c21242616b58c7db",
+      "original_fields": {
+        "all_fields_exact": true,
+        "declaration_kind": "thm",
+        "expressions": 5454,
+        "names_including_zero": 409,
+        "levels_including_zero": 2,
+        "constant_rows": 309,
+        "expression_kinds": {
+          "全称": 6,
+          "宇宙": 1,
+          "局部": 8,
+          "常量": 309,
+          "应用": 5075,
+          "抽象": 34,
+          "绑定": 11,
+          "自然字面": 10
+        },
+        "declaration_metadata": {
+          "all": [
+            1424107
+          ],
+          "levelParams": [],
+          "name": 1424107,
+          "type": 80548851,
+          "value": 80552658
+        },
+        "graph_canonical_sha256": "7310c30743449d4d8210cfa3b6f22b9ddbb5a75905f56a1e33af4e3574f903eb",
+        "closure": {
+          "exact_type_and_value_reachability": true,
+          "expressions": 5454,
+          "names_excluding_zero": 408,
+          "levels_excluding_zero": 1
+        }
+      }
+    }
+  ],
+  "previous_15_exact": true,
+  "new_calls": [
+    {
+      "callee": "New.eventually_exists_data_scales",
+      "name_id": 793849,
+      "constant_expr": 80552812,
+      "complete_application": {
+        "expr": 80552816,
+        "args": [
+          25,
+          13,
+          2,
+          1
+        ]
+      },
+      "bundle_edge": [
+        11,
+        463,
+        15
+      ]
+    },
+    {
+      "callee": "New.eventually_abs_primeRemainder_exp_le",
+      "name_id": 464288,
+      "constant_expr": 80552739,
+      "complete_application": {
+        "expr": 80552742,
+        "args": [
+          25,
+          13,
+          2
+        ]
+      },
+      "bundle_edge": [
+        11,
+        451,
+        16
+      ]
+    },
+    {
+      "callee": "New.Data.primeRemainder_le",
+      "name_id": 1424107,
+      "constant_expr": 80554691,
+      "complete_application": {
+        "expr": 80554693,
+        "args": [
+          4717,
+          3319
+        ]
+      },
+      "bundle_edge": [
+        11,
+        481,
+        17
+      ]
+    }
+  ],
+  "compiled_stdout_matches_source": true,
+  "compiled_stdout_sha256": "77b59918e0d9a3aa017e2c64331eb321be797217c15fd89be489697b40ae6020"
+}

@@ -11,7 +11,7 @@
 | [验器-原](验器-原/README.md) | nanoda / con-leche 原版验器的来源锁、五题基线、复跑工具、许可；本机原源码与成品也在此组内，继续只留本地 | 两原器已完成本机与云端完整正文核验 |
 | [道码-验器](道码-验器/README.md) | 原 `道码版/`：已有道码校验片段、试卷、回单和冻结香炉包 | 七形项、具体宇宙层、前序简单声明及归约；200 文件场景、226 小尺已有两链记录，尚非完整 Lean 内核 |
 | [证明正文](证明正文/README.md) | 固定版上游数学原文、完整导出、许可、来源和原器核验回单 | 原件保持原字节，目录不改名 |
-| [道码-正文](道码-正文/README.md) | 证明本身的道码表达、推导、依赖映射和迁移证据 | 五目标主卷仍缺件；New.grh本体、六辅助、单侧界与判据等十四个定理及一条匹配定义，共十五图已表达合订，完整数学核验未完成 |
+| [道码-正文](道码-正文/README.md) | 证明本身的道码表达、推导、依赖映射和迁移证据 | 五目标主卷仍缺件；十八图已表达合订，含整数界的三条直接推导，完整数学核验待闭合 |
 
 This project aims to port the mathematical proof itself into DaoCode. The five top-level calls have been written; the main program still has missing proof dependencies. A four-binder construction has passed a separate generic-model check, not verification of the actual Riemann targets. The upstream proof export has passed both original checkers locally and in GitHub Actions; the full DaoCode proof-body port remains incomplete.
 
@@ -63,4 +63,4 @@ python3 验器-原/tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-l
 
 同一辅助又已做成[道码直接导出见证的独件](道码-正文/证据/非零辅助独件/README.md)，运行时无需Python格式转换；源码、源锁、原器正反例及启动说明均已收存。四方鼎和机器成品继续只留本地。
 
-当前[整数界匹配定义](道码-正文/证据/整数界匹配定义/README.md)已按真实def身份接回：十五图、14条内接、723项外部声明待齐。旧十四图与既有非零辅助独件保持，下一段沿数据尺度存在继续迁写。
+整数界匹配定义已接回，随后迁入数据尺度存在、指数处余项界和数据三项估计。十八图整件实跑和逐字段对照通过，现有17条内接及843项外部待接声明。 [十八图回单](道码-正文/证据/整数界三件/README.md)
