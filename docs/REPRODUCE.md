@@ -67,7 +67,7 @@ Rust 使用空公理许可表、`unsafe_permit_all_axioms=false`、`unpermitted_
 
 工作流为 [checker-baseline.yml](../.github/workflows/checker-baseline.yml)，只保留手动触发，不随提交或 PR 自动运行。进入仓库 **Actions → Upstream checker baseline → Run workflow**，选择 `baseline` 可复验固定基线，选择 `main` 可复验主支当前状态。
 
-`baseline` 独立保留本轮对照，`main` 继续开发；主支提交不会自动同步到基线。冻结基线分支保留原题目、预期、源码锁和复跑器。主支另按人令把这些材料迁入 `验器-原/`，现用本页新路径；题目、预期、版本锁和五题复跑器本体均保持原字节。
+`baseline` 已按后续人令以整理后的 `main` 重立，两者在本次封存时同点，均使用本页的 `验器-原/` 路径；之后 `main` 继续开发，日常提交不会自动同步到基线。固定标签为 `baseline-proof-port-2026-12-04`；旧布局及旧分支提交由 `baseline-checkers-2026-12-04` 保留。题目、预期、版本锁和五题复跑器本体均保持原字节，具体身份见[基线说明](BASELINE.md)。
 
 每轮在 Ubuntu 24.04 x86_64 的新环境中：
 

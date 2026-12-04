@@ -33,7 +33,7 @@ python3 验器-原/tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-l
 python3 -m unittest discover -s 验器-原/tools -p test_replay_full_corpus.py -v
 ```
 
-具体构建及五题复跑见[说明](../docs/REPRODUCE.md)。`baseline/cases.json` 的 `fixture` 相对本目录解释，迁位后保持原字节；`baseline` Git 分支则保持整个旧快照。
+具体构建及五题复跑见[说明](../docs/REPRODUCE.md)。`baseline/cases.json` 的 `fixture` 相对本目录解释，迁位后保持原字节；`baseline` Git 分支已按人令以整理后的 `main` 重立；旧布局快照改由 `baseline-checkers-2026-12-04` 固定保留，见[基线说明](../docs/BASELINE.md)。
 
 ## 完整正文
 

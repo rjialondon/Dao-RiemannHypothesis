@@ -1,6 +1,6 @@
 # 完整正文 · 双原器云端核验
 
-入口：[GitHub Actions / 完整正文 · 双原器核验](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-full-corpus.yml)。选择 `Run workflow`，在 `main` 上手动运行。提交、PR、定时任务均不会启动它。
+入口：[GitHub Actions / 完整正文 · 双原器核验](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-full-corpus.yml)。选择 `Run workflow`，在 `baseline` 上复跑本轮封存，或在 `main` 上复跑开发版。基线身份见[说明](BASELINE.md)。提交、PR、定时任务均不会启动它。
 
 本工作流独立于原五题基线；`baseline` 分支保持封存；主支原五题及预期不变，原五题工作流只随目录调整入口路径。这里只编排原 Rust/Lean 校验器，不调用或发布四方鼎，也不扩大道码实现的核验覆盖。
 

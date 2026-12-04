@@ -46,7 +46,8 @@ python3 验器-原/tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-l
 
 - [原器五题 Action](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-baseline.yml)
 - [完整正文双原器 Action](https://github.com/rjialondon/Dao-RiemannHypothesis/actions/workflows/checker-full-corpus.yml)及[使用说明](docs/FULL_CORPUS_CI.md)
-- [冻结 baseline 分支](https://github.com/rjialondon/Dao-RiemannHypothesis/tree/baseline)：保持原快照与旧布局，不随主支迁址。
+- [现役 baseline 分支](https://github.com/rjialondon/Dao-RiemannHypothesis/tree/baseline)：按人令以整理后的 `main` 重立，固定标签为 `baseline-proof-port-2026-12-04`；之后主支继续开发，基线不自动跟随。
+- 旧基线完整保存在 `baseline-checkers-2026-12-04`，原 `base-2026-12-04` 标签也不动；[基线身份与用法](docs/BASELINE.md)分开记录。
 
 两份 Action 均只手动触发，日常提交不自动长跑。主支已更新入口路径，旧基线题目、预期、来源锁、历史输出与数学原文保持；[迁址对照](docs/目录归位·2026-12-04.md)说明旧路径怎样查。
 
