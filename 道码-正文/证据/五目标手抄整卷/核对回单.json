@@ -1,0 +1,47 @@
+{
+  "新增声明": [
+    {
+      "原声明": "New.grh",
+      "原命题": "DirichletLNonvanishingRightOfHalf",
+      "送核名": "DaocodePort_New_grh",
+      "命题与证明逐项回读一致": true
+    },
+    {
+      "原声明": "riemannHypothesis",
+      "原命题": "RiemannHypothesis",
+      "送核名": "DaocodePort_riemannHypothesis",
+      "命题与证明逐项回读一致": true
+    },
+    {
+      "原声明": "riemannZeta_eq_zero_re",
+      "原命题": "RiemannZetaZerosOnLine",
+      "送核名": "DaocodePort_riemannZeta_eq_zero_re",
+      "命题与证明逐项回读一致": true
+    },
+    {
+      "原声明": "LFunction_ne_zero_of_half_lt_re",
+      "原命题": "DirichletLNonvanishingRightOfHalf",
+      "送核名": "DaocodePort_LFunction_ne_zero_of_half_lt_re",
+      "命题与证明逐项回读一致": true
+    },
+    {
+      "原声明": "LFunction_eq_zero_re",
+      "原命题": "DirichletLZerosOnLine",
+      "送核名": "DaocodePort_LFunction_eq_zero_re",
+      "命题与证明逐项回读一致": true
+    },
+    {
+      "原声明": "LFunction_eq_zero_re_of_isPrimitive",
+      "原命题": "PrimitiveDirichletLZerosOnLine",
+      "送核名": "DaocodePort_LFunction_eq_zero_re_of_isPrimitive",
+      "命题与证明逐项回读一致": true
+    }
+  ],
+  "送核增量行数": 2218,
+  "半平面实跑SHA256": "fc3db2974ae5088dba74167de917a7fcc40ff6cbf94ec3d3e2b5e3c1121497e6",
+  "五目标实跑SHA256": "db6eeccf62ed29dc6d357342316f4b700bdfcb3cc22081c2c3f53c93be8dad2c",
+  "送核增量SHA256": "c558467a74242da3ef33b31df334c5afcf934021f7145bbd8444a29de8907f02",
+  "五目标命题与固定原稿完全对应": true,
+  "四目标共用同一半平面见证": true,
+  "本原目标四层绑定与特化": true
+}
