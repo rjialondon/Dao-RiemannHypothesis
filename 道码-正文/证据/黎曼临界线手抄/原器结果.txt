@@ -1,0 +1,8 @@
+模式 --verified --jobs=4
+退出码 0
+新增声明 Daocode_RiemannZetaZerosOnLine
+原语料 SHA256 baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1
+原器 SHA256 244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73
+送核增量 SHA256 82369633250ec5b749e2f5d15faca3756184b5a46b2a7ec4c58298d020058832
+con-leche: done: parse 4.6s, check 81.9s, 4 workers t=86.6s
+con-leche: accepted 216572 declarations (--verified)
