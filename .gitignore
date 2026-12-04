@@ -1,4 +1,4 @@
-# Public baseline is an explicit allowlist. Local source snapshots and archives stay local.
+# Public paths are explicit. Frozen checker snapshots and private toolchains stay local.
 /*
 !/.gitignore
 !/.github/
@@ -13,8 +13,7 @@
 !/道码版/
 !/证明正文/
 
-# 数学正文仅本地收存；公开目录只放锁、摘要、回单与核收工具。
-/证明正文/上游源码/
+# 2026-12-04 人令：数学正文源码入 Git；大导出走同仓 Release。
 /证明正文/校验正文/
 /证明正文/来源证据/
 

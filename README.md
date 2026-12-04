@@ -8,7 +8,7 @@
 
 This repository now includes a bounded DaoCode proof-checker fragment for Sort/BVar/Pi/Lambda/App/Let/Const with concrete universes and sequential checked declarations, alongside the frozen upstream-checker baseline. The DaoCode implementation does not yet implement the complete Lean kernel or verify the full RH corpus. Separately, the frozen Rust/Lean reference checkers have passed a local full-corpus run; con-leche also matched all five target statements.
 
-数学正文已另收在 [证明正文/](证明正文/README.md)：固定版 Lean 可读/紧凑源码，以及可读版完整证明导出和命题比对导出。原件与解压后摘要均已核对；这次收存不增加道码规则覆盖，也不代表本道码已验证全文。大实物只留本地，公开仓保存来源、摘要和核收工具。
+数学正文已另收在 [证明正文/](证明正文/README.md)：固定版 Lean 可读/紧凑源码，以及可读版完整证明导出和命题比对导出。原件与解压后摘要均已核对；这次收存不增加道码规则覆盖，也不代表本道码已验证全文。按后续人令，1,627 件固定版数学源码已收入 `main`；两份完整压缩导出在[同仓正文 Release](https://github.com/rjialondon/Dao-RiemannHypothesis/releases/tag/proof-corpus-2026-12-04)，原许可、来源、摘要和核收工具一并提供。
 
 本机原器全核已完成：[完整回单](证明正文/本机复核/2026-12-04/README.md)。冻结 con-leche 接受完整正文并比对五目标，约 165 秒；冻结 nanoda 独立接受完整正文，约 339 秒。两者均退出 0；这份成绩属于原版校验器，未计入道码规则覆盖。
 
@@ -55,7 +55,7 @@ python3 tools/replay_baseline.py --nanoda /path/to/nanoda_bin --con-leche /path/
 
 脚本检查输入 SHA256、实际退出码和关键诊断，保留完整新输出。它只编排运行；核验逻辑由 Rust／Lean 原器执行。
 
-公开仓保存小输入、日志、版本索引和复跑工具；`main` 另以 `道码版/` 集中放自己的实现、试卷和冻结香炉发行包。上游 Rust/Lean 完整源码快照、构建二进制、工具链、大缓存及含本机路径的原始回单保存在本地，不收入这份公开基线。
+公开仓保存小输入、日志、版本索引和复跑工具；`main` 另以 `道码版/` 集中放自己的实现、试卷和冻结香炉发行包。上游 Rust/Lean **校验器**完整源码快照、构建二进制、工具链、大缓存及含本机路径的原始回单保存在本地，不收入这份公开基线；新公开的**数学正文源码**单独放在 `证明正文/上游源码/`，不要混作校验器源码。
 
 ## 改写从哪里开始
 

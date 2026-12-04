@@ -8,14 +8,14 @@
 
 ## 从哪里读
 
-| 内容 | 本地位置 | 用处 |
+| 内容 | 位置 | 用处 |
 |---|---|---|
 | 完整上游源码快照 | `上游源码/grh-lean-72fead102f663d5c7a407964a13dc0cf9d977207/` | 原字节保存可读版和紧凑版，以及许可、说明、依赖锁；未改写 |
 | 可读版导读 | [grh/GUIDE.md](上游源码/grh-lean-72fead102f663d5c7a407964a13dc0cf9d977207/grh/GUIDE.md) | 顺着数学正文的结构阅读 |
 | 五个定理入口 | [grh/src/Main.lean](上游源码/grh-lean-72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Main.lean) | 看要证明什么、证明接向哪里 |
 | 命题定义 | [grh/src/Statements.lean](上游源码/grh-lean-72fead102f663d5c7a407964a13dc0cf9d977207/grh/src/Statements.lean) | 明确命题与 Mathlib 定义的关系 |
-| 校验器实际输入 | `校验正文/readable-solution.ndjson.zst` | 完整可读版证明项及其导出依赖，压缩保存 |
-| 命题比对输入 | `校验正文/challenge.ndjson.zst` | 固定五个待比对目标，不能单独当作证明 |
+| 校验器实际输入 | [Release 压缩正文](https://github.com/rjialondon/Dao-RiemannHypothesis/releases/tag/proof-corpus-2026-12-04)；本地 `校验正文/readable-solution.ndjson.zst` | 完整可读版证明项及其导出依赖，压缩保存 |
+| 命题比对输入 | [同一 Release](https://github.com/rjialondon/Dao-RiemannHypothesis/releases/tag/proof-corpus-2026-12-04)；本地 `校验正文/challenge.ndjson.zst` | 固定五个待比对目标，不能单独当作证明 |
 | 上游说明与记录 | `来源证据/` | 原页面、声明展开、小型构建/核验日志、上游 SHA 清单 |
 | 本地版本与核收结果 | [来源锁.json](来源锁.json)、[文件校验.json](文件校验.json)、[独立复核.json](独立复核.json) | 分清收了什么、依据是什么、实际核到哪里 |
 
@@ -59,4 +59,16 @@ python3 证明正文/工具/核收.py
 
 初次收存接入的是**真实正文和目标**；后续本机原器复核现已通过，本道码完整核验尚未执行。后续按 [改写任务 R12](../docs/PORTING_PLAN.md) 与实际规则覆盖逐步接管。
 
-公开 Git 只收本目录的说明、来源锁、逐件摘要、核收回单与核收工具；完整源码、压缩正文、下载页面与上游日志留本地。克隆公开仓后需依来源锁补收这些材料，不宣称 Git 克隆本身带齐正文。`baseline` 和手动 Actions 保持原样。
+## 公开收存与下载
+
+2026-12-04 后续人令“正文，也推去仓”：完整数学源码 1,627 件已直接收入 Git，原文件与许可保持不改。两份 `.ndjson.zst` 原字节上传至[本仓正文 Release](https://github.com/rjialondon/Dao-RiemannHypothesis/releases/tag/proof-corpus-2026-12-04)；压缩件不塞入普通 Git 历史，也不拆散伪装成小文件。下载页面与上游原始日志仍只留本地，现有本机复核回单照常公开。
+
+克隆仓库后，从仓根执行即可补收两个大输入，下载后自动核对长度与 SHA：
+
+```sh
+python3 证明正文/工具/取正文.py
+```
+
+只查看下载清单可加 `--仅看`。若还需复跑初次文件核收的全部项目，加 `--补来源证据` 从原来源补收小证据；页面若变动将报摘要不合，不会覆盖已有件。`来源锁.json`、`文件校验.json` 保留初次收存时点，当前分发入口见[发布索引.json](发布索引.json)。
+
+Release 随附 `proof-corpus-licenses.tar.gz` 与 `SHA256SUMS`；同份许可/出处目录在 [随附许可](随附许可/README.md)。这次公开的是数学源文、已展开证明数据及其来源许可，没有公开四方鼎或任何本项目四方编译产物。`baseline` 与手动 Actions 保持不变。

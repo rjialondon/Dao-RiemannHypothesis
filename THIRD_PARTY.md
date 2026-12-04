@@ -1,6 +1,6 @@
 # 第三方来源与归属
 
-数学正文另有独立来源，见 [证明正文来源锁](证明正文/来源锁.json)。`lsernau/grh-lean` 固定提交 `72fead102f663d5c7a407964a13dc0cf9d977207` 的本地完整快照原样保留根及两版 LICENSE、NOTICE、ATTRIBUTION（Apache-2.0）。MIT 提供的导出、页面和日志只作本地收存；未把 MIT 域名解作 MIT 许可证，也不以源码一份许可覆盖所有依赖。公开仓本轮只增加我们编写的索引、摘要和核收工具，不分发这些完整实物。
+数学正文另有独立来源，见 [证明正文来源锁](证明正文/来源锁.json)。`lsernau/grh-lean` 固定提交 `72fead102f663d5c7a407964a13dc0cf9d977207` 的本地完整快照原样保留根及两版 LICENSE、NOTICE、ATTRIBUTION（Apache-2.0）。后续按人令公开数学正文：固定源码原字节入 Git；MIT 提供的两份压缩导出原字节作为同仓 Release 附件，附上游出处、摘要及[许可包](证明正文/随附许可/README.md)。页面与上游日志仍只作本地收存；未把 MIT 域名解作 MIT 许可证，也不以源码一份许可覆盖所有依赖。
 
 两份原器的版本、许可证与构建环境见 [upstream/lock.json](upstream/lock.json)。本仓当前不再分发两器完整源码或二进制。
 

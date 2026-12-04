@@ -1,0 +1,44 @@
+[
+  {
+    "path": "grh-lean/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "bytes": 11357,
+    "raw_url": "https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/LICENSE"
+  },
+  {
+    "path": "grh-lean/grh-compact/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "bytes": 11357,
+    "raw_url": "https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/LICENSE"
+  },
+  {
+    "path": "grh-lean/grh-compact/ATTRIBUTION.md",
+    "sha256": "b868d40ecd99041a4c9daf6585e3bcebae6e76d809ddf3c0b33b3409569f9519",
+    "bytes": 30634,
+    "raw_url": "https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/ATTRIBUTION.md"
+  },
+  {
+    "path": "grh-lean/grh-compact/NOTICE",
+    "sha256": "146f6416635b279d0d75ca9c74d54d43b7d96aa296a6c803463294e5d7868a67",
+    "bytes": 1393,
+    "raw_url": "https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/NOTICE"
+  },
+  {
+    "path": "grh-lean/grh/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "bytes": 11357,
+    "raw_url": "https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/grh/LICENSE"
+  },
+  {
+    "path": "grh-lean/grh/ATTRIBUTION.md",
+    "sha256": "b282f31534ec2ca1c500b4a87ba50282e442c49298e5fec97e444348d3f58d13",
+    "bytes": 41453,
+    "raw_url": "https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/grh/ATTRIBUTION.md"
+  },
+  {
+    "path": "grh-lean/grh/NOTICE",
+    "sha256": "addbc1704aa68328c99cae493118f6f18d8f3b83af8facdb9f150dce81e1a65c",
+    "bytes": 1200,
+    "raw_url": "https://raw.githubusercontent.com/lsernau/grh-lean/72fead102f663d5c7a407964a13dc0cf9d977207/grh/NOTICE"
+  }
+]
