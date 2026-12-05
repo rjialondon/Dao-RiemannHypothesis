@@ -61,6 +61,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("tree-", "rec-")))
     names.update({"nat-first", "expression-count-limit", "expression-depth-limit", "imax-symbolic-open", "eq-poly-aliases"})
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
+    names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -86,7 +87,7 @@ def main():
                   'input-error', 16384, 5))
     tests.append(('convert-lines-16385', before_last + last + b'{"ie":16367,"natVal":"0"}\n',
                   'incomplete', 16385, 5))
-    reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith(('nest28-', 'nest29-'))}
+    reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith(('nest28-', 'nest29-', 'arith31-'))}
     reasons['nested-closure-10297-524288'] = '支持范围内声明均通过'
     rows = []
     def check(name, data, result, expected):
@@ -116,6 +117,9 @@ def main():
         ('annot-9938-wrong-type', 524288, 'unsupported', 9812, 355),
         ('nested-closure-10297', 524288, 'accepted', 10165, 378),
     ]
+    profiles.append(('arith31-char-closure', 524288, 'accepted', 5151, 190))
+    reasons['arith31-char-closure-524288'] = '支持范围内声明均通过'
+    profiles.append(('arith31-limit-cost', 524288, 'invalid', 107, 7))
     by_name = {case['name']: case for case in cases}
     for name, budget, status, line, checked in profiles:
         path = ROOT / by_name[name]['fixture']

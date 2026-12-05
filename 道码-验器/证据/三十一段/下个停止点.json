@@ -1,0 +1,102 @@
+{
+  "source": "readable-solution.ndjson",
+  "original_line": 11530,
+  "downstream_line": 11578,
+  "declaration": "AddMonoid.nsmul_zero._autoParam",
+  "literal": {
+    "ie": 9194,
+    "strVal": "Lean"
+  },
+  "nanoda_string_extension": true,
+  "lines": 11578,
+  "sha256": "a6e51e3c98bd2f9191a0ae762cd4f47fdba439a6278ca72ab04d91c1e99a5fd2",
+  "oracle": {
+    "nanoda": {
+      "exit": 0,
+      "stdout": "Checked 435 declarations with no errors\n",
+      "stderr": ""
+    },
+    "con-leche": {
+      "exit": 0,
+      "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+      "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.035s wall, 1 worker, 324 records, busy 0.035s (99.4%)\n"
+    }
+  },
+  "dao": {
+    "status": "unsupported",
+    "code": 2,
+    "reason": "表达式种类尚未支持",
+    "line": 11530,
+    "checked": 434,
+    "fragment": "nat-arithmetic-v31",
+    "declaration_steps": 524288
+  },
+  "both_stdout_sha256": "454dfdf2a43fd1e1b2d4c5c926e08e6276c9b842a1423487ad6fb8fd6154e5a7",
+  "fixture": "试卷/三十一段/正文/string-prefix-11578.jsonl",
+  "prefix_records": {
+    "declarations": [
+      [
+        511,
+        "List"
+      ],
+      [
+        1409,
+        "ByteArray"
+      ],
+      [
+        1613,
+        "Char"
+      ],
+      [
+        9809,
+        "String"
+      ],
+      [
+        11529,
+        "String.ofList"
+      ]
+    ],
+    "literals": [
+      [
+        11530,
+        "Lean"
+      ],
+      [
+        11532,
+        "Parser"
+      ],
+      [
+        11534,
+        "Tactic"
+      ],
+      [
+        11536,
+        "tacticSeq"
+      ],
+      [
+        11542,
+        "tacticSeq1Indented"
+      ],
+      [
+        11546,
+        "null"
+      ],
+      [
+        11549,
+        "intros"
+      ],
+      [
+        11561,
+        ";"
+      ],
+      [
+        11565,
+        "tacticRfl"
+      ],
+      [
+        11568,
+        "rfl"
+      ]
+    ]
+  }
+}

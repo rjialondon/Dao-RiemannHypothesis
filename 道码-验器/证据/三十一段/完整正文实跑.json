@@ -1,0 +1,112 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "dead5444d5cfb68b0827acffb9f782174d1a1b72de42b54da2b41aada16f27b3",
+    "源码/表示/导出.dao": "a8be0bbd0d283d2a29d5f315cd06c32a178e54e9e8fc389ed04976d045e775bf",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "d22b6bbb0975fa34a7b4e2f6b6a9b17b3da577c844a424012c07962145fdd40b",
+    "源码/核验/自然数递推.dao": "d30029efa146d5a912e6bdbd57f4c1a4a94a3d61c19dff2dabd94a2fc016ed2e",
+    "源码/核验/小核.dao": "56545a9e164b49bb04052ddb03165c105677bdf59d16bea2157844799cd1ecc7",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/自然数算文.dao": "0ea63726d641d3a43bcb9b57c6640a96236ad17e80f46cce908d12e36fcf37d6",
+    "源码/核验/嵌套递归器.dao": "8c7f0f9ea7c42f21592d1ea770901d1811d25801d5eda8bc8c13cb85356ee848"
+  },
+  "engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "2b3c8f58c480391603012f28423a59b2b59517759c17492c441d1accfb451bbd"
+  },
+  "runs": [
+    {
+      "engine": "香炉",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "nat-arithmetic-v31"
+      },
+      "stdout_sha256": "781e97e6a8595d92a606ad7f5f8ba247ee3e837aeeee5e70601142c56eba04a6"
+    },
+    {
+      "engine": "四方",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "nat-arithmetic-v31"
+      },
+      "stdout_sha256": "781e97e6a8595d92a606ad7f5f8ba247ee3e837aeeee5e70601142c56eba04a6"
+    },
+    {
+      "engine": "香炉",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "推型资源用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "02f3bb12c6f1efd90255848d99a613d1dde7053622937b2ebb3274e10da761ef"
+    },
+    {
+      "engine": "四方",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "推型资源用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "02f3bb12c6f1efd90255848d99a613d1dde7053622937b2ebb3274e10da761ef"
+    },
+    {
+      "engine": "香炉",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 11530,
+        "checked": 434,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "454dfdf2a43fd1e1b2d4c5c926e08e6276c9b842a1423487ad6fb8fd6154e5a7"
+    },
+    {
+      "engine": "四方",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 11530,
+        "checked": 434,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "454dfdf2a43fd1e1b2d4c5c926e08e6276c9b842a1423487ad6fb8fd6154e5a7"
+    }
+  ]
+}

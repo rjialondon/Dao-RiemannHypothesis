@@ -1,0 +1,269 @@
+{
+  "base": "../三十段/正文/char-ofNatAux-11428.jsonl",
+  "base_sha256": "712d6eab5b063e9f55d3afafb8a3fc472b71916e4906c69fb6ca55ef609be5ad",
+  "cases": [
+    {
+      "name": "actual-hpow-good",
+      "expected": "accepted",
+      "sha256": "01e1c8f658091650345f6f451ba43ec939510f79a5887887b3989306b089cfc6",
+      "checked": 190,
+      "suffix": [
+        {
+          "ie": 4154,
+          "lam": {
+            "name": 0,
+            "binderInfo": "default",
+            "type": 166,
+            "body": 2
+          }
+        },
+        {
+          "ie": 4155,
+          "lam": {
+            "name": 0,
+            "binderInfo": "default",
+            "type": 166,
+            "body": 4154
+          }
+        },
+        {
+          "ie": 4156,
+          "natVal": "3"
+        },
+        {
+          "ie": 4157,
+          "const": {
+            "name": 89,
+            "us": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ie": 4158,
+          "app": {
+            "fn": 4157,
+            "arg": 166
+          }
+        },
+        {
+          "ie": 4159,
+          "app": {
+            "fn": 4158,
+            "arg": 166
+          }
+        },
+        {
+          "ie": 4160,
+          "app": {
+            "fn": 4159,
+            "arg": 166
+          }
+        },
+        {
+          "ie": 4161,
+          "app": {
+            "fn": 4160,
+            "arg": 4155
+          }
+        },
+        {
+          "ie": 4162,
+          "app": {
+            "fn": 840,
+            "arg": 4161
+          }
+        },
+        {
+          "ie": 4163,
+          "app": {
+            "fn": 4162,
+            "arg": 850
+          }
+        },
+        {
+          "ie": 4164,
+          "app": {
+            "fn": 4163,
+            "arg": 4156
+          }
+        },
+        {
+          "ie": 4165,
+          "app": {
+            "fn": 1586,
+            "arg": 4164
+          }
+        },
+        {
+          "ie": 4166,
+          "app": {
+            "fn": 4165,
+            "arg": 850
+          }
+        },
+        {
+          "ie": 4167,
+          "app": {
+            "fn": 2638,
+            "arg": 4164
+          }
+        },
+        {
+          "in": 842,
+          "str": {
+            "pre": 0,
+            "str": "InstanceWitness"
+          }
+        },
+        {
+          "thm": {
+            "all": [
+              842
+            ],
+            "levelParams": [],
+            "name": 842,
+            "type": 4166,
+            "value": 4167
+          }
+        }
+      ]
+    },
+    {
+      "name": "actual-hpow-bad",
+      "expected": "invalid",
+      "sha256": "25b5bcbf1e2a2162b38f82473de1ba0060c1a33c041ca6a16e4840f9da5246c6",
+      "checked": 189,
+      "suffix": [
+        {
+          "ie": 4154,
+          "lam": {
+            "name": 0,
+            "binderInfo": "default",
+            "type": 166,
+            "body": 2
+          }
+        },
+        {
+          "ie": 4155,
+          "lam": {
+            "name": 0,
+            "binderInfo": "default",
+            "type": 166,
+            "body": 4154
+          }
+        },
+        {
+          "ie": 4156,
+          "natVal": "3"
+        },
+        {
+          "ie": 4157,
+          "const": {
+            "name": 89,
+            "us": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "ie": 4158,
+          "app": {
+            "fn": 4157,
+            "arg": 166
+          }
+        },
+        {
+          "ie": 4159,
+          "app": {
+            "fn": 4158,
+            "arg": 166
+          }
+        },
+        {
+          "ie": 4160,
+          "app": {
+            "fn": 4159,
+            "arg": 166
+          }
+        },
+        {
+          "ie": 4161,
+          "app": {
+            "fn": 4160,
+            "arg": 4155
+          }
+        },
+        {
+          "ie": 4162,
+          "app": {
+            "fn": 840,
+            "arg": 4161
+          }
+        },
+        {
+          "ie": 4163,
+          "app": {
+            "fn": 4162,
+            "arg": 850
+          }
+        },
+        {
+          "ie": 4164,
+          "app": {
+            "fn": 4163,
+            "arg": 4156
+          }
+        },
+        {
+          "ie": 4165,
+          "natVal": "8"
+        },
+        {
+          "ie": 4166,
+          "app": {
+            "fn": 1586,
+            "arg": 4164
+          }
+        },
+        {
+          "ie": 4167,
+          "app": {
+            "fn": 4166,
+            "arg": 4165
+          }
+        },
+        {
+          "ie": 4168,
+          "app": {
+            "fn": 2638,
+            "arg": 4164
+          }
+        },
+        {
+          "in": 842,
+          "str": {
+            "pre": 0,
+            "str": "InstanceWitness"
+          }
+        },
+        {
+          "thm": {
+            "all": [
+              842
+            ],
+            "levelParams": [],
+            "name": 842,
+            "type": 4167,
+            "value": 4168
+          }
+        }
+      ]
+    }
+  ],
+  "base_checked": 190
+}

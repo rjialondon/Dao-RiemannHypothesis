@@ -1,0 +1,345 @@
+{
+  "extends": "试卷/二十九段/清单.json",
+  "cases": [
+    {
+      "name": "arith31-add-false-body-bad",
+      "fixture": "试卷/三十一段/导出/arith31-add-false-body-bad.jsonl",
+      "sha256": "c65193388cc62dcb2125f80a64d2ba7f29a85b541a506ceecd38f3e58c591028",
+      "expected": "unsupported",
+      "line": 65,
+      "checked": 4,
+      "reason": "自然数内建运算的签形或递推等式尚未核成",
+      "purpose": "保留加法名但函数只返回第一个参数，改错见证"
+    },
+    {
+      "name": "arith31-add-false-body-good",
+      "fixture": "试卷/三十一段/导出/arith31-add-false-body-good.jsonl",
+      "sha256": "97e193102e7ac7749ae2b3161e8a5a67fa54fabca244ebcac762d712448e9567",
+      "expected": "unsupported",
+      "line": 65,
+      "checked": 4,
+      "reason": "自然数内建运算的签形或递推等式尚未核成",
+      "purpose": "保留加法名但函数只返回第一个参数"
+    },
+    {
+      "name": "arith31-carry-bad",
+      "fixture": "试卷/三十一段/导出/arith31-carry-bad.jsonl",
+      "sha256": "8c0fbd162a0a474f20982e030c9b82a2ef6a7df3f4ba3056dcf6deaa2b8b3722",
+      "expected": "invalid",
+      "line": 106,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "80个九加一，改错见证"
+    },
+    {
+      "name": "arith31-carry-good",
+      "fixture": "试卷/三十一段/导出/arith31-carry-good.jsonl",
+      "sha256": "8e2e5603701b1e138a15cf60fffa03de7165a18f99f609432e52c14abc9a6761",
+      "expected": "accepted",
+      "line": 106,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "80个九加一"
+    },
+    {
+      "name": "arith31-false-step-bad",
+      "fixture": "试卷/三十一段/导出/arith31-false-step-bad.jsonl",
+      "sha256": "01440631dd964df72f4765a21a7e6d672ee6b399de39610d33887e6dd9ce931e",
+      "expected": "unsupported",
+      "line": 89,
+      "checked": 6,
+      "reason": "自然数内建运算的签形或递推等式尚未核成",
+      "purpose": "幂的零项为一，后继却只给前值加一，改错见证"
+    },
+    {
+      "name": "arith31-false-step-good",
+      "fixture": "试卷/三十一段/导出/arith31-false-step-good.jsonl",
+      "sha256": "1612e4798d5f9318a6609b62e81ecb7f218ca3d93e352aafec6499a83f3d7a13",
+      "expected": "unsupported",
+      "line": 89,
+      "checked": 6,
+      "reason": "自然数内建运算的签形或递推等式尚未核成",
+      "purpose": "幂的零项为一，后继却只给前值加一"
+    },
+    {
+      "name": "arith31-limit-cost",
+      "fixture": "试卷/三十一段/导出/arith31-limit-cost.jsonl",
+      "sha256": "77c1cf42c221cc197203f3b5c69227164c880481c65992e1dedf8b111e7e5973",
+      "expected": "incomplete",
+      "line": 107,
+      "checked": 7,
+      "reason": "自然数计算步数用尽",
+      "purpose": "300位乘300位，默认步额不足"
+    },
+    {
+      "name": "arith31-limit-digits",
+      "fixture": "试卷/三十一段/导出/arith31-limit-digits.jsonl",
+      "sha256": "52c8f9aff4c168a41080025a3bdadd681de06661f76f5641cca6543909254290",
+      "expected": "incomplete",
+      "line": 106,
+      "checked": 7,
+      "reason": "自然数算值超过4096字节",
+      "purpose": "4096位全九加一超过数文上限"
+    },
+    {
+      "name": "arith31-limit-exp",
+      "fixture": "试卷/三十一段/导出/arith31-limit-exp.jsonl",
+      "sha256": "375b71275ebd00760f93914b04d87bdc97f59250eb27db6a355743e47f79a73c",
+      "expected": "incomplete",
+      "line": 107,
+      "checked": 7,
+      "reason": "自然数算值超过4096字节",
+      "purpose": "2的100000次方超过数文上限"
+    },
+    {
+      "name": "arith31-max-width-bad",
+      "fixture": "试卷/三十一段/导出/arith31-max-width-bad.jsonl",
+      "sha256": "5a9d722a5edddc1cd854516898f5defb59be06db4e20164a94bc00613c4ad566",
+      "expected": "invalid",
+      "line": 106,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "相加进位成4096位，改错见证"
+    },
+    {
+      "name": "arith31-max-width-good",
+      "fixture": "试卷/三十一段/导出/arith31-max-width-good.jsonl",
+      "sha256": "c527b64ea04200bcab1d60565dfcb053e0fd4b5a80449a06987aba49f290c609",
+      "expected": "accepted",
+      "line": 106,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "相加进位成4096位"
+    },
+    {
+      "name": "arith31-mul-false-body-bad",
+      "fixture": "试卷/三十一段/导出/arith31-mul-false-body-bad.jsonl",
+      "sha256": "f9038e8cc962b619e26faee8804724ea640648330e51ae45d9dc7ba9fac8aa20",
+      "expected": "unsupported",
+      "line": 78,
+      "checked": 5,
+      "reason": "自然数内建运算的签形或递推等式尚未核成",
+      "purpose": "保留乘法名但函数恒返回零，改错见证"
+    },
+    {
+      "name": "arith31-mul-false-body-good",
+      "fixture": "试卷/三十一段/导出/arith31-mul-false-body-good.jsonl",
+      "sha256": "dc98a8ccef350d4fae9b608bd135dd30fa2a94e356eda8a058d3eff2cd9f61f0",
+      "expected": "unsupported",
+      "line": 78,
+      "checked": 5,
+      "reason": "自然数内建运算的签形或递推等式尚未核成",
+      "purpose": "保留乘法名但函数恒返回零"
+    },
+    {
+      "name": "arith31-mul-zero-bad",
+      "fixture": "试卷/三十一段/导出/arith31-mul-zero-bad.jsonl",
+      "sha256": "57555cc542c432fa58f75d7c21446a2901bd31800d2040aea1701a210bde4372",
+      "expected": "invalid",
+      "line": 105,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "乘零，改错见证"
+    },
+    {
+      "name": "arith31-mul-zero-good",
+      "fixture": "试卷/三十一段/导出/arith31-mul-zero-good.jsonl",
+      "sha256": "dcf4d728d977b9e7d6bd93d2b7dd9c3b211f5091a8e7e1e528baa9bdf1c1f79c",
+      "expected": "accepted",
+      "line": 105,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "乘零"
+    },
+    {
+      "name": "arith31-one-large-bad",
+      "fixture": "试卷/三十一段/导出/arith31-one-large-bad.jsonl",
+      "sha256": "838a9db9a265a2be40843721891bada90997604e946eeb84f643c8c4f7c514a3",
+      "expected": "invalid",
+      "line": 106,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "一的大指数幂，改错见证"
+    },
+    {
+      "name": "arith31-one-large-good",
+      "fixture": "试卷/三十一段/导出/arith31-one-large-good.jsonl",
+      "sha256": "d69ab35c7e78802bec9a9f4213424628aee2e74b7e9e07b6503d5ac5bc108099",
+      "expected": "accepted",
+      "line": 105,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "一的大指数幂"
+    },
+    {
+      "name": "arith31-pow-false-body-bad",
+      "fixture": "试卷/三十一段/导出/arith31-pow-false-body-bad.jsonl",
+      "sha256": "b3ab00cf50e3a3701867bd6faddb7f049fe6d482f94142bc0ba80280a7915d0c",
+      "expected": "unsupported",
+      "line": 91,
+      "checked": 6,
+      "reason": "自然数内建运算的签形或递推等式尚未核成",
+      "purpose": "保留幂名但函数恒返回一，改错见证"
+    },
+    {
+      "name": "arith31-pow-false-body-good",
+      "fixture": "试卷/三十一段/导出/arith31-pow-false-body-good.jsonl",
+      "sha256": "8528dcfccf47e5b90a76ac99bb419be9d72afec39629d713956f3ffc793a52c4",
+      "expected": "unsupported",
+      "line": 91,
+      "checked": 6,
+      "reason": "自然数内建运算的签形或递推等式尚未核成",
+      "purpose": "保留幂名但函数恒返回一"
+    },
+    {
+      "name": "arith31-power-bad",
+      "fixture": "试卷/三十一段/导出/arith31-power-bad.jsonl",
+      "sha256": "90eb546090937715b4dc98094ae5bccf129a86c3bd5f430e3d2a35f3ca455a6a",
+      "expected": "invalid",
+      "line": 107,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "2的32次方，改错见证"
+    },
+    {
+      "name": "arith31-power-good",
+      "fixture": "试卷/三十一段/导出/arith31-power-good.jsonl",
+      "sha256": "fbe942ba2f30e3b4dd4a5e10a91b6fd7c7d3501ae5639d087f8701edaee41a64",
+      "expected": "accepted",
+      "line": 107,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "2的32次方"
+    },
+    {
+      "name": "arith31-power100-bad",
+      "fixture": "试卷/三十一段/导出/arith31-power100-bad.jsonl",
+      "sha256": "e9fc8b0f526ceb1c0a1c708f2feee993be7d8dab1219779dc07a36e3bcca3a5f",
+      "expected": "invalid",
+      "line": 107,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "3的100次方，改错见证"
+    },
+    {
+      "name": "arith31-power100-good",
+      "fixture": "试卷/三十一段/导出/arith31-power100-good.jsonl",
+      "sha256": "70273ccf748b1e724984a5814363340891dafd155381484715382fd6b2a622cd",
+      "expected": "accepted",
+      "line": 107,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "3的100次方"
+    },
+    {
+      "name": "arith31-square-bad",
+      "fixture": "试卷/三十一段/导出/arith31-square-bad.jsonl",
+      "sha256": "40392709e3b16810b4a10a7b8dad33a0fc4ae4582269af9d001b13103071dd1d",
+      "expected": "invalid",
+      "line": 106,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "80位整数平方，改错见证"
+    },
+    {
+      "name": "arith31-square-good",
+      "fixture": "试卷/三十一段/导出/arith31-square-good.jsonl",
+      "sha256": "2f920daa9740414e98c75c8caa0b5d3cd6fe61728541257f5b63d33607afddec",
+      "expected": "accepted",
+      "line": 106,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "80位整数平方"
+    },
+    {
+      "name": "arith31-unequal-bad",
+      "fixture": "试卷/三十一段/导出/arith31-unequal-bad.jsonl",
+      "sha256": "97960f360e488f1f38000f0c5e0d68943281e858dccb26a449912a79c030a4c8",
+      "expected": "invalid",
+      "line": 107,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "不同位数的乘法，改错见证"
+    },
+    {
+      "name": "arith31-unequal-good",
+      "fixture": "试卷/三十一段/导出/arith31-unequal-good.jsonl",
+      "sha256": "ed6771da6426acadbdf2845956242aa51e032959d9ac0c78f3759fa51faf89b5",
+      "expected": "accepted",
+      "line": 107,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "不同位数的乘法"
+    },
+    {
+      "name": "arith31-wrong-instance-bad",
+      "fixture": "试卷/三十一段/导出/arith31-wrong-instance-bad.jsonl",
+      "sha256": "55d84ac2840c2007944b674780c244df0e7e30e47f06542c737e8790e54be2c4",
+      "expected": "invalid",
+      "line": 125,
+      "checked": 8,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "六参数同名重载实际取左操作数，改错见证"
+    },
+    {
+      "name": "arith31-wrong-instance-good",
+      "fixture": "试卷/三十一段/导出/arith31-wrong-instance-good.jsonl",
+      "sha256": "e2d48a6721b7a57d2898beeeca3fec1acc646d864e77a5ae56c5d36a9e5513e0",
+      "expected": "accepted",
+      "line": 124,
+      "checked": 9,
+      "reason": "支持范围内声明均通过",
+      "purpose": "六参数同名重载实际取左操作数"
+    },
+    {
+      "name": "arith31-zero-large-bad",
+      "fixture": "试卷/三十一段/导出/arith31-zero-large-bad.jsonl",
+      "sha256": "4271d0ba80c99284ef9951885844fc0cc0a2b74624eae35618dd9d7f6de8c932",
+      "expected": "invalid",
+      "line": 105,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "零的正次方，改错见证"
+    },
+    {
+      "name": "arith31-zero-large-good",
+      "fixture": "试卷/三十一段/导出/arith31-zero-large-good.jsonl",
+      "sha256": "1bdccd9c2ff1c4453aabc909bd265491a78528804a03ce42a4ae033a802e6f5a",
+      "expected": "accepted",
+      "line": 105,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "零的正次方"
+    },
+    {
+      "name": "arith31-zero-zero-bad",
+      "fixture": "试卷/三十一段/导出/arith31-zero-zero-bad.jsonl",
+      "sha256": "8ca4fd0ca6caea7f23c80abf15e924f6f3e38d574ec7becf8b0fa56e6bdfe3d5",
+      "expected": "invalid",
+      "line": 105,
+      "checked": 7,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "零的零次方，改错见证"
+    },
+    {
+      "name": "arith31-zero-zero-good",
+      "fixture": "试卷/三十一段/导出/arith31-zero-zero-good.jsonl",
+      "sha256": "b4caf8ed442bc74ab080fa6008260ef814631e18f03d674a86169e1254215b65",
+      "expected": "accepted",
+      "line": 104,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "零的零次方"
+    },
+    {
+      "name": "arith31-char-closure",
+      "fixture": "试卷/三十段/正文/char-ofNatAux-11428.jsonl",
+      "sha256": "712d6eab5b063e9f55d3afafb8a3fc472b71916e4906c69fb6ca55ef609be5ad",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "reason": "全文超262144字节限额；此检查在全文读取后",
+      "purpose": "第11428行原样依赖闭包；宽档走逐行入口"
+    }
+  ]
+}

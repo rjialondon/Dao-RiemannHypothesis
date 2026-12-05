@@ -1,0 +1,900 @@
+{
+  "sources": {
+    "源码/核验导出.dao": "dead5444d5cfb68b0827acffb9f782174d1a1b72de42b54da2b41aada16f27b3",
+    "源码/表示/导出.dao": "a8be0bbd0d283d2a29d5f315cd06c32a178e54e9e8fc389ed04976d045e775bf",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "d22b6bbb0975fa34a7b4e2f6b6a9b17b3da577c844a424012c07962145fdd40b",
+    "源码/核验/自然数递推.dao": "d30029efa146d5a912e6bdbd57f4c1a4a94a3d61c19dff2dabd94a2fc016ed2e",
+    "源码/核验/小核.dao": "56545a9e164b49bb04052ddb03165c105677bdf59d16bea2157844799cd1ecc7",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/自然数算文.dao": "0ea63726d641d3a43bcb9b57c6640a96236ad17e80f46cce908d12e36fcf37d6",
+    "源码/核验/嵌套递归器.dao": "8c7f0f9ea7c42f21592d1ea770901d1811d25801d5eda8bc8c13cb85356ee848"
+  },
+  "engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "2b3c8f58c480391603012f28423a59b2b59517759c17492c441d1accfb451bbd"
+  },
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "fixture": "char-ofNatAux-11428.jsonl",
+      "sha256": "712d6eab5b063e9f55d3afafb8a3fc472b71916e4906c69fb6ca55ef609be5ad",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 190 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 136 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.005s wall, 1 worker, 142 records, busy 0.005s (98.2%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 5151,
+        "checked": 190,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      }
+    },
+    {
+      "fixture": "arith31-add-false-body-bad.jsonl",
+      "sha256": "c65193388cc62dcb2125f80a64d2ba7f29a85b541a506ceecd38f3e58c591028",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792545) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.6%)\ncon-leche: not implemented yet: nonstandard structural Nat operation (Nat.add) [at def Nat.add, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "自然数内建运算的签形或递推等式尚未核成",
+        "line": 65,
+        "checked": 4,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-add-false-body-good.jsonl",
+      "sha256": "97e193102e7ac7749ae2b3161e8a5a67fa54fabca244ebcac762d712448e9567",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792572) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.0%)\ncon-leche: not implemented yet: nonstandard structural Nat operation (Nat.add) [at def Nat.add, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "自然数内建运算的签形或递推等式尚未核成",
+        "line": 65,
+        "checked": 4,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-carry-bad.jsonl",
+      "sha256": "8c0fbd162a0a474f20982e030c9b82a2ef6a7df3f4ba3056dcf6deaa2b8b3722",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792597) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.7%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 106,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-carry-good.jsonl",
+      "sha256": "8e2e5603701b1e138a15cf60fffa03de7165a18f99f609432e52c14abc9a6761",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (90.7%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 106,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-false-step-bad.jsonl",
+      "sha256": "01440631dd964df72f4765a21a7e6d672ee6b399de39610d33887e6dd9ce931e",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792665) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.8%)\ncon-leche: not implemented yet: nonstandard structural Nat operation (Nat.pow) [at def Nat.pow, fold position 13] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "自然数内建运算的签形或递推等式尚未核成",
+        "line": 89,
+        "checked": 6,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-false-step-good.jsonl",
+      "sha256": "1612e4798d5f9318a6609b62e81ecb7f218ca3d93e352aafec6499a83f3d7a13",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792697) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.5%)\ncon-leche: not implemented yet: nonstandard structural Nat operation (Nat.pow) [at def Nat.pow, fold position 13] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "自然数内建运算的签形或递推等式尚未核成",
+        "line": 89,
+        "checked": 6,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-limit-cost.jsonl",
+      "sha256": "77c1cf42c221cc197203f3b5c69227164c880481c65992e1dedf8b111e7e5973",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792731) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (90.9%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "自然数计算步数用尽",
+        "line": 107,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-limit-digits.jsonl",
+      "sha256": "52c8f9aff4c168a41080025a3bdadd681de06661f76f5641cca6543909254290",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792770) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (92.9%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "自然数算值超过4096字节",
+        "line": 106,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-limit-exp.jsonl",
+      "sha256": "375b71275ebd00760f93914b04d87bdc97f59250eb27db6a355743e47f79a73c",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792811) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.5%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "自然数算值超过4096字节",
+        "line": 107,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-max-width-bad.jsonl",
+      "sha256": "5a9d722a5edddc1cd854516898f5defb59be06db4e20164a94bc00613c4ad566",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792847) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (90.3%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 106,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-max-width-good.jsonl",
+      "sha256": "c527b64ea04200bcab1d60565dfcb053e0fd4b5a80449a06987aba49f290c609",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.0%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 106,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-mul-false-body-bad.jsonl",
+      "sha256": "f9038e8cc962b619e26faee8804724ea640648330e51ae45d9dc7ba9fac8aa20",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792917) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.6%)\ncon-leche: not implemented yet: nonstandard structural Nat operation (Nat.mul) [at def Nat.mul, fold position 12] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "自然数内建运算的签形或递推等式尚未核成",
+        "line": 78,
+        "checked": 5,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-mul-false-body-good.jsonl",
+      "sha256": "dc98a8ccef350d4fae9b608bd135dd30fa2a94e356eda8a058d3eff2cd9f61f0",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792938) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.2%)\ncon-leche: not implemented yet: nonstandard structural Nat operation (Nat.mul) [at def Nat.mul, fold position 12] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "自然数内建运算的签形或递推等式尚未核成",
+        "line": 78,
+        "checked": 5,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-mul-zero-bad.jsonl",
+      "sha256": "57555cc542c432fa58f75d7c21446a2901bd31800d2040aea1701a210bde4372",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219792962) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.1%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 105,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-mul-zero-good.jsonl",
+      "sha256": "dcf4d728d977b9e7d6bd93d2b7dd9c3b211f5091a8e7e1e528baa9bdf1c1f79c",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.2%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 105,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-one-large-bad.jsonl",
+      "sha256": "838a9db9a265a2be40843721891bada90997604e946eeb84f643c8c4f7c514a3",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793019) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (91.3%)\ncon-leche: invalid: the kernel refused to evaluate `Nat.pow` because its second argument does not fit in a 32-bit unsigned integer [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 106,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-one-large-good.jsonl",
+      "sha256": "d69ab35c7e78802bec9a9f4213424628aee2e74b7e9e07b6503d5ac5bc108099",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.2%)\ncon-leche: invalid: the kernel refused to evaluate `Nat.pow` because its second argument does not fit in a 32-bit unsigned integer [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 105,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-pow-false-body-bad.jsonl",
+      "sha256": "b3ab00cf50e3a3701867bd6faddb7f049fe6d482f94142bc0ba80280a7915d0c",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793080) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.7%)\ncon-leche: not implemented yet: nonstandard structural Nat operation (Nat.pow) [at def Nat.pow, fold position 13] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "自然数内建运算的签形或递推等式尚未核成",
+        "line": 91,
+        "checked": 6,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-pow-false-body-good.jsonl",
+      "sha256": "8528dcfccf47e5b90a76ac99bb419be9d72afec39629d713956f3ffc793a52c4",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793104) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (90.3%)\ncon-leche: not implemented yet: nonstandard structural Nat operation (Nat.pow) [at def Nat.pow, fold position 13] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "自然数内建运算的签形或递推等式尚未核成",
+        "line": 91,
+        "checked": 6,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-power-bad.jsonl",
+      "sha256": "90eb546090937715b4dc98094ae5bccf129a86c3bd5f430e3d2a35f3ca455a6a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793129) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (91.0%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 107,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-power-good.jsonl",
+      "sha256": "fbe942ba2f30e3b4dd4a5e10a91b6fd7c7d3501ae5639d087f8701edaee41a64",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (90.4%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 107,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-power100-bad.jsonl",
+      "sha256": "e9fc8b0f526ceb1c0a1c708f2feee993be7d8dab1219779dc07a36e3bcca3a5f",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793184) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (91.0%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 107,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-power100-good.jsonl",
+      "sha256": "70273ccf748b1e724984a5814363340891dafd155381484715382fd6b2a622cd",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (92.7%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 107,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-square-bad.jsonl",
+      "sha256": "40392709e3b16810b4a10a7b8dad33a0fc4ae4582269af9d001b13103071dd1d",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793228) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (91.2%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 106,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-square-good.jsonl",
+      "sha256": "2f920daa9740414e98c75c8caa0b5d3cd6fe61728541257f5b63d33607afddec",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.4%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 106,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-unequal-bad.jsonl",
+      "sha256": "97960f360e488f1f38000f0c5e0d68943281e858dccb26a449912a79c030a4c8",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793279) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.3%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 107,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-unequal-good.jsonl",
+      "sha256": "ed6771da6426acadbdf2845956242aa51e032959d9ac0c78f3759fa51faf89b5",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (92.9%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 107,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-wrong-instance-bad.jsonl",
+      "sha256": "55d84ac2840c2007944b674780c244df0e7e30e47f06542c737e8790e54be2c4",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793335) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 16 records, busy 0.000s (93.3%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 15] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 125,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-wrong-instance-good.jsonl",
+      "sha256": "e2d48a6721b7a57d2898beeeca3fec1acc646d864e77a5ae56c5d36a9e5513e0",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 6 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 16 records, busy 0.000s (93.6%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 124,
+        "checked": 9,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-zero-large-bad.jsonl",
+      "sha256": "4271d0ba80c99284ef9951885844fc0cc0a2b74624eae35618dd9d7f6de8c932",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793381) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.8%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 105,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-zero-large-good.jsonl",
+      "sha256": "1bdccd9c2ff1c4453aabc909bd265491a78528804a03ce42a4ae033a802e6f5a",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (90.4%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 105,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-zero-zero-bad.jsonl",
+      "sha256": "8ca4fd0ca6caea7f23c80abf15e924f6f3e38d574ec7becf8b0fa56e6bdfe3d5",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219793423) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.3%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 105,
+        "checked": 7,
+        "fragment": "nat-arithmetic-v31"
+      }
+    },
+    {
+      "fixture": "arith31-zero-zero-good.jsonl",
+      "sha256": "b4caf8ed442bc74ab080fa6008260ef814631e18f03d674a86169e1254215b65",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (90.6%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 104,
+        "checked": 8,
+        "fragment": "nat-arithmetic-v31"
+      }
+    }
+  ],
+  "overloaded_instance": [
+    {
+      "fixture": "actual-hpow-bad.jsonl",
+      "sha256": "25b5bcbf1e2a2162b38f82473de1ba0060c1a33c041ca6a16e4840f9da5246c6",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219798388) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.008s wall, 1 worker, 142 records, busy 0.007s (98.6%)\ncon-leche: invalid: type mismatch in theorem InstanceWitness [at theorem InstanceWitness, fold position 141] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 5167,
+        "checked": 189,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      }
+    },
+    {
+      "fixture": "actual-hpow-good.jsonl",
+      "sha256": "01e1c8f658091650345f6f451ba43ec939510f79a5887887b3989306b089cfc6",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 190 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 136 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.007s wall, 1 worker, 142 records, busy 0.007s (98.4%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 5166,
+        "checked": 190,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      }
+    }
+  ],
+  "overloaded_same_source": [
+    {
+      "name": "char-ofNatAux-11428",
+      "passed": true,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 5151,
+        "checked": 190,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      }
+    },
+    {
+      "name": "actual-hpow-good",
+      "passed": true,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 5166,
+        "checked": 190,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      }
+    },
+    {
+      "name": "actual-hpow-bad",
+      "passed": true,
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 5167,
+        "checked": 189,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      }
+    }
+  ],
+  "nonstandard_add": [
+    {
+      "fixture": "reserved-add-returns-left-witness-five.jsonl",
+      "sha256": "d0be81e8cfff3daa0e15139b6b0951ce30a1f9440c588907d28b52f79ef3ba4b",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\ncon-leche: not implemented yet: nonstandard structural Nat operation (Nat.add) [at def Nat.add, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "自然数内建运算的签形或递推等式尚未核成",
+        "line": 65,
+        "checked": 4,
+        "fragment": "nat-arithmetic-v31"
+      }
+    }
+  ]
+}

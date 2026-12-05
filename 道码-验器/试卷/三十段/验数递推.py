@@ -14,17 +14,19 @@ HERE = Path(__file__).resolve().parent
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--compiled', type=Path)
+    parser.add_argument('--题册', type=Path, default=HERE / '递推题.json')
     args = parser.parse_args()
     launch = [sys.executable, HERE.parents[1] / '工具/核文件.py', '--声明步数', '524288']
     if args.compiled:
         launch.extend(['--compiled', args.compiled.resolve(strict=True)])
 
-    spec = json.loads((HERE / '递推题.json').read_text())
-    base = (HERE / spec['base']).read_bytes()
+    spec = json.loads(args.题册.read_text())
+    base_path = args.题册.parent / spec['base']
+    base = base_path.read_bytes()
     if hashlib.sha256(base).hexdigest() != spec['base_sha256']:
         raise ValueError('原题签不合')
     prefix, _ = base.rstrip(b'\n').rsplit(b'\n', 1)
-    checks = [(base, 'char-valid-11406', 'accepted', 148)]
+    checks = [(base, base_path.stem, 'accepted', spec.get('base_checked', 148))]
     for case in spec['cases']:
         suffix = [json.dumps(row, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
                   for row in case['suffix']]

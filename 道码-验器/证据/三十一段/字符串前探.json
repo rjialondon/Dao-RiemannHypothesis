@@ -1,0 +1,100 @@
+{
+  "base": "试卷/三十一段/正文/string-prefix-11578.jsonl",
+  "scope": "仅替换第11530行的strVal字段，保留后续至第11578行；道码用本段四方编译版。",
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "label": "Chinese",
+      "line": 11530,
+      "strVal": "道码",
+      "sha256": "862fedf8d96b9cf918a742ad129352c624fbb0635e09e2152975186305b0f668",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 435 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.031s wall, 1 worker, 324 records, busy 0.031s (99.5%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 11530,
+        "checked": 434,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      }
+    },
+    {
+      "label": "empty",
+      "line": 11530,
+      "strVal": "",
+      "sha256": "f1ade002093f79ecb294d8578a3c11f07069b50c062906d5cd05516c89ed4101",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 435 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.033s wall, 1 worker, 324 records, busy 0.032s (99.4%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 11530,
+        "checked": 434,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      }
+    },
+    {
+      "label": "wrong-type",
+      "line": 11530,
+      "strVal": 12,
+      "sha256": "a1ce0352f2e7b386eef4d7da1cc004793d2aa40786a6e6d3a2b77f1b0a2be3bb",
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid type: integer `12`, expected a string at line 1 column 23\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: string-wrong-type.jsonl:11530: expected a JSON string (byte 20)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 11530,
+        "checked": 434,
+        "fragment": "nat-arithmetic-v31",
+        "declaration_steps": 524288
+      }
+    }
+  ]
+}

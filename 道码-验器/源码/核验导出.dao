@@ -58,7 +58,7 @@
 坎籍 "报告" "reason" 因
 坎籍 "报告" "line" 行号
 坎籍 "报告" "checked" 已核
-坎籍 "报告" "fragment" "nat-recurrence-v30"
+坎籍 "报告" "fragment" "nat-arithmetic-v31"
 艮 行流 == 1 { 艮 参数数 == 4 { 坎籍 "报告" "declaration_steps" 步额 } }
 召 "回文" 【山火贲卦】 序列化 报告
 兑 回文
