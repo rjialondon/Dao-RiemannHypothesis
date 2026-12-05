@@ -54,3 +54,5 @@
 第三段另据同锁定 nanoda `parser.rs` 的 Const/Defn/Thm/Opaque、`env.rs::get_declar/get_declar_val`、`tc.rs::infer_const/unfold_def/check_declar` 改写前序声明与δ规则；con-leche 作独立审读和对照。两器 theorem 透明性的实现差异见三段说明。道码实现及实测不自动继承原器的正确性证明。
 
 第八段的 Bool 与 Nat 输入分别截取自已锁定 con-leche 仓库 tests/e2e/eta_partial_ctor_bad.ndjson 的前 35 行、tests/e2e/eager_open_nat.ndjson 的前 51 行。保留原字节，只取首个归纳声明组。构造子判定参照冻结 nanoda 的 src/inductive.rs 中 check_ctor 和 is_valid_ind_app，工程规则用道码实现。[con-leche 许可](验器-原/LICENSES/con-leche-Apache-2.0.txt) · [nanoda 许可](验器-原/LICENSES/nanoda-Apache-2.0.txt)
+
+第九段沿用上述 Bool 片段，改动规则元数据、分支返回值与恒等函数输入域，用于核对各验器的判定。道码消去器按族与构造子的绑定次序重建签形，参考同一冻结 nanoda 的 src/inductive.rs。[试卷与出处](道码-验器/证据/九段/README.md)

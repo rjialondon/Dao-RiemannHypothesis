@@ -1,0 +1,49 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "sources": {
+    "源码/核验/小核.dao": "a27e770f6fcafd0447d3a7a80742a318e70a10c4e6807f51133f94bdb84bb18d",
+    "源码/核验/无字段递归器.dao": "8bc01ff2f0c3cf1eba682a997e37a00a4739d6c329c0fa09bd4e67209a449b39",
+    "源码/核验导出.dao": "7fe92346199428b2db4b7fc5f6f40568f8899a7df88398990bd6c66ff24da511",
+    "源码/表示/导出.dao": "4e343181f70dd821f915d361ddc412cb27d0f6e73b7798ecfb43a8e43277f1c2",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "measurement": "单次实测。进程峰值取 macOS 子进程 ru_maxrss，喂入文件位置含缓冲预读。",
+  "runs": [
+    {
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 5.484,
+      "checker_peak_rss_bytes": 25165824,
+      "feeder_bytes_read": 249076,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "依赖消去签形与无字段计算分支已核；消去层许可及K标记待核",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-rec-rules-v9"
+      },
+      "stdout_sha256": "5bf3d448f08289b5a0b5038cbaca8f76c6514e1b141d8ab40aa396f12f858bbc"
+    },
+    {
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.019,
+      "checker_peak_rss_bytes": 4685824,
+      "feeder_bytes_read": 124851,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "依赖消去签形与无字段计算分支已核；消去层许可及K标记待核",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-rec-rules-v9"
+      },
+      "stdout_sha256": "5bf3d448f08289b5a0b5038cbaca8f76c6514e1b141d8ab40aa396f12f858bbc"
+    }
+  ]
+}

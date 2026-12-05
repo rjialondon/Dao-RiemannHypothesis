@@ -1,0 +1,205 @@
+{
+  "extends": "试卷/八段/清单.json",
+  "cases": [
+    {
+      "name": "renamed-family",
+      "fixture": "试卷/八段/导出/renamed-family.jsonl",
+      "sha256": "83a4d22ae00785e5817d7efb618e14f3cc54ac0109d08bec45c9f2abf0cf9d13",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 60,
+      "purpose": "重建依赖消去签形并核无字段分支",
+      "reason": "依赖消去签形与无字段计算分支已核；消去层许可及K标记待核"
+    },
+    {
+      "name": "ctor-beta-index",
+      "fixture": "试卷/八段/导出/ctor-beta-index.jsonl",
+      "sha256": "de128e699daf488ca115379a65d50b87c31f79a6b9c43cc41c171881c44ec0ee",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 65,
+      "purpose": "重建依赖消去签形并核无字段分支",
+      "reason": "依赖消去签形与无字段计算分支已核；消去层许可及K标记待核"
+    },
+    {
+      "name": "readable-first-Eq",
+      "fixture": "试卷/五段/导出/readable-first-Eq.jsonl",
+      "sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 60,
+      "reason": "依赖消去签形与无字段计算分支已核；消去层许可及K标记待核",
+      "purpose": "重建依赖消去签形并核无字段分支"
+    },
+    {
+      "name": "bool-first",
+      "fixture": "试卷/八段/导出/bool-first.jsonl",
+      "sha256": "d26568869d87510e7b12ec478a547c834bed3f687e22ec5da5f6fadd7085ecbe",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 35,
+      "reason": "依赖消去签形与无字段计算分支已核；消去层许可及K标记待核",
+      "purpose": "重建依赖消去签形并核无字段分支",
+      "source": "eta_partial_ctor_bad.ndjson"
+    },
+    {
+      "name": "rec-count-numParams",
+      "fixture": "试卷/九段/导出/rec-count-numParams.jsonl",
+      "sha256": "2f95f8b8dd8b196b1dc548cfae07f71b8ffd1b421c8979959874444231d7b775",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "改变递归器的 numParams",
+      "reason": "递归器或分支计数与族不合"
+    },
+    {
+      "name": "rec-count-numIndices",
+      "fixture": "试卷/九段/导出/rec-count-numIndices.jsonl",
+      "sha256": "6c5d268680d53e48685535858195c3cc6e9b3e772d9cdd31004fd5b476a3513b",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "改变递归器的 numIndices",
+      "reason": "递归器或分支计数与族不合"
+    },
+    {
+      "name": "rec-count-numMinors",
+      "fixture": "试卷/九段/导出/rec-count-numMinors.jsonl",
+      "sha256": "ba576465b676271abd7b55203925ac63443c792ee7685b1aa1347114d41f33cd",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "改变递归器的 numMinors",
+      "reason": "递归器或分支计数与族不合"
+    },
+    {
+      "name": "rec-count-numMotives",
+      "fixture": "试卷/九段/导出/rec-count-numMotives.jsonl",
+      "sha256": "3227ab779013e10fcda2f0a70f54b17f767099d96ba368f62b6b556333c4ade7",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "改变递归器的 numMotives",
+      "reason": "递归器或分支计数与族不合"
+    },
+    {
+      "name": "rec-owner",
+      "fixture": "试卷/九段/导出/rec-owner.jsonl",
+      "sha256": "c5ac6998418a853b1437f43b4e277abad8e1f548fc4d29a6aed30616372ad21b",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "所属族指向构造子",
+      "reason": "递归器所属族不合"
+    },
+    {
+      "name": "rec-missing-rule",
+      "fixture": "试卷/九段/导出/rec-missing-rule.jsonl",
+      "sha256": "c726da75e96e7974101640c41531e455ba776e1f84162706482727b79a8dd4a1",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "删除 true 分支",
+      "reason": "计算分支数与构造子数不合"
+    },
+    {
+      "name": "rec-rule-name",
+      "fixture": "试卷/九段/导出/rec-rule-name.jsonl",
+      "sha256": "c0b5538f5a5c8f7006d5c069dd5cf725380f8b07b355d9d8b536e2822fff5fec",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "把 true 分支再次登记给 false",
+      "reason": "计算分支与对应构造子不合"
+    },
+    {
+      "name": "rec-rule-field",
+      "fixture": "试卷/九段/导出/rec-rule-field.jsonl",
+      "sha256": "a73f5d66408465800f0e3a6a47c22ca190abe0fa258c2da29b8075f1070bf367",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "给无字段分支多报一个字段",
+      "reason": "递归器或分支计数与族不合"
+    },
+    {
+      "name": "rec-wrong-projection",
+      "fixture": "试卷/九段/导出/rec-wrong-projection.jsonl",
+      "sha256": "3f8055862ec38e43b055c4ea3e46d02ba7ca8ff60c71f05085225fbeb8e3ea95",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "true 分支偷用 false 的计算式",
+      "reason": "计算分支返回了错误的绑定变量"
+    },
+    {
+      "name": "rec-absent-rhs",
+      "fixture": "试卷/九段/导出/rec-absent-rhs.jsonl",
+      "sha256": "e6fc36251fafea796a919056fad2633e209d694b68df89a1fe5a71f30a91f097",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 35,
+      "purpose": "计算式引用不存在的表达式"
+    },
+    {
+      "name": "rec-missing-lambda",
+      "fixture": "试卷/九段/导出/rec-missing-lambda.jsonl",
+      "sha256": "3da6325533a79ec660d7c28fd7d67fc0dedcd4aeacd2a88d971d530bc8ea85bd",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 35,
+      "purpose": "把去掉最外层绑定的项当作右式",
+      "reason": "计算分支的右式尚未证同"
+    },
+    {
+      "name": "rec-truncated-type",
+      "fixture": "试卷/九段/导出/rec-truncated-type.jsonl",
+      "sha256": "9757fc97475cce5c292085cc553492e8fc478b10cdba5a78cfac903de30ba75f",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 35,
+      "purpose": "从第一个次前提开始作为签形",
+      "reason": "共同参数或依赖动机的域尚未证同"
+    },
+    {
+      "name": "rec-k-pending",
+      "fixture": "试卷/九段/导出/rec-k-pending.jsonl",
+      "sha256": "fe9a33a40c3343f052bd8982c35d023c2ef100bf5b956ae64f8d84a2951326d5",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 35,
+      "purpose": "翻转 K 标记，单独记录待核的许可",
+      "reason": "依赖消去签形与无字段计算分支已核；消去层许可及K标记待核"
+    },
+    {
+      "name": "rec-beta-projection",
+      "fixture": "试卷/九段/导出/rec-beta-projection.jsonl",
+      "sha256": "87b2d0a0b7f1f404fe21f6afcd0d6afe4ae88d458bd6c7106a9dd7bad5c7f3db",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 42,
+      "purpose": "true 分支经恒等函数归约后仍选 true",
+      "reason": "依赖消去签形与无字段计算分支已核；消去层许可及K标记待核"
+    },
+    {
+      "name": "rec-beta-wrong-domain",
+      "fixture": "试卷/九段/导出/rec-beta-wrong-domain.jsonl",
+      "sha256": "c2a22cf84a324af3a4eb1dcf45f3fd83c86262cf35435b9bbf7c325ef4800828",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 42,
+      "purpose": "恒等函数标成 Bool 域，实参属于动机纤维",
+      "reason": "计算分支的右式尚未证同"
+    },
+    {
+      "name": "rec-two-beta-projections",
+      "fixture": "试卷/九段/导出/rec-two-beta-projections.jsonl",
+      "sha256": "27a1a73adea432e749ec3cfccd1a06aa023835691161b108686b3b9255157b6b",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 48,
+      "purpose": "两支各自归约有型恒等式，分支之间的局部状态独立",
+      "reason": "依赖消去签形与无字段计算分支已核；消去层许可及K标记待核"
+    }
+  ]
+}

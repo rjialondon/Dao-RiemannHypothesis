@@ -1,0 +1,303 @@
+{
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": false,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "cases": [
+    {
+      "case": "renamed-family",
+      "fixture_sha256": "83a4d22ae00785e5817d7efb618e14f3cc54ac0109d08bec45c9f2abf0cf9d13",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.4%)\n"
+      }
+    },
+    {
+      "case": "ctor-beta-index",
+      "fixture_sha256": "de128e699daf488ca115379a65d50b87c31f79a6b9c43cc41c171881c44ec0ee",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (90.2%)\ncon-leche: invalid: the recursor Eq.rec's minor premise for Eq.refl does not state the constructor's fields, indices and parameters as the constructor's type does [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "readable-first-Eq",
+      "fixture_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (93.1%)\n"
+      }
+    },
+    {
+      "case": "bool-first",
+      "fixture_sha256": "d26568869d87510e7b12ec478a547c834bed3f687e22ec5da5f6fadd7085ecbe",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (88.3%)\n"
+      }
+    },
+    {
+      "case": "rec-count-numParams",
+      "fixture_sha256": "2f95f8b8dd8b196b1dc548cfae07f71b8ffd1b421c8979959874444231d7b775",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229429) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec declares 3 parameters; the block declares 0 (--verified)\n"
+      }
+    },
+    {
+      "case": "rec-count-numIndices",
+      "fixture_sha256": "6c5d268680d53e48685535858195c3cc6e9b3e772d9cdd31004fd5b476a3513b",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229436) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec declares 3 indices; Bool has 0 at 0 parameters (--verified)\n"
+      }
+    },
+    {
+      "case": "rec-count-numMinors",
+      "fixture_sha256": "ba576465b676271abd7b55203925ac63443c792ee7685b1aa1347114d41f33cd",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229443) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec declares 3 minor premises; the block has 2 constructors (--verified)\n"
+      }
+    },
+    {
+      "case": "rec-count-numMotives",
+      "fixture_sha256": "3227ab779013e10fcda2f0a70f54b17f767099d96ba368f62b6b556333c4ade7",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229450) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec declares 3 motives; the block has 1 inductive types (--verified)\n"
+      }
+    },
+    {
+      "case": "rec-owner",
+      "fixture_sha256": "c5ac6998418a853b1437f43b4e277abad8e1f548fc4d29a6aed30616372ad21b",
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid inductive block at line 35: recursor 4 must list exactly the block's types without duplicates\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec lists [Bool.false] in its all field; the block's types are [Bool] (--verified)\n"
+      }
+    },
+    {
+      "case": "rec-missing-rule",
+      "fixture_sha256": "c726da75e96e7974101640c41531e455ba776e1f84162706482727b79a8dd4a1",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229463) panicked at src/inductive.rs:1361:21:\nassertion `left == right` failed\n  left: 1\n right: 2\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.1%)\ncon-leche: invalid: the recursor Bool.rec carries 0 more or fewer rules than the generated one (1 unmatched) [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "rec-rule-name",
+      "fixture_sha256": "c0b5538f5a5c8f7006d5c069dd5cf725380f8b07b355d9d8b536e2822fff5fec",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229472) panicked at src/inductive.rs:1340:9:\nassertion `left == right` failed\n  left: Ptr { raw: 2, ph: PhantomData<&nanoda_lib::name::Name<'_>> }\n right: Ptr { raw: 3, ph: PhantomData<&nanoda_lib::name::Name<'_>> }\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.0%)\ncon-leche: invalid: the recursor Bool.rec's rule for Bool.false is not the generated one's (constructor Bool.true, 0 fields) [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "rec-rule-field",
+      "fixture_sha256": "a73f5d66408465800f0e3a6a47c22ca190abe0fa258c2da29b8075f1070bf367",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229480) panicked at src/inductive.rs:1341:9:\nassertion `left == right` failed\n  left: 1\n right: 0\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (88.9%)\ncon-leche: invalid: the recursor Bool.rec's rule for Bool.true is not the generated one's (constructor Bool.true, 0 fields) [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "rec-wrong-projection",
+      "fixture_sha256": "3f8055862ec38e43b055c4ea3e46d02ba7ca8ff60c71f05085225fbeb8e3ea95",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229488) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.5%)\ncon-leche: invalid: the recursor Bool.rec's rule for Bool.true has a right-hand side whose type is not the generated one's [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "rec-absent-rhs",
+      "fixture_sha256": "e6fc36251fafea796a919056fad2633e209d694b68df89a1fe5a71f30a91f097",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219229495) panicked at src/parser.rs:591:9:\nassertion failed: (idx as usize) < self.dag.exprs.len()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: <fixture>:35: undefined expr index 99\n"
+      }
+    },
+    {
+      "case": "rec-missing-lambda",
+      "fixture_sha256": "3da6325533a79ec660d7c28fd7d67fc0dedcd4aeacd2a88d971d530bc8ea85bd",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229503) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.5%)\ncon-leche: invalid: the recursor Bool.rec's rule for Bool.false is not written as a function of the recursor's 3 leading arguments and the constructor's 0 fields [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "rec-truncated-type",
+      "fixture_sha256": "9757fc97475cce5c292085cc553492e8fc478b10cdba5a78cfac903de30ba75f",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229512) panicked at src/tc.rs:865:27:\nLoose bvars are not allowed\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.2%)\ncon-leche: invalid: generated recursor: the recursor family is not of the generated shape (official: invalid recursor) [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "rec-k-pending",
+      "fixture_sha256": "fe9a33a40c3343f052bd8982c35d023c2ef100bf5b956ae64f8d84a2951326d5",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229520) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.1%)\ncon-leche: invalid: recursor Bool.rec declares k := true; the generated recursor of this block is not K-like [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "rec-beta-projection",
+      "fixture_sha256": "87b2d0a0b7f1f404fe21f6afcd0d6afe4ae88d458bd6c7106a9dd7bad5c7f3db",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (88.5%)\n"
+      }
+    },
+    {
+      "case": "rec-beta-wrong-domain",
+      "fixture_sha256": "c2a22cf84a324af3a4eb1dcf45f3fd83c86262cf35435b9bbf7c325ef4800828",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219229537) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.6%)\ncon-leche: invalid: application type mismatch [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "rec-two-beta-projections",
+      "fixture_sha256": "27a1a73adea432e749ec3cfccd1a06aa023835691161b108686b3b9255157b6b",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.3%)\n"
+      }
+    }
+  ]
+}
