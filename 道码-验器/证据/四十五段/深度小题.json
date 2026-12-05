@@ -1,0 +1,429 @@
+{
+  "试卷清单签": "3f9192a0296ed763193d398a418be9964649ae522dd549973edb16dfce292d1b",
+  "原器": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "cases": {
+    "depth-64-good": {
+      "原器": {
+        "sha256": "fbde6d4bc6581f0a709adedf99b119e960098f9da1bcb69ac153bda02a4a5d11",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 195,
+          "checked": 1,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 195,
+          "checked": 1,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 195,
+          "checked": 1,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    },
+    "depth-64-wrong": {
+      "原器": {
+        "sha256": "14e9de6a6ea43892d62078c6a9dc3a4f9a9160a8cf6de0ad9e24f3a91af5e85c",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220131910) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.8%)\ncon-leche: invalid: type mismatch in theorem deep [at theorem deep, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 195,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 195,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 195,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    },
+    "depth-65-good": {
+      "原器": {
+        "sha256": "e6348bcbcece6895c2cc6852bf42b8af2e494952c36776b188165a0a7c79bb5b",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.0%)\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超64",
+          "line": 196,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 198,
+          "checked": 1,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 198,
+          "checked": 1,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    },
+    "depth-65-wrong": {
+      "原器": {
+        "sha256": "78b657a76239228d595f501ad3f9edd09bee25c891abe945a2003ee518fde303",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220131926) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.8%)\ncon-leche: invalid: type mismatch in theorem deep [at theorem deep, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超64",
+          "line": 196,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 198,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 198,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    },
+    "depth-93-good": {
+      "原器": {
+        "sha256": "0d13ee143d2a7762c43c332ea2087802e6be3ea9477fbd5d9e796ef86b67be8f",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.5%)\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超64",
+          "line": 198,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "项深度超过64",
+          "line": 282,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 282,
+          "checked": 1,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    },
+    "depth-93-wrong": {
+      "原器": {
+        "sha256": "f17fe32ae37b158089fc75bd0feefda0a8508d4a65bcbba3862105e0e5f36ca2",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220131943) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.7%)\ncon-leche: invalid: type mismatch in theorem deep [at theorem deep, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超64",
+          "line": 197,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "项深度超过64",
+          "line": 282,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 282,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    },
+    "depth-96-good": {
+      "原器": {
+        "sha256": "c3cebb092f1173f90ae00fcab8ce25fc4d5dd1afae828d686d54a585ebd4745e",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.1%)\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超64",
+          "line": 198,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "项深度超过64",
+          "line": 291,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 291,
+          "checked": 1,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    },
+    "depth-96-wrong": {
+      "原器": {
+        "sha256": "12edac9a2bac46858ba7d050de738cb690d7aec6186ff1988257da8c2293284b",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220131959) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.7%)\ncon-leche: invalid: type mismatch in theorem deep [at theorem deep, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超64",
+          "line": 197,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "项深度超过64",
+          "line": 291,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 291,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    },
+    "depth-97-good": {
+      "原器": {
+        "sha256": "2ead5e801d6abef02ce3d577f6ebcb5596e7fe945c6cc5099c60ef01540210be",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.1%)\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超64",
+          "line": 198,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超96",
+          "line": 292,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超96",
+          "line": 292,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    },
+    "depth-97-wrong": {
+      "原器": {
+        "sha256": "0bfd17bff3b460c927d1be634ccdeac04abb3cdc88e7caca3fee22e2e3d6521b",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220131975) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.3%)\ncon-leche: invalid: type mismatch in theorem deep [at theorem deep, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超64",
+          "line": 197,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "展核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超96",
+          "line": 292,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        },
+        "联核": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超96",
+          "line": 292,
+          "checked": 0,
+          "fragment": "neutral-spine-v45"
+        }
+      }
+    }
+  }
+}

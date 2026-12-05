@@ -1,0 +1,137 @@
+{
+  "正文": "readable-solution.ndjson",
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "bytes": 4485867644,
+  "四方": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "展开项深度超64",
+    "line": 69618,
+    "checked": 1845,
+    "fragment": "neutral-spine-v45",
+    "generated_nodes": 8192,
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 131072,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "香炉": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "展开项深度超64",
+    "line": 69618,
+    "checked": 1845,
+    "fragment": "neutral-spine-v45",
+    "generated_nodes": 8192,
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 131072,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "原行限": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "逐行输入超过65536条记录",
+    "line": 65537,
+    "checked": 1793,
+    "fragment": "neutral-spine-v45",
+    "generated_nodes": 8192,
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "原样前缀": {
+    "sha256": "409a77bd3ae63d012d1f4a254950229e421600365a1c0d270bb5801ced6acab6",
+    "回单": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 69617,
+      "checked": 1845,
+      "fragment": "neutral-spine-v45",
+      "generated_nodes": 8192,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 131072,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "前段换证": {
+    "status": "invalid",
+    "code": 1,
+    "reason": "证明的推得型不等于声明型",
+    "line": 64951,
+    "checked": 1788,
+    "fragment": "neutral-spine-v45",
+    "generated_nodes": 8192,
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "最后声明组": [
+    67997,
+    "def",
+    "MulHom.casesOn"
+  ],
+  "首个未收记录": {
+    "ie": 60321,
+    "lam": {
+      "binderInfo": "default",
+      "body": 60320,
+      "name": 7734,
+      "type": 59395
+    }
+  },
+  "随后声明": [
+    69647,
+    "thm",
+    "AbsoluteValue.funLike._proof_1"
+  ]
+}

@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-", "choice42-", "level44-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-", "choice42-", "level44-", "spine45-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -89,7 +89,7 @@ def main():
                   'input-error', 16384, 5))
     tests.append(('convert-lines-16385', before_last + last + b'{"ie":16367,"natVal":"0"}\n',
                   'incomplete', 16385, 5))
-    reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith(('nest28-', 'nest29-', 'arith31-', 'level44-'))}
+    reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith(('nest28-', 'nest29-', 'arith31-', 'level44-', 'spine45-'))}
     reasons['nested-closure-10297-524288'] = '支持范围内声明均通过'
     policy_cases = {c['name']: c for c in cases if 'axiom_policy' in c}
     node_cases = {c['name']: c for c in cases if c['name'].startswith(('nodes34-', 'nodes38-'))}
@@ -132,6 +132,20 @@ def main():
             check(name, data, proc, (status, line, 5))
             report = json.loads(proc.stdout)
             rows[-1]['passed'] &= report.get('line_limit') == 32768 and 'permitted_axioms' not in report
+        extended += b''.join(
+            json.dumps({'ie': n, 'natVal': str(n)}, separators=(',', ':')).encode() + b'\n'
+            for n in range(32751, 131055))
+        for name, data, status, line in [
+            ('explicit-131072', extended, 'accepted', 131072),
+            ('explicit-131073', extended + b'{}\n', 'incomplete', 131073),
+        ]:
+            path.write_bytes(data)
+            proc = subprocess.run([*launch, '--行限', '131072', path], capture_output=True, timeout=360)
+            check(name, data, proc, (status, line, 5))
+            report = json.loads(proc.stdout)
+            rows[-1]['passed'] &= report.get('line_limit') == 131072
+            if status == 'incomplete':
+                rows[-1]['passed'] &= report['reason'] == '逐行输入超过131072条记录'
     # 真实闭包用明示的同一档预算核对正本、错本及下一处未覆盖的规则。
     profiles = [
         ('convert-closure-8736', 262144, 'accepted', 6499, 200),

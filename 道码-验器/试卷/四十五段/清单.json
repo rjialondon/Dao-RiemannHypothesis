@@ -1,0 +1,45 @@
+{
+  "extends": "试卷/四十四段/清单.json",
+  "cases": [
+    {
+      "name": "spine45-var-order",
+      "fixture": "试卷/四十五段/var-order.jsonl",
+      "sha256": "ab8eab8bdfa86eb73602852534de2ccc5e960a19868b5f5dc8fdb517309db8f0",
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "line": 30,
+      "checked": 1,
+      "purpose": "透明恒等函数包裹头部；保留参数顺序"
+    },
+    {
+      "name": "spine45-var-swap",
+      "fixture": "试卷/四十五段/var-swap.jsonl",
+      "sha256": "392391b142fb43ccecdab27fc5f67e7ee611eb155bda5b3281862d8ac362c54e",
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "line": 30,
+      "checked": 0,
+      "purpose": "透明恒等函数包裹头部；互换两参数"
+    },
+    {
+      "name": "spine45-opaque-order",
+      "fixture": "试卷/四十五段/opaque-order.jsonl",
+      "sha256": "c975ed9f4adfc07ffac984d113ce388755d3e220bc0b5aa8b4115dd7fee57d2f",
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "line": 31,
+      "checked": 2,
+      "purpose": "透明恒等函数包裹头部；保留参数顺序"
+    },
+    {
+      "name": "spine45-opaque-swap",
+      "fixture": "试卷/四十五段/opaque-swap.jsonl",
+      "sha256": "fd11e4dfd233c0dacf11a2228965b24b00a8890195d8846154a2518f9d0117fe",
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "line": 31,
+      "checked": 1,
+      "purpose": "透明恒等函数包裹头部；互换两参数"
+    }
+  ]
+}

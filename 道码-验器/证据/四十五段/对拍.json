@@ -1,0 +1,283 @@
+{
+  "原器": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "新题": {
+    "spine45-var-order": {
+      "两道码回单": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 30,
+        "checked": 1,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "sha256": "ab8eab8bdfa86eb73602852534de2ccc5e960a19868b5f5dc8fdb517309db8f0",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.0%)\n"
+        }
+      }
+    },
+    "spine45-var-swap": {
+      "两道码回单": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 30,
+        "checked": 0,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "sha256": "392391b142fb43ccecdab27fc5f67e7ee611eb155bda5b3281862d8ac362c54e",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220116960) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.2%)\ncon-leche: invalid: type mismatch in theorem spine [at theorem spine, fold position 11] (--verified) t=0.0s\n"
+        }
+      }
+    },
+    "spine45-opaque-order": {
+      "两道码回单": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 31,
+        "checked": 2,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "sha256": "c975ed9f4adfc07ffac984d113ce388755d3e220bc0b5aa8b4115dd7fee57d2f",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 2 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.7%)\n"
+        }
+      }
+    },
+    "spine45-opaque-swap": {
+      "两道码回单": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 31,
+        "checked": 1,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "sha256": "fd11e4dfd233c0dacf11a2228965b24b00a8890195d8846154a2518f9d0117fe",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220116944) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.0%)\ncon-leche: invalid: type mismatch in theorem spine [at theorem spine, fold position 12] (--verified) t=0.0s\n"
+        }
+      }
+    }
+  },
+  "分派对照": {
+    "bool-iota-true-wrong": {
+      "道码": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 49,
+        "checked": 5,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "name": "bool-iota-true-wrong",
+        "fixture": "试卷/十一段/导出/bool-iota-true-wrong.jsonl",
+        "input_sha256": "dfcdb58f5779364f5da27b498dc546afe1f9d19488fc920b04b937832afe83c2",
+        "dao_checked": 5,
+        "permitted_axioms": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220125508) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.0%)\ncon-leche: invalid: type mismatch in definition selected [at def selected, fold position 12] (--verified) t=0.0s\n"
+        }
+      }
+    },
+    "quot-use-ind-bad": {
+      "道码": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 150,
+        "checked": 8,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "name": "quot-use-ind-bad",
+        "fixture": "试卷/十二段/导出/quot-use-ind-bad.jsonl",
+        "input_sha256": "6372610765bd369debf4199f50e9d1511522688e443f3170d280b55d92b11337",
+        "dao_checked": 8,
+        "permitted_axioms": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220125867) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 13 records, busy 0.000s (90.5%)\ncon-leche: invalid: application type mismatch [at def proof, fold position 12] (--verified) t=0.0s\n"
+        }
+      }
+    },
+    "spine-overapply": {
+      "道码": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用的函数型不是Pi",
+        "line": 23,
+        "checked": 1,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "name": "spine-overapply",
+        "fixture": "试卷/二十三段/导出/spine-overapply.jsonl",
+        "input_sha256": "0496156cb9dbbfba0c54d359291afd72b36e09758e5d34f2984bd2a54a4f04bc",
+        "dao_checked": 1,
+        "permitted_axioms": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220127542) panicked at src/tc.rs:307:18:\nensure_pi could not produce a pi\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (87.1%)\ncon-leche: invalid: function expected [at def probe, fold position 12] (--verified) t=0.0s\n"
+        }
+      }
+    },
+    "bool-iota-true": {
+      "道码": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 50,
+        "checked": 6,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "name": "bool-iota-true",
+        "fixture": "试卷/十一段/导出/bool-iota-true.jsonl",
+        "input_sha256": "70dcee792df9de93013d09a171e69c9e56d6f9141f078fe02a07160f1dcaf2b7",
+        "dao_checked": 6,
+        "permitted_axioms": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 6 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.9%)\n"
+        }
+      }
+    },
+    "quot-use-lift": {
+      "道码": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 160,
+        "checked": 9,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "name": "quot-use-lift",
+        "fixture": "试卷/十二段/导出/quot-use-lift.jsonl",
+        "input_sha256": "1904031fabb1444160eeb00c7fa6614ff115cfdc84f6b82237d918d2541c25d4",
+        "dao_checked": 9,
+        "permitted_axioms": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 9 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (88.9%)\n"
+        }
+      }
+    },
+    "quot-use-overapply": {
+      "道码": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 163,
+        "checked": 9,
+        "fragment": "neutral-spine-v45"
+      },
+      "原器": {
+        "name": "quot-use-overapply",
+        "fixture": "试卷/十二段/导出/quot-use-overapply.jsonl",
+        "input_sha256": "31fd8015572bef51ae2905cf2360808cd81d1321220878dc4c27624ceeb0ec6c",
+        "dao_checked": 9,
+        "permitted_axioms": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 9 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (86.7%)\n"
+        }
+      }
+    }
+  }
+}
