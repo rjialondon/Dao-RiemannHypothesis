@@ -1,0 +1,456 @@
+{
+  "extends": "试卷/九段/清单.json",
+  "cases": [
+    {
+      "name": "renamed-family",
+      "fixture": "试卷/八段/导出/renamed-family.jsonl",
+      "sha256": "83a4d22ae00785e5817d7efb618e14f3cc54ac0109d08bec45c9f2abf0cf9d13",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 60,
+      "purpose": "重建依赖消去签形并核无字段分支",
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核"
+    },
+    {
+      "name": "ctor-beta-index",
+      "fixture": "试卷/八段/导出/ctor-beta-index.jsonl",
+      "sha256": "de128e699daf488ca115379a65d50b87c31f79a6b9c43cc41c171881c44ec0ee",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 65,
+      "purpose": "重建依赖消去签形并核无字段分支",
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核"
+    },
+    {
+      "name": "readable-first-Eq",
+      "fixture": "试卷/五段/导出/readable-first-Eq.jsonl",
+      "sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 60,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "重建依赖消去签形并核无字段分支"
+    },
+    {
+      "name": "bool-first",
+      "fixture": "试卷/八段/导出/bool-first.jsonl",
+      "sha256": "d26568869d87510e7b12ec478a547c834bed3f687e22ec5da5f6fadd7085ecbe",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 35,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "重建依赖消去签形并核无字段分支",
+      "source": "eta_partial_ctor_bad.ndjson"
+    },
+    {
+      "name": "rec-k-pending",
+      "fixture": "试卷/九段/导出/rec-k-pending.jsonl",
+      "sha256": "fe9a33a40c3343f052bd8982c35d023c2ef100bf5b956ae64f8d84a2951326d5",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 35,
+      "purpose": "翻转 K 标记，单独记录待核的许可",
+      "reason": "递归器K标记与无字段族的资格不合"
+    },
+    {
+      "name": "rec-beta-projection",
+      "fixture": "试卷/九段/导出/rec-beta-projection.jsonl",
+      "sha256": "87b2d0a0b7f1f404fe21f6afcd0d6afe4ae88d458bd6c7106a9dd7bad5c7f3db",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 42,
+      "purpose": "true 分支经恒等函数归约后仍选 true",
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核"
+    },
+    {
+      "name": "rec-two-beta-projections",
+      "fixture": "试卷/九段/导出/rec-two-beta-projections.jsonl",
+      "sha256": "27a1a73adea432e749ec3cfccd1a06aa023835691161b108686b3b9255157b6b",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 48,
+      "purpose": "两支各自归约有型恒等式，分支之间的局部状态独立",
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核"
+    },
+    {
+      "name": "eq-without-k",
+      "fixture": "试卷/十段/导出/eq-without-k.jsonl",
+      "sha256": "97508e8abf11bf13096d1f61965c32bfbadb2c7e24431fce95a57cf327314dd2",
+      "expected": "invalid",
+      "line": 60,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅撤掉原 Eq.rec 的 K 标记"
+    },
+    {
+      "name": "elim-zero-0",
+      "fixture": "试卷/十段/导出/elim-zero-0.jsonl",
+      "sha256": "2a4cb5913a4393b9cecef8d1335d3cbf592bb15c0e0c96bbcceea68a28d905c2",
+      "expected": "unsupported",
+      "line": 18,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "zero 层、0 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-zero-0",
+      "fixture": "试卷/十段/导出/wrong-elim-zero-0.jsonl",
+      "sha256": "cea792fc92aecf91d34cd0064585b873e22dff5550f28a21c8ed4b1acca51c80",
+      "expected": "unsupported",
+      "line": 16,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 zero-0 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-zero-0",
+      "fixture": "试卷/十段/导出/wrong-k-zero-0.jsonl",
+      "sha256": "157885ebe6e8297c5cfdf4e40eccceab9df7d3776cd04102f639a23ab5114a08",
+      "expected": "invalid",
+      "line": 18,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 zero-0 的 K 标记"
+    },
+    {
+      "name": "elim-zero-1",
+      "fixture": "试卷/十段/导出/elim-zero-1.jsonl",
+      "sha256": "bf7bc330206a64ab72d59b670235cb18abf9119ad4edb2abd23c36929307751c",
+      "expected": "unsupported",
+      "line": 25,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "zero 层、1 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-zero-1",
+      "fixture": "试卷/十段/导出/wrong-elim-zero-1.jsonl",
+      "sha256": "7ef59106492acda5f60688697b131445530abadc6fb1b41fb26c4c06ecd38b6a",
+      "expected": "unsupported",
+      "line": 23,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 zero-1 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-zero-1",
+      "fixture": "试卷/十段/导出/wrong-k-zero-1.jsonl",
+      "sha256": "43a9d8420040198d51fc3d91c71e6b873cb9724c3bb511242c051ecca69104fb",
+      "expected": "invalid",
+      "line": 25,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 zero-1 的 K 标记"
+    },
+    {
+      "name": "elim-zero-2",
+      "fixture": "试卷/十段/导出/elim-zero-2.jsonl",
+      "sha256": "ee4c7d57ebccfb91304a8080dde4805684190a3063e4b5b795c74eda3504e3c3",
+      "expected": "unsupported",
+      "line": 33,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "zero 层、2 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-zero-2",
+      "fixture": "试卷/十段/导出/wrong-elim-zero-2.jsonl",
+      "sha256": "87b18fe7526118d029790db2f1888f242ca920289ce79ba1c6c5548f70e81071",
+      "expected": "invalid",
+      "line": 35,
+      "checked": 0,
+      "reason": "该族只许消去至Prop，递归器却引入任意层",
+      "purpose": "同步改写动机、规则和层参数，只将 zero-2 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-zero-2",
+      "fixture": "试卷/十段/导出/wrong-k-zero-2.jsonl",
+      "sha256": "518e817e8aed19a2d1153b8e0bf48e4c4e592e6a6b899c8f091e6916e9f69809",
+      "expected": "invalid",
+      "line": 33,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 zero-2 的 K 标记"
+    },
+    {
+      "name": "elim-one-0",
+      "fixture": "试卷/十段/导出/elim-one-0.jsonl",
+      "sha256": "8118d4e74dd8e58bcd6d30b9e750118fd2d31533b655051dda551bc775c1a18a",
+      "expected": "unsupported",
+      "line": 19,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "one 层、0 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-one-0",
+      "fixture": "试卷/十段/导出/wrong-elim-one-0.jsonl",
+      "sha256": "ea612d2a8b0019e078862fcafb34281799225d9c1f88d55756cc32d6d6e6465e",
+      "expected": "unsupported",
+      "line": 18,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 one-0 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-one-0",
+      "fixture": "试卷/十段/导出/wrong-k-one-0.jsonl",
+      "sha256": "934e281a9a7e4fb7972c7b9f78156ef562e90fb69cbe0d9673dd21083bc22631",
+      "expected": "invalid",
+      "line": 19,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 one-0 的 K 标记"
+    },
+    {
+      "name": "elim-one-1",
+      "fixture": "试卷/十段/导出/elim-one-1.jsonl",
+      "sha256": "6d0af5551afa1a0fb96a1d403dbf6a50c5ba33199afa133d6e83030151ddf400",
+      "expected": "unsupported",
+      "line": 26,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "one 层、1 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-one-1",
+      "fixture": "试卷/十段/导出/wrong-elim-one-1.jsonl",
+      "sha256": "b6770b28e9ff9059892b66485e6d4e36aa2076d5041b78758859684e4c218514",
+      "expected": "unsupported",
+      "line": 25,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 one-1 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-one-1",
+      "fixture": "试卷/十段/导出/wrong-k-one-1.jsonl",
+      "sha256": "8f9b698c1013cb1906cbac87226a8c7849cc95b916fc3aecb162ecd38dba8a14",
+      "expected": "invalid",
+      "line": 26,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 one-1 的 K 标记"
+    },
+    {
+      "name": "elim-one-2",
+      "fixture": "试卷/十段/导出/elim-one-2.jsonl",
+      "sha256": "3a68f99c0595e46b12f29c29fffd8729c9056b951594d68afa69e5fb8ac02d2a",
+      "expected": "unsupported",
+      "line": 36,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "one 层、2 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-one-2",
+      "fixture": "试卷/十段/导出/wrong-elim-one-2.jsonl",
+      "sha256": "ab2ae9f426d450898248db3aab9034bd6541c2d3efcbd6baf1c5f2a86ffd2d3b",
+      "expected": "unsupported",
+      "line": 35,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 one-2 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-one-2",
+      "fixture": "试卷/十段/导出/wrong-k-one-2.jsonl",
+      "sha256": "64f9fa2313d95fbe065c3b54f8a433224533dfb6b417ef6fe39d3ab628e864b8",
+      "expected": "invalid",
+      "line": 36,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 one-2 的 K 标记"
+    },
+    {
+      "name": "elim-u-0",
+      "fixture": "试卷/十段/导出/elim-u-0.jsonl",
+      "sha256": "6a3af71040e03b37528f278a7dfa4767816a81c1a94e5a5a8b7c82b74124970d",
+      "expected": "unsupported",
+      "line": 19,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "u 层、0 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-u-0",
+      "fixture": "试卷/十段/导出/wrong-elim-u-0.jsonl",
+      "sha256": "9cd628e0797d5b2b3231158d71d50d85244befeacf8c969f5efb9d60238b81f7",
+      "expected": "unsupported",
+      "line": 18,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 u-0 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-u-0",
+      "fixture": "试卷/十段/导出/wrong-k-u-0.jsonl",
+      "sha256": "6305209e462736c27d902711d93c19233d9e4a23e3d2b5939ae71686ed33355e",
+      "expected": "invalid",
+      "line": 19,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 u-0 的 K 标记"
+    },
+    {
+      "name": "elim-u-1",
+      "fixture": "试卷/十段/导出/elim-u-1.jsonl",
+      "sha256": "e83382b72bf6b67f4c74eb37b676a3c6d47d73bba5263785a6242e08199331fc",
+      "expected": "unsupported",
+      "line": 26,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "u 层、1 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-u-1",
+      "fixture": "试卷/十段/导出/wrong-elim-u-1.jsonl",
+      "sha256": "5886f6880fe81610e15d64813d9e477936d0585ac9be89bc8b85974be1a8f777",
+      "expected": "unsupported",
+      "line": 25,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 u-1 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-u-1",
+      "fixture": "试卷/十段/导出/wrong-k-u-1.jsonl",
+      "sha256": "143792d8e829db8528a00b6b5ec405eee6920a4a11c497b64ce30460b38846f9",
+      "expected": "invalid",
+      "line": 26,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 u-1 的 K 标记"
+    },
+    {
+      "name": "elim-u-2",
+      "fixture": "试卷/十段/导出/elim-u-2.jsonl",
+      "sha256": "560900955a6f0498be6aa7b9a2907504edc032269a2c4edb0e57e323adb67d41",
+      "expected": "unsupported",
+      "line": 35,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "u 层、2 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-u-2",
+      "fixture": "试卷/十段/导出/wrong-elim-u-2.jsonl",
+      "sha256": "278192ebab31fe7db1db4f50035b6af99d9b3d4ff9a29f3254299eca0e91046e",
+      "expected": "invalid",
+      "line": 36,
+      "checked": 0,
+      "reason": "该族只许消去至Prop，递归器却引入任意层",
+      "purpose": "同步改写动机、规则和层参数，只将 u-2 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-u-2",
+      "fixture": "试卷/十段/导出/wrong-k-u-2.jsonl",
+      "sha256": "39cef3f61fbdad893d75cce1f258265c7a9ea6bbad1337ebbb8bc1ef07900c7d",
+      "expected": "invalid",
+      "line": 35,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 u-2 的 K 标记"
+    },
+    {
+      "name": "elim-uplus1-0",
+      "fixture": "试卷/十段/导出/elim-uplus1-0.jsonl",
+      "sha256": "f3cc78d93b01901401b1ed7dd03c2d20602228e94d0b63d1f7b442b02e4c2c2e",
+      "expected": "unsupported",
+      "line": 20,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "u+1 层、0 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-uplus1-0",
+      "fixture": "试卷/十段/导出/wrong-elim-uplus1-0.jsonl",
+      "sha256": "995f0b9ae92054072ff596cb920c802b0a03528e150a885960bfe50650bfe33b",
+      "expected": "unsupported",
+      "line": 19,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 uplus1-0 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-uplus1-0",
+      "fixture": "试卷/十段/导出/wrong-k-uplus1-0.jsonl",
+      "sha256": "db20a1331bdf140ef80e40827d2eef4de6693cc77c587ede49aab556fb1d81bf",
+      "expected": "invalid",
+      "line": 20,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 uplus1-0 的 K 标记"
+    },
+    {
+      "name": "elim-uplus1-1",
+      "fixture": "试卷/十段/导出/elim-uplus1-1.jsonl",
+      "sha256": "ad9a7c2f1527552863ba51d45e6679459286e7dc6eeeb25714ed21f2e1b2d1f9",
+      "expected": "unsupported",
+      "line": 27,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "u+1 层、1 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-uplus1-1",
+      "fixture": "试卷/十段/导出/wrong-elim-uplus1-1.jsonl",
+      "sha256": "0cefc00a4b6a85ea415f1e63817b98aaa0d29a0edda61de27b1e530a496f6082",
+      "expected": "unsupported",
+      "line": 26,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 uplus1-1 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-uplus1-1",
+      "fixture": "试卷/十段/导出/wrong-k-uplus1-1.jsonl",
+      "sha256": "bdbf22340c3503d0750e597ea9688bfacc41c067371a9943e7a93d689dfcd516",
+      "expected": "invalid",
+      "line": 27,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 uplus1-1 的 K 标记"
+    },
+    {
+      "name": "elim-uplus1-2",
+      "fixture": "试卷/十段/导出/elim-uplus1-2.jsonl",
+      "sha256": "49e319bdc6049c3d7c381ea921937a40302335d996ae676eaad595dddf18ac8d",
+      "expected": "unsupported",
+      "line": 37,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "u+1 层、2 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "wrong-elim-uplus1-2",
+      "fixture": "试卷/十段/导出/wrong-elim-uplus1-2.jsonl",
+      "sha256": "c68f80b15c311e67c873772df984bad677e89a0c2aaadbfa8ad75a856dd76ab9",
+      "expected": "unsupported",
+      "line": 36,
+      "checked": 0,
+      "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+      "purpose": "同步改写动机、规则和层参数，只将 uplus1-2 的消去层选择翻转"
+    },
+    {
+      "name": "wrong-k-uplus1-2",
+      "fixture": "试卷/十段/导出/wrong-k-uplus1-2.jsonl",
+      "sha256": "1c94fa26520d2963edce6abb52dc64cd2aafc860247a7abf634b339587a57767",
+      "expected": "invalid",
+      "line": 37,
+      "checked": 0,
+      "reason": "递归器K标记与无字段族的资格不合",
+      "purpose": "仅翻转 uplus1-2 的 K 标记"
+    },
+    {
+      "name": "empty-identical-binders",
+      "fixture": "试卷/十段/导出/empty-identical-binders.jsonl",
+      "sha256": "77b7b4e3027ec37788f4bac08be91056bac421c3cd15aad5648ada65af65295a",
+      "expected": "unsupported",
+      "line": 18,
+      "checked": 0,
+      "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+      "purpose": "空族绑定名与原器内建生成名相同，观测冻结调试断言"
+    }
+  ]
+}

@@ -56,3 +56,5 @@
 第八段的 Bool 与 Nat 输入分别截取自已锁定 con-leche 仓库 tests/e2e/eta_partial_ctor_bad.ndjson 的前 35 行、tests/e2e/eager_open_nat.ndjson 的前 51 行。保留原字节，只取首个归纳声明组。构造子判定参照冻结 nanoda 的 src/inductive.rs 中 check_ctor 和 is_valid_ind_app，工程规则用道码实现。[con-leche 许可](验器-原/LICENSES/con-leche-Apache-2.0.txt) · [nanoda 许可](验器-原/LICENSES/nanoda-Apache-2.0.txt)
 
 第九段沿用上述 Bool 片段，改动规则元数据、分支返回值与恒等函数输入域，用于核对各验器的判定。道码消去器按族与构造子的绑定次序重建签形，参考同一冻结 nanoda 的 src/inductive.rs。[试卷与出处](道码-验器/证据/九段/README.md)
+
+第十段的层与 K 规则对照冻结 nanoda 的 src/inductive.rs 中 large_elim_test、large_elim_test_aux 和 init_k_target。十段组合题自行构造导出记录，另有一题从已收存的 Eq 首组只翻转 K 标记。[规则、试卷与证据](道码-验器/说明/十段.md)

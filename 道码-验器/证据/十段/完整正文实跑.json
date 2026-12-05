@@ -1,0 +1,49 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "sources": {
+    "源码/核验/小核.dao": "bceb890f12da9bc69dee8615e90f3d7c8474522e2245518e8dbedd348b70d133",
+    "源码/核验/无字段递归器.dao": "4ae521a5cd33a5046dd6b8d6bfebb6b271cc1bccde0730ab3e2ed1e5e6ca62a8",
+    "源码/核验导出.dao": "fd2af6e442e9fd4e151cb097d902cc791452ae31d6d778534dad80646aa9ad43",
+    "源码/表示/导出.dao": "2511dc399510fd99a8af9c3eeaadee2dfa74e764a97494f9711a43c2dd3aba6f",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "measurement": "单次实测。进程峰值取 macOS 子进程 ru_maxrss，喂入文件位置含缓冲预读。",
+  "runs": [
+    {
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 4.072,
+      "checker_peak_rss_bytes": 26705920,
+      "feeder_bytes_read": 249076,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "686ef462b2713dbc99731a356c83fed9ad71846bfcaceeb83ce928a24473cd10"
+    },
+    {
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.016,
+      "checker_peak_rss_bytes": 4702208,
+      "feeder_bytes_read": 124851,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "686ef462b2713dbc99731a356c83fed9ad71846bfcaceeb83ce928a24473cd10"
+    }
+  ]
+}

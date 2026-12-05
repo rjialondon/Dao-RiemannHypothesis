@@ -32,7 +32,7 @@ def main():
     args=ap.parse_args()
     out=args.output.resolve() if args.output else Path(tempfile.mkdtemp(prefix='dao-riemann-first-'))
     if args.output:out.mkdir(parents=True,exist_ok=False)
-    current=next((ROOT/f'试卷/{stage}/清单.json' for stage in ('九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
+    current=next((ROOT/f'试卷/{stage}/清单.json' for stage in ('十段','九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
     manifest=args.manifest.resolve(strict=True) if args.manifest else (current if current.exists() else ROOT/'试卷/首段/清单.json')
     cases, base_digest = load_cases(manifest)
     if args.case:

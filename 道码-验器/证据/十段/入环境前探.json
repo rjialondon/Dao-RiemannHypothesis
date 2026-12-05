@@ -1,0 +1,91 @@
+{
+  "base": "试卷/五段/导出/readable-first-Eq.jsonl",
+  "base_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+  "serialization": "只将最后一个对象用 UTF-8 紧凑 JSON 按键排序编码，保留行末 LF。",
+  "cases": [
+    {
+      "path": [
+        "inductive",
+        "recs",
+        0,
+        "name"
+      ],
+      "value": 2,
+      "sha256": "918e767497789c66ab8d521972f63a266bbc051ff515aa863ee0e819da37a959",
+      "nanoda": {
+        "exit": 101,
+        "stderr": "\nthread 'thread_0' (219263856) panicked at src/inductive.rs:173:13:\nfor inductive type Eq,\nexpected recursors [Eq.rec],\nwhile export file contained recursors [u_1]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+        "stdout": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (78.2%)\ncon-leche: invalid: target rec: the block's recursor names are not the generated ones (one T.rec per member) [at inductive Eq, fold position 0] (--verified) t=0.0s\n",
+        "stdout": ""
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      }
+    },
+    {
+      "path": [
+        "inductive",
+        "types",
+        0,
+        "isRec"
+      ],
+      "value": true,
+      "sha256": "59545120f0dc0f131d123222158827145d58e6c0d40072724dd6292134b6e081",
+      "nanoda": {
+        "exit": 101,
+        "stderr": "\nthread 'thread_0' (219263867) panicked at src/inductive.rs:40:17:\nassertion `left == right` failed\n  left: true\n right: false\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n",
+        "stdout": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.2%)\n",
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      }
+    },
+    {
+      "path": [
+        "inductive",
+        "types",
+        0,
+        "isReflexive"
+      ],
+      "value": true,
+      "sha256": "257c67e2f4f972a66687429c86b679d08d9327a0c8c1c3da5958fc0c1c048e04",
+      "nanoda": {
+        "exit": 0,
+        "stderr": "",
+        "stdout": "Checked 3 declarations with no errors\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.0%)\n",
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      }
+    }
+  ]
+}

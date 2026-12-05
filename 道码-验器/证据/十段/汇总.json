@@ -1,0 +1,4660 @@
+{
+  "files": 313,
+  "sources": {
+    "源码/核验/小核.dao": "bceb890f12da9bc69dee8615e90f3d7c8474522e2245518e8dbedd348b70d133",
+    "源码/核验/无字段递归器.dao": "4ae521a5cd33a5046dd6b8d6bfebb6b271cc1bccde0730ab3e2ed1e5e6ca62a8",
+    "源码/核验导出.dao": "fd2af6e442e9fd4e151cb097d902cc791452ae31d6d778534dad80646aa9ad43",
+    "源码/表示/导出.dao": "2511dc399510fd99a8af9c3eeaadee2dfa74e764a97494f9711a43c2dd3aba6f",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "manifest_sha256": "1a61fdaad39ef612240b8ca9f84695c296858081300b5ea2829b28664880d1b9",
+  "xianglu_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "sifang_sha256": "2a8dfaa7929994bd58811cadd9c0b8d1f7f4dec410c6220ba074c290941069c3",
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "identical_outputs": true,
+  "xianglu_small_checks": 226,
+  "both_reentry_passed": true,
+  "both_stream_cases": [
+    {
+      "case": "good",
+      "input_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "large-good",
+      "input_sha256": "8d5ba5e8759b4ee7825421ec802435764c0de4bffd73f6555885829a025852ba",
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "last-no-lf",
+      "input_sha256": "87af1bcfe962d941641edcf09d88ffccb4406cc756729ad2a49abdd74b042250",
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "crlf",
+      "input_sha256": "3a041d491f7fd350cfecc37343c04db743a8ba9c0cea7e48fbb37d89e4cab9d3",
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "blank-after-good",
+      "input_sha256": "0c487a5f9616ecc844f328dd6ba249d9794c7a3089bbeb5da77dce4ec0603867",
+      "stdout_sha256": "348013f8e76ef79ebd778e9e57bbe1758c7db368a7e844ee8ddc9f2c54c29010",
+      "actual": [
+        "input-error",
+        13,
+        1
+      ],
+      "expected": [
+        "input-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "literal-end-after-good",
+      "input_sha256": "1c979b2ab99bae7bb241c8053614e136f0522e1743ffb1abdf0e5a0d46d00d1c",
+      "stdout_sha256": "c92cb45fe39300c88250d672a50cadc318eb23499ef92e71f67f78c4e75feece",
+      "actual": [
+        "input-error",
+        13,
+        1
+      ],
+      "expected": [
+        "input-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "pending-rule-after-good",
+      "input_sha256": "27f43a4c7a34603ca5624901344ad94b997d2d2787c5baf7f3d66116e0528205",
+      "stdout_sha256": "c84a881fdd20aa9a2fc8e4a66967fdd2759348b038ae285917b14265a01fc638",
+      "actual": [
+        "unsupported",
+        13,
+        1
+      ],
+      "expected": [
+        "unsupported",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "ref-to-earlier",
+      "input_sha256": "827068314ed187fe48c1e9b626ef6a35cd69401b0e6fc2793bc0850baef2189b",
+      "stdout_sha256": "57d7512b5a92606611bc747c61c80161a31da8d4087819a42e95d5f353ca6343",
+      "actual": [
+        "accepted",
+        23,
+        3
+      ],
+      "expected": [
+        "accepted",
+        23,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "case": "limit-exact",
+      "input_sha256": "a943cd4e8a6cb2a252da825a62aefc353b51ef2aa52cb660bfe362ea6a423391",
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "limit-over",
+      "input_sha256": "539a31359c4d3ec0e10511f0035de89fafc19b7f278c5a2447da741c18d90e3f",
+      "stdout_sha256": "a71a36233b482f4ce96ea97da016596122830e80d80f2dcfa1493b8ee1841080",
+      "actual": [
+        "incomplete",
+        1,
+        0
+      ],
+      "expected": [
+        "incomplete",
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "nul",
+      "input_sha256": "a81a71bb3764e164e60f5ce1ee6cf9debbb219526cf6e2e4320039e5972a41f2",
+      "stdout_sha256": "925291afcd890c66daaea2607fae44ff36153280663466247eaaa22d4df474b3",
+      "actual": [
+        "input-error",
+        13,
+        1
+      ],
+      "expected": [
+        "input-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "bad-utf8",
+      "input_sha256": "a23333a1f647c223709ce1c650c08e6defca1eac6f3dd11f7fd3e29c5f40d970",
+      "stdout_sha256": "c7dde92733028191702c99ae6e935148a5e92ef74e8a62e7f01f058006b96dd9",
+      "actual": [
+        "input-error",
+        1,
+        0
+      ],
+      "expected": [
+        "input-error",
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "empty",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "1aee126b5ec51301de15a8d82df3d3285797ef5561c7ea868be84647dbe0aee0",
+      "actual": [
+        "input-error",
+        0,
+        0
+      ],
+      "expected": [
+        "input-error",
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "Eq",
+      "input_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "stdout_sha256": "686ef462b2713dbc99731a356c83fed9ad71846bfcaceeb83ce928a24473cd10",
+      "actual": [
+        "unsupported",
+        60,
+        0
+      ],
+      "expected": [
+        "unsupported",
+        60,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "source-interrupted",
+      "input_sha256": "a90dd0a0a763d148c8a20d7e9945c5be601e8116ccef002c052cdb130de7d41a",
+      "stdout_sha256": "ecb0374dd09fa35a2eec333a27d020a58f3a43ebf1dec5aee01cf5ff79f70a7d",
+      "actual": [
+        "execution-error",
+        13,
+        1
+      ],
+      "expected": [
+        "execution-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "short-frame",
+      "input_sha256": "383cf3c991fbf2a03bdcb57d094557a62061484a80e05c42a242e96ed8ef53a7",
+      "stdout_sha256": "0e30f63347c66bc18fe2e1511b19f80fef9f1b41bb61b9254552c344e43c4572",
+      "actual": [
+        "execution-error",
+        1,
+        0
+      ],
+      "expected": [
+        "execution-error",
+        1,
+        0
+      ],
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "01-frozen-identity-good",
+      "input_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "02-frozen-identity-bad",
+      "input_sha256": "bdc29fc60b14bcee37ad29404c91282769889ac3e7f95c8893549dd3655c30ab",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "514e9f1417ca31dfa465bbb155945ec81827f059e2933b419dbf917dba9a05fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "03-中文改名恒等",
+      "input_sha256": "4992ab5cd9d95d51a206f03790e13e018d0617d3aa39fcd46b1d79c5cd3799b9",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "04-whitespace-key-order",
+      "input_sha256": "a32e66f8d671cf668b9015124ca91abda723558d8a999a0d7efce956a5debe05",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "05-shadowed-binder-names",
+      "input_sha256": "46b01b5e0d0c9f301b16bd13a365de2c5aafbbb0d0a47defa56edd74e4e97477",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b9f884d44c0d5aeed57b3e945ec52d8b921c2bd0e314022b6f1a4a4e14b5f314",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "06-two-hypotheses-outer",
+      "input_sha256": "7a814239968591e79b8d9a37a6f1fff218aa89259ba9bcd9e21e07590dd73946",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "11e6c231889c3e003aabe8652ff8e670e7d2d3569ee46e4427f8ed73c4bb9752",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "07-two-hypotheses-inner",
+      "input_sha256": "2b347e88df6e78df0d2bd0641b92f7eb576b45a5244489f0b1542076525b150d",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "11e6c231889c3e003aabe8652ff8e670e7d2d3569ee46e4427f8ed73c4bb9752",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "08-two-hypotheses-proposition",
+      "input_sha256": "7d0201c7d33eec96d923528f1a36249d801321fc3efcff6ca155bc5ff2ebd5d0",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 16,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "4cc9d5809f5c8f1fbf12167648f9fb62ff573c21b85e1abf55cfcebabe9b5904",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "09-three-hypotheses-outer",
+      "input_sha256": "c77cb28fd4d781f379e2a21b7a91bb996d08d0bb7be98774d6ba400938d448a2",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1d67e7f8b0cb86e0a62a1cbb02a34a54eecc3ca5359f7ce4f2c325da8a19f045",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "10-three-hypotheses-middle",
+      "input_sha256": "fb3c696a513af4f9694891d07c3c216b715bf447bd853b343b7a7ced3c7529e8",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1d67e7f8b0cb86e0a62a1cbb02a34a54eecc3ca5359f7ce4f2c325da8a19f045",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "11-three-hypotheses-inner",
+      "input_sha256": "464f038230a8d6fbd13416e97918c954058f1224388fd0cc7e727b2c127570cd",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1d67e7f8b0cb86e0a62a1cbb02a34a54eecc3ca5359f7ce4f2c325da8a19f045",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "12-three-hypotheses-proposition",
+      "input_sha256": "111d4bfbc0e6a6f61de7225b887d796843dde7332436719fb8b245f7619ed6ca",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 20,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "55d29bbe6951fad01f8195fed0a22e14303202e229078de846202966da536559",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "13-mixed-propositions-return-p",
+      "input_sha256": "16d5e8d29fdd8eea9c4f0f9be0a8bd4100541446e5dbe52264234a18a74e8cf4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c1efa89e3759baba950de2383eb4b2edd8b7f74455a650059a2a338c4e7cdb58",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "14-mixed-propositions-return-q",
+      "input_sha256": "e8d728b5b9c128b8a4464026e07d47b9f97703f485fff3a7e34ec772d1a114c2",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2cd330eb6f6449f45cb1e9de19a654995020873829c6efd652d3899d27fc3022",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "15-mixed-propositions-wrong-target",
+      "input_sha256": "c9aa318add8a42d05c172bfad2740e3f2a8b147b606b626335a61531fea6b228",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8b0e65d70135184834d170c6e2ef8ca53543742c9bc53b14370d6ebe2b528c7c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "16-unbound-proof-variable",
+      "input_sha256": "0ab1bdb0cc689b43432e7cd618111ae3c166e7bae80fe22cc5d0963880f36856",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "ddc403af4712c4efec021f5fe1ac919a554949a0674d5e8f4417053bd9ffc7fd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "17-wrong-binder-type",
+      "input_sha256": "3d62537d7e0a0150f7ec6e6ea19a1dda946c0ac752d843506159b55dd0b3328d",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "514e9f1417ca31dfa465bbb155945ec81827f059e2933b419dbf917dba9a05fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "18-second-declaration-invalid",
+      "input_sha256": "1d955211b811bbc384347361dcef92fd85e73790a00efc9fa521135d3381bb84",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "11603d432c59462f10075123618f36fbec8677dded9a0065fe3480d3965df628",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "19-two-declarations-valid",
+      "input_sha256": "7e6ae8cf61cc7bd313a64edaad6389dd6eed77ea66ec781c6a3c4eec876b4dfc",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "899e546fc0a39cadb2b725b1461e15547c4b4393f2c0876501c092bc83b7d8b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "20-unbound-statement-variable",
+      "input_sha256": "79d7741245d7f934cf14a71bd4602b3fb5b7d8a7cd1d0022606d139f45b7686d",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 9,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e6245fd5b01201e3e27263521d055b7ba7e5dd33b82deb97f92c9a0004763d40",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "21-theorem-non-proposition",
+      "input_sha256": "0aaead206d9b9c8d4f3a7619f0be9944e8bc7b6a7f7be2518b33d46c81ada91c",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "定理声明必须是命题（Sort0）",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "af772307f6497bc0a9d614209f7c664f8fece1c1b43e7c6ff779398d9c8118c9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "bool-expression-id",
+      "input_sha256": "31b781025cd122bfef2af3760a955d0383e0810c2ef4e79b0d993e08ef8707ce",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8c6f7e293ab7b66ed9d937960fb4a4d40f0dcab3b62b53184cd090bab6533a3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "fraction-expression-id",
+      "input_sha256": "61ae2326e2ff92eeaa7dd1391ef943daa226989489728110f696bd8449b85944",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8c6f7e293ab7b66ed9d937960fb4a4d40f0dcab3b62b53184cd090bab6533a3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "negative-expression-id",
+      "input_sha256": "94347f902142e83d0286dcaccd41f8d04ef4897af71c876df8ff765724410bbb",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8c6f7e293ab7b66ed9d937960fb4a4d40f0dcab3b62b53184cd090bab6533a3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "huge-expression-id",
+      "input_sha256": "3e61bb13a4cd435ccb53935976dc57509916209f50cb07599272835c73dcde00",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "自然数字面超首段限额",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7c45470e66a3d90b09950b97c5980d0471f7602ebcad984b8c695267a0495c71",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "missing-name-prefix",
+      "input_sha256": "3d671fc96f34ee5233ec9175c337288128a90345ea58077d1e40088f007eceff",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称前缀未定义",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0fe59fb70a9d3c5afa1def5279ff5aa1117fe4a097f225552dde174242e1d16a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "self-name-prefix",
+      "input_sha256": "3bd78c85213f6addde7400f2bf8294a098bb9fa9bd2d14a06aeba4ac685dc4b8",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称前缀未定义",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0fe59fb70a9d3c5afa1def5279ff5aa1117fe4a097f225552dde174242e1d16a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "extra-name-field",
+      "input_sha256": "4409903a5873146dbc1f0c82dbd07b73af06528d8e73f1060bfd611ad1c84e2c",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称记录字段不合",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e8c7dc8d32f1d38f37fdc3818a1b0d94ae3b3610af5fed4b83e46c6775001f9c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-expression-body",
+      "input_sha256": "6e76815bd0cc92df8a3d9f4f73638eeb68935d9750d4169475e2b2fecef5ff52",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "绑定体引用未定义",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "31452d7141b17ec588db1272b986f0b3b3d7692de40f168c36cd4e117d988802",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "self-expression-body",
+      "input_sha256": "3c76a242b5b7db0b83553a929f1b20e27c67f93c4f1f8fd25f792e590e5fa859",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "绑定体引用未定义",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "31452d7141b17ec588db1272b986f0b3b3d7692de40f168c36cd4e117d988802",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "nonzero-sort-level",
+      "input_sha256": "eaaaa74ad4cf67c383b2231dfbc2cf7d66b524ec180f60ee8e8d10824375dc01",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7e5fd952fedde830ee28dcbc2012cdac909a7779dd4ef8a2daf9ea916c020ca8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unknown-binder-info",
+      "input_sha256": "1d88704bd9f59fedb739e0dfe93ecb857c11520f0647cd02aaeffa2c8e0fb636",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-binder-field-kind",
+      "input_sha256": "af346bc868da7d321c8f8fe86a5caa9a512c70219b5789a464b61c75543f9d33",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "绑定节点字段不合",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "78d2c5cb35f1767f03f9e4b203cf86a8292f9b11f3d7b3036876e700eb58f862",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "missing-theorem-type",
+      "input_sha256": "bb6bae51c6489edf56a664c23e06bdd966045999612cd63e28494e8e8353986b",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b989c765065d808daf20fd6908ad0faaf780b993a920b85507e90c49a0395210",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unknown-theorem-expression",
+      "input_sha256": "e9bc6b4c4345736bf80360225a649a588df7342f14203d2d04352686f859d356",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明型引用未定义",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "834449723fac2ad02311bf9ca7c9aa58f9a40a7eaed3b8c6d586e1eecd640363",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "theorem-level-parameters",
+      "input_sha256": "0dada10bc82e3232c0d86d4726fd312bb952a53f8113f8829f31adfe3aff9805",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层形参缺前序参数记录",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "301c708ed70043be69f3ea56b0ef6dec7342a6c3f1b5545393d8f0a8aa8dd155",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "anonymous-theorem-name",
+      "input_sha256": "590c360f4cb9942bbcf90a617899a952fe52922d6532b47dd1ad944c01bd06a1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明不可使用匿名根名",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1f5261bb7736915435bbeb49fe5f8465bb7f4231db1ad68b0e0d2c62e6f84ff1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unsupported-app",
+      "input_sha256": "4a2d208b98ca87e94184bf024d2778306a4a0448db6ee845349fe1fa4a55e8a9",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7e5fd952fedde830ee28dcbc2012cdac909a7779dd4ef8a2daf9ea916c020ca8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-expression-id",
+      "input_sha256": "773bedfc3bebd346ebbaa2fd910d3a95c537f99c272fd02a287a082e13cff7ed",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "表达式号重复",
+        "line": 7,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c423d1537fa73b2dad8a379fc6040a82d922d375b2f0ea6de42acbf63b2cd5b5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-name-id",
+      "input_sha256": "126a2743c0332f19b242c68efd7df9951e4fca9397c8e8ebc3fe099dce947413",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称号重复或改写根名",
+        "line": 3,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "6afb52776a781c5e9793d501f606ae82369f97b4a8d56a5d5a80590377d88c66",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-theorem-name",
+      "input_sha256": "a5a4ee6a8377cb97735c699fe6c8c4137eceaa4a7ab5766ef3dad52bb83f63b1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b43e3d9a0c9010d3f73908fd69896e004fee5f9685f3b086ff0707e16f6cce3b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-canonical-name",
+      "input_sha256": "2536b9c9366224de11599eef2a1bec1c2401af20cae47e9d932ff8ae64297671",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "66aff028d7b8beb2b3c3df2f0943f34795a2ee0717eae1a07900008d1362111a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "repeated-meta",
+      "input_sha256": "d9dadf47e7b79fa84859dd905e69d502abcb53d80c76d87a5c396d01bf41e4dc",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "meta只能出现于首行",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b5bf2585ef1b2265a97b21f8a11cba7040978f3678552cea650549fc9c3d83fe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unknown-format",
+      "input_sha256": "0c577bd4babad292f272508d16674346eff0aff681573d6a2c7baa0476221470",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "仅接 Export 3.1.0",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c4c4f5c44a103b87a09e2b012c1b79c7815aab7efa5942d9d5f6b7808735fe86",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "missing-meta",
+      "input_sha256": "6cfb1e3832f7b52524c94820d909a9ae79439fe05e7a70be8af6a64bff9d66f3",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "首行必须为唯一meta对象",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "604a0acba089929592072aafb3abb4522d59d77b1584ba673afcf5de66f5a43a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "no-theorem",
+      "input_sha256": "63fc52f9e1a67dcb627841f3422f1af3bf1284cf3ece86a89a4bfb60b50903ab",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "没有声明，不能报接受",
+        "line": 11,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "d13d77d074512675fec7ff77cd02fd2d20c2de9445058a80eae3c9d5ad5323fe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "empty",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "没有声明，不能报接受",
+        "line": 0,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1aee126b5ec51301de15a8d82df3d3285797ef5561c7ea868be84647dbe0aee0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-json-key",
+      "input_sha256": "138ed46b7d00e797c1a61a62c819cbb15712522bae188478a91b1aeb73cb5cfb",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "对象出现重复键",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c0444dc9c0a38faa315f126fceca284fcde3aa1595acaa8d55cd864db3d17c0f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "trailing-json-garbage",
+      "input_sha256": "ca92c603d29d310a333c1ac238d034aac084f2d67e61cc2e54643696e3a8edb2",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "完整 JSON 值后仍有尾随内容",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0c1d9acd0f5ce7961a8357ff28be358b684f11a9597a3ddadbe9d4155ca19021",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "middle-blank",
+      "input_sha256": "b71339c66a23712c1f5e97067014bb0c8995ef1a97351b9568400f8378698775",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "没有声明，不能报接受",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f566d37334d8186fd075ff08cfe2720dde8478c510c06c8ccad1176d5bb2b18a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "truncated-json",
+      "input_sha256": "700e2b26299a4c7992636c562fbf51885f2d9858ee4852769c92d44a94a0d119",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "此处需要 JSON 值",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b6b08f5646b113c8d3ada2643fc14d49d5fc2b3d330482ac75f12fffaf67a3b3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unsupported-level-record",
+      "input_sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1927b202b13dd77e522f4271209e3e55f153622ab8a861d4f2cdb43af8a764ef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unpermitted-axiom",
+      "input_sha256": "8adfb9be0196214792e5c7e7844ef55cdefd4b8c75e6370cf82a26c92c8f3bcc",
+      "result": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1d2176553452dfdeb7bfbd8f9c1b704e231c91fda3e45c26da4eaecf7748c688",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "file-size-limit",
+      "input_sha256": "27cb03b898e978f2493818e414119edabc05246a6697a65ea42b21b682dc07d4",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "全文超262144字节限额；此检查在全文读取后",
+        "line": 0,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2e6c7efcaae9e8bec943589ba376e6fcd763f79c2db9c6210e46bb5fa882ea0b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "line-size-limit",
+      "input_sha256": "cf0b57c6667ebba95631b5fc0c652a3af30c71170999cfef8f4b33453d62312a",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "JSON 原文超过 65536 字节",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "a71a36233b482f4ce96ea97da016596122830e80d80f2dcfa1493b8ee1841080",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "expression-count-limit",
+      "input_sha256": "307c1fcf0eb337330a16565e28f33189fd6c0dad71fc1db656de01bf65042f3d",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "表达式节点超256",
+        "line": 261,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f002618db035fc65e9ec11240a737f20be37397caf3b1a856f140c62f799ad54",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "expression-depth-limit",
+      "input_sha256": "796bd5d9cad6f5dd2aa649ace3381809ee367e11df3a6cedc7259fcf5227ffcf",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项深度超32",
+        "line": 37,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3a0d1ad9c1a73e608ae410e376402ac4baa83fca1186b525d4d5525e5938467f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "expansion-size-limit",
+      "input_sha256": "72c9abbbbd2f03cf8e7cf9a104af3c709fd6b5b533c9574cbae98ba4f7babaa6",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "d3e6eb8959a5c4c67ec06f4f4772bcddcc87a22e357f00cac76eb9ec31111e5e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "baseline-identity-unpermitted-axiom",
+      "input_sha256": "8bcdfe56717f90522515eaccf3cc4848dd756cb2b8f5c387b99c8e62913900ad",
+      "result": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "71185a7d5600dedc3e4300738620796aa9aba9f27979238519b3b5054cb4c7c3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "baseline-upstream-punit-prefix",
+      "input_sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 26,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "85f3e60ceab3ef8501665104db605b69c563695cfc17bab48bf8470a3beb57f9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "baseline-upstream-proj-from-prop",
+      "input_sha256": "5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 26,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "85f3e60ceab3ef8501665104db605b69c563695cfc17bab48bf8470a3beb57f9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-01-app-local-identity",
+      "input_sha256": "d042c2f0e80d244db3520cd25aeee5bb84223b635321d70c729618ac82aaba16",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "73b13d659e370e2a8bf6bb7db7c68278baeaede7172eca9bf6f17f1c5b52c853",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-02-app-whole-identity",
+      "input_sha256": "36826f0da81729c968051fe5a8c259f711d9594ae16f967c9c1cfc5063bec624",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "73b13d659e370e2a8bf6bb7db7c68278baeaede7172eca9bf6f17f1c5b52c853",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-03-app-two-arguments",
+      "input_sha256": "91bc44e755876c3100ebfc057d1aa6f3040e5380835deb9b55c4762970c5cfd6",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "11e6c231889c3e003aabe8652ff8e670e7d2d3569ee46e4427f8ed73c4bb9752",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-04-app-not-function",
+      "input_sha256": "4fc9df919f3a7d3a930c2814dd62b532c867f20e74d567cc520500fe932f2de2",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用的函数型不是Pi",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "20736b09a7eb578404fcec06cf21ba7d8beb75f97bb0f3422c14d4485ba04da3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-05-app-wrong-argument",
+      "input_sha256": "aaf545649e0982cd889b69e42584c8fc9a7e70af2e0e10e36095437e456cde78",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "fdb565d7a5e657a9d4742bd040839cbb5b1f54e14aae829321341d7766ae440b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-06-beta-avoid-capture",
+      "input_sha256": "7af7f3a1bc70433af97e1b9590b3babe9d649243ca7bddc7e577bcbe51928272",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 25,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "6691fe48997240fc649bb76254a3c275ca12567e12fc5bc81172131cdd33132f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-07-beta-wrong-return",
+      "input_sha256": "290330b654566083ecefb047ca56a9cb3ea8da9d63b34814d15bef992f55b34e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 25,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "a832b74e890f9515793664508b50f6a6f4ddcd2962423c0c3cc0438642bffd02",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-08-dependent-application",
+      "input_sha256": "f2e40853e41003c83d5f45580b4b0c1a9af59a06d88d740e3d27557c233aceeb",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 32,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "fb1699b38ee6ff78618ecf9f272ee04ffa055d40c91ed575138348eb89aeee7e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-09-dependent-wrong-argument",
+      "input_sha256": "498bf8879025c2f0ad5732864ce6208ea04012200ca540fa40b241daf13bf150",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 36,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "ed2ad23efa55bcd573ae84029bbc8100247a35ad25f793fac53d93d13f15a4ef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-10-function-type-beta",
+      "input_sha256": "befe9877f0ac44a2ed6736c7e418dac77aec3c79e398a5084bd008b8f92470e7",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 22,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2ca8faef294e7021a9d8bac425592b092e0ba7898d94598ae9832badc32db28e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-11-theorem-type-beta",
+      "input_sha256": "ab25164905079b6f669296a73ff8ee557d69721484d5a21445242078809a510b",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "73b13d659e370e2a8bf6bb7db7c68278baeaede7172eca9bf6f17f1c5b52c853",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-12-theorem-type-nested-beta",
+      "input_sha256": "cc923e1421473d00b3f4e943d3375051074f74bf66168310bae8858288d4672f",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c1efa89e3759baba950de2383eb4b2edd8b7f74455a650059a2a338c4e7cdb58",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-13-bad-beta-type-argument",
+      "input_sha256": "36cac79abec4fd4e98d8f7df6e0dcc5e8baeafc3199a19ddda4d5b90e8c6be0a",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "40a4ae6898bba4a6028223024a32ad646fbddebc7e07d9f79700d550a812224b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-14-let-proof",
+      "input_sha256": "d52570bbaa211ef4d0618b86d28916831f24a25b3f81768b40df6cd8332c8da9",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0e3fea54e68afb67bc6d576a59ea697cad7bb3ea9e489d3dfa4cdad3ff91ebcf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-15-let-unused-bad-value",
+      "input_sha256": "cfc671c01af1f722865c0ed2529f64427016cc1b95a7b530d3d4b7e6305b9971",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "Let值的类型不合",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0b70e6c4f20a33527630a1e03a60e64a95db2bf2edae09af258632118f279b4a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-16-let-annotation-not-type",
+      "input_sha256": "00526c3678cc2316c8c07a5c6050524591e6e81f7df175bdf733c06a9489538b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "绑定域不是类型",
+        "line": 16,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1da6dacead82332d1060c277a965b0015b7d0664b4c2510d399bbd0ed2e8db23",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-17-let-unused-unbound-value",
+      "input_sha256": "0be71b7ebca86b3d569287ff95c46408c7217ace9f65ed9bf7469a1b3bddc70c",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "30ed9d810f2484e8432966369635e9d3326818c6962216a18d964f7a2e12f8e9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-18-let-type-alias",
+      "input_sha256": "2c3c2a43e91bd78c82f633d73c9cb559b088a3bc5e4b10e7020ffc55ecf6a803",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "11e6c231889c3e003aabe8652ff8e670e7d2d3569ee46e4427f8ed73c4bb9752",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-19-theorem-type-let",
+      "input_sha256": "76fde99ca04e38a9ea9cfb05bee16741ca77d9f1c557f3245de30a63db690db4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0e3fea54e68afb67bc6d576a59ea697cad7bb3ea9e489d3dfa4cdad3ff91ebcf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-20-let-function-application",
+      "input_sha256": "c0c05283653188fc86cb7fd177c240e9e6955ecd98fb00ea7fefa0911c089361",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2cd330eb6f6449f45cb1e9de19a654995020873829c6efd652d3899d27fc3022",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-21-let-avoid-capture",
+      "input_sha256": "c69ebf6813ba57f6f70461329908673e4df4c189fa9926b64734730a3a949d25",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "426cff28ba4bea52c9117ef1daf4d407f5aeb7ac1a9805b307bc12119d5585db",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-22-let-nondep-true-unused",
+      "input_sha256": "b8db6a1a9b61cea70908e87a671263578ba4905e5700171500bc1a74b6183111",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0e3fea54e68afb67bc6d576a59ea697cad7bb3ea9e489d3dfa4cdad3ff91ebcf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-23-let-nested-alias-function",
+      "input_sha256": "178ac0d3d887ddaa8a267ff087233c719f5e39119fe0c70176868981c3474e86",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "01d5a149730ea737f23ff5390154a2b68efce9d00886a78c6eba821fe8f3812d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-24-level-max-equality",
+      "input_sha256": "1993ad56d585a693574a535ca51257a466b7508e7a927621329dbd67771fe8c0",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0943fee8291c5e32160fdedd3967cc26612cde58683bac4510968ee9160834f8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-25-level-imax-zero",
+      "input_sha256": "b569f52fd82ea722b725b74da5d9789844e48514a89b4f52c351a1b3f009f6c5",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "73b13d659e370e2a8bf6bb7db7c68278baeaede7172eca9bf6f17f1c5b52c853",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-26-level-imax-positive",
+      "input_sha256": "e9b025a60c015ea78d3ed83378bfe72c497e3d51ccbc826445fef013a117c0b4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 28,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "bdc2f8be1d7a7e55680a3502f39b55391fc64698aaf8510f81357129a9798bcf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-27-level-mismatch",
+      "input_sha256": "621b39bbd8cd6e0790b05991a52b7cefe0b4e01372a24aa05ded03ee36b9ea77",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 27,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "18bc6c31a1cd6c9cc77a5fb6d2b666d89c13f5dae7e2f0f0c562eb8efdeb200d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-28-level-imax-wrong-domain",
+      "input_sha256": "df5249b73d274413eee5c8e354e4ef338335a19fcafe435e3429730556681c55",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "825521ee3d82eaafe154c9ae95ebc2990f003813141424d58eac27158b04bac7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-29-second-declaration-bad",
+      "input_sha256": "4353547beecdb1d7789896321a2ac2f8790c9d685cae320460a2bed1cba725b7",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用的函数型不是Pi",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f2937a84146a919de76efba31d463660d39a23f003223489070f5be71a6072e3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-30-two-declarations-good",
+      "input_sha256": "5ad2a34dcd964f3f3d8ef2d2b2daa7cc448ee572cfebb62fc1a019028d20c925",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "899e546fc0a39cadb2b725b1461e15547c4b4393f2c0876501c092bc83b7d8b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-31-proof-irrelevance",
+      "input_sha256": "bd29c859e9c2dab41523137fe3d79f177eae1505c03a62a860102e023d82e2cd",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0943fee8291c5e32160fdedd3967cc26612cde58683bac4510968ee9160834f8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-32-function-eta",
+      "input_sha256": "e49a90bffcb4f18844e05aefacea22d3c9dc9ab4a6f4f06c5c9377f89d994f49",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 30,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "fe95b2acf2d19dc822c3d37389c0333dc88939644eaa8417b5f389887d7a8403",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-33-app-forward-reference",
+      "input_sha256": "06be4efaf31b7b8f55595a76666d78248aac2ff4e3d5bbebf2892f1744e28ede",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3528d2737312f4269129a8383e2830a69208b74a69d29482198ba9849e150713",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-34-let-forward-reference",
+      "input_sha256": "409498f79e3a0e2c2ff5f8d84dd959f098c64574a2fc7c5945017cece97968fa",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 11,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "abd3d9bb240ab270203dea3c4d097338405bcfb519d0c73b9fac51c4596fc4a4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-35-let-alias-direct-lambda-application",
+      "input_sha256": "b9d3ecee0dd3dac5ccbf8f28ee24bc534fea4b08b4c7311fe0d4bd6642f58b14",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "dfdc13174082cad36a839237f5905803ddc8d672444b53ae43309f56ce0a6a42",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-succ-unused",
+      "input_sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1927b202b13dd77e522f4271209e3e55f153622ab8a861d4f2cdb43af8a764ef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-duplicate-zero",
+      "input_sha256": "c3cfe498956edc8bc1c8e64e1450926a4008772932b477058e57a81a02965983",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层号重复或改写隐含零层",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "453cdf70359895cd091740f80ed54b1beaaec5081b8ddc938269f0ba813a5838",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-duplicate-id",
+      "input_sha256": "a2ba2c63cc9d8533597f6ba538f1e84319c602cd7dc2c0a56c8cfca3681af859",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层号重复或改写隐含零层",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8821727185e6f0a0960900a622a7915c6b6222c26b0ed7198c0a3fb8b314513e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-self",
+      "input_sha256": "fec21f929e3b3a937ae2732f9621dfa57332c2a59528c064ff016c9edce07eb7",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7e5fd952fedde830ee28dcbc2012cdac909a7779dd4ef8a2daf9ea916c020ca8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-missing",
+      "input_sha256": "0e4ef5a4041589ed6314d685f0124da1985b588d6233f9443865630466e10041",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7e5fd952fedde830ee28dcbc2012cdac909a7779dd4ef8a2daf9ea916c020ca8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-bool-id",
+      "input_sha256": "147079c48c21a149395c001b6c46737c760a1a1e11b9fb853a539c7fb459988e",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8c6f7e293ab7b66ed9d937960fb4a4d40f0dcab3b62b53184cd090bab6533a3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-float-ref",
+      "input_sha256": "68f5b23c83d12cb033774ceee7aa5858eb02f9f2dff714a0473301c2c67acb28",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8c6f7e293ab7b66ed9d937960fb4a4d40f0dcab3b62b53184cd090bab6533a3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-bool-ref",
+      "input_sha256": "66455303251e02e6a2419e9d763eaa2ff41a8b054cc6f82fa58987dda7d31ba1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8c6f7e293ab7b66ed9d937960fb4a4d40f0dcab3b62b53184cd090bab6533a3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-max-short",
+      "input_sha256": "2b1476a535463d814e6ac23acadb3d7a7962f92ef0c324a96fc4a54512742853",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e496e35efc6761f06a4ec9fccb150a5d3ca9c235047ecb634ebd0612801c36a7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-imax-long",
+      "input_sha256": "e840b8f1c83004b935c937dcf1f1ebc82993d5b43d42419f78def90dbee983d3",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e496e35efc6761f06a4ec9fccb150a5d3ca9c235047ecb634ebd0612801c36a7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-max-not-array",
+      "input_sha256": "5d833e14de3a86843190c2edfe39f968b4d68a975cc49f3d1df5759409563153",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax需要两项层号列",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "862ae2884dd77582854f60588008b86dc766c38f863ea05eed09ec8f4be4b5a0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-two-tags",
+      "input_sha256": "f211e438329d2a81b371a26971ac3b917f205d37313e6816179ed93438311fdb",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层记录须恰有il和一种层构造",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "12f6690bab54470361520f4945f733ba9a7e3222cfec91f1f23f691d21ab0b6c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-parameter",
+      "input_sha256": "26f901a3e98f5732167ffcd74dc2cb02b5cde71f87d6389a2a925f14eeb52a1b",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1927b202b13dd77e522f4271209e3e55f153622ab8a861d4f2cdb43af8a764ef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-33",
+      "input_sha256": "9ccded41260a899aa9c840c410e9fe3fca8f9411a7c5efe7f24298492786dbb4",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "具体宇宙层超32",
+        "line": 37,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "28ab83d323f3ae54ee37b15d8bc995ea51e7fab52edaf037fb7d21199792c98c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-record-257",
+      "input_sha256": "924468de2855d5572a2f4dff88216583680c322e78303613448051f3e466c526",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "层记录超256",
+        "line": 261,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "43c241aba23eb49f62bfc99ec491c91a7e34b8dba46e59b2e9cab80e5660d587",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-app-missing-arg",
+      "input_sha256": "32ba0f9291f10246ad29b3d881256a960486d87a877996ecb2e7e77caafa4ecb",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "71d4989efb93b1c9d3257372c13aa3e6a64c4369624edaf6895188cabb2bd580",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-app-extra-field",
+      "input_sha256": "358dc2459e27eabed709e3148327b9b8ed3bd9dc1e935d7d43ed97f07f651299",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "71d4989efb93b1c9d3257372c13aa3e6a64c4369624edaf6895188cabb2bd580",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-app-bool-fn",
+      "input_sha256": "743dc0b8e856087aee01f55d998e6ead8fd82af579678062094e369899ad93f8",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "71d4989efb93b1c9d3257372c13aa3e6a64c4369624edaf6895188cabb2bd580",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-app-self-fn",
+      "input_sha256": "7d842c2aa3d5c8c29ae97d1461c23353d7667f28931707115301eb6c96865641",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3528d2737312f4269129a8383e2830a69208b74a69d29482198ba9849e150713",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-missing-nondep",
+      "input_sha256": "4488d2a5de91b0046e986bf6d3a36af4f06b9be692847b695d8f71c7663b8475",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "597731ea04a664f905c0f9d71f28ecd5eec1c00c0206326f0e6277db813ff655",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-nondep-number",
+      "input_sha256": "e1cf237ef61ede55a17b0230486298bfd3a52063faf23bff9bdc9f5cbd576237",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "597731ea04a664f905c0f9d71f28ecd5eec1c00c0206326f0e6277db813ff655",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-unknown-name",
+      "input_sha256": "b31a960c629dffb0619abec9b2596e803c4741e2456afe273546c499b86b23a9",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3528d2737312f4269129a8383e2830a69208b74a69d29482198ba9849e150713",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-self-body",
+      "input_sha256": "78db0e8b5cca5a700edee0d33091f58e6eb913717533dfe1cc022eab2fadba50",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3528d2737312f4269129a8383e2830a69208b74a69d29482198ba9849e150713",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-extra-field",
+      "input_sha256": "38440ffdc6580b9e4329774854858da937eed19f0c9d2fd4574c5dcd0266b3ba",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "597731ea04a664f905c0f9d71f28ecd5eec1c00c0206326f0e6277db813ff655",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-mixed-il-ie",
+      "input_sha256": "3b4456bdf84dc22416b9164961b62b60aa11adf8f78d3dea5fe8476661eb7c57",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f97ea3a58f632e83580c09fc68ce69d3249ed97163eead82c682172bf137aafc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-mixed-il-app",
+      "input_sha256": "15ab284fe9f82ffa1620197ef3a827af4359c47b7d5bae42c2a24761558d6e35",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层记录混入别家的载荷",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "963e708c64cf1312b43f4bc359583e60308a57596c862b5394a19d961a1fa9af",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-mixed-ie-succ",
+      "input_sha256": "b62dcc93638244cdbc61e3e975a230048d80fd159b6feb6544095182922a10bf",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "表达式记录混入别家的载荷",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0b728e6ce00d3135be4cae25d4979916ecd3df8c941b229af27755b51946ad7c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-mixed-ie-in",
+      "input_sha256": "87d86d6925b6541d76dbb84cb344eebc418d50e7ef186bfca12e74a21033a91f",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f97ea3a58f632e83580c09fc68ce69d3249ed97163eead82c682172bf137aafc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-missing-il-succ",
+      "input_sha256": "0cf242d811ab6f0ec78994593cfe968d89e3c7e825444eab2143c14f50c2a382",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f97ea3a58f632e83580c09fc68ce69d3249ed97163eead82c682172bf137aafc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-01-definition-proof-reference",
+      "input_sha256": "f5dad800777e610ce780598f6dd9e673ee11698b1d3c8fdade32c34dceac6a99",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b3d4d1fa6ec7d72fadddca58c837a3f53259ee1c10fb9abebe70385d641c65f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-02-definition-type-alias",
+      "input_sha256": "338a6dc0e13a27f0e24aba21dd28943b491b95cb337f5d5b339342c8afdf200e",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5fe2c5298085682f5febfeba3e6ef7d0c8710d9925a0ba5851084f2553505b74",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-03-proposition-alias",
+      "input_sha256": "129892f7bf5100cd367b7ed5c14054b4820b5f3d7edd8aff322959cf440ae542",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b3d4d1fa6ec7d72fadddca58c837a3f53259ee1c10fb9abebe70385d641c65f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-04-theorem-reference",
+      "input_sha256": "4e6ecf68ee7f3f4b99a28c28abd3ecccfe0d40b5c7b123c0e24e9a71f18aa6cb",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b3d4d1fa6ec7d72fadddca58c837a3f53259ee1c10fb9abebe70385d641c65f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-05-theorem-application",
+      "input_sha256": "05e60278a734e2d4e2fbe6480686a8480bc1785ff227c72e6c398cee3cbd7c79",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0aed265e4d0c85e3e483e86008d48449bff3d0ef3e666f3715c2f44bd77097c1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-06-definition-function-application",
+      "input_sha256": "ce7bacf94136cc17c5f131ef0be45964ed61565fe63b2fd183a6f7230959d755",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0aed265e4d0c85e3e483e86008d48449bff3d0ef3e666f3715c2f44bd77097c1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-07-type-alias-chain",
+      "input_sha256": "92d451c4600135fce5b85bc1371fbdcba18431336ce78dd1bcef4f7ba1acd366",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 38,
+        "checked": 9,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b19733796b5050fd8ddccfd72f68b818204501b1a14e3b6fc3f843df637b5596",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-08-theorem-chain",
+      "input_sha256": "11c047277f999f2899966b4ad580d03e401c449dba1f3e3605cb2684516a4ded",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 33,
+        "checked": 8,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2f955480921d668daff17532a31ae384204422ab1eb22379050eaf6162395e8b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-09-prefix-names",
+      "input_sha256": "2bf45ced7084326aacf800d1f52b1514f62e626105cee8c9ac9a09789f3d9dcb",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 3,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "ad5be498b9083466ef974a7c2b5dfb3e52305649b8ef92f717cc360c6c4857b1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-10-dot-name-not-path",
+      "input_sha256": "c101c9f877370e77a7b1ec8bdd99fdfeb09c62e427acc25fcb2ee33062921778",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 3,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "9cab7ac2e78151ba0b6f01e3d0e2f3278169814375d01cc1efe776b2b9df4c6a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-11-unicode-constant-name",
+      "input_sha256": "6af51c4978f9a234959501c6cc2c10e5bcdefd1ef9d93ec266f589c315582e18",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5fe2c5298085682f5febfeba3e6ef7d0c8710d9925a0ba5851084f2553505b74",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-12-empty-name-component",
+      "input_sha256": "c64eddbf74a7f17fb71050eb159d90f8d7dd33e0180d0f2d2de265b5ad3b61ac",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b3d4d1fa6ec7d72fadddca58c837a3f53259ee1c10fb9abebe70385d641c65f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-13-unused-unknown-constant",
+      "input_sha256": "eeb01d4351973d30c57079ba2bbf8957872aa0883916bb088e0ce254308cbe93",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0e3fea54e68afb67bc6d576a59ea697cad7bb3ea9e489d3dfa4cdad3ff91ebcf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-14-const-node-before-definition",
+      "input_sha256": "6017dcf5055eae4d424cf6a2498cf8bac3fb4019b95e12ffde22f035dee4d8f5",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b3d4d1fa6ec7d72fadddca58c837a3f53259ee1c10fb9abebe70385d641c65f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-15-used-unknown-constant",
+      "input_sha256": "89094dd9d78e587a12c317230306cf7392473968d40e2dc450f612db16d42215",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0f5b5da541a43078b757cd212bde677219b6c9ccc4eec1a9d430da679c5c5607",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-16-self-value",
+      "input_sha256": "37dbea59e9e40defb84a5ee121a1d18470dd87329172ffbb995a071ebd971818",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 11,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "bacd10eefcf2ff2c76bec54f76599d33e5350932aaf5520a89ffcf2e6ded52fd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-17-self-type",
+      "input_sha256": "7fb0187b4ceeadfa6a566f5d24e44b5855fe3e3b32af95d365e74587e3caa81d",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f36f695d6fc2ade39d248c53a75aeaeb48f05495cbf26fd6a34846d1a23af680",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-18-forward-value",
+      "input_sha256": "11d80b3bfe3f9d18738601436cfd51c4d224f22d7ee9fa482807587123454122",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0f5b5da541a43078b757cd212bde677219b6c9ccc4eec1a9d430da679c5c5607",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-19-forward-type",
+      "input_sha256": "d1196b63f90eefcfdbfa70c92cc6638de6f36d9db714933fc0806f8d99c42824",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 11,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "bacd10eefcf2ff2c76bec54f76599d33e5350932aaf5520a89ffcf2e6ded52fd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-20-two-declaration-cycle",
+      "input_sha256": "cdc8a178948d05d52e6e3062069a7ab8287e178fe0f81c35846984780bec36f5",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0f5b5da541a43078b757cd212bde677219b6c9ccc4eec1a9d430da679c5c5607",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-21-duplicate-definition",
+      "input_sha256": "c81711147858cab27baae515d29ee27ae9e7978ac34d2b3c5e64a0281ef59064",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b43e3d9a0c9010d3f73908fd69896e004fee5f9685f3b086ff0707e16f6cce3b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-22-duplicate-cross-kind",
+      "input_sha256": "2a710e26f2f3f5fc26cfc13130bd2d5eb17eb2addf8c109c82719235f807fc3f",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b43e3d9a0c9010d3f73908fd69896e004fee5f9685f3b086ff0707e16f6cce3b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-23-equivalent-name-different-id",
+      "input_sha256": "8d9f1c185137d88f42d1cd32fea3f9f48213b6e0ac7c47bf22f3a4f1242d54b1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "66aff028d7b8beb2b3c3df2f0943f34795a2ee0717eae1a07900008d1362111a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-24-definition-wrong-value",
+      "input_sha256": "ebe3bd768ac49f8a7dddc77da47416c25165311dbfcf74fdb418d12942072059",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "ae94735f5544aec476e8786104a44f89d370df226d35f8cacdce7fcfcd3892fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-25-opaque-witness-reference",
+      "input_sha256": "711d59cb2c6ed94a67acc52311cd0da46864fb4cc95a229a35803cebdfd148a5",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b3d4d1fa6ec7d72fadddca58c837a3f53259ee1c10fb9abebe70385d641c65f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-26-opaque-type-no-unfold",
+      "input_sha256": "7aea385bf4041239b3d18beb2167b0a2001866c51bd5be55ff88d4af00019a39",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "绑定域不是类型",
+        "line": 17,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "4415472ee0ea91d83fc3af3a473d4d3d3ef7a4e6c465c60b39220d9dcd240375",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-27-opaque-nonprop",
+      "input_sha256": "e29a021186993a1bf45a7e9c2ea1a8712a8406f86169cf60aea0c44c27613fa8",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 6,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1a268052396ba6064f528b57e70c2d44ef6e120bb740e92585f29e47ec8ee0e3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-28-opaque-wrong-value",
+      "input_sha256": "b499afc1e9f94cef86ace1222e6aa718069dfd03769f4ff2b2792611b92b2e9e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "ae94735f5544aec476e8786104a44f89d370df226d35f8cacdce7fcfcd3892fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-29-definition-opaque-hint",
+      "input_sha256": "44b8520fe8c4cb6cf381b1e4f3c460f81ef49f99a5bec547503c190447dbd59d",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5fe2c5298085682f5febfeba3e6ef7d0c8710d9925a0ba5851084f2553505b74",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-30-definition-abbrev-hint",
+      "input_sha256": "ec6558729c969a979e5e252c8f2f4ca61101160421a66eadfd8e2fe8670b20f4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5fe2c5298085682f5febfeba3e6ef7d0c8710d9925a0ba5851084f2553505b74",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-31-definition-regular-hint",
+      "input_sha256": "14d440621c032569f280819dddd86c68599cd0e071820eac722e8affc8765ed5",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5fe2c5298085682f5febfeba3e6ef7d0c8710d9925a0ba5851084f2553505b74",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-32-theorem-nonprop",
+      "input_sha256": "592a3b6a02abaf6c8fb3929e3d8488a414f22ec14a66ee1294bb0697fce5ce3a",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "定理声明必须是命题（Sort0）",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f3bed25f777cfe45d70abadf356498e2bc5466b141b13d31944459f36cf6238c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-33-loose-variable-type",
+      "input_sha256": "31274ef4726bb804440d0342ce80a1cbfc15eef64d24d1aa6e9d6bb0cb9d6079",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 9,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e6245fd5b01201e3e27263521d055b7ba7e5dd33b82deb97f92c9a0004763d40",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-34-loose-variable-value",
+      "input_sha256": "d4454f130bd002e15236bbea55c899a9583f642ac0802b4ba26985b2b10aba90",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "ddc403af4712c4efec021f5fe1ac919a554949a0674d5e8f4417053bd9ffc7fd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-35-unused-let-unknown-constant",
+      "input_sha256": "e0115ddbe223771eb7f7d2ce1615e6a46901feba5d585da1655d32d1c7078a7f",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 16,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "94966490c72b8a1a14cfb253d9fc4b5bd91518a013bb25af88c47254f3c0edfb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-36-discarded-argument-unknown-constant",
+      "input_sha256": "4222f677321b467e0a0c898a8b1adf80273d2ea0cd0fdf56b794d07fbcb93ffb",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2b750239137eb3f1c89f9a698591aeedc70849bbc9aafbd47a348aa49f34fda2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-37-bad-definition-not-trusted",
+      "input_sha256": "b088e96aeb1bcef76654207779ae78cb9dde7f049212b2b734eae9bc4760cd12",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "ae94735f5544aec476e8786104a44f89d370df226d35f8cacdce7fcfcd3892fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-38-theorem-proof-irrelevance",
+      "input_sha256": "a984f13c3b5f893536d03c79ecce1ed72fc82f78e53beebe666afbdc6b1133a4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 3,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7f445c69f4ea3eb1f9ffadd680bb1b4dbd4f51bbc92738a00c0e200808ef44ac",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-39-prefix-declaration-independent",
+      "input_sha256": "db8f6988880c1cc0ca94ef9e16864370e08b480162fc60628711cb62363f9412",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 3,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2d3a0e713ee918205e06e62987185738d4d93b90affcb56bf4c77f51051ce1ef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-40-used-constant-extra-universe",
+      "input_sha256": "98b4c22ffc2bd080937e591d35cf941c54190f4df9e15aec42136d2d0b52cf0e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "46fb8aa70a4627139360c7aa1d2386fcbec8a7c1d974ccad270261de5916b310",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-41-unused-constant-extra-universe",
+      "input_sha256": "69a98895078b1ac9dcfefef9845e68f6689c005d8d7085e6c7e1a85839d76ae0",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b3d4d1fa6ec7d72fadddca58c837a3f53259ee1c10fb9abebe70385d641c65f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-42-unsafe-definition",
+      "input_sha256": "7b96f62c7205075954975b65655c811cec1da1c6c077c486a4014323fa05e2ea",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe定义尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0c9445468f712379b3aa08df62fa2987df49cacec2053895f9cbe49c925ff6d7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-43-partial-definition",
+      "input_sha256": "b46214072a667df969ba8ccf9203ed2d78905a480f117b86cd5cae2acc0cc9e6",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "partial定义尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "a261af218be647631fcff26287120475895475c9b8f48f5e19b1b5abc5fe714d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-44-unsafe-opaque",
+      "input_sha256": "cb4f044734712406ebfe53232abf1ab3cd12dc004eaaaabd96fcfa7ab85de59b",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe不透明声明尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1d2d4117dbd56a8e856dd3b712ec327c6740faaf339bab2f05fc86e4a19778c5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-01-const-no-us",
+      "input_sha256": "637f9a91ff6b9a5332ee00e4f82e638eadfbbdb3b59f8a1286f6e551ea6561b0",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "常量节点字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "bbb1c72ced1b5f59ec2e4a55832916b8898c45be7ba19de68e2a26044ca7ae37",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-02-const-name-bool",
+      "input_sha256": "67b2a4570a9ceee1170bcba22d4aa4438cec9a7166ac531fa03c6f33626d58b0",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "常量节点字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "bbb1c72ced1b5f59ec2e4a55832916b8898c45be7ba19de68e2a26044ca7ae37",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-03-const-us-not-array",
+      "input_sha256": "bae54c1691ef007b1ae6b816419a9a1ecc663f90b1e338742044b2fca01d87e0",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "常量节点字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "bbb1c72ced1b5f59ec2e4a55832916b8898c45be7ba19de68e2a26044ca7ae37",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-04-const-us-bool-item",
+      "input_sha256": "21ca6a0eba583e6b4820fc717346a377fd2fa11bf7fa5559897af22eeaa25c8f",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "4658578f160498deaef315009c81e3ae071e0cd77fe30f6903ed2d9e1cef8bb5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-05-const-us-missing-level",
+      "input_sha256": "95609d9cf329d690eaa8d805e825438ae5e104718285f2c8d8d5cce0484e0a0f",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "9f2f8f546133be231a52d4a3bc53e903319eb297911f3df80aba85b929458a53",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-06-used-nonzero-arity",
+      "input_sha256": "361b10d4e9c599d6d23f9a5fcbd133e83c79e9cdbacbd94fd96e3509ed390d3f",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 17,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7efbf4b9b0453d2ea38d7515373b792610e1abc633aed5aca63afb4d5a336133",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-07-unused-nonzero-arity",
+      "input_sha256": "bd9bf0f7da38144195a50e01dafcb1d1ce4a7967dc93c635dd39ee26b1f722cd",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "73b13d659e370e2a8bf6bb7db7c68278baeaede7172eca9bf6f17f1c5b52c853",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-08-definition-no-hints",
+      "input_sha256": "4a729889dabcacca995350e48ae4dc856950acf3898bb159b2c56c257cd3948d",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义缺少展开提示",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "12b091f64bff38d435b8d992571246ec0789bd6c6e64c4033c7920c4769efdbb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-09-hint-u32-max",
+      "input_sha256": "244b20f70d563e9c1a1fbef8e3fd5929791a34643543ae8caa244074b9ca5d81",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0e3fea54e68afb67bc6d576a59ea697cad7bb3ea9e489d3dfa4cdad3ff91ebcf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-10-hint-u32-overflow",
+      "input_sha256": "4c0d95dacd8e406dc5505254773cb9f757dc1e619908799b508a808ad02bc6f5",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "6ef7214bdb605163326f5fdf8a56d78b6f6c7657f7fb8f25c4e6b4c34ac333ae",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-11-hint-negative",
+      "input_sha256": "cb923d77f78237768129b0b5dfcf6f7992c09a71bcdcd72d0a13681b5eb791ba",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "6ef7214bdb605163326f5fdf8a56d78b6f6c7657f7fb8f25c4e6b4c34ac333ae",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-12-hint-fraction",
+      "input_sha256": "ba4b2cec604bb746d024fe3fe56169943be1a8d404fdd99fcf110189432e2f02",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "6ef7214bdb605163326f5fdf8a56d78b6f6c7657f7fb8f25c4e6b4c34ac333ae",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-13-hint-extra-key",
+      "input_sha256": "932f6babb61aa7b20dcfaccd5c41b98841b9b72ba0bb423eaf86b947cbc84e99",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "6ef7214bdb605163326f5fdf8a56d78b6f6c7657f7fb8f25c4e6b4c34ac333ae",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-14-hint-unknown-string",
+      "input_sha256": "574172056e7705d50baf37dd10736b7a962cc8d1e15f38f928b92b22706b3f7c",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "6ef7214bdb605163326f5fdf8a56d78b6f6c7657f7fb8f25c4e6b4c34ac333ae",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-15-safety-unknown",
+      "input_sha256": "58a168bf6dff8c00f66a36df7a7c1d496627465e062c8fb0ccc33fc7858e06d2",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义安全形不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "9f14685614892112a9ebcb01d336450ff591075ce756b35d076bd5dc5bdbbd4f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-16-opaque-unsafe-integer",
+      "input_sha256": "9b9a16e1f95eab0bc8e53276f7fd49768393d3938e547a8342e02ea56b2dbfc7",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7debc897a3c1a634786c1391418b1e5bf2c32654e01bac7b6c79d4f518c4a347",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-17-opaque-unsafe-true",
+      "input_sha256": "0d22f13b7fa519bb55d725ece01372c531315a034948998f34a4cdccda81dc93",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe不透明声明尚未支持",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "acfe0071298dd4faa7a3c83c5a0091442e12c27e0d99a7a02f1d523460fb219f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-18-def-unsafe",
+      "input_sha256": "021c62d4bc6f2d6f53f6037dc507eb95d609533ee4d79e18648c51eb41d313b6",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe定义尚未支持",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "d6be29522ec3c0034b4fa6a76295561a03ab4ae508ff458ad119017743437b23",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-19-mixed-ie-def",
+      "input_sha256": "f44eccacc15723450f17e4dcb009c23ead136a82e9bf0552fd3f0e6c04f862a1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "01772a12dd5f0bdf15c4647d67f2d4c7b2d8fd73733830c6f186221c2debe9f4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-20-missing-ie-const",
+      "input_sha256": "dd9065b5a995cd58ce0d16ab99a4189cc2bc96e6926f5ca7c70255064edea8c1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "01772a12dd5f0bdf15c4647d67f2d4c7b2d8fd73733830c6f186221c2debe9f4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-21-mixed-in-def",
+      "input_sha256": "6a7353796380d4c240ef26f719fae2c338ac14bdced4294a86a67d2db4535338",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "01772a12dd5f0bdf15c4647d67f2d4c7b2d8fd73733830c6f186221c2debe9f4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-22-opaque-extra-hints",
+      "input_sha256": "a082910b0d2c04ae919f9f8a5f6fc211a692e96835f58906a984490c0f3cae4d",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7debc897a3c1a634786c1391418b1e5bf2c32654e01bac7b6c79d4f518c4a347",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-23-name-alias-duplicate",
+      "input_sha256": "d5cb987350d304107de193218ab5bf2413de6d860e553d7bef909de8be4c0364",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 16,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "520fca47587da33e6d66353dfdfe76703c8de684a40ad95f44b3d774494057a5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-24-name-quote-path-distinct",
+      "input_sha256": "de2e35a7ef0f4ed3adea19ec78086357e93733aa3bb216c9ebda0b67763d1a15",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "bcca59972d7293b4940112373f832dc1107a46f81150b0a0eca6351503c6ebe4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-25-name-control-slash-distinct",
+      "input_sha256": "629e97b74501eddc02941d78831cf6764678208f6a5512d032b4042a5cd716ad",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5fe2c5298085682f5febfeba3e6ef7d0c8710d9925a0ba5851084f2553505b74",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-26-mixed-declaration-batch",
+      "input_sha256": "8bd4229c0703f2f3ccecccc1280b075089c9a57280ce49f7c628250826277ec3",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 3,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "9cab7ac2e78151ba0b6f01e3d0e2f3278169814375d01cc1efe776b2b9df4c6a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-27-unknown-discarded-app",
+      "input_sha256": "a71556a9b019cdc09b1e6334da7921db14a09452007a2f6ce968d50b1d5c4a82",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1675a84f124255f3e71855e1d02d1ffc15d64ea5175625ccf0279a1b5894058a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-28-unknown-unused-let",
+      "input_sha256": "471140ae258b383ee0d2623ddd5eba58890785dd1cc4cafa1416d4639bc11d2c",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2b750239137eb3f1c89f9a698591aeedc70849bbc9aafbd47a348aa49f34fda2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-29-invalid-unused-declaration",
+      "input_sha256": "9bbd784a0441c1bb0eeaa7a6797471e1a71351d3b9872af87d5f2217e9614e8b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "825521ee3d82eaafe154c9ae95ebc2990f003813141424d58eac27158b04bac7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-30-def-opaque-hint-type-alias",
+      "input_sha256": "20da06653ad4413ebf42a380ec6682d6fb1e1c82d69b0ef46bc19717ec422085",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "bcca59972d7293b4940112373f832dc1107a46f81150b0a0eca6351503c6ebe4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-31-long-name-control-distinct",
+      "input_sha256": "35ad73774c57a7a0d34451f32d3a02115cdd16f476c9ed3b1ed1549a265a51cf",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5fe2c5298085682f5febfeba3e6ef7d0c8710d9925a0ba5851084f2553505b74",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-and-string",
+      "input_sha256": "cc2a0a76c52296d56dd604ce7209fcaea8b7f2f35121eff09433db3643402dbb",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 24,
+        "checked": 6,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c725d98f069397bea21f78e622aeb5bbaedbbde5b213e6a6760e587da37032f2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "binder-hints",
+      "input_sha256": "33d307950ac6efa371e6786355b1deb6cad23d881a758dce880d279cc05b051c",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3111f2197d52463f8f539198c7f78aab85d7df9a8fa44e7cf3d2e02ded128022",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "binder-hints-bad-proof",
+      "input_sha256": "71ac5d7217d0bce5dc56957e9b1ee699e7594cd42f51d57754f91fb40dd60912",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "514e9f1417ca31dfa465bbb155945ec81827f059e2933b419dbf917dba9a05fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "binder-unknown",
+      "input_sha256": "5ff9473526f743a6d2d3a04a9fd571502780e894e40e012fa8b07c6cf19bd8a9",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "未知绑定提示",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c0e9a2aabb1438da2c26f21f2599fa61470d524d632b1df18d08c5b9c970b783",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-unknown-prefix",
+      "input_sha256": "4e6b0a191c4e60cf5d7ccc3f910c60c4a9e2e9cd8f45b37e0ca9fa74b64eb966",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称前缀未定义",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0fe59fb70a9d3c5afa1def5279ff5aa1117fe4a097f225552dde174242e1d16a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-u32-overflow",
+      "input_sha256": "859f488d21714c5ebf2b01b53f8d2c4b871df0ac2dfef5f9fcc487d3c39143d6",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "数字名尾须是u32十进自然数",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7d1c450be743f559d0083e2422c7ee467c2a33f6ad6ee40700eaa0ea7930ccb9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-negative",
+      "input_sha256": "168d7e1c31e23251ec65593188e483c086d18f9e557f33bfc19054a8027984f7",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "数字名尾须是u32十进自然数",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "7d1c450be743f559d0083e2422c7ee467c2a33f6ad6ee40700eaa0ea7930ccb9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-mixed-record",
+      "input_sha256": "f5e0b0f236db851d645583dbd0b20727601786bdf46002d80cd78257c5fe933e",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称记录字段不合",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e8c7dc8d32f1d38f37fdc3818a1b0d94ae3b3610af5fed4b83e46c6775001f9c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-duplicate",
+      "input_sha256": "9df4d89c7e9830261ea7af84bb273c093912fd138ea28451ba55f55a30a3a662",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b43e3d9a0c9010d3f73908fd69896e004fee5f9685f3b086ff0707e16f6cce3b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "vacuous-inst-twice",
+      "input_sha256": "230ee1cecf05c3b69ecfda47264a045ecb6f6204def5cfa8d7563bc41cc0a3e6",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 3,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "57d7512b5a92606611bc747c61c80161a31da8d4087819a42e95d5f353ca6343",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "vacuous-inst-missing",
+      "input_sha256": "a7e45020a617945b03518cf715321e2276948f13d3c1811469bed966cb8803ad",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8569db922fc6eb73a3568540ee95a148f601ff262567ea16c395e2211449b0fe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "vacuous-inst-extra",
+      "input_sha256": "ae0b22487592d3a35136c0d84ab71ff0601db7a97afdff59154bb5a15243bd37",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8569db922fc6eb73a3568540ee95a148f601ff262567ea16c395e2211449b0fe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-duplicate",
+      "input_sha256": "5831245b1bd0ed0f13e5be14555741f1efeb8324ae289f37635584293e4b6b74",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "声明含重复层形参",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "4da9560c7d8ba27960ce3cab585480d857f2a84642cb207e7fc14d5976ab7f58",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-unknown-name",
+      "input_sha256": "4c198b65d390285e7c57b861608f3907d583638bd04da95a24b2bd3a9a9341c5",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 9,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "66fdc050a28eb02d629b54b9cce10011cb2cb072a0947c0b13f9581e353ae026",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-bad-proof",
+      "input_sha256": "1bfd14e6789de7bcf6449f6f292bf39948323a122e6c7f98a6dab0acea5b9d01",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b55a1d4f310025efb191ed0e6eec3d001db78623be82d6049f16cf538acf14dd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-symbolic-instance",
+      "input_sha256": "13ceb9fd0e5565d0f20b24bef82f1bb92261b8490e61ce01734682d0af380f62",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 21,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8d1a4e4ebf198785dd43088c602cb5351c2c4488e0bfe78073f4aae49d9a53e5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-symbolic-sort",
+      "input_sha256": "05b8a4c275c204f7081856dd945c068650ecc9db557afb3b8423371e0bca453b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "ee476e5cd8a9c6fda8a28421143d7b472632dea973f99fe4b1e469469a1c2b88",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-symbolic-succ",
+      "input_sha256": "38cc596396257f7cd4ec38a6984bcf19d653a578d394dde01a1c660662c65094",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "73b13d659e370e2a8bf6bb7db7c68278baeaede7172eca9bf6f17f1c5b52c853",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "readable-first-Eq",
+      "input_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "686ef462b2713dbc99731a356c83fed9ad71846bfcaceeb83ce928a24473cd10",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "sort-self",
+      "input_sha256": "a5d38661a9149e1780eaa3d7b66d0decb4ea06ad5c537737dae900ec28c0a48d",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "825521ee3d82eaafe154c9ae95ebc2990f003813141424d58eac27158b04bac7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "free-sort",
+      "input_sha256": "c7c0d885d8a7125da3583a9c325f02dde6f178c8adcff4fce3610ca2d7192c20",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "dadba2e1771ef9ad00213a59bde39885a78c9ff52fbef2637743c5cee1b64b9e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "different-affine",
+      "input_sha256": "9b36a5d03dc8035ed6169e38907c9360695d93f516cb2e90633acd2969253bd9",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "20b05d8ad0aa1cf75b1a9791c6195369febafc2595aeb6d69eb566c093a006e9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "inst-two-concrete",
+      "input_sha256": "f7ff50ccf72078206354c92a2f26a6d2ac4299ed8483576b301d5b825991266f",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 3,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "57d7512b5a92606611bc747c61c80161a31da8d4087819a42e95d5f353ca6343",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "inst-wrong-concrete",
+      "input_sha256": "a3b91af4c7b0d314094d02a44ecf0ad2eac8fcdeef216f1289c3bb8cb17b069b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c2c92db1047e3e6c97b2b569bdbf1020d8e4ff93db648ff6c72cec8eac5ec982",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "inst-delta-nested",
+      "input_sha256": "827068314ed187fe48c1e9b626ef6a35cd69401b0e6fc2793bc0850baef2189b",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 3,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "57d7512b5a92606611bc747c61c80161a31da8d4087819a42e95d5f353ca6343",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "inst-delta-wrong",
+      "input_sha256": "3da29b7ae281b46963dedd54e66663384a8572c5ce88c5fe524b2d66eec9d3c5",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 23,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c577d71e9ac179da359a09df31804b0bc94fffa72ec39e25d54021695ab4e333",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "free-const-level",
+      "input_sha256": "6e18438600bcbddf003345e350b69645212bcb84d5e1892f03b8a349ec1200aa",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 22,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "814c0053ff7b1ea5f95414964086fb992f3995cfd4276bf23120ceb255d1727c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "simultaneous-swap",
+      "input_sha256": "146db9e0d2ec9510214eaa2cfeebdcd4dbb0479fec18018cac20bd040655e011",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 2,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0aed265e4d0c85e3e483e86008d48449bff3d0ef3e666f3715c2f44bd77097c1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "simultaneous-swap-wrong",
+      "input_sha256": "01b081109217daae42c640e41050a50df7a36ccd82299cf84d69f1e79d2e9c24",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 19,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b803dcdba9b071a75861272c413548d6acdec760aad617a7b9c2dad449322d0b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "free-actual-only",
+      "input_sha256": "63d8a2a696d33dc87f8c7f811871c050d6b7e3f06e1db78d1730da04b6ba67e5",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "127788100395d39fbc7c2f43acfa7f049064fc8ee5e2b81401cbcc5b32267646",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "max-symbolic-open",
+      "input_sha256": "520380d9ae7108b1d5a7bac057c96a6c237250ac97dc3f2ca8a5c20d945aa417",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "4d0d0919d665cf1cc6ee7e19af157ed73f7fe0f468f64968d89c4a0b4938ffbd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "pi-mixed-levels",
+      "input_sha256": "fcc1abf0a93c8184f4771d90b6947bf9a97a314670346ac0ef194a816f9bef69",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "Π需要尚未支持的符号imax",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b33fe3bd446a793c073a017718b82977ed64f74d56feff21245314979bd0e921",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "pi-prop-symbolic-domain",
+      "input_sha256": "8cfb9b3fdd9b8a922236a1f1c71d05df34b14160da5e53a4124a380c7014b7d7",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "01d5a149730ea737f23ff5390154a2b68efce9d00886a78c6eba821fe8f3812d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "symbolic-offset-limit",
+      "input_sha256": "33e0e160195e01df737626b133fcba5684fec4b9504f60ed17c008d373e4a40f",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "输入层后继数超32",
+        "line": 46,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c51c9c2b85dfd15c05eb1182a92fc309346dd6c711ed84b04a89f23bb63b45c2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unused-let-bound",
+      "input_sha256": "425bfd3c9ef19dcfc1a67f44cafd41d6d9de96c4285ca91344cc4160082fd167",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1d67e7f8b0cb86e0a62a1cbb02a34a54eecc3ca5359f7ce4f2c325da8a19f045",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unused-let-unbound",
+      "input_sha256": "806e11b92ae0b937341a8095d067de0fb33674478a4c7a85c48f3d01bf5c689f",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 20,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e2139af71c7a41ec18424a1d0fcd5f13876d59533030431b8d503c3a026dfeba",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "imax-symbolic-open",
+      "input_sha256": "ffef9586bbb18d0cb05970884826d0ec11263ede086c38c23034792fbbc93c78",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "4d0d0919d665cf1cc6ee7e19af157ed73f7fe0f468f64968d89c4a0b4938ffbd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-binder-count",
+      "input_sha256": "919c250aa2876a446ff9016559ab943c166f5bd5ca849e79e4d1f9a0ade60a0b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "族型绑定数与参数及索引数不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "dcc68f54e5c31188a778e574af2e17e7829de31e01aec23d685ac6b1060fe787",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-non-sort",
+      "input_sha256": "7f0d17da34ccc64ebff8f82ece77a14475f363bfd2f0c1b858a9e86be8e86ae5",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c3e010854d817cf6cdbaf22b9bd3e439ebc09e8bc80ad8ea9d26e9db8fb59407",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-free-param",
+      "input_sha256": "a1a6132e5161f508133d7b82706a18656f976eddecea6169c7d32929b6f0c504",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "68e0e988c926de2308e7d171cdb17b2274ae6895e0d7f70a01206212eeb6bc45",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-unknown-type",
+      "input_sha256": "827db7f3d33e73334a1f0675716fd5e1db138d5f7cd490a0c8d5ecb8de7bf196",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "d64360bce4fc4ef7c6b222a9dca995b9748007d65e104ed15deca046f589b510",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-wrong-domain",
+      "input_sha256": "6bd2fdb62ed307b46ecf4feb844d482db8262d31f707b9e454b47e80ed86d4d0",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "36aba920a7496bd09813779a99ba69f5053703b1ae87e7aaa49efb45c08624fe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-owner",
+      "input_sha256": "f80fd11aa960504c2682d4a9d13a8f3768f6dcda0eed60c5c1405bdb27ceeaf8",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子所属族不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "504841f1ba1a35ec4882521f32692b3d540cd5880d18f582b20d14af01884e97",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-ordinal",
+      "input_sha256": "efedbd876019628236488b948de5b1bd4b3ee9f42860a04286470c76f1854476",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子序号不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "892080bedf6b7c3cd2a1f61952cc289e79179266a34e884366fb6781bcd75975",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-field-count",
+      "input_sha256": "2c9416f2d0d13170675befb14c6461ae058bc04d97eaa8e472d78b202d4c51e6",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子字段数与绑定不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1b51edd7724972387931d0cdb5918d3cb42bea4da54782adb92025225a83963c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-num-params",
+      "input_sha256": "20e9735734192d2ae83fe7cf5d691708f0b9f2cd0b82503b822203f2a5702e22",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子与族的参数数不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c7062587a6eeb75b5388d3335754871b387ef9eaf34dd609e30c42c9435aab95",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-levels",
+      "input_sha256": "c60a50e8897983a34f3116f3682bd140fbdbe7de2cc8d01b074fad14b448f46a",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子与族的层形参不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b6ebca551468012da7497d99961db5ba7c9a83d5398a8423c12bd90e31378c79",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-type-ref",
+      "input_sha256": "65da7327e20399191ef2e0e86a3bb61591cefc6a9f0831d627b511999818dd6a",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "d64360bce4fc4ef7c6b222a9dca995b9748007d65e104ed15deca046f589b510",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-name-list",
+      "input_sha256": "2ac6dbaf46d8901a51f3335c77eeb44be2533c0892e4b6c3163389a77ed8f811",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "构造子记录不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b98ba6c8b08f0c1a9881150a811d81eb8912b87f3b0060016b943ec8059ad3ea",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-wrong-head",
+      "input_sha256": "788ee5a454da163c4859319107ecf77b3d8cf2b9f654bfb9a8173b00ee55c361",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子结论须以本族及其声明层实参为首",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5f79897fdf1376b510579348fab2072a4845a345f5c966cbc261d901f404322a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-wrong-level",
+      "input_sha256": "da6b8f2e9e280c963106e9bbe622e13a3eff9d568746c3b6af02df6464f7ab7e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子结论须以本族及其声明层实参为首",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5f79897fdf1376b510579348fab2072a4845a345f5c966cbc261d901f404322a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-param-order",
+      "input_sha256": "e2e3e9f15fdfe425705f67d2e46a6ad2211383c5aeff047a5a2e08872aa016c2",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子结论未按原序传回族参数",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c719fc3031528aec2862487db5f069d103926790e3dee4bf1ebc0e87a8186cef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-index-type",
+      "input_sha256": "d2833b78bdedf797c4893d0c2726a8034d912680f96cccbfbd0fc964b7296627",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2233a0f25c3d76775aeda1bb41a23ccf829b584c369d9db0694479ec9302574d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-param-domain",
+      "input_sha256": "695a21fe54b56359e70f2224a185ecf134f74cd86168b74fd984a7e2ec511f47",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子参数域与族参数域不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f2a4106180de7ec9f7195529c7ca4d438df021acecc0f05b2026ddb7d291ad1a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-short-result",
+      "input_sha256": "08ca988ef6679f759c857b196555a165a53db3f4c433d406066f00f9ff26bcc1",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子结论的参数或索引数不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "10eb70abfd37215cbab1803f11631c7f21cca99e38ca0e917c0615f4f4d15b03",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "renamed-family",
+      "input_sha256": "83a4d22ae00785e5817d7efb618e14f3cc54ac0109d08bec45c9f2abf0cf9d13",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "686ef462b2713dbc99731a356c83fed9ad71846bfcaceeb83ce928a24473cd10",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-beta-index",
+      "input_sha256": "de128e699daf488ca115379a65d50b87c31f79a6b9c43cc41c171881c44ec0ee",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 65,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "87bddb813ca5577b0d428852f20fe95eeecb0f16247ea52d73f0af06b10e7dbd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "bool-first",
+      "input_sha256": "d26568869d87510e7b12ec478a547c834bed3f687e22ec5da5f6fadd7085ecbe",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f0c06b6ee4f4940fe2a506bc7609cdb5d9ae48f82084d63cb760eb9d4213b214",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "nat-first",
+      "input_sha256": "f30c6b6b2c62d9c2b3298a029ab313e08c7aa5d072b2f6aad88c7aed6bb30c8c",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "构造子字段的层界与严格正性尚待核验",
+        "line": 51,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "80bedf12ac60ee19f0afcc7264ce7f15dcb0b5d9e99de4fd0e30386331e7fb66",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-count-numParams",
+      "input_sha256": "2f95f8b8dd8b196b1dc548cfae07f71b8ffd1b421c8979959874444231d7b775",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器或分支计数与族不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "61a36addb75e47702184f665424633f8068855e879fe4b44b0188ead3234082c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-count-numIndices",
+      "input_sha256": "6c5d268680d53e48685535858195c3cc6e9b3e772d9cdd31004fd5b476a3513b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器或分支计数与族不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "61a36addb75e47702184f665424633f8068855e879fe4b44b0188ead3234082c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-count-numMinors",
+      "input_sha256": "ba576465b676271abd7b55203925ac63443c792ee7685b1aa1347114d41f33cd",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器或分支计数与族不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "61a36addb75e47702184f665424633f8068855e879fe4b44b0188ead3234082c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-count-numMotives",
+      "input_sha256": "3227ab779013e10fcda2f0a70f54b17f767099d96ba368f62b6b556333c4ade7",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器或分支计数与族不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "61a36addb75e47702184f665424633f8068855e879fe4b44b0188ead3234082c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-owner",
+      "input_sha256": "c5ac6998418a853b1437f43b4e277abad8e1f548fc4d29a6aed30616372ad21b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器所属族不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "894cd3686382c194c4d327f8bc8cb8217e2923403ab5fc660f28006b843153d4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-missing-rule",
+      "input_sha256": "c726da75e96e7974101640c41531e455ba776e1f84162706482727b79a8dd4a1",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "计算分支数与构造子数不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5791d5192b01113c9804293f2d4a142018e696ea8952b7c4766a6d815f201516",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-rule-name",
+      "input_sha256": "c0b5538f5a5c8f7006d5c069dd5cf725380f8b07b355d9d8b536e2822fff5fec",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "计算分支与对应构造子不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "deacdbe6fe1173b7a5746c838c63d0562d98814f6faf46fde03a14c4001ddfad",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-rule-field",
+      "input_sha256": "a73f5d66408465800f0e3a6a47c22ca190abe0fa258c2da29b8075f1070bf367",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器或分支计数与族不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "61a36addb75e47702184f665424633f8068855e879fe4b44b0188ead3234082c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-wrong-projection",
+      "input_sha256": "3f8055862ec38e43b055c4ea3e46d02ba7ca8ff60c71f05085225fbeb8e3ea95",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "计算分支返回了错误的绑定变量",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "89c552e4c243a9e71fff2a2ca803fa059557fe232b1254b51f2244a781a6a32a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-absent-rhs",
+      "input_sha256": "e6fc36251fafea796a919056fad2633e209d694b68df89a1fe5a71f30a91f097",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "2b28e59a9f909d87f87e00f7e6a6b2799617ab9df2d10524873a3f1d243042d8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-missing-lambda",
+      "input_sha256": "3da6325533a79ec660d7c28fd7d67fc0dedcd4aeacd2a88d971d530bc8ea85bd",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支的右式尚未证同",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "b33123865231a7b6e2fb8645ffa6724a2218116308a11768bd02c47629ebf2d0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-truncated-type",
+      "input_sha256": "9757fc97475cce5c292085cc553492e8fc478b10cdba5a78cfac903de30ba75f",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "共同参数或依赖动机的域尚未证同",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "d38a88302c597631c2eac21aae00663250086bdd099afdd34cb3ee7b6f55bbde",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-k-pending",
+      "input_sha256": "fe9a33a40c3343f052bd8982c35d023c2ef100bf5b956ae64f8d84a2951326d5",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0454d3a83b8fe508e3c37cebebfc0ef79762d58e81f2ec7a8376754b902fad74",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-beta-projection",
+      "input_sha256": "87b2d0a0b7f1f404fe21f6afcd0d6afe4ae88d458bd6c7106a9dd7bad5c7f3db",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 42,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "a2ea47a532e850cf299db6ab806d3108969645ee70624176e7e86c803daae7ef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-beta-wrong-domain",
+      "input_sha256": "c2a22cf84a324af3a4eb1dcf45f3fd83c86262cf35435b9bbf7c325ef4800828",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支的右式尚未证同",
+        "line": 42,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "07a31314ec49507c8ae123eefed2f296edbf194cdcc46b71dc839c87fa18c234",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "rec-two-beta-projections",
+      "input_sha256": "27a1a73adea432e749ec3cfccd1a06aa023835691161b108686b3b9255157b6b",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 48,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "6c478d35fab1b8df8b3328efa22becebf56628fed1535bde38446f3635f7ef5c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "eq-without-k",
+      "input_sha256": "97508e8abf11bf13096d1f61965c32bfbadb2c7e24431fce95a57cf327314dd2",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "bf3b75672837993d66e0c7dd6a3367c74d87397916721fe724eeea35b09e33da",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-zero-0",
+      "input_sha256": "2a4cb5913a4393b9cecef8d1335d3cbf592bb15c0e0c96bbcceea68a28d905c2",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "675fb8cd619e5cdd48b5d50ad7204e4bb3fcd7b0c00cea9123d05b2115dd80d1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-zero-0",
+      "input_sha256": "cea792fc92aecf91d34cd0064585b873e22dff5550f28a21c8ed4b1acca51c80",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 16,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e94ab3de4467a004190e1930d1f253dd26fc576fcaf0386cc25d45c2b7fb3d26",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-zero-0",
+      "input_sha256": "157885ebe6e8297c5cfdf4e40eccceab9df7d3776cd04102f639a23ab5114a08",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5fc77d86083c46fc26a45e09e6c8abe6fd3e9d5c58243e31e143b226390205f5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-zero-1",
+      "input_sha256": "bf7bc330206a64ab72d59b670235cb18abf9119ad4edb2abd23c36929307751c",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 25,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "823ea028f9802a949093480c19f2ce0f0235a764b5c7ce4bcc53ccb8cad5119c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-zero-1",
+      "input_sha256": "7ef59106492acda5f60688697b131445530abadc6fb1b41fb26c4c06ecd38b6a",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 23,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5a1dc93b891686a2b778e98706a5a3c009fbb9051bbb07939887bb60834a849a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-zero-1",
+      "input_sha256": "43a9d8420040198d51fc3d91c71e6b873cb9724c3bb511242c051ecca69104fb",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 25,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1d90e4c9f50072da43a866d48aa12272ffc5cdac548585059c3c7db8cb6906d9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-zero-2",
+      "input_sha256": "ee4c7d57ebccfb91304a8080dde4805684190a3063e4b5b795c74eda3504e3c3",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 33,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "a49a0dd5d386ee8cddc75a5710d542afa3f21cb5204ac2ca9b1f36f665a272cd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-zero-2",
+      "input_sha256": "87b18fe7526118d029790db2f1888f242ca920289ce79ba1c6c5548f70e81071",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "该族只许消去至Prop，递归器却引入任意层",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "9b13cb5ac03be52097f00040808cb2ff8cd13e977f025b7eae34ac727762203e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-zero-2",
+      "input_sha256": "518e817e8aed19a2d1153b8e0bf48e4c4e592e6a6b899c8f091e6916e9f69809",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 33,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "54b3e5d1fdd648f7dbb10b98d5483d9d0f0bddb45e8286b6542d145e8a1c4f30",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-one-0",
+      "input_sha256": "8118d4e74dd8e58bcd6d30b9e750118fd2d31533b655051dda551bc775c1a18a",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "4d1a8d1ccc26dc88be3f9ccddb5d7b72eb97f066d67d8b71b01df46145fa60f5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-one-0",
+      "input_sha256": "ea612d2a8b0019e078862fcafb34281799225d9c1f88d55756cc32d6d6e6465e",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "393e58570c840af536c42d37a0600f46f391a7a38c3b364e05a308911434363d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-one-0",
+      "input_sha256": "934e281a9a7e4fb7972c7b9f78156ef562e90fb69cbe0d9673dd21083bc22631",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e156a1988815c009b1f737e98209014f23d4a30f8a431319bd1f944316eb00b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-one-1",
+      "input_sha256": "6d0af5551afa1a0fb96a1d403dbf6a50c5ba33199afa133d6e83030151ddf400",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 26,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "85f3e60ceab3ef8501665104db605b69c563695cfc17bab48bf8470a3beb57f9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-one-1",
+      "input_sha256": "b6770b28e9ff9059892b66485e6d4e36aa2076d5041b78758859684e4c218514",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 25,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8b461235a8a4139f4911cb5e90708755d9c8b1bc5a033519b96f38863f9277ff",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-one-1",
+      "input_sha256": "8f9b698c1013cb1906cbac87226a8c7849cc95b916fc3aecb162ecd38dba8a14",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 26,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "75a06756b1a4621731511903b6f29adcea4dbd6d5533cf7140dcdad8137f9f90",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-one-2",
+      "input_sha256": "3a68f99c0595e46b12f29c29fffd8729c9056b951594d68afa69e5fb8ac02d2a",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 36,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "3a7647df160c7b23a33a83dca8b01c0edcff4c57b6d501626c8c0d12b246dd08",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-one-2",
+      "input_sha256": "ab2ae9f426d450898248db3aab9034bd6541c2d3efcbd6baf1c5f2a86ffd2d3b",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "5ef8308ba125cfa6d17c6d5c38728356480c30b6f6dfbed689a8ccd0fdc66898",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-one-2",
+      "input_sha256": "64f9fa2313d95fbe065c3b54f8a433224533dfb6b417ef6fe39d3ab628e864b8",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 36,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "c3ad1db5ae2637179218b2eec76589c16c7fe1b8d21279c720ac7c2a4f0590c1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-u-0",
+      "input_sha256": "6a3af71040e03b37528f278a7dfa4767816a81c1a94e5a5a8b7c82b74124970d",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "4d1a8d1ccc26dc88be3f9ccddb5d7b72eb97f066d67d8b71b01df46145fa60f5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-u-0",
+      "input_sha256": "9cd628e0797d5b2b3231158d71d50d85244befeacf8c969f5efb9d60238b81f7",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "393e58570c840af536c42d37a0600f46f391a7a38c3b364e05a308911434363d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-u-0",
+      "input_sha256": "6305209e462736c27d902711d93c19233d9e4a23e3d2b5939ae71686ed33355e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "e156a1988815c009b1f737e98209014f23d4a30f8a431319bd1f944316eb00b9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-u-1",
+      "input_sha256": "e83382b72bf6b67f4c74eb37b676a3c6d47d73bba5263785a6242e08199331fc",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 26,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "85f3e60ceab3ef8501665104db605b69c563695cfc17bab48bf8470a3beb57f9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-u-1",
+      "input_sha256": "5886f6880fe81610e15d64813d9e477936d0585ac9be89bc8b85974be1a8f777",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 25,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "8b461235a8a4139f4911cb5e90708755d9c8b1bc5a033519b96f38863f9277ff",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-u-1",
+      "input_sha256": "143792d8e829db8528a00b6b5ec405eee6920a4a11c497b64ce30460b38846f9",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 26,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "75a06756b1a4621731511903b6f29adcea4dbd6d5533cf7140dcdad8137f9f90",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-u-2",
+      "input_sha256": "560900955a6f0498be6aa7b9a2907504edc032269a2c4edb0e57e323adb67d41",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "f0c06b6ee4f4940fe2a506bc7609cdb5d9ae48f82084d63cb760eb9d4213b214",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-u-2",
+      "input_sha256": "278192ebab31fe7db1db4f50035b6af99d9b3d4ff9a29f3254299eca0e91046e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "该族只许消去至Prop，递归器却引入任意层",
+        "line": 36,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "216bc52c84c9bbda123b7b7931bb45b746f005db79bd0ad4aba9ca1f4d1136e1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-u-2",
+      "input_sha256": "39cef3f61fbdad893d75cce1f258265c7a9ea6bbad1337ebbb8bc1ef07900c7d",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "0454d3a83b8fe508e3c37cebebfc0ef79762d58e81f2ec7a8376754b902fad74",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-uplus1-0",
+      "input_sha256": "f3cc78d93b01901401b1ed7dd03c2d20602228e94d0b63d1f7b442b02e4c2c2e",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 20,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "84bd962cc3d551442dcb8567682a7bd33828c6760e469f9ef341b73d0e92c903",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-uplus1-0",
+      "input_sha256": "995f0b9ae92054072ff596cb920c802b0a03528e150a885960bfe50650bfe33b",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "d0f4924686ad078b6e8006fba8d70ece54ee46d36c7dfd91a0ea7a77e83c47be",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-uplus1-0",
+      "input_sha256": "db20a1331bdf140ef80e40827d2eef4de6693cc77c587ede49aab556fb1d81bf",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 20,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "d86e2b6f63536638cff8654fc05ecf021dcf45414f20ef92c7ad49ce7bcef57e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-uplus1-1",
+      "input_sha256": "ad9a7c2f1527552863ba51d45e6679459286e7dc6eeeb25714ed21f2e1b2d1f9",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 27,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "6489bd9f8d139f546b0185959363064d6ddca2aeeed84e9be924af81fcc089b0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-uplus1-1",
+      "input_sha256": "0cefc00a4b6a85ea415f1e63817b98aaa0d29a0edda61de27b1e530a496f6082",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 26,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "1054b0b4323ec510ccebd8e7ead38ebce10b5f749499e1dd10c88ff5d06187ed",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-uplus1-1",
+      "input_sha256": "bdbf22340c3503d0750e597ea9688bfacc41c067371a9943e7a93d689dfcd516",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 27,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "69273d5fc2c30b09302dfbf7d5592b8b9c175f21de6b5d27084eaf85607b51a9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "elim-uplus1-2",
+      "input_sha256": "49e319bdc6049c3d7c381ea921937a40302335d996ae676eaad595dddf18ac8d",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 37,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "51484892a536c0d7a4ec6cfd6da283201487c41f199f547e12b2f32e03104ef0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-elim-uplus1-2",
+      "input_sha256": "c68f80b15c311e67c873772df984bad677e89a0c2aaadbfa8ad75a856dd76ab9",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "递归器仅取Prop，较标准生成的消去层收窄",
+        "line": 36,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "93a0640750914c54ff6155e37c96ed65a0d502d45d03b5da8239ded9592ef9b8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-k-uplus1-2",
+      "input_sha256": "1c94fa26520d2963edce6abb52dc64cd2aafc860247a7abf634b339587a57767",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器K标记与无字段族的资格不合",
+        "line": 37,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "cc754ab24d4ff276c5512d9e2dc48c95f5d45bed3ad44625b2b9bf16740fce13",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "empty-identical-binders",
+      "input_sha256": "77b7b4e3027ec37788f4bac08be91056bac421c3cd15aad5648ada65af65295a",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "无字段计算分支、消去层许可及K标记已核；归纳组入环境待核",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-elim-policy-v10"
+      },
+      "stdout_sha256": "675fb8cd619e5cdd48b5d50ad7204e4bb3fcd7b0c00cea9123d05b2115dd80d1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
