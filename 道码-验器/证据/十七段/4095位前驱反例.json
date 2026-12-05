@@ -1,0 +1,100 @@
+{
+  "positive_fixture": "试卷/十七段/导出/nat-calc-pred-4096.jsonl",
+  "positive_sha256": "6852213e3fb08f170d6bd7913cf660fcd563f0589a2102acecd9041763472fd3",
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "digit_position_from_left": 1,
+      "fixture": "试卷/十七段/长数位差/1.jsonl",
+      "sha256": "51f6bbeff3cd7796f17ab41cb5aa0efe2cde6aea5eb2a1fbddc7d60bd97b26f2",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219487657) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.0%)\ncon-leche: invalid: type mismatch in definition test [at def test, fold position 11] (--verified) t=0.0s\n"
+      },
+      "sifang": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":72,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      },
+      "xianglu": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":72,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "digit_position_from_left": 2048,
+      "fixture": "试卷/十七段/长数位差/2048.jsonl",
+      "sha256": "51e666b17e91d9e071a33c01f76e0cbc2d01af4276f33b0221d7e1ac1162c44e",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219487658) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.2%)\ncon-leche: invalid: type mismatch in definition test [at def test, fold position 11] (--verified) t=0.0s\n"
+      },
+      "sifang": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":72,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      },
+      "xianglu": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":72,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "digit_position_from_left": 4095,
+      "fixture": "试卷/十七段/长数位差/4095.jsonl",
+      "sha256": "d4305ef3b02013bd6729a57f5ed8779ee0bfdc9889cda52e3d4fd8ecb54bda79",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219488206) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\ncon-leche: invalid: type mismatch in definition test [at def test, fold position 11] (--verified) t=0.0s\n"
+      },
+      "sifang": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":72,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      },
+      "xianglu": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":72,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    }
+  ]
+}

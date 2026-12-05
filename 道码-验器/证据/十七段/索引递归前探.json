@@ -1,0 +1,275 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "source_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "dao_engine_sha256": "485116f40ba18584bb116214655d69ba08b614801b07f5e7bdf0d2f3844fb8dd",
+  "cases": [
+    {
+      "case": "original",
+      "source_groups": [
+        337,
+        640
+      ],
+      "fixture": "试卷/十七段/索引递归前探/original.jsonl",
+      "sha256": "c6d04736ef1306d0f2eb851d91470c128fbed0cf6ed2d76ddd65712e34147d8a",
+      "expression_edit": null,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.6%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"正递归或嵌套字段的递归假设尚待核验\",\"line\":135,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "renamed",
+      "source_groups": [
+        337,
+        640
+      ],
+      "fixture": "试卷/十七段/索引递归前探/renamed.jsonl",
+      "sha256": "76d0217069b9612fb25048e7ed7d8f719d94403cf239588ebbe969e9026099ec",
+      "expression_edit": null,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.6%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"正递归或嵌套字段的递归假设尚待核验\",\"line\":135,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "proof-0-le-1",
+      "source_groups": [
+        337,
+        640
+      ],
+      "fixture": "试卷/十七段/索引递归前探/proof-0-le-1.jsonl",
+      "sha256": "46819c0fbfceee1bae4d2c55806dbd332ab1c21747a7926426a19534c48aa66b",
+      "expression_edit": null,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.5%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"正递归或嵌套字段的递归假设尚待核验\",\"line\":135,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "wrong-1-le-0",
+      "source_groups": [
+        337,
+        640
+      ],
+      "fixture": "试卷/十七段/索引递归前探/wrong-1-le-0.jsonl",
+      "sha256": "06cf3327d113c88f96e0aa7b701d2c12ab162589e78ace4643e23d45c64d7a54",
+      "expression_edit": null,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219479117) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (94.2%)\ncon-leche: invalid: type mismatch in definition leTest [at def leTest, fold position 12] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"正递归或嵌套字段的递归假设尚待核验\",\"line\":135,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "ih-domain",
+      "source_groups": [
+        337,
+        640
+      ],
+      "fixture": "试卷/十七段/索引递归前探/ih-domain.jsonl",
+      "sha256": "ef499c069ec6b44da2ed9c493630378f43d49d5cfcb672ab90802ec0f68248e2",
+      "expression_edit": [
+        458,
+        "forallE",
+        "type",
+        224
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219479131) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.0%)\ncon-leche: invalid: generated recursor: the inductive hypotheses of Nat.le.step's minor premise are not its recursive fields (official: invalid recursor) [at inductive Nat.le, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"正递归或嵌套字段的递归假设尚待核验\",\"line\":133,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "wrong-index",
+      "source_groups": [
+        337,
+        640
+      ],
+      "fixture": "试卷/十七段/索引递归前探/wrong-index.jsonl",
+      "sha256": "46a6ea9ab063804e902b3fa80e49590c312d223bcfe8238485829375d8e41c00",
+      "expression_edit": [
+        478,
+        "app",
+        "arg",
+        1
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219479146) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (94.2%)\ncon-leche: invalid: application type mismatch [at inductive Nat.le, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"正递归或嵌套字段的递归假设尚待核验\",\"line\":135,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "wrong-proof",
+      "source_groups": [
+        337,
+        640
+      ],
+      "fixture": "试卷/十七段/索引递归前探/wrong-proof.jsonl",
+      "sha256": "b5ddf47e924014fa21f40299888defdd9aea47ab90daa64ba7addfa15e40b536",
+      "expression_edit": [
+        479,
+        "app",
+        "arg",
+        2
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219479157) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (94.0%)\ncon-leche: invalid: application type mismatch [at inductive Nat.le, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"正递归或嵌套字段的递归假设尚待核验\",\"line\":135,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "no-recursion",
+      "source_groups": [
+        337,
+        640
+      ],
+      "fixture": "试卷/十七段/索引递归前探/no-recursion.jsonl",
+      "sha256": "c3329efbc1c81a700856edce467f8c802829a4e28ecf48343dde458ec0a82793",
+      "expression_edit": [
+        480,
+        "app",
+        "arg",
+        1
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219479170) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.2%)\ncon-leche: invalid: application type mismatch [at inductive Nat.le, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"正递归或嵌套字段的递归假设尚待核验\",\"line\":128,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "step-index",
+      "source_groups": [
+        337,
+        640
+      ],
+      "fixture": "试卷/十七段/索引递归前探/step-index.jsonl",
+      "sha256": "1d7b3bfe7e492656864931537121e84e2d9c5ba390fe07bb2e4c284345a4d3c1",
+      "expression_edit": [
+        441,
+        "forallE",
+        "body",
+        438
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219479181) panicked at src/inductive.rs:933:9:\nassertion failed: self.is_valid_ind_app(st, parent_ind_name, ctor_type_cursor)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.1%)\ncon-leche: invalid: application type mismatch [at inductive Nat.le, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"正递归或嵌套字段的递归假设尚待核验\",\"line\":133,\"checked\":4,\"fragment\":\"natural-literal-v17\"}\n",
+        "stderr": ""
+      }
+    }
+  ]
+}

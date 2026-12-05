@@ -1,0 +1,415 @@
+{
+  "extends": "试卷/十六段/清单.json",
+  "cases": [
+    {
+      "name": "rec-prefix-407",
+      "fixture": "试卷/十六段/导出/rec-prefix-407.jsonl",
+      "sha256": "dcb98ec06d805b8fb4a0e7fdb3398b9dd806c46ff65d8ede23b64d2a086e1302",
+      "expected": "accepted",
+      "checked": 29,
+      "line": 395,
+      "purpose": "前缀末尾的 0 字面量尚未组成下一项声明",
+      "stream_line": 407
+    },
+    {
+      "name": "rec-table-385",
+      "fixture": "试卷/十六段/导出/rec-table-385.jsonl",
+      "sha256": "5d8dc11270895fd60d6ffa88648a30906532310c0aca54e9ac72c09cee7504eb",
+      "expected": "incomplete",
+      "checked": 4,
+      "line": 400,
+      "purpose": "文件表达式表上限384，逐行上限1024",
+      "stream_status": "accepted"
+    },
+    {
+      "name": "atomic-29",
+      "fixture": "试卷/十一段/导出/atomic-29.jsonl",
+      "sha256": "81586ea462f1eb48e57988a7f66c575e80b048155426e6c4399c2899110dcdeb",
+      "expected": "accepted",
+      "checked": 33,
+      "line": 99,
+      "purpose": "64项环境容纳29个定义再整组装入4项"
+    },
+    {
+      "name": "nat-prefix-420",
+      "fixture": "试卷/十六段/数面前探/prefix-420.jsonl",
+      "sha256": "66dce883ee5747a4ea3bd1db41ad2a4873d551687e1ea019f11411e55b868b3e",
+      "expected": "accepted",
+      "checked": 30,
+      "line": 420,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-zero",
+      "fixture": "试卷/十六段/数面前探/zero.jsonl",
+      "sha256": "b3dee654586611c57b1486af929aaffc2bfe8cbf45e411c875c35cc75efd0382",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 55,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-one",
+      "fixture": "试卷/十六段/数面前探/one.jsonl",
+      "sha256": "d657ab8963ae78d2a68d0ed09f3a925b761438afee078aaf47e21ea1bc11c896",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 55,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-wide",
+      "fixture": "试卷/十六段/数面前探/wide.jsonl",
+      "sha256": "0e0552e17e8880949a07548489f479f8045028fe83998718b5226512f58e8737",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 55,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-wrong-type",
+      "fixture": "试卷/十六段/数面前探/wrong-type.jsonl",
+      "sha256": "a7b8f536754117f06de08fd75873babcd612f02b7ce6bd1f962a2b69f5366eac",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 55,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-without-family",
+      "fixture": "试卷/十六段/数面前探/without-family.jsonl",
+      "sha256": "fecd90692c6c2955097b1a59a590a82983f923dd06c7f4ea7387cec5ce9631ee",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 10,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-leading-zero",
+      "fixture": "试卷/十六段/数面前探/leading-zero.jsonl",
+      "sha256": "6f8e31898f68e591e84055be114eee8cf42b1c8b6f1d8242d8fc248fedc4c770",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 55,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-one-as-succ",
+      "fixture": "试卷/十六段/数面前探/one-as-succ.jsonl",
+      "sha256": "ff82a91889f08313e3065973ee97c1a6193d0ccd4032f2714701060fef02b5d3",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 64,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-two-not-one",
+      "fixture": "试卷/十六段/数面前探/two-not-one.jsonl",
+      "sha256": "ecb26534312d34923a32d62b45130ffcd716fd8084962914d694525d005ea642",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 65,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-wide-equal",
+      "fixture": "试卷/十六段/数面前探/wide-equal.jsonl",
+      "sha256": "dd7a83ddadb63f01d5a271a4868f172e70d70ee48d4cd61b4d4afbcc3bae3ef8",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 63,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-wide-adjacent",
+      "fixture": "试卷/十六段/数面前探/wide-adjacent.jsonl",
+      "sha256": "1c29f0b3b19c60243be1ce8d8ba015d3d6695f96b873cb391b358d23767117a9",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 64,
+      "purpose": "十六段预先冻结的十进字面、类型或后继转换题"
+    },
+    {
+      "name": "nat-prefix-454",
+      "fixture": "试卷/十七段/导出/nat-prefix-454.jsonl",
+      "sha256": "1a13e1e9f55d2627dbda2ec5444263cda81ff29c4bd589a3569c27c7e7bcffd3",
+      "expected": "accepted",
+      "checked": 33,
+      "line": 454,
+      "purpose": "完整正文逐字节前缀；长前缀由逐行入口核到该行"
+    },
+    {
+      "name": "nat-prefix-511",
+      "fixture": "试卷/十七段/导出/nat-prefix-511.jsonl",
+      "sha256": "560e9b9cb0332f1409ba4cb1cb048e9bf04e2472389a22784b61206344d1a7d4",
+      "expected": "accepted",
+      "checked": 37,
+      "line": 511,
+      "purpose": "完整正文逐字节前缀；长前缀由逐行入口核到该行"
+    },
+    {
+      "name": "nat-prefix-572",
+      "fixture": "试卷/十七段/导出/nat-prefix-572.jsonl",
+      "sha256": "98d1bf2c04ea322a904d241cb30f20dc95c712f2313787d83cf44a61fcf70e09",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "完整正文逐字节前缀；长前缀由逐行入口核到该行",
+      "stream_status": "accepted",
+      "stream_line": 572,
+      "stream_checked": 44
+    },
+    {
+      "name": "nat-prefix-640",
+      "fixture": "试卷/十七段/导出/nat-prefix-640.jsonl",
+      "sha256": "d53ce0c2512f7647374944b9160ac335965151078bb119ba1e159da1aebb8e86",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "完整正文逐字节前缀；长前缀由逐行入口核到该行",
+      "stream_status": "unsupported",
+      "stream_line": 640,
+      "stream_checked": 44
+    },
+    {
+      "name": "nat-input-empty",
+      "fixture": "试卷/十七段/导出/nat-input-empty.jsonl",
+      "sha256": "be542c04bcf2a9536b173cdea67b52ed8ef59dea447265c52c1c018e17de8605",
+      "expected": "input-error",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-input-sign",
+      "fixture": "试卷/十七段/导出/nat-input-sign.jsonl",
+      "sha256": "df1c50dad01878ce26bd03a5703f2c62a13a53206427db3c72a245ef97f72f70",
+      "expected": "input-error",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-input-minus",
+      "fixture": "试卷/十七段/导出/nat-input-minus.jsonl",
+      "sha256": "78623d622162053cf2dfde73f5c0d8f0301a7abb7cd8708e2df0926e18c68e7f",
+      "expected": "input-error",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-input-fullwidth",
+      "fixture": "试卷/十七段/导出/nat-input-fullwidth.jsonl",
+      "sha256": "76f9345b0f36e429ed6083e27ee3cbc729524dad843a23a15f087e781e05d334",
+      "expected": "input-error",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-input-fraction",
+      "fixture": "试卷/十七段/导出/nat-input-fraction.jsonl",
+      "sha256": "aa19af99c9c6ba39d7d908a50d056116547d885f72effef430a68406d6929618",
+      "expected": "input-error",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-input-gap",
+      "fixture": "试卷/十七段/导出/nat-input-gap.jsonl",
+      "sha256": "502e4a50a91c59543d142191707f614e244273b51b6de659b846ed2e6271780f",
+      "expected": "input-error",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-input-json-number",
+      "fixture": "试卷/十七段/导出/nat-input-json-number.jsonl",
+      "sha256": "0ecffda851d73877ff67052159c32f53476ab039fb159ab149c9c6f564eaab62",
+      "expected": "input-error",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-input-bool",
+      "fixture": "试卷/十七段/导出/nat-input-bool.jsonl",
+      "sha256": "c08802860954bf3c132cfac328c49f5590566b97c4d15d5750505fd2fc74e8e7",
+      "expected": "input-error",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-input-underscore",
+      "fixture": "试卷/十七段/导出/nat-input-underscore.jsonl",
+      "sha256": "d8ea5a3efb53b2375a79f280b55a07a2b0a2dbd6021175a06a750f8dc92c3e8b",
+      "expected": "input-error",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-input-4097",
+      "fixture": "试卷/十七段/导出/nat-input-4097.jsonl",
+      "sha256": "5ef3009bc465926cdc212f20784346bb0b630cc9a5fce1c152e381f138856896",
+      "expected": "incomplete",
+      "checked": 4,
+      "line": 52,
+      "purpose": "十进字面输入边界"
+    },
+    {
+      "name": "nat-needs-family",
+      "fixture": "试卷/十七段/导出/nat-needs-family.jsonl",
+      "sha256": "60179c48a9531e5701f61bed5c8458b2e12ee5af8742fddf1afe1bf1203a68a2",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 5,
+      "purpose": "使用字面量时环境尚未登记 Nat"
+    },
+    {
+      "name": "nat-calc-add2-3",
+      "fixture": "试卷/十七段/导出/nat-calc-add2-3.jsonl",
+      "sha256": "a8aa12fb3d51366efc014a76def0bf1a9d3746629055665de0236507d1c151db",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 74,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-calc-add2-3-wrong",
+      "fixture": "试卷/十七段/导出/nat-calc-add2-3-wrong.jsonl",
+      "sha256": "ae4c0db2aae6b5d3a874c6494ce39964d49ccbf58478557666e0d2963057a672",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 74,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-calc-base",
+      "fixture": "试卷/十七段/导出/nat-calc-base.jsonl",
+      "sha256": "8ebd45b45126b6400f039bdaa8405e940cbb0b796c7ef6eefe66b8d73c423091",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 73,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-calc-ih",
+      "fixture": "试卷/十七段/导出/nat-calc-ih.jsonl",
+      "sha256": "1d3310868b76ab5f3f7f0197db107d541633fa50d95ba17c1bdbcc570b8aa1bf",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 72,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-calc-pred-zero",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-zero.jsonl",
+      "sha256": "a5b30b4e739d707319e11fa4bf3de8507fd7f9e194ba103de5ef083be0975570",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 71,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-calc-pred-one",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-one.jsonl",
+      "sha256": "53c5c2fc548679e73818f7361e2bf100335853bb577223d8e2ded156d81b245a",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 72,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-calc-pred-power",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-power.jsonl",
+      "sha256": "4ba585e848001dbded3b441f7ebe0f358045f7003f22a3e10b422d54e75fcb75",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 72,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-calc-pred-interior",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-interior.jsonl",
+      "sha256": "9b41dedf7cb272991934d656971cbee75f2bd6f3188826358c4f41ce9178417f",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 72,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-calc-pred-wide-wrong",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-wide-wrong.jsonl",
+      "sha256": "dabc23a6f7f44cbd8f6f6ac2f603e94889b07e54b048dc333591827448520529",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 72,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-calc-pred-4096",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-4096.jsonl",
+      "sha256": "6852213e3fb08f170d6bd7913cf660fcd563f0589a2102acecd9041763472fd3",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 72,
+      "purpose": "通过任意 Nat 谓词的见证检查递归求值和期望自然数的定义相等"
+    },
+    {
+      "name": "nat-zero-ctor",
+      "fixture": "试卷/十七段/导出/nat-zero-ctor.jsonl",
+      "sha256": "6116db368fdf539ea9c5e472eba8da5f367cc52963bab34116bbd464b468fd07",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 63,
+      "purpose": "全零文本规范化后等于构造子零"
+    },
+    {
+      "name": "nat-atomic-60",
+      "fixture": "试卷/十七段/导出/nat-atomic-60.jsonl",
+      "sha256": "ac4e627ee4c556014f58550acb57df0a618a61cc5dec3095c4558beaef564273",
+      "expected": "accepted",
+      "checked": 64,
+      "line": 161,
+      "purpose": "四成员归纳组在64项环境边界上整体登记或停下"
+    },
+    {
+      "name": "nat-atomic-61",
+      "fixture": "试卷/十七段/导出/nat-atomic-61.jsonl",
+      "sha256": "ec996199ee28aff48b81e12d54c9396d81b0934e23e9ee465f037b76501e3d2e",
+      "expected": "incomplete",
+      "checked": 61,
+      "line": 163,
+      "purpose": "四成员归纳组在64项环境边界上整体登记或停下"
+    },
+    {
+      "name": "nat-stream-table-1024",
+      "fixture": "试卷/十七段/导出/nat-stream-table-1024.jsonl",
+      "sha256": "5451cfce35e98c35af2afd6985c42f04d61b9341ca147decd698cff87cbfecee",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "逐行表达式表的两侧，批量文件先遇到行数上限",
+      "stream_status": "accepted",
+      "stream_line": 1039,
+      "stream_checked": 4
+    },
+    {
+      "name": "nat-stream-table-1025",
+      "fixture": "试卷/十七段/导出/nat-stream-table-1025.jsonl",
+      "sha256": "847bd93a3eb3cb3cc90298e26954035d2503ce3e8959429d1c7e247b740cf442",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "逐行表达式表的两侧，批量文件先遇到行数上限",
+      "stream_status": "incomplete",
+      "stream_line": 1040,
+      "stream_checked": 4
+    }
+  ]
+}

@@ -60,12 +60,13 @@ def main():
     names.update({"hadd-258", "hadd-265", "baseline-upstream-proj-from-prop"})
     names.update(c["name"] for c in cases if c["name"].startswith(("tree-", "rec-")))
     names.update({"nat-first", "expression-count-limit"})
+    names.update(c["name"] for c in cases if c["name"].startswith("nat-"))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
             raw = (ROOT/case['fixture']).read_bytes()
             assert hashlib.sha256(raw).hexdigest() == case['sha256']
-            tests.append((case['name'], raw, case['expected'], case['line'], case.get('stream_checked', case['checked'])))
+            tests.append((case['name'], raw, case.get('stream_status', case['expected']), case.get('stream_line', case['line']), case.get('stream_checked', case['checked'])))
     rows = []
     def check(name, data, result, expected):
         report = json.loads(result.stdout)

@@ -33,7 +33,9 @@ def main():
     parser.add_argument("--con-leche", type=Path, required=True)
     parser.add_argument("--manifest", type=Path, default=现役清单())
     parser.add_argument("--output", type=Path, required=True, help="写入一个新目录")
+    parser.add_argument("--nat-extension", action="store_true", help="启用 nanoda 自然数字面量，其余冻结配置不变")
     args = parser.parse_args()
+    rust_policy = dict(RUST_POLICY, nat_extension=args.nat_extension)
     if args.output.exists():
         parser.error("输出目录已存在")
     receipt = json.loads(args.receipt.read_text())
@@ -65,7 +67,7 @@ def main():
             fixture = (ROOT / case["fixture"]).resolve(strict=True)
             if digest(fixture) != case["sha256"]:
                 parser.error("输入签不合：" + case["name"])
-            cfg.write_text(json.dumps(dict(RUST_POLICY, export_file_path=str(fixture))))
+            cfg.write_text(json.dumps(dict(rust_policy, export_file_path=str(fixture))))
             sets[status].append(dict(name=case["name"], fixture=case["fixture"],
                                      input_sha256=case["sha256"], dao_checked=row["result"]["checked"],
                                      nanoda=capture([rust, cfg], fixture, tmp),
@@ -73,7 +75,7 @@ def main():
     args.output.mkdir(parents=True, exist_ok=False)
     for status, filename in [("accepted", "接受题全量对拍.json"), ("invalid", "无效题全量对拍.json")]:
         records = sets[status]
-        output = dict(binaries=binaries, config=RUST_POLICY, lean_args=lean_args,
+        output = dict(binaries=binaries, config=rust_policy, lean_args=lean_args,
                       manifest_sha256=digest(manifest), dao_backend=receipt["backend"],
                       dao_engine_sha256=receipt["engine_sha256"], selected_status=status,
                       total_input_cases=len(cases), cases=records)

@@ -1,0 +1,50 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "sources": {
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/小核.dao": "558aeb8f72f4c95d1215cf8ffec3863be38a970fbddeda2e0fba834983baeaba",
+    "源码/核验/无字段递归器.dao": "252f422226708776ef5df0c187e9a9ab5b4a30c86ce30ddd0a9b1ac77b60bc16",
+    "源码/核验导出.dao": "889ae2fcbae3af3d9e367073ead3706a0b98ccbd8415e5db26f2794854abcfb8",
+    "源码/表示/导出.dao": "d569a5c10b74b77ee73fcadcce8af6875c0e07140b623edaab60f4faa9c404be",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "measurement": "完整文件逐行读入。两条执行链各测一次；喂入数含缓冲预读，判定以 report 为准。",
+  "runs": [
+    {
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 11.189,
+      "checker_peak_rss_bytes": 38961152,
+      "feeder_bytes_read": 249076,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "正递归或嵌套字段的递归假设尚待核验",
+        "line": 640,
+        "checked": 44,
+        "fragment": "natural-literal-v17"
+      },
+      "stdout_sha256": "412ad1d33be23fc6576cdef2d9b4362b039c7d9302385471ce561bf69062fd96"
+    },
+    {
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.221,
+      "checker_peak_rss_bytes": 24969216,
+      "feeder_bytes_read": 124851,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "正递归或嵌套字段的递归假设尚待核验",
+        "line": 640,
+        "checked": 44,
+        "fragment": "natural-literal-v17"
+      },
+      "stdout_sha256": "412ad1d33be23fc6576cdef2d9b4362b039c7d9302385471ce561bf69062fd96"
+    }
+  ]
+}
