@@ -1,0 +1,284 @@
+{
+  "extends": "试卷/十七段/清单.json",
+  "cases": [
+    {
+      "name": "index-ih-domain",
+      "fixture": "试卷/十七段/索引递归前探/ih-domain.jsonl",
+      "sha256": "ef499c069ec6b44da2ed9c493630378f43d49d5cfcb672ab90802ec0f68248e2",
+      "expected": "unsupported",
+      "checked": 4,
+      "line": 133,
+      "purpose": "冻结的索引递归族与见证变体"
+    },
+    {
+      "name": "index-no-recursion",
+      "fixture": "试卷/十七段/索引递归前探/no-recursion.jsonl",
+      "sha256": "c3329efbc1c81a700856edce467f8c802829a4e28ecf48343dde458ec0a82793",
+      "expected": "unsupported",
+      "checked": 4,
+      "line": 128,
+      "purpose": "冻结的索引递归族与见证变体"
+    },
+    {
+      "name": "index-original",
+      "fixture": "试卷/十七段/索引递归前探/original.jsonl",
+      "sha256": "c6d04736ef1306d0f2eb851d91470c128fbed0cf6ed2d76ddd65712e34147d8a",
+      "expected": "accepted",
+      "checked": 8,
+      "line": 135,
+      "purpose": "冻结的索引递归族与见证变体"
+    },
+    {
+      "name": "index-proof-0-le-1",
+      "fixture": "试卷/十七段/索引递归前探/proof-0-le-1.jsonl",
+      "sha256": "46819c0fbfceee1bae4d2c55806dbd332ab1c21747a7926426a19534c48aa66b",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 144,
+      "purpose": "冻结的索引递归族与见证变体"
+    },
+    {
+      "name": "index-renamed",
+      "fixture": "试卷/十七段/索引递归前探/renamed.jsonl",
+      "sha256": "76d0217069b9612fb25048e7ed7d8f719d94403cf239588ebbe969e9026099ec",
+      "expected": "accepted",
+      "checked": 8,
+      "line": 135,
+      "purpose": "冻结的索引递归族与见证变体"
+    },
+    {
+      "name": "index-step-index",
+      "fixture": "试卷/十七段/索引递归前探/step-index.jsonl",
+      "sha256": "1d7b3bfe7e492656864931537121e84e2d9c5ba390fe07bb2e4c284345a4d3c1",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 133,
+      "purpose": "冻结的索引递归族与见证变体"
+    },
+    {
+      "name": "index-wrong-1-le-0",
+      "fixture": "试卷/十七段/索引递归前探/wrong-1-le-0.jsonl",
+      "sha256": "06cf3327d113c88f96e0aa7b701d2c12ab162589e78ace4643e23d45c64d7a54",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 144,
+      "purpose": "冻结的索引递归族与见证变体"
+    },
+    {
+      "name": "index-wrong-index",
+      "fixture": "试卷/十七段/索引递归前探/wrong-index.jsonl",
+      "sha256": "46a6ea9ab063804e902b3fa80e49590c312d223bcfe8238485829375d8e41c00",
+      "expected": "unsupported",
+      "checked": 4,
+      "line": 135,
+      "purpose": "冻结的索引递归族与见证变体"
+    },
+    {
+      "name": "index-wrong-proof",
+      "fixture": "试卷/十七段/索引递归前探/wrong-proof.jsonl",
+      "sha256": "b5ddf47e924014fa21f40299888defdd9aea47ab90daa64ba7addfa15e40b536",
+      "expected": "unsupported",
+      "checked": 4,
+      "line": 135,
+      "purpose": "冻结的索引递归族与见证变体"
+    },
+    {
+      "name": "distance-one",
+      "fixture": "试卷/十八段/导出/one.jsonl",
+      "sha256": "6d6f5ce6b38251d86913295dfddc7a22f99ce884cc6f0bdfeb94e92c6c5a414f",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 165,
+      "purpose": "递归到多态结果层，借任意 Nat 谓词辨别分支计算出的数"
+    },
+    {
+      "name": "distance-two-predecessor-wrong",
+      "fixture": "试卷/十八段/导出/two-predecessor-wrong.jsonl",
+      "sha256": "5b2b6fb1708d8b7bcf8fffadafbaafcb5a90f40a52e112982f0f7618063259b6",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 167,
+      "purpose": "递归到多态结果层，借任意 Nat 谓词辨别分支计算出的数"
+    },
+    {
+      "name": "distance-two-predecessor",
+      "fixture": "试卷/十八段/导出/two-predecessor.jsonl",
+      "sha256": "262fa9c15555e8d12f77fdb84abfca621e9cf3451b9d51192a2cbfd04fd9079f",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 167,
+      "purpose": "递归到多态结果层，借任意 Nat 谓词辨别分支计算出的数"
+    },
+    {
+      "name": "distance-two-wrong",
+      "fixture": "试卷/十八段/导出/two-wrong.jsonl",
+      "sha256": "0992f5ab4927c749152582f048bd02f7b677f2584f4f87d06504c3527ed344e0",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 169,
+      "purpose": "递归到多态结果层，借任意 Nat 谓词辨别分支计算出的数"
+    },
+    {
+      "name": "distance-two",
+      "fixture": "试卷/十八段/导出/two.jsonl",
+      "sha256": "178784b0707d41cb9db78d543f4c9e8ca43d329d6757325e63d52a0123d2bdcb",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 168,
+      "purpose": "递归到多态结果层，借任意 Nat 谓词辨别分支计算出的数"
+    },
+    {
+      "name": "distance-zero",
+      "fixture": "试卷/十八段/导出/zero.jsonl",
+      "sha256": "c7dc0f8e68ee7ed5f64b1d4a66f21b8ff0fd5924ea324c607b3e48ad1ecaa0af",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 161,
+      "purpose": "递归到多态结果层，借任意 Nat 谓词辨别分支计算出的数"
+    },
+    {
+      "name": "twins-left-wrong",
+      "fixture": "试卷/十八段/导出/twins-left-wrong.jsonl",
+      "sha256": "c36f101cc9d2927f42517c64397bcfab0e3c75abaac67cf54a5b15f64b57c8f9",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 186,
+      "purpose": "双索引、两递归字段；前后两份归纳结果及索引次序分开对照"
+    },
+    {
+      "name": "twins-left",
+      "fixture": "试卷/十八段/导出/twins-left.jsonl",
+      "sha256": "c3d72028a5d850371040050396fbaa4073e2d5cce2efbfb13518f86c615d2689",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 186,
+      "purpose": "双索引、两递归字段；前后两份归纳结果及索引次序分开对照"
+    },
+    {
+      "name": "twins-right-wrong",
+      "fixture": "试卷/十八段/导出/twins-right-wrong.jsonl",
+      "sha256": "6d7f6e1bc2469e0bbfb002d40ec48e4cc4c32c3ac72b9e479501cf89724dd338",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 184,
+      "purpose": "双索引、两递归字段；前后两份归纳结果及索引次序分开对照"
+    },
+    {
+      "name": "twins-right",
+      "fixture": "试卷/十八段/导出/twins-right.jsonl",
+      "sha256": "d6a73298ce5e33d6aff72215be802c2feb73d235907150ef5cd855fc540dff32",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 184,
+      "purpose": "双索引、两递归字段；前后两份归纳结果及索引次序分开对照"
+    },
+    {
+      "name": "twins-swapped-field",
+      "fixture": "试卷/十八段/导出/twins-swapped-field.jsonl",
+      "sha256": "767da5c9dd602b18aa387dee648329e013bbe4413ca8b88cff13d2dffb664207",
+      "expected": "unsupported",
+      "checked": 4,
+      "line": 147,
+      "purpose": "双索引、两递归字段；前后两份归纳结果及索引次序分开对照"
+    },
+    {
+      "name": "twins-swapped-index",
+      "fixture": "试卷/十八段/导出/twins-swapped-index.jsonl",
+      "sha256": "de9689cb60f9b3871e6ca1804a06da66fe9e878d84b70e9c1c84f68ee9e18e90",
+      "expected": "unsupported",
+      "checked": 4,
+      "line": 145,
+      "purpose": "双索引、两递归字段；前后两份归纳结果及索引次序分开对照"
+    },
+    {
+      "name": "index-field-index-type",
+      "fixture": "试卷/十八段/导出/index-type.jsonl",
+      "sha256": "01adedda1348f142a0e866e32edd13bbf34364511cfcca9512b3ac33f78f3251",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 135,
+      "purpose": "递归字段的索引误放类型，或共享参数误取前场"
+    },
+    {
+      "name": "index-field-shared",
+      "fixture": "试卷/十八段/导出/shared.jsonl",
+      "sha256": "034be34fbdbd7e576ceb1cde85699873f7f6e18a559226357a5e05d2128370ba",
+      "expected": "unsupported",
+      "checked": 4,
+      "line": 135,
+      "purpose": "递归字段的索引误放类型，或共享参数误取前场"
+    },
+    {
+      "name": "index-atomic-124",
+      "fixture": "试卷/十八段/导出/atomic-124.jsonl",
+      "sha256": "bf44b34b2c28244b59b7ab5267cbb0d954396c691d448d95714329701c7cf515",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 170,
+      "purpose": "逐行入口以四成员归纳组跨越128项容量边界",
+      "stream_status": "accepted",
+      "stream_line": 289,
+      "stream_checked": 128
+    },
+    {
+      "name": "index-atomic-125",
+      "fixture": "试卷/十八段/导出/atomic-125.jsonl",
+      "sha256": "6632cd2b5249b3db97baa5069244e8867a184a58d04058759a1ab61a87771fe0",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 170,
+      "purpose": "逐行入口以四成员归纳组跨越128项容量边界",
+      "stream_status": "incomplete",
+      "stream_line": 291,
+      "stream_checked": 125
+    },
+    {
+      "name": "nat-prefix-640",
+      "fixture": "试卷/十七段/导出/nat-prefix-640.jsonl",
+      "sha256": "d53ce0c2512f7647374944b9160ac335965151078bb119ba1e159da1aebb8e86",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "完整正文逐字节前缀；长前缀由逐行入口核到该行",
+      "stream_status": "accepted",
+      "stream_line": 640,
+      "stream_checked": 48
+    },
+    {
+      "name": "nat-atomic-61",
+      "fixture": "试卷/十七段/导出/nat-atomic-61.jsonl",
+      "sha256": "ec996199ee28aff48b81e12d54c9396d81b0934e23e9ee465f037b76501e3d2e",
+      "expected": "incomplete",
+      "checked": 61,
+      "line": 163,
+      "purpose": "四成员归纳组在64项环境边界上整体登记或停下",
+      "stream_status": "accepted",
+      "stream_checked": 65,
+      "stream_line": 163
+    },
+    {
+      "name": "index-body-853",
+      "fixture": "试卷/十八段/导出/body-853.jsonl",
+      "sha256": "16534f96d61ff727b585b8b4cdc004129b6f25a456bd88a10397dd4a014014fe",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "正文逐字节前缀；分别复跑越过旧资源限和遇到符号 imax 的位置",
+      "stream_status": "accepted",
+      "stream_line": 853,
+      "stream_checked": 65
+    },
+    {
+      "name": "index-body-1009",
+      "fixture": "试卷/十八段/导出/body-1009.jsonl",
+      "sha256": "4144ba997364bb72adffc87ecbe73e004d584a9ad889c2a8e6a8f690a6958a3c",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "正文逐字节前缀；分别复跑越过旧资源限和遇到符号 imax 的位置",
+      "stream_status": "unsupported",
+      "stream_line": 1009,
+      "stream_checked": 74
+    }
+  ]
+}

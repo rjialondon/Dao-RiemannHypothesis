@@ -1,0 +1,123 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "case": "symbolic",
+      "fixture": "试卷/十八段/条件层前探/symbolic.jsonl",
+      "sha256": "094594a680c8a6a0a1eb7389d69e01ec52dc3169fa529b745002a05bc9fcdaa2",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"Π需要尚未支持的符号imax\",\"line\":21,\"checked\":0,\"fragment\":\"indexed-recursion-v18\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "prop",
+      "fixture": "试卷/十八段/条件层前探/prop.jsonl",
+      "sha256": "f93bc27df6efe28172400d727a9d59b9a59c4cc2d7919da43c41035dbcb0b0e9",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":21,\"checked\":1,\"fragment\":\"indexed-recursion-v18\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "positive",
+      "fixture": "试卷/十八段/条件层前探/positive.jsonl",
+      "sha256": "b23a5adcd75a3b0f3a30c8d5d24e85fe0dab0b597c86516942a606201d23d000",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":21,\"checked\":1,\"fragment\":\"indexed-recursion-v18\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "wrong-prop",
+      "fixture": "试卷/十八段/条件层前探/wrong-prop.jsonl",
+      "sha256": "c01f728c2d835c498a1319caeed2cc9e48313cc753d4ecd4d742ff6c4c5b6026",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219505150) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.2%)\ncon-leche: invalid: type mismatch in definition arrowId [at def arrowId, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":19,\"checked\":0,\"fragment\":\"indexed-recursion-v18\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "wrong-positive",
+      "fixture": "试卷/十八段/条件层前探/wrong-positive.jsonl",
+      "sha256": "3375e5a0f89de68193d7841e542261d785ea4cedcb6987bd68a1b2824e750cad",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219505161) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.1%)\ncon-leche: invalid: type mismatch in definition arrowId [at def arrowId, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":19,\"checked\":0,\"fragment\":\"indexed-recursion-v18\"}\n",
+        "stderr": ""
+      }
+    }
+  ]
+}

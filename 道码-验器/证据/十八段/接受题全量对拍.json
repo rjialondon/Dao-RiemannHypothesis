@@ -1,0 +1,3036 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "manifest_sha256": "a1683fbdc47a03fb5036be04dd1414712c87ae38ba5a13f450e887b419865007",
+  "dao_backend": "sifang-compiled",
+  "dao_engine_sha256": "0c269e8a6135f46a87f3e5b1adfb1470156fd720ae34645951a0bbcd7cc117b0",
+  "selected_status": "accepted",
+  "total_input_cases": 548,
+  "cases": [
+    {
+      "name": "01-frozen-identity-good",
+      "fixture": "试卷/首段/导出/fixtures/01-frozen-identity-good.jsonl",
+      "input_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    {
+      "name": "03-中文改名恒等",
+      "fixture": "试卷/首段/导出/fixtures/03-中文改名恒等.jsonl",
+      "input_sha256": "4992ab5cd9d95d51a206f03790e13e018d0617d3aa39fcd46b1d79c5cd3799b9",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "04-whitespace-key-order",
+      "fixture": "试卷/首段/导出/fixtures/04-whitespace-key-order.jsonl",
+      "input_sha256": "a32e66f8d671cf668b9015124ca91abda723558d8a999a0d7efce956a5debe05",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "05-shadowed-binder-names",
+      "fixture": "试卷/首段/导出/fixtures/05-shadowed-binder-names.jsonl",
+      "input_sha256": "46b01b5e0d0c9f301b16bd13a365de2c5aafbbb0d0a47defa56edd74e4e97477",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "name": "06-two-hypotheses-outer",
+      "fixture": "试卷/首段/导出/fixtures/06-two-hypotheses-outer.jsonl",
+      "input_sha256": "7a814239968591e79b8d9a37a6f1fff218aa89259ba9bcd9e21e07590dd73946",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.0%)\n"
+      }
+    },
+    {
+      "name": "07-two-hypotheses-inner",
+      "fixture": "试卷/首段/导出/fixtures/07-two-hypotheses-inner.jsonl",
+      "input_sha256": "2b347e88df6e78df0d2bd0641b92f7eb576b45a5244489f0b1542076525b150d",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.7%)\n"
+      }
+    },
+    {
+      "name": "09-three-hypotheses-outer",
+      "fixture": "试卷/首段/导出/fixtures/09-three-hypotheses-outer.jsonl",
+      "input_sha256": "c77cb28fd4d781f379e2a21b7a91bb996d08d0bb7be98774d6ba400938d448a2",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.0%)\n"
+      }
+    },
+    {
+      "name": "10-three-hypotheses-middle",
+      "fixture": "试卷/首段/导出/fixtures/10-three-hypotheses-middle.jsonl",
+      "input_sha256": "fb3c696a513af4f9694891d07c3c216b715bf447bd853b343b7a7ced3c7529e8",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.6%)\n"
+      }
+    },
+    {
+      "name": "11-three-hypotheses-inner",
+      "fixture": "试卷/首段/导出/fixtures/11-three-hypotheses-inner.jsonl",
+      "input_sha256": "464f038230a8d6fbd13416e97918c954058f1224388fd0cc7e727b2c127570cd",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\n"
+      }
+    },
+    {
+      "name": "13-mixed-propositions-return-p",
+      "fixture": "试卷/首段/导出/fixtures/13-mixed-propositions-return-p.jsonl",
+      "input_sha256": "16d5e8d29fdd8eea9c4f0f9be0a8bd4100541446e5dbe52264234a18a74e8cf4",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.0%)\n"
+      }
+    },
+    {
+      "name": "14-mixed-propositions-return-q",
+      "fixture": "试卷/首段/导出/fixtures/14-mixed-propositions-return-q.jsonl",
+      "input_sha256": "e8d728b5b9c128b8a4464026e07d47b9f97703f485fff3a7e34ec772d1a114c2",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.1%)\n"
+      }
+    },
+    {
+      "name": "19-two-declarations-valid",
+      "fixture": "试卷/首段/导出/fixtures/19-two-declarations-valid.jsonl",
+      "input_sha256": "7e6ae8cf61cc7bd313a64edaad6389dd6eed77ea66ec781c6a3c4eec876b4dfc",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.2%)\n"
+      }
+    },
+    {
+      "name": "unknown-binder-info",
+      "fixture": "试卷/首段/边界/unknown-binder-info.jsonl",
+      "input_sha256": "1d88704bd9f59fedb739e0dfe93ecb857c11520f0647cd02aaeffa2c8e0fb636",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.9%)\n"
+      }
+    },
+    {
+      "name": "unsupported-level-record",
+      "fixture": "试卷/首段/边界/unsupported-level-record.jsonl",
+      "input_sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "baseline-upstream-punit-prefix",
+      "fixture": "../验器-原/baseline/fixtures/upstream-punit-prefix.jsonl",
+      "input_sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "v2-01-app-local-identity",
+      "fixture": "试卷/二段/导出/01-app-local-identity.jsonl",
+      "input_sha256": "d042c2f0e80d244db3520cd25aeee5bb84223b635321d70c729618ac82aaba16",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.0%)\n"
+      }
+    },
+    {
+      "name": "v2-02-app-whole-identity",
+      "fixture": "试卷/二段/导出/02-app-whole-identity.jsonl",
+      "input_sha256": "36826f0da81729c968051fe5a8c259f711d9594ae16f967c9c1cfc5063bec624",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.4%)\n"
+      }
+    },
+    {
+      "name": "v2-03-app-two-arguments",
+      "fixture": "试卷/二段/导出/03-app-two-arguments.jsonl",
+      "input_sha256": "91bc44e755876c3100ebfc057d1aa6f3040e5380835deb9b55c4762970c5cfd6",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.2%)\n"
+      }
+    },
+    {
+      "name": "v2-06-beta-avoid-capture",
+      "fixture": "试卷/二段/导出/06-beta-avoid-capture.jsonl",
+      "input_sha256": "7af7f3a1bc70433af97e1b9590b3babe9d649243ca7bddc7e577bcbe51928272",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "v2-08-dependent-application",
+      "fixture": "试卷/二段/导出/08-dependent-application.jsonl",
+      "input_sha256": "f2e40853e41003c83d5f45580b4b0c1a9af59a06d88d740e3d27557c233aceeb",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.6%)\n"
+      }
+    },
+    {
+      "name": "v2-10-function-type-beta",
+      "fixture": "试卷/二段/导出/10-function-type-beta.jsonl",
+      "input_sha256": "befe9877f0ac44a2ed6736c7e418dac77aec3c79e398a5084bd008b8f92470e7",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.4%)\n"
+      }
+    },
+    {
+      "name": "v2-11-theorem-type-beta",
+      "fixture": "试卷/二段/导出/11-theorem-type-beta.jsonl",
+      "input_sha256": "ab25164905079b6f669296a73ff8ee557d69721484d5a21445242078809a510b",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.0%)\n"
+      }
+    },
+    {
+      "name": "v2-12-theorem-type-nested-beta",
+      "fixture": "试卷/二段/导出/12-theorem-type-nested-beta.jsonl",
+      "input_sha256": "cc923e1421473d00b3f4e943d3375051074f74bf66168310bae8858288d4672f",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.3%)\n"
+      }
+    },
+    {
+      "name": "v2-14-let-proof",
+      "fixture": "试卷/二段/导出/14-let-proof.jsonl",
+      "input_sha256": "d52570bbaa211ef4d0618b86d28916831f24a25b3f81768b40df6cd8332c8da9",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "v2-18-let-type-alias",
+      "fixture": "试卷/二段/导出/18-let-type-alias.jsonl",
+      "input_sha256": "2c3c2a43e91bd78c82f633d73c9cb559b088a3bc5e4b10e7020ffc55ecf6a803",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "v2-19-theorem-type-let",
+      "fixture": "试卷/二段/导出/19-theorem-type-let.jsonl",
+      "input_sha256": "76fde99ca04e38a9ea9cfb05bee16741ca77d9f1c557f3245de30a63db690db4",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.0%)\n"
+      }
+    },
+    {
+      "name": "v2-20-let-function-application",
+      "fixture": "试卷/二段/导出/20-let-function-application.jsonl",
+      "input_sha256": "c0c05283653188fc86cb7fd177c240e9e6955ecd98fb00ea7fefa0911c089361",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.6%)\n"
+      }
+    },
+    {
+      "name": "v2-21-let-avoid-capture",
+      "fixture": "试卷/二段/导出/21-let-avoid-capture.jsonl",
+      "input_sha256": "c69ebf6813ba57f6f70461329908673e4df4c189fa9926b64734730a3a949d25",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "v2-22-let-nondep-true-unused",
+      "fixture": "试卷/二段/导出/22-let-nondep-true-unused.jsonl",
+      "input_sha256": "b8db6a1a9b61cea70908e87a671263578ba4905e5700171500bc1a74b6183111",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.2%)\n"
+      }
+    },
+    {
+      "name": "v2-23-let-nested-alias-function",
+      "fixture": "试卷/二段/导出/23-let-nested-alias-function.jsonl",
+      "input_sha256": "178ac0d3d887ddaa8a267ff087233c719f5e39119fe0c70176868981c3474e86",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "name": "v2-24-level-max-equality",
+      "fixture": "试卷/二段/导出/24-level-max-equality.jsonl",
+      "input_sha256": "1993ad56d585a693574a535ca51257a466b7508e7a927621329dbd67771fe8c0",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.1%)\n"
+      }
+    },
+    {
+      "name": "v2-25-level-imax-zero",
+      "fixture": "试卷/二段/导出/25-level-imax-zero.jsonl",
+      "input_sha256": "b569f52fd82ea722b725b74da5d9789844e48514a89b4f52c351a1b3f009f6c5",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.5%)\n"
+      }
+    },
+    {
+      "name": "v2-26-level-imax-positive",
+      "fixture": "试卷/二段/导出/26-level-imax-positive.jsonl",
+      "input_sha256": "e9b025a60c015ea78d3ed83378bfe72c497e3d51ccbc826445fef013a117c0b4",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.6%)\n"
+      }
+    },
+    {
+      "name": "v2-30-two-declarations-good",
+      "fixture": "试卷/二段/导出/30-two-declarations-good.jsonl",
+      "input_sha256": "5ad2a34dcd964f3f3d8ef2d2b2daa7cc448ee572cfebb62fc1a019028d20c925",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.0%)\n"
+      }
+    },
+    {
+      "name": "v2-31-proof-irrelevance",
+      "fixture": "试卷/二段/导出/31-proof-irrelevance.jsonl",
+      "input_sha256": "bd29c859e9c2dab41523137fe3d79f177eae1505c03a62a860102e023d82e2cd",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.9%)\n"
+      }
+    },
+    {
+      "name": "v2-32-function-eta",
+      "fixture": "试卷/二段/导出/32-function-eta.jsonl",
+      "input_sha256": "e49a90bffcb4f18844e05aefacea22d3c9dc9ab4a6f4f06c5c9377f89d994f49",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "v2-35-let-alias-direct-lambda-application",
+      "fixture": "试卷/二段/导出/35-let-alias-direct-lambda-application.jsonl",
+      "input_sha256": "b9d3ecee0dd3dac5ccbf8f28ee24bc534fea4b08b4c7311fe0d4bd6642f58b14",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.5%)\n"
+      }
+    },
+    {
+      "name": "v2-level-succ-unused",
+      "fixture": "试卷/二段/边界/level-succ-unused.jsonl",
+      "input_sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.0%)\n"
+      }
+    },
+    {
+      "name": "v2-level-parameter",
+      "fixture": "试卷/二段/边界/level-parameter.jsonl",
+      "input_sha256": "26f901a3e98f5732167ffcd74dc2cb02b5cde71f87d6389a2a925f14eeb52a1b",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.5%)\n"
+      }
+    },
+    {
+      "name": "const-01-definition-proof-reference",
+      "fixture": "试卷/三段/导出/01-definition-proof-reference.jsonl",
+      "input_sha256": "f5dad800777e610ce780598f6dd9e673ee11698b1d3c8fdade32c34dceac6a99",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.2%)\n"
+      }
+    },
+    {
+      "name": "const-02-definition-type-alias",
+      "fixture": "试卷/三段/导出/02-definition-type-alias.jsonl",
+      "input_sha256": "338a6dc0e13a27f0e24aba21dd28943b491b95cb337f5d5b339342c8afdf200e",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.1%)\n"
+      }
+    },
+    {
+      "name": "const-03-proposition-alias",
+      "fixture": "试卷/三段/导出/03-proposition-alias.jsonl",
+      "input_sha256": "129892f7bf5100cd367b7ed5c14054b4820b5f3d7edd8aff322959cf440ae542",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.8%)\n"
+      }
+    },
+    {
+      "name": "const-04-theorem-reference",
+      "fixture": "试卷/三段/导出/04-theorem-reference.jsonl",
+      "input_sha256": "4e6ecf68ee7f3f4b99a28c28abd3ecccfe0d40b5c7b123c0e24e9a71f18aa6cb",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "name": "const-05-theorem-application",
+      "fixture": "试卷/三段/导出/05-theorem-application.jsonl",
+      "input_sha256": "05e60278a734e2d4e2fbe6480686a8480bc1785ff227c72e6c398cee3cbd7c79",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.7%)\n"
+      }
+    },
+    {
+      "name": "const-06-definition-function-application",
+      "fixture": "试卷/三段/导出/06-definition-function-application.jsonl",
+      "input_sha256": "ce7bacf94136cc17c5f131ef0be45964ed61565fe63b2fd183a6f7230959d755",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.9%)\n"
+      }
+    },
+    {
+      "name": "const-07-type-alias-chain",
+      "fixture": "试卷/三段/导出/07-type-alias-chain.jsonl",
+      "input_sha256": "92d451c4600135fce5b85bc1371fbdcba18431336ce78dd1bcef4f7ba1acd366",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 20 records, busy 0.000s (92.5%)\n"
+      }
+    },
+    {
+      "name": "const-08-theorem-chain",
+      "fixture": "试卷/三段/导出/08-theorem-chain.jsonl",
+      "input_sha256": "11c047277f999f2899966b4ad580d03e401c449dba1f3e3605cb2684516a4ded",
+      "dao_checked": 8,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 8 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 19 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    {
+      "name": "const-09-prefix-names",
+      "fixture": "试卷/三段/导出/09-prefix-names.jsonl",
+      "input_sha256": "2bf45ced7084326aacf800d1f52b1514f62e626105cee8c9ac9a09789f3d9dcb",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "const-10-dot-name-not-path",
+      "fixture": "试卷/三段/导出/10-dot-name-not-path.jsonl",
+      "input_sha256": "c101c9f877370e77a7b1ec8bdd99fdfeb09c62e427acc25fcb2ee33062921778",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.7%)\n"
+      }
+    },
+    {
+      "name": "const-11-unicode-constant-name",
+      "fixture": "试卷/三段/导出/11-unicode-constant-name.jsonl",
+      "input_sha256": "6af51c4978f9a234959501c6cc2c10e5bcdefd1ef9d93ec266f589c315582e18",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.7%)\n"
+      }
+    },
+    {
+      "name": "const-12-empty-name-component",
+      "fixture": "试卷/三段/导出/12-empty-name-component.jsonl",
+      "input_sha256": "c64eddbf74a7f17fb71050eb159d90f8d7dd33e0180d0f2d2de265b5ad3b61ac",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.6%)\n"
+      }
+    },
+    {
+      "name": "const-13-unused-unknown-constant",
+      "fixture": "试卷/三段/导出/13-unused-unknown-constant.jsonl",
+      "input_sha256": "eeb01d4351973d30c57079ba2bbf8957872aa0883916bb088e0ce254308cbe93",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.1%)\n"
+      }
+    },
+    {
+      "name": "const-14-const-node-before-definition",
+      "fixture": "试卷/三段/导出/14-const-node-before-definition.jsonl",
+      "input_sha256": "6017dcf5055eae4d424cf6a2498cf8bac3fb4019b95e12ffde22f035dee4d8f5",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.1%)\n"
+      }
+    },
+    {
+      "name": "const-25-opaque-witness-reference",
+      "fixture": "试卷/三段/导出/25-opaque-witness-reference.jsonl",
+      "input_sha256": "711d59cb2c6ed94a67acc52311cd0da46864fb4cc95a229a35803cebdfd148a5",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "name": "const-27-opaque-nonprop",
+      "fixture": "试卷/三段/导出/27-opaque-nonprop.jsonl",
+      "input_sha256": "e29a021186993a1bf45a7e9c2ea1a8712a8406f86169cf60aea0c44c27613fa8",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.9%)\n"
+      }
+    },
+    {
+      "name": "const-29-definition-opaque-hint",
+      "fixture": "试卷/三段/导出/29-definition-opaque-hint.jsonl",
+      "input_sha256": "44b8520fe8c4cb6cf381b1e4f3c460f81ef49f99a5bec547503c190447dbd59d",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "const-30-definition-abbrev-hint",
+      "fixture": "试卷/三段/导出/30-definition-abbrev-hint.jsonl",
+      "input_sha256": "ec6558729c969a979e5e252c8f2f4ca61101160421a66eadfd8e2fe8670b20f4",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "const-31-definition-regular-hint",
+      "fixture": "试卷/三段/导出/31-definition-regular-hint.jsonl",
+      "input_sha256": "14d440621c032569f280819dddd86c68599cd0e071820eac722e8affc8765ed5",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.6%)\n"
+      }
+    },
+    {
+      "name": "const-38-theorem-proof-irrelevance",
+      "fixture": "试卷/三段/导出/38-theorem-proof-irrelevance.jsonl",
+      "input_sha256": "a984f13c3b5f893536d03c79ecce1ed72fc82f78e53beebe666afbdc6b1133a4",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "const-39-prefix-declaration-independent",
+      "fixture": "试卷/三段/导出/39-prefix-declaration-independent.jsonl",
+      "input_sha256": "db8f6988880c1cc0ca94ef9e16864370e08b480162fc60628711cb62363f9412",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "const-41-unused-constant-extra-universe",
+      "fixture": "试卷/三段/导出/41-unused-constant-extra-universe.jsonl",
+      "input_sha256": "69a98895078b1ac9dcfefef9845e68f6689c005d8d7085e6c7e1a85839d76ae0",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.0%)\n"
+      }
+    },
+    {
+      "name": "input3-07-unused-nonzero-arity",
+      "fixture": "试卷/三段/边界/fixtures/input3-07-unused-nonzero-arity.jsonl",
+      "input_sha256": "bd9bf0f7da38144195a50e01dafcb1d1ce4a7967dc93c635dd39ee26b1f722cd",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\n"
+      }
+    },
+    {
+      "name": "input3-09-hint-u32-max",
+      "fixture": "试卷/三段/边界/fixtures/input3-09-hint-u32-max.jsonl",
+      "input_sha256": "244b20f70d563e9c1a1fbef8e3fd5929791a34643543ae8caa244074b9ca5d81",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\n"
+      }
+    },
+    {
+      "name": "input3-24-name-quote-path-distinct",
+      "fixture": "试卷/三段/边界/fixtures/input3-24-name-quote-path-distinct.jsonl",
+      "input_sha256": "de2e35a7ef0f4ed3adea19ec78086357e93733aa3bb216c9ebda0b67763d1a15",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "input3-25-name-control-slash-distinct",
+      "fixture": "试卷/三段/边界/fixtures/input3-25-name-control-slash-distinct.jsonl",
+      "input_sha256": "629e97b74501eddc02941d78831cf6764678208f6a5512d032b4042a5cd716ad",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.0%)\n"
+      }
+    },
+    {
+      "name": "input3-26-mixed-declaration-batch",
+      "fixture": "试卷/三段/边界/fixtures/input3-26-mixed-declaration-batch.jsonl",
+      "input_sha256": "8bd4229c0703f2f3ccecccc1280b075089c9a57280ce49f7c628250826277ec3",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "input3-30-def-opaque-hint-type-alias",
+      "fixture": "试卷/三段/边界/fixtures/input3-30-def-opaque-hint-type-alias.jsonl",
+      "input_sha256": "20da06653ad4413ebf42a380ec6682d6fb1e1c82d69b0ef46bc19717ec422085",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.0%)\n"
+      }
+    },
+    {
+      "name": "input3-31-long-name-control-distinct",
+      "fixture": "试卷/三段/边界/fixtures/input3-31-long-name-control-distinct.jsonl",
+      "input_sha256": "35ad73774c57a7a0d34451f32d3a02115cdd16f476c9ed3b1ed1549a265a51cf",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "numeric-and-string",
+      "fixture": "试卷/四段/导出/numeric-and-string.jsonl",
+      "input_sha256": "cc2a0a76c52296d56dd604ce7209fcaea8b7f2f35121eff09433db3643402dbb",
+      "dao_checked": 6,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 6 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 17 records, busy 0.000s (93.0%)\n"
+      }
+    },
+    {
+      "name": "binder-hints",
+      "fixture": "试卷/四段/导出/binder-hints.jsonl",
+      "input_sha256": "33d307950ac6efa371e6786355b1deb6cad23d881a758dce880d279cc05b051c",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "vacuous-inst-twice",
+      "fixture": "试卷/五段/导出/vacuous-inst-twice.jsonl",
+      "input_sha256": "230ee1cecf05c3b69ecfda47264a045ecb6f6204def5cfa8d7563bc41cc0a3e6",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "param-symbolic-instance",
+      "fixture": "试卷/五段/导出/param-symbolic-instance.jsonl",
+      "input_sha256": "13ceb9fd0e5565d0f20b24bef82f1bb92261b8490e61ce01734682d0af380f62",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.2%)\n"
+      }
+    },
+    {
+      "name": "param-symbolic-succ",
+      "fixture": "试卷/五段/导出/param-symbolic-succ.jsonl",
+      "input_sha256": "38cc596396257f7cd4ec38a6984bcf19d653a578d394dde01a1c660662c65094",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "name": "readable-first-Eq",
+      "fixture": "试卷/五段/导出/readable-first-Eq.jsonl",
+      "input_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (88.7%)\n"
+      }
+    },
+    {
+      "name": "inst-two-concrete",
+      "fixture": "试卷/六段/导出/inst-two-concrete.jsonl",
+      "input_sha256": "f7ff50ccf72078206354c92a2f26a6d2ac4299ed8483576b301d5b825991266f",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.6%)\n"
+      }
+    },
+    {
+      "name": "inst-delta-nested",
+      "fixture": "试卷/六段/导出/inst-delta-nested.jsonl",
+      "input_sha256": "827068314ed187fe48c1e9b626ef6a35cd69401b0e6fc2793bc0850baef2189b",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.7%)\n"
+      }
+    },
+    {
+      "name": "simultaneous-swap",
+      "fixture": "试卷/六段/导出/simultaneous-swap.jsonl",
+      "input_sha256": "146db9e0d2ec9510214eaa2cfeebdcd4dbb0479fec18018cac20bd040655e011",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.0%)\n"
+      }
+    },
+    {
+      "name": "max-symbolic-open",
+      "fixture": "试卷/六段/导出/max-symbolic-open.jsonl",
+      "input_sha256": "520380d9ae7108b1d5a7bac057c96a6c237250ac97dc3f2ca8a5c20d945aa417",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.5%)\n"
+      }
+    },
+    {
+      "name": "pi-prop-symbolic-domain",
+      "fixture": "试卷/六段/导出/pi-prop-symbolic-domain.jsonl",
+      "input_sha256": "8cfb9b3fdd9b8a922236a1f1c71d05df34b14160da5e53a4124a380c7014b7d7",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "name": "unused-let-bound",
+      "fixture": "试卷/六段/导出/unused-let-bound.jsonl",
+      "input_sha256": "425bfd3c9ef19dcfc1a67f44cafd41d6d9de96c4285ca91344cc4160082fd167",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.5%)\n"
+      }
+    },
+    {
+      "name": "renamed-family",
+      "fixture": "试卷/八段/导出/renamed-family.jsonl",
+      "input_sha256": "83a4d22ae00785e5817d7efb618e14f3cc54ac0109d08bec45c9f2abf0cf9d13",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.2%)\n"
+      }
+    },
+    {
+      "name": "bool-first",
+      "fixture": "试卷/八段/导出/bool-first.jsonl",
+      "input_sha256": "d26568869d87510e7b12ec478a547c834bed3f687e22ec5da5f6fadd7085ecbe",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.6%)\n"
+      }
+    },
+    {
+      "name": "nat-first",
+      "fixture": "试卷/八段/导出/nat-first.jsonl",
+      "input_sha256": "f30c6b6b2c62d9c2b3298a029ab313e08c7aa5d072b2f6aad88c7aed6bb30c8c",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (93.2%)\n"
+      }
+    },
+    {
+      "name": "rec-beta-projection",
+      "fixture": "试卷/九段/导出/rec-beta-projection.jsonl",
+      "input_sha256": "87b2d0a0b7f1f404fe21f6afcd0d6afe4ae88d458bd6c7106a9dd7bad5c7f3db",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.0%)\n"
+      }
+    },
+    {
+      "name": "rec-two-beta-projections",
+      "fixture": "试卷/九段/导出/rec-two-beta-projections.jsonl",
+      "input_sha256": "27a1a73adea432e749ec3cfccd1a06aa023835691161b108686b3b9255157b6b",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.6%)\n"
+      }
+    },
+    {
+      "name": "elim-zero-0",
+      "fixture": "试卷/十段/导出/elim-zero-0.jsonl",
+      "input_sha256": "2a4cb5913a4393b9cecef8d1335d3cbf592bb15c0e0c96bbcceea68a28d905c2",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.4%)\n"
+      }
+    },
+    {
+      "name": "elim-zero-1",
+      "fixture": "试卷/十段/导出/elim-zero-1.jsonl",
+      "input_sha256": "bf7bc330206a64ab72d59b670235cb18abf9119ad4edb2abd23c36929307751c",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\n"
+      }
+    },
+    {
+      "name": "elim-zero-2",
+      "fixture": "试卷/十段/导出/elim-zero-2.jsonl",
+      "input_sha256": "ee4c7d57ebccfb91304a8080dde4805684190a3063e4b5b795c74eda3504e3c3",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.9%)\n"
+      }
+    },
+    {
+      "name": "elim-one-0",
+      "fixture": "试卷/十段/导出/elim-one-0.jsonl",
+      "input_sha256": "8118d4e74dd8e58bcd6d30b9e750118fd2d31533b655051dda551bc775c1a18a",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\n"
+      }
+    },
+    {
+      "name": "elim-one-1",
+      "fixture": "试卷/十段/导出/elim-one-1.jsonl",
+      "input_sha256": "6d0af5551afa1a0fb96a1d403dbf6a50c5ba33199afa133d6e83030151ddf400",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.7%)\n"
+      }
+    },
+    {
+      "name": "elim-one-2",
+      "fixture": "试卷/十段/导出/elim-one-2.jsonl",
+      "input_sha256": "3a68f99c0595e46b12f29c29fffd8729c9056b951594d68afa69e5fb8ac02d2a",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.9%)\n"
+      }
+    },
+    {
+      "name": "elim-u-0",
+      "fixture": "试卷/十段/导出/elim-u-0.jsonl",
+      "input_sha256": "6a3af71040e03b37528f278a7dfa4767816a81c1a94e5a5a8b7c82b74124970d",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (86.7%)\n"
+      }
+    },
+    {
+      "name": "elim-u-1",
+      "fixture": "试卷/十段/导出/elim-u-1.jsonl",
+      "input_sha256": "e83382b72bf6b67f4c74eb37b676a3c6d47d73bba5263785a6242e08199331fc",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.6%)\n"
+      }
+    },
+    {
+      "name": "elim-u-2",
+      "fixture": "试卷/十段/导出/elim-u-2.jsonl",
+      "input_sha256": "560900955a6f0498be6aa7b9a2907504edc032269a2c4edb0e57e323adb67d41",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.0%)\n"
+      }
+    },
+    {
+      "name": "elim-uplus1-0",
+      "fixture": "试卷/十段/导出/elim-uplus1-0.jsonl",
+      "input_sha256": "f3cc78d93b01901401b1ed7dd03c2d20602228e94d0b63d1f7b442b02e4c2c2e",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\n"
+      }
+    },
+    {
+      "name": "elim-uplus1-1",
+      "fixture": "试卷/十段/导出/elim-uplus1-1.jsonl",
+      "input_sha256": "ad9a7c2f1527552863ba51d45e6679459286e7dc6eeeb25714ed21f2e1b2d1f9",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.6%)\n"
+      }
+    },
+    {
+      "name": "elim-uplus1-2",
+      "fixture": "试卷/十段/导出/elim-uplus1-2.jsonl",
+      "input_sha256": "49e319bdc6049c3d7c381ea921937a40302335d996ae676eaad595dddf18ac8d",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (86.4%)\n"
+      }
+    },
+    {
+      "name": "empty-identical-binders",
+      "fixture": "试卷/十段/导出/empty-identical-binders.jsonl",
+      "input_sha256": "77b7b4e3027ec37788f4bac08be91056bac421c3cd15aad5648ada65af65295a",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219503119) panicked at src/inductive.rs:1358:21:\nassertion `left != right` failed\n  left: Recursor(RecursorData { info: DeclarInfo { name: Ptr { raw: 4, ph: PhantomData<&nanoda_lib::name::Name<'_>> }, uparams: Ptr { raw: 1, ph: PhantomData<&alloc::sync::Arc<[nanoda_lib::util::Ptr<&nanoda_lib::level::Level<'_>>]>> }, ty: Ptr { raw: 8, ph: PhantomData<&nanoda_lib::expr::Expr<'_>> } }, all_inductives: [Ptr { raw: 1, ph: PhantomData<&nanoda_lib::name::Name<'_>> }], num_params: 0, num_indices: 0, num_motives: 1, num_minors: 0, rec_rules: [], is_k: false })\n right: Recursor(RecursorData { info: DeclarInfo { name: Ptr { raw: 4, ph: PhantomData<&nanoda_lib::name::Name<'_>> }, uparams: Ptr { raw: 1, ph: PhantomData<&alloc::sync::Arc<[nanoda_lib::util::Ptr<&nanoda_lib::level::Level<'_>>]>> }, ty: Ptr { raw: 8, ph: PhantomData<&nanoda_lib::expr::Expr<'_>> } }, all_inductives: [Ptr { raw: 1, ph: PhantomData<&nanoda_lib::name::Name<'_>> }], num_params: 0, num_indices: 0, num_motives: 1, num_minors: 0, rec_rules: [], is_k: false })\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "eq-three-aliases",
+      "fixture": "试卷/十一段/导出/eq-three-aliases.jsonl",
+      "input_sha256": "3f33690f15e504e86f2a551ca754226c5f4aa8ed82759774e7e1ee30ce45670a",
+      "dao_checked": 6,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.4%)\n"
+      }
+    },
+    {
+      "name": "bool-iota-false",
+      "fixture": "试卷/十一段/导出/bool-iota-false.jsonl",
+      "input_sha256": "4f3a45f0193ac1fb6d437533e7e23a7ea00e400b11f5fe03f3eb43b41e61c06d",
+      "dao_checked": 6,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.1%)\n"
+      }
+    },
+    {
+      "name": "bool-iota-true",
+      "fixture": "试卷/十一段/导出/bool-iota-true.jsonl",
+      "input_sha256": "70dcee792df9de93013d09a171e69c9e56d6f9141f078fe02a07160f1dcaf2b7",
+      "dao_checked": 6,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "eq-iota",
+      "fixture": "试卷/十一段/导出/eq-iota.jsonl",
+      "input_sha256": "0d8c5b878af8595746ed5fd952f7db4509b0ecbe8b727d5382e3f46607de3722",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "atomic-28",
+      "fixture": "试卷/十一段/导出/atomic-28.jsonl",
+      "input_sha256": "3d8e2698afb4aac9c072d519b619631e0d48888a857edb56e02c1482d1b6d148",
+      "dao_checked": 32,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 32 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 29 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 39 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "name": "atomic-29",
+      "fixture": "试卷/十一段/导出/atomic-29.jsonl",
+      "input_sha256": "81586ea462f1eb48e57988a7f66c575e80b048155426e6c4399c2899110dcdeb",
+      "dao_checked": 33,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 33 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 30 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 40 records, busy 0.000s (91.2%)\n"
+      }
+    },
+    {
+      "name": "readable-first-quot",
+      "fixture": "试卷/十一段/导出/readable-first-quot.jsonl",
+      "input_sha256": "7d35aefa5ec6b64b1eec8a9a1950191c0e8a3906aff34d885c00b15f4544147b",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.2%)\n"
+      }
+    },
+    {
+      "name": "reserved-empty-false",
+      "fixture": "试卷/十一段/导出/reserved-empty-false.jsonl",
+      "input_sha256": "dc975841238c5f968f69e7c581d21c9403e99df44e4be218663f7916d03eaf70",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    {
+      "name": "reserved-empty-empty",
+      "fixture": "试卷/十一段/导出/reserved-empty-empty.jsonl",
+      "input_sha256": "ea677daca5a338d587d55395486cd35745c1563e59b127a50ca142dfcc4e440a",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.1%)\n"
+      }
+    },
+    {
+      "name": "flat-dotted-name",
+      "fixture": "试卷/十一段/导出/flat-dotted-name.jsonl",
+      "input_sha256": "2ee47f506b05ffda08e5abbe6bd14adf667de286d56cf650b7ad0deeed249213",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.6%)\n"
+      }
+    },
+    {
+      "name": "quot-prefix-73",
+      "fixture": "试卷/十二段/导出/quot-prefix-73.jsonl",
+      "input_sha256": "49bd17db5ed8e8e08294c2c7bc187234899819ce749475969d0b417fdb0bf372",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (93.2%)\n"
+      }
+    },
+    {
+      "name": "quot-prefix-100",
+      "fixture": "试卷/十二段/导出/quot-prefix-100.jsonl",
+      "input_sha256": "a7d2c46003f2d59563a4af682cdbfea80d2076f9e73ae1c44283fb401dfe8239",
+      "dao_checked": 6,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.5%)\n"
+      }
+    },
+    {
+      "name": "quot-prefix-121",
+      "fixture": "试卷/十二段/导出/quot-prefix-121.jsonl",
+      "input_sha256": "34f325afef758de761141af185eb69818794d4da4f9d30bcd580a7abca275410",
+      "dao_checked": 7,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "quot-prefix-150",
+      "fixture": "试卷/十二段/导出/quot-prefix-150.jsonl",
+      "input_sha256": "f589427e97fd4095c5f7ed478e7ba2b276a1db378ba0a66895acbc458dc08f21",
+      "dao_checked": 10,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 10 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 6 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.1%)\n"
+      }
+    },
+    {
+      "name": "quot-ind-no-lift",
+      "fixture": "试卷/十二段/导出/quot-ind-no-lift.jsonl",
+      "input_sha256": "72dfea81f54466afa576d60b709f1f3e3a223287298904da3a73b9ecf51880ee",
+      "dao_checked": 6,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "name": "quot-let",
+      "fixture": "试卷/十二段/导出/quot-let.jsonl",
+      "input_sha256": "8e3867679b36facdaccae701b7203ecc67518541d132ca6eb8b8d4bba6c21b2b",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (89.8%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-beta",
+      "fixture": "试卷/十二段/导出/quot-beta.jsonl",
+      "input_sha256": "f3a5e6da8d6842a3641b623bcf3aa05143c0b23f99d93ca4fde48d924904aafc",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (90.3%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-use-lift",
+      "fixture": "试卷/十二段/导出/quot-use-lift.jsonl",
+      "input_sha256": "1904031fabb1444160eeb00c7fa6614ff115cfdc84f6b82237d918d2541c25d4",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.4%)\n"
+      }
+    },
+    {
+      "name": "quot-use-overapply",
+      "fixture": "试卷/十二段/导出/quot-use-overapply.jsonl",
+      "input_sha256": "31fd8015572bef51ae2905cf2360808cd81d1321220878dc4c27624ceeb0ec6c",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.9%)\n"
+      }
+    },
+    {
+      "name": "quot-use-ind",
+      "fixture": "试卷/十二段/导出/quot-use-ind.jsonl",
+      "input_sha256": "578e15bc9b5a6afb43730569e5f9bc9cffa82a09dace34196c9e9236beb19737",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.8%)\n"
+      }
+    },
+    {
+      "name": "field-prefix-181",
+      "fixture": "试卷/十三段/导出/field-prefix-181.jsonl",
+      "input_sha256": "9884bcd8deacf95eb6528818e7521ecabd416037da79f45e096fcf216664005c",
+      "dao_checked": 13,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 13 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.4%)\n"
+      }
+    },
+    {
+      "name": "field-prefix-185",
+      "fixture": "试卷/十三段/导出/field-prefix-185.jsonl",
+      "input_sha256": "4adbbc26fd671775b599d8bb87a62a4d7f239fc01738236ed38f93362ec3e736",
+      "dao_checked": 14,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 14 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 8 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (90.6%)\n"
+      }
+    },
+    {
+      "name": "field-prefix-197",
+      "fixture": "试卷/十三段/导出/field-prefix-197.jsonl",
+      "input_sha256": "1159abd28d4dc146c79e0427bfe314df56f88ae26ddcc56c1a6e004a883ec111",
+      "dao_checked": 14,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 14 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 8 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.5%)\n"
+      }
+    },
+    {
+      "name": "def-all-no-all",
+      "fixture": "试卷/十三段/导出/def-all-no-all.jsonl",
+      "input_sha256": "d231b56600df9d2ec7f67eadfa4b382f47006b4668ee161279da8a89580f1d22",
+      "dao_checked": 14,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 14 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 8 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.4%)\n"
+      }
+    },
+    {
+      "name": "field-use-zero-good",
+      "fixture": "试卷/十三段/导出/field-use-zero-good.jsonl",
+      "input_sha256": "9370098f6d6a8eb5bf8e7231270aaeb75faf970a353b58553fbea9d4aea8c532",
+      "dao_checked": 12,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 12 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 8 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (94.5%)\n"
+      }
+    },
+    {
+      "name": "field-use-add-good",
+      "fixture": "试卷/十三段/导出/field-use-add-good.jsonl",
+      "input_sha256": "f35364428180dc60b644b2abbaf6a519e00e4f89375ad4ef369775736ff38cf9",
+      "dao_checked": 15,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 15 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (94.1%)\n"
+      }
+    },
+    {
+      "name": "fields-many",
+      "fixture": "试卷/十三段/导出/fields-many.jsonl",
+      "input_sha256": "fa3045a84980ef759ce065dbaccdcd673dfac64fcc45c50ecb57c14888459b2a",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.6%)\n"
+      }
+    },
+    {
+      "name": "fields-proof",
+      "fixture": "试卷/十三段/导出/fields-proof.jsonl",
+      "input_sha256": "90d9474f7c249a869d0fc87eb9e400e440ea2bb9667454f9b93ca3c5683f713a",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.0%)\n"
+      }
+    },
+    {
+      "name": "fields-indexed",
+      "fixture": "试卷/十三段/导出/fields-indexed.jsonl",
+      "input_sha256": "43278695573c794db41020e0840d3709853426f18c682f71aaa35919490be03a",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "fields-hidden",
+      "fixture": "试卷/十三段/导出/fields-hidden.jsonl",
+      "input_sha256": "795c56e48be5e8d46c546652bd9d4ce9ee9eb48120fe35ebe567eaf3ab1e6bdb",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.6%)\n"
+      }
+    },
+    {
+      "name": "fields-many-use-good",
+      "fixture": "试卷/十三段/导出/fields-many-use-good.jsonl",
+      "input_sha256": "4688fe8af36c9f9bea7ed7699e994ae60e7186b203367db964cab6ccc39abbd8",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (94.0%)\n"
+      }
+    },
+    {
+      "name": "hadd-original",
+      "fixture": "试卷/十四段/导出/hadd-original.jsonl",
+      "input_sha256": "7a1b5068be36075165db535fffb757fb32560e350c5541491836fce78b044dc8",
+      "dao_checked": 17,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 17 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 15 records, busy 0.001s (94.5%)\n"
+      }
+    },
+    {
+      "name": "hadd-swap",
+      "fixture": "试卷/十四段/导出/hadd-swap.jsonl",
+      "input_sha256": "6bce5a556aa4f67caa1ca1a4091202f9676d109d74db74be8354c5ed41871efc",
+      "dao_checked": 17,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 17 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 15 records, busy 0.001s (95.0%)\n"
+      }
+    },
+    {
+      "name": "hadd-assoc",
+      "fixture": "试卷/十四段/导出/hadd-assoc.jsonl",
+      "input_sha256": "516758cce39c702c866048bb396e2b593b9a645e3de79a5660c8ab8c1ef42471",
+      "dao_checked": 17,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 17 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 15 records, busy 0.001s (94.3%)\n"
+      }
+    },
+    {
+      "name": "hadd-first-projection",
+      "fixture": "试卷/十四段/导出/hadd-first-projection.jsonl",
+      "input_sha256": "ca5f2d8672d1b2b3e143921c20ff4b3c98db7074f75b19149fbfd60574acc72e",
+      "dao_checked": 17,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 17 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.0%)\n"
+      }
+    },
+    {
+      "name": "max-symmetric",
+      "fixture": "试卷/十四段/导出/max-symmetric.jsonl",
+      "input_sha256": "df2c0b2b2e5f8183778ef87307a787cd03a2bb3b1869f0061a52ccbf07230dab",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.6%)\n"
+      }
+    },
+    {
+      "name": "max-assoc",
+      "fixture": "试卷/十四段/导出/max-assoc.jsonl",
+      "input_sha256": "ea570426d53aca6700e299059720ed6bc7091740b19bec49465f81a9acfd9ade",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.1%)\n"
+      }
+    },
+    {
+      "name": "max-dist-succ",
+      "fixture": "试卷/十四段/导出/max-dist-succ.jsonl",
+      "input_sha256": "fe066468d764b45e17d1a5076d78f908761ee44a8c8086b43dc8ab781667eeea",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.4%)\n"
+      }
+    },
+    {
+      "name": "max-same-key",
+      "fixture": "试卷/十四段/导出/max-same-key.jsonl",
+      "input_sha256": "17107b02ce880c9abaad012e5153ecb9a4015b072e9ae57478b238835789150c",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\n"
+      }
+    },
+    {
+      "name": "max-constant-covered",
+      "fixture": "试卷/十四段/导出/max-constant-covered.jsonl",
+      "input_sha256": "6e67fcce5bcc6a652c59583026888e2676df95f6206995385bd9104010d0d509",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "imax-zero",
+      "fixture": "试卷/十四段/导出/imax-zero.jsonl",
+      "input_sha256": "7471e2bbcb56886789a79f1a2c5021d86497153393bd3cf68e985880e1d9576d",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.0%)\n"
+      }
+    },
+    {
+      "name": "imax-positive",
+      "fixture": "试卷/十四段/导出/imax-positive.jsonl",
+      "input_sha256": "17f5d79d808f13d7fd7055e0112eef37167b020c12c3e6611b464b46cea69dfc",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.9%)\n"
+      }
+    },
+    {
+      "name": "imax-dominated",
+      "fixture": "试卷/十四段/导出/imax-dominated.jsonl",
+      "input_sha256": "4ab17ff60bd6bd8a4f8112f1ff0bc5a73281d9763715b36e5a4ec80477553591",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.2%)\n"
+      }
+    },
+    {
+      "name": "max-inst-collapse",
+      "fixture": "试卷/十四段/导出/max-inst-collapse.jsonl",
+      "input_sha256": "601f38d696b3528014c54684074a3c4a82d8b4a04d831428357865d1fc0495e6",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    {
+      "name": "max-inst-reorder",
+      "fixture": "试卷/十四段/导出/max-inst-reorder.jsonl",
+      "input_sha256": "8eb1fa32f74e5f02b01f411cd71cbf3fac90da14a7357adabf1e2200a140d0e2",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "hadd-param-beta-good",
+      "fixture": "试卷/十四段/导出/hadd-param-beta-good.jsonl",
+      "input_sha256": "07096aee557ceb844ffd5a66e6400f8691d59baa27f9bf54955f88c8250edd49",
+      "dao_checked": 17,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 17 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 15 records, busy 0.001s (94.9%)\n"
+      }
+    },
+    {
+      "name": "const-erased-bound",
+      "fixture": "试卷/十四段/导出/const-erased-bound.jsonl",
+      "input_sha256": "c5fa63447cae7a375a570280612e71f51ab3fcd981bf5ada526ad4452fb84e93",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.6%)\n"
+      }
+    },
+    {
+      "name": "hadd-258",
+      "fixture": "试卷/十四段/投影前探/hadd-258.jsonl",
+      "input_sha256": "561dc28146a508d9c7cfc0a3883f5d481d360585aebe4582c3cc6bfa319e12fa",
+      "dao_checked": 18,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 18 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 10 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 16 records, busy 0.001s (95.1%)\n"
+      }
+    },
+    {
+      "name": "hadd-265",
+      "fixture": "试卷/十四段/投影前探/hadd-265.jsonl",
+      "input_sha256": "06c425f912f8462af8a430263a854076debae61b4c1c5712ffdc136be117c7c4",
+      "dao_checked": 19,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 19 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 11 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 17 records, busy 0.001s (95.2%)\n"
+      }
+    },
+    {
+      "name": "proj-field0",
+      "fixture": "试卷/十四段/投影前探/proj-field0.jsonl",
+      "input_sha256": "ef505773f3dad6997dc5af404de8d648639b88fb2e63dd87b20bbfcb8dd212e3",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.9%)\n"
+      }
+    },
+    {
+      "name": "proj-field2",
+      "fixture": "试卷/十四段/投影前探/proj-field2.jsonl",
+      "input_sha256": "e39ba4de0f5fc2ef51d7049a198958773c52812ee6762fae16e339b6a15adb62",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.5%)\n"
+      }
+    },
+    {
+      "name": "proj-on-ctor",
+      "fixture": "试卷/十四段/投影前探/proj-on-ctor.jsonl",
+      "input_sha256": "b37eca1fda266bad3148db228ff367170b85155b291a0898c03fb9a9625a2363",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.9%)\n"
+      }
+    },
+    {
+      "name": "proj-proof",
+      "fixture": "试卷/十四段/投影前探/proj-proof.jsonl",
+      "input_sha256": "748be6f4c6c0df360053d3ff50132a4c6c9acf68d5fd092e5cb23f17d6ffeee3",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "readable-prefix-299",
+      "fixture": "试卷/十五段/导出/readable-prefix-299.jsonl",
+      "input_sha256": "d21c51a35caf700a2b86b7f4cb384766a6368d9f169c50ff162f775f71aca88f",
+      "dao_checked": 20,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 20 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 12 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 18 records, busy 0.000s (90.9%)\n"
+      }
+    },
+    {
+      "name": "readable-prefix-337",
+      "fixture": "试卷/十五段/导出/readable-prefix-337.jsonl",
+      "input_sha256": "7919a8037fd2d7c9fa6f8062783a7fd30bd9962a7520252ff30270d02e489cab",
+      "dao_checked": 24,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 24 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 13 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 18 records, busy 0.001s (94.4%)\n"
+      }
+    },
+    {
+      "name": "rec-prefix-379",
+      "fixture": "试卷/十六段/导出/rec-prefix-379.jsonl",
+      "input_sha256": "fb56685c196b96d1d72e61ec56931cd8c5f011c89f835bda5e18d597f68104f1",
+      "dao_checked": 27,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 27 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 14 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 19 records, busy 0.001s (95.2%)\n"
+      }
+    },
+    {
+      "name": "rec-prefix-395",
+      "fixture": "试卷/十六段/导出/rec-prefix-395.jsonl",
+      "input_sha256": "9e2b20401a5cd659dd386997a931e2b480578a72f225a4f5869698188232a5bc",
+      "dao_checked": 29,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 29 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 16 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 21 records, busy 0.001s (95.1%)\n"
+      }
+    },
+    {
+      "name": "rec-prefix-407",
+      "fixture": "试卷/十六段/导出/rec-prefix-407.jsonl",
+      "input_sha256": "dcb98ec06d805b8fb4a0e7fdb3398b9dd806c46ff65d8ede23b64d2a086e1302",
+      "dao_checked": 29,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 29 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 16 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 21 records, busy 0.000s (94.3%)\n"
+      }
+    },
+    {
+      "name": "tree-left",
+      "fixture": "试卷/十六段/导出/tree-left.jsonl",
+      "input_sha256": "55abcfe5bfd7ebc189ed4ab31c823318c91b18def52ff4e2466bc5cf480fde79",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.1%)\n"
+      }
+    },
+    {
+      "name": "tree-right-only",
+      "fixture": "试卷/十六段/导出/tree-right-only.jsonl",
+      "input_sha256": "25a8577186ff1a232d2bd4c25f489916981b0afc0ba5fc85cadfe874e2410a8e",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (94.1%)\n"
+      }
+    },
+    {
+      "name": "tree-tag-only",
+      "fixture": "试卷/十六段/导出/tree-tag-only.jsonl",
+      "input_sha256": "0c8bb7f105cb9e2bd7a5e9ef0d4f0395edc1e8932a2eee63affcff321dc06f55",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "rec-table-384",
+      "fixture": "试卷/十六段/导出/rec-table-384.jsonl",
+      "input_sha256": "b331c51c7466b0488980dfdf23ad0da4b9ab481bc8a532bd2ea28d5b89925b8e",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.8%)\n"
+      }
+    },
+    {
+      "name": "nat-prefix-420",
+      "fixture": "试卷/十六段/数面前探/prefix-420.jsonl",
+      "input_sha256": "66dce883ee5747a4ea3bd1db41ad2a4873d551687e1ea019f11411e55b868b3e",
+      "dao_checked": 30,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 30 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 17 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 22 records, busy 0.001s (94.6%)\n"
+      }
+    },
+    {
+      "name": "nat-zero",
+      "fixture": "试卷/十六段/数面前探/zero.jsonl",
+      "input_sha256": "b3dee654586611c57b1486af929aaffc2bfe8cbf45e411c875c35cc75efd0382",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.9%)\n"
+      }
+    },
+    {
+      "name": "nat-one",
+      "fixture": "试卷/十六段/数面前探/one.jsonl",
+      "input_sha256": "d657ab8963ae78d2a68d0ed09f3a925b761438afee078aaf47e21ea1bc11c896",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    {
+      "name": "nat-wide",
+      "fixture": "试卷/十六段/数面前探/wide.jsonl",
+      "input_sha256": "0e0552e17e8880949a07548489f479f8045028fe83998718b5226512f58e8737",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "nat-leading-zero",
+      "fixture": "试卷/十六段/数面前探/leading-zero.jsonl",
+      "input_sha256": "6f8e31898f68e591e84055be114eee8cf42b1c8b6f1d8242d8fc248fedc4c770",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.5%)\n"
+      }
+    },
+    {
+      "name": "nat-one-as-succ",
+      "fixture": "试卷/十六段/数面前探/one-as-succ.jsonl",
+      "input_sha256": "ff82a91889f08313e3065973ee97c1a6193d0ccd4032f2714701060fef02b5d3",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    {
+      "name": "nat-wide-equal",
+      "fixture": "试卷/十六段/数面前探/wide-equal.jsonl",
+      "input_sha256": "dd7a83ddadb63f01d5a271a4868f172e70d70ee48d4cd61b4d4afbcc3bae3ef8",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\n"
+      }
+    },
+    {
+      "name": "nat-prefix-454",
+      "fixture": "试卷/十七段/导出/nat-prefix-454.jsonl",
+      "input_sha256": "1a13e1e9f55d2627dbda2ec5444263cda81ff29c4bd589a3569c27c7e7bcffd3",
+      "dao_checked": 33,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 33 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 18 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 23 records, busy 0.001s (95.6%)\n"
+      }
+    },
+    {
+      "name": "nat-prefix-511",
+      "fixture": "试卷/十七段/导出/nat-prefix-511.jsonl",
+      "input_sha256": "560e9b9cb0332f1409ba4cb1cb048e9bf04e2472389a22784b61206344d1a7d4",
+      "dao_checked": 37,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 37 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 19 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 24 records, busy 0.001s (96.0%)\n"
+      }
+    },
+    {
+      "name": "nat-calc-add2-3",
+      "fixture": "试卷/十七段/导出/nat-calc-add2-3.jsonl",
+      "input_sha256": "a8aa12fb3d51366efc014a76def0bf1a9d3746629055665de0236507d1c151db",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\n"
+      }
+    },
+    {
+      "name": "nat-calc-base",
+      "fixture": "试卷/十七段/导出/nat-calc-base.jsonl",
+      "input_sha256": "8ebd45b45126b6400f039bdaa8405e940cbb0b796c7ef6eefe66b8d73c423091",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "nat-calc-ih",
+      "fixture": "试卷/十七段/导出/nat-calc-ih.jsonl",
+      "input_sha256": "1d3310868b76ab5f3f7f0197db107d541633fa50d95ba17c1bdbcc570b8aa1bf",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "name": "nat-calc-pred-zero",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-zero.jsonl",
+      "input_sha256": "a5b30b4e739d707319e11fa4bf3de8507fd7f9e194ba103de5ef083be0975570",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    {
+      "name": "nat-calc-pred-one",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-one.jsonl",
+      "input_sha256": "53c5c2fc548679e73818f7361e2bf100335853bb577223d8e2ded156d81b245a",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.2%)\n"
+      }
+    },
+    {
+      "name": "nat-calc-pred-power",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-power.jsonl",
+      "input_sha256": "4ba585e848001dbded3b441f7ebe0f358045f7003f22a3e10b422d54e75fcb75",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.9%)\n"
+      }
+    },
+    {
+      "name": "nat-calc-pred-interior",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-interior.jsonl",
+      "input_sha256": "9b41dedf7cb272991934d656971cbee75f2bd6f3188826358c4f41ce9178417f",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.2%)\n"
+      }
+    },
+    {
+      "name": "nat-calc-pred-4096",
+      "fixture": "试卷/十七段/导出/nat-calc-pred-4096.jsonl",
+      "input_sha256": "6852213e3fb08f170d6bd7913cf660fcd563f0589a2102acecd9041763472fd3",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.6%)\n"
+      }
+    },
+    {
+      "name": "nat-zero-ctor",
+      "fixture": "试卷/十七段/导出/nat-zero-ctor.jsonl",
+      "input_sha256": "6116db368fdf539ea9c5e472eba8da5f367cc52963bab34116bbd464b468fd07",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "name": "nat-atomic-60",
+      "fixture": "试卷/十七段/导出/nat-atomic-60.jsonl",
+      "input_sha256": "ac4e627ee4c556014f58550acb57df0a618a61cc5dec3095c4558beaef564273",
+      "dao_checked": 64,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 64 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 61 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 71 records, busy 0.000s (91.0%)\n"
+      }
+    },
+    {
+      "name": "index-original",
+      "fixture": "试卷/十七段/索引递归前探/original.jsonl",
+      "input_sha256": "c6d04736ef1306d0f2eb851d91470c128fbed0cf6ed2d76ddd65712e34147d8a",
+      "dao_checked": 8,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.2%)\n"
+      }
+    },
+    {
+      "name": "index-proof-0-le-1",
+      "fixture": "试卷/十七段/索引递归前探/proof-0-le-1.jsonl",
+      "input_sha256": "46819c0fbfceee1bae4d2c55806dbd332ab1c21747a7926426a19534c48aa66b",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.7%)\n"
+      }
+    },
+    {
+      "name": "index-renamed",
+      "fixture": "试卷/十七段/索引递归前探/renamed.jsonl",
+      "input_sha256": "76d0217069b9612fb25048e7ed7d8f719d94403cf239588ebbe969e9026099ec",
+      "dao_checked": 8,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (94.1%)\n"
+      }
+    },
+    {
+      "name": "distance-one",
+      "fixture": "试卷/十八段/导出/one.jsonl",
+      "input_sha256": "6d6f5ce6b38251d86913295dfddc7a22f99ce884cc6f0bdfeb94e92c6c5a414f",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.9%)\n"
+      }
+    },
+    {
+      "name": "distance-two-predecessor",
+      "fixture": "试卷/十八段/导出/two-predecessor.jsonl",
+      "input_sha256": "262fa9c15555e8d12f77fdb84abfca621e9cf3451b9d51192a2cbfd04fd9079f",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.9%)\n"
+      }
+    },
+    {
+      "name": "distance-two",
+      "fixture": "试卷/十八段/导出/two.jsonl",
+      "input_sha256": "178784b0707d41cb9db78d543f4c9e8ca43d329d6757325e63d52a0123d2bdcb",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (94.5%)\n"
+      }
+    },
+    {
+      "name": "distance-zero",
+      "fixture": "试卷/十八段/导出/zero.jsonl",
+      "input_sha256": "c7dc0f8e68ee7ed5f64b1d4a66f21b8ff0fd5924ea324c607b3e48ad1ecaa0af",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (94.1%)\n"
+      }
+    },
+    {
+      "name": "twins-left",
+      "fixture": "试卷/十八段/导出/twins-left.jsonl",
+      "input_sha256": "c3d72028a5d850371040050396fbaa4073e2d5cce2efbfb13518f86c615d2689",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (94.9%)\n"
+      }
+    },
+    {
+      "name": "twins-right",
+      "fixture": "试卷/十八段/导出/twins-right.jsonl",
+      "input_sha256": "d6a73298ce5e33d6aff72215be802c2feb73d235907150ef5cd855fc540dff32",
+      "dao_checked": 9,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (94.7%)\n"
+      }
+    }
+  ]
+}

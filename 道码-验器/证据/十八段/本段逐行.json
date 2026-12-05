@@ -1,0 +1,379 @@
+[
+  {
+    "case": "index-ih-domain",
+    "input_sha256": "ef499c069ec6b44da2ed9c493630378f43d49d5cfcb672ab90802ec0f68248e2",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "次前提与按构造子重建的类型尚未证同",
+      "line": 133,
+      "checked": 4,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "889e5a5d9a2e10d809e1464b0426c4e2abb613d589fcade5a778225558c19904"
+  },
+  {
+    "case": "index-no-recursion",
+    "input_sha256": "c3329efbc1c81a700856edce467f8c802829a4e28ecf48343dde458ec0a82793",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "计算分支按字段传参的右式尚未证同",
+      "line": 128,
+      "checked": 4,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "b7bbdbbfd23aade403db278e91d70d443a292bed78d3dfa5ecc45fa5cedbca5a"
+  },
+  {
+    "case": "index-original",
+    "input_sha256": "c6d04736ef1306d0f2eb851d91470c128fbed0cf6ed2d76ddd65712e34147d8a",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 135,
+      "checked": 8,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "f8a08134c023135ad2e524b95933f48caf5d7e855af4f5080718774b7bd77aed"
+  },
+  {
+    "case": "index-proof-0-le-1",
+    "input_sha256": "46819c0fbfceee1bae4d2c55806dbd332ab1c21747a7926426a19534c48aa66b",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 144,
+      "checked": 9,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "11120dbe18105cfcb31bf6da95dd2ec29941d8c207492e58bb8501660126583d"
+  },
+  {
+    "case": "index-renamed",
+    "input_sha256": "76d0217069b9612fb25048e7ed7d8f719d94403cf239588ebbe969e9026099ec",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 135,
+      "checked": 8,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "f8a08134c023135ad2e524b95933f48caf5d7e855af4f5080718774b7bd77aed"
+  },
+  {
+    "case": "index-step-index",
+    "input_sha256": "1d7b3bfe7e492656864931537121e84e2d9c5ba390fe07bb2e4c284345a4d3c1",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "构造子结论未按原序传回族参数",
+      "line": 133,
+      "checked": 4,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "6797ff01dc251456c286cc2f3785d50f4dcba460aea6b517cf4848412e7be245"
+  },
+  {
+    "case": "index-wrong-1-le-0",
+    "input_sha256": "06cf3327d113c88f96e0aa7b701d2c12ab162589e78ace4643e23d45c64d7a54",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 144,
+      "checked": 8,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "a30e28176c323334c3a923d891ed9cd50b5fe5809f10d55733117e0b872687ed"
+  },
+  {
+    "case": "index-wrong-index",
+    "input_sha256": "46a6ea9ab063804e902b3fa80e49590c312d223bcfe8238485829375d8e41c00",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "计算分支按字段传参的右式尚未证同",
+      "line": 135,
+      "checked": 4,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "c36b3a9bc0ce4f70f39a5f697a98dc2cb56a36676fd9744e45112cd92f44632b"
+  },
+  {
+    "case": "index-wrong-proof",
+    "input_sha256": "b5ddf47e924014fa21f40299888defdd9aea47ab90daa64ba7addfa15e40b536",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "计算分支按字段传参的右式尚未证同",
+      "line": 135,
+      "checked": 4,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "c36b3a9bc0ce4f70f39a5f697a98dc2cb56a36676fd9744e45112cd92f44632b"
+  },
+  {
+    "case": "distance-one",
+    "input_sha256": "6d6f5ce6b38251d86913295dfddc7a22f99ce884cc6f0bdfeb94e92c6c5a414f",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 165,
+      "checked": 9,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "12dcf9664f543acc1e4118bdabdcb0745f0bbb0a0592552897fc35b95db327a9"
+  },
+  {
+    "case": "distance-two-predecessor-wrong",
+    "input_sha256": "5b2b6fb1708d8b7bcf8fffadafbaafcb5a90f40a52e112982f0f7618063259b6",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 167,
+      "checked": 8,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "6646e30d0a07e4aa1e9d63583b6a688be7518980bb584099ecdf0940843c9e94"
+  },
+  {
+    "case": "distance-two-predecessor",
+    "input_sha256": "262fa9c15555e8d12f77fdb84abfca621e9cf3451b9d51192a2cbfd04fd9079f",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 167,
+      "checked": 9,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "30b5ad37916bf0834bd796d9d95cb1a434f6a33a56e5a99ee593bb25b199077f"
+  },
+  {
+    "case": "distance-two-wrong",
+    "input_sha256": "0992f5ab4927c749152582f048bd02f7b677f2584f4f87d06504c3527ed344e0",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 169,
+      "checked": 8,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "01de66a7cd657328f283d153f865e881569f67495435ec8ead5d17928816eb32"
+  },
+  {
+    "case": "distance-two",
+    "input_sha256": "178784b0707d41cb9db78d543f4c9e8ca43d329d6757325e63d52a0123d2bdcb",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 168,
+      "checked": 9,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "9a25ef18654607e7338b2b1edb62724d1d85c925f2dd40a7c61290b1c8c2f51d"
+  },
+  {
+    "case": "distance-zero",
+    "input_sha256": "c7dc0f8e68ee7ed5f64b1d4a66f21b8ff0fd5924ea324c607b3e48ad1ecaa0af",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 161,
+      "checked": 9,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "d4804b42adf169d678da7f6ca797705ad2a413bfd223276a85cc825a62c09c23"
+  },
+  {
+    "case": "twins-left-wrong",
+    "input_sha256": "c36f101cc9d2927f42517c64397bcfab0e3c75abaac67cf54a5b15f64b57c8f9",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 186,
+      "checked": 8,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "e4a592955fcebd2633bc66f0caae7826c23e34050dcef9953943c6863122791d"
+  },
+  {
+    "case": "twins-left",
+    "input_sha256": "c3d72028a5d850371040050396fbaa4073e2d5cce2efbfb13518f86c615d2689",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 186,
+      "checked": 9,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "7598cf0f25533799e23ae51c8e4583e1c82b2e3385e0c295bf97221f4ad4c9c0"
+  },
+  {
+    "case": "twins-right-wrong",
+    "input_sha256": "6d7f6e1bc2469e0bbfb002d40ec48e4cc4c32c3ac72b9e479501cf89724dd338",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 184,
+      "checked": 8,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "0b092f5a3ac0221a9fd723007f4e2f7fffa11ffde3e9774d3be6d7be46f34a68"
+  },
+  {
+    "case": "twins-right",
+    "input_sha256": "d6a73298ce5e33d6aff72215be802c2feb73d235907150ef5cd855fc540dff32",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 184,
+      "checked": 9,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "ada0ca0e9c63fb48e170ba71a6ab8cc60b2da16255d7011b022b6cc1ad4fc48a"
+  },
+  {
+    "case": "twins-swapped-field",
+    "input_sha256": "767da5c9dd602b18aa387dee648329e013bbe4413ca8b88cff13d2dffb664207",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "计算分支按字段传参的右式尚未证同",
+      "line": 147,
+      "checked": 4,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "41afaff38ed1176a25a20858a595ac354dc3bd382024ffef52b7b95a90b37271"
+  },
+  {
+    "case": "twins-swapped-index",
+    "input_sha256": "de9689cb60f9b3871e6ca1804a06da66fe9e878d84b70e9c1c84f68ee9e18e90",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "计算分支按字段传参的右式尚未证同",
+      "line": 145,
+      "checked": 4,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "5895f67b1d52401db85cf5789b077592045c9da0dff576e57b62274d00fe310c"
+  },
+  {
+    "case": "index-field-index-type",
+    "input_sha256": "01adedda1348f142a0e866e32edd13bbf34364511cfcca9512b3ac33f78f3251",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 135,
+      "checked": 4,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "c44e5bdf41d6ab86c31dce8a8cfa0207cbf610d57ed2834d8f2ccdf6ec16eb93"
+  },
+  {
+    "case": "index-field-shared",
+    "input_sha256": "034be34fbdbd7e576ceb1cde85699873f7f6e18a559226357a5e05d2128370ba",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "正递归或嵌套字段的递归假设尚待核验",
+      "line": 135,
+      "checked": 4,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "3f00a1a1ec26a5fa7c6472e4dba1cc3225ee26bf077bce09090cc9a692a89496"
+  },
+  {
+    "case": "index-atomic-124",
+    "input_sha256": "bf44b34b2c28244b59b7ab5267cbb0d954396c691d448d95714329701c7cf515",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 289,
+      "checked": 128,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "ed45af176e04d2ef9f675214cc25016dacd7c10df7d08b1787100ad1c8ef6d4a"
+  },
+  {
+    "case": "index-atomic-125",
+    "input_sha256": "6632cd2b5249b3db97baa5069244e8867a184a58d04058759a1ab61a87771fe0",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "逐行声明数超128",
+      "line": 291,
+      "checked": 125,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "67ffe5d07ae6642a9adfd4608831fd77ad816460c3085f3a326b9eca9d43e52c"
+  },
+  {
+    "case": "nat-prefix-640",
+    "input_sha256": "d53ce0c2512f7647374944b9160ac335965151078bb119ba1e159da1aebb8e86",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 640,
+      "checked": 48,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "320eb8573bcd12b062414f2da9d9ea741280a0a6bc588efe14794edf81338650"
+  },
+  {
+    "case": "nat-atomic-61",
+    "input_sha256": "ec996199ee28aff48b81e12d54c9396d81b0934e23e9ee465f037b76501e3d2e",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 163,
+      "checked": 65,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "a6b25c42d637bd0d15fe0af59776edeea25e4425ea41e43b1a0b9c3cade3128c"
+  },
+  {
+    "case": "index-body-853",
+    "input_sha256": "16534f96d61ff727b585b8b4cdc004129b6f25a456bd88a10397dd4a014014fe",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 853,
+      "checked": 65,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "67d5be08fe00e2e1b386ee6022da39a52a4aebaedef56ce6655c026ee8b7d228"
+  },
+  {
+    "case": "index-body-1009",
+    "input_sha256": "4144ba997364bb72adffc87ecbe73e004d584a9ad889c2a8e6a8f690a6958a3c",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "Π需要尚未支持的符号imax",
+      "line": 1009,
+      "checked": 74,
+      "fragment": "indexed-recursion-v18"
+    },
+    "stdout_sha256": "07d8081e94d4a6c15964df343b7ceef3a2d6686d073f42150c810d7b04fdf251"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "entry": "工具/核文件.py",
+  "sources": {
+    "源码/核验导出.dao": "263808fcdb799bf69f627a4f27879fbfdfc5bf665d6be4232fa788b29399a1b6",
+    "源码/表示/导出.dao": "b26db2b28a77b8edbf715afbe3768c94966590ee2803b1a47143e1fd03f3679d",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "2e36971b0d108efd302ecf17e8c17cb9879578b29ca342cc69602e0c1ae08524",
+    "源码/核验/小核.dao": "cea8845f02648374b73e2f4d5bd60ec346cad53acca071dc169e2bcc6d7ee716",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+  },
+  "runs": [
+    {
+      "backend": "香炉",
+      "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+      "exit": 0,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "Π需要尚未支持的符号imax",
+        "line": 1009,
+        "checked": 74,
+        "fragment": "indexed-recursion-v18"
+      },
+      "stdout_sha256": "07d8081e94d4a6c15964df343b7ceef3a2d6686d073f42150c810d7b04fdf251"
+    },
+    {
+      "backend": "四方",
+      "engine_sha256": "0c269e8a6135f46a87f3e5b1adfb1470156fd720ae34645951a0bbcd7cc117b0",
+      "exit": 0,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "Π需要尚未支持的符号imax",
+        "line": 1009,
+        "checked": 74,
+        "fragment": "indexed-recursion-v18"
+      },
+      "stdout_sha256": "07d8081e94d4a6c15964df343b7ceef3a2d6686d073f42150c810d7b04fdf251"
+    }
+  ]
+}
