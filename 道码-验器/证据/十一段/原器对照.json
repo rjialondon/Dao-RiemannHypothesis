@@ -1,0 +1,695 @@
+{
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": false,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "cases": [
+    {
+      "case": "renamed-family",
+      "fixture_sha256": "83a4d22ae00785e5817d7efb618e14f3cc54ac0109d08bec45c9f2abf0cf9d13",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.7%)\n"
+      }
+    },
+    {
+      "case": "ctor-beta-index",
+      "fixture_sha256": "de128e699daf488ca115379a65d50b87c31f79a6b9c43cc41c171881c44ec0ee",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (85.9%)\ncon-leche: invalid: the recursor Eq.rec's minor premise for Eq.refl does not state the constructor's fields, indices and parameters as the constructor's type does [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "readable-first-Eq",
+      "fixture_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.0%)\n"
+      }
+    },
+    {
+      "case": "bool-first",
+      "fixture_sha256": "d26568869d87510e7b12ec478a547c834bed3f687e22ec5da5f6fadd7085ecbe",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.9%)\n"
+      }
+    },
+    {
+      "case": "rec-beta-projection",
+      "fixture_sha256": "87b2d0a0b7f1f404fe21f6afcd0d6afe4ae88d458bd6c7106a9dd7bad5c7f3db",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.8%)\n"
+      }
+    },
+    {
+      "case": "rec-two-beta-projections",
+      "fixture_sha256": "27a1a73adea432e749ec3cfccd1a06aa023835691161b108686b3b9255157b6b",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "case": "elim-zero-0",
+      "fixture_sha256": "2a4cb5913a4393b9cecef8d1335d3cbf592bb15c0e0c96bbcceea68a28d905c2",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.1%)\n"
+      }
+    },
+    {
+      "case": "elim-zero-1",
+      "fixture_sha256": "bf7bc330206a64ab72d59b670235cb18abf9119ad4edb2abd23c36929307751c",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.9%)\n"
+      }
+    },
+    {
+      "case": "elim-zero-2",
+      "fixture_sha256": "ee4c7d57ebccfb91304a8080dde4805684190a3063e4b5b795c74eda3504e3c3",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.0%)\n"
+      }
+    },
+    {
+      "case": "elim-one-0",
+      "fixture_sha256": "8118d4e74dd8e58bcd6d30b9e750118fd2d31533b655051dda551bc775c1a18a",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.2%)\n"
+      }
+    },
+    {
+      "case": "elim-one-1",
+      "fixture_sha256": "6d0af5551afa1a0fb96a1d403dbf6a50c5ba33199afa133d6e83030151ddf400",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.7%)\n"
+      }
+    },
+    {
+      "case": "elim-one-2",
+      "fixture_sha256": "3a68f99c0595e46b12f29c29fffd8729c9056b951594d68afa69e5fb8ac02d2a",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.5%)\n"
+      }
+    },
+    {
+      "case": "elim-u-0",
+      "fixture_sha256": "6a3af71040e03b37528f278a7dfa4767816a81c1a94e5a5a8b7c82b74124970d",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.5%)\n"
+      }
+    },
+    {
+      "case": "elim-u-1",
+      "fixture_sha256": "e83382b72bf6b67f4c74eb37b676a3c6d47d73bba5263785a6242e08199331fc",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.6%)\n"
+      }
+    },
+    {
+      "case": "elim-u-2",
+      "fixture_sha256": "560900955a6f0498be6aa7b9a2907504edc032269a2c4edb0e57e323adb67d41",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.1%)\n"
+      }
+    },
+    {
+      "case": "elim-uplus1-0",
+      "fixture_sha256": "f3cc78d93b01901401b1ed7dd03c2d20602228e94d0b63d1f7b442b02e4c2c2e",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.9%)\n"
+      }
+    },
+    {
+      "case": "elim-uplus1-1",
+      "fixture_sha256": "ad9a7c2f1527552863ba51d45e6679459286e7dc6eeeb25714ed21f2e1b2d1f9",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.0%)\n"
+      }
+    },
+    {
+      "case": "elim-uplus1-2",
+      "fixture_sha256": "49e319bdc6049c3d7c381ea921937a40302335d996ae676eaad595dddf18ac8d",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.0%)\n"
+      }
+    },
+    {
+      "case": "empty-identical-binders",
+      "fixture_sha256": "77b7b4e3027ec37788f4bac08be91056bac421c3cd15aad5648ada65af65295a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219277112) panicked at src/inductive.rs:1358:21:\nassertion `left != right` failed\n  left: Recursor(RecursorData { info: DeclarInfo { name: Ptr { raw: 4, ph: PhantomData<&nanoda_lib::name::Name<'_>> }, uparams: Ptr { raw: 1, ph: PhantomData<&alloc::sync::Arc<[nanoda_lib::util::Ptr<&nanoda_lib::level::Level<'_>>]>> }, ty: Ptr { raw: 8, ph: PhantomData<&nanoda_lib::expr::Expr<'_>> } }, all_inductives: [Ptr { raw: 1, ph: PhantomData<&nanoda_lib::name::Name<'_>> }], num_params: 0, num_indices: 0, num_motives: 1, num_minors: 0, rec_rules: [], is_k: false })\n right: Recursor(RecursorData { info: DeclarInfo { name: Ptr { raw: 4, ph: PhantomData<&nanoda_lib::name::Name<'_>> }, uparams: Ptr { raw: 1, ph: PhantomData<&alloc::sync::Arc<[nanoda_lib::util::Ptr<&nanoda_lib::level::Level<'_>>]>> }, ty: Ptr { raw: 8, ph: PhantomData<&nanoda_lib::expr::Expr<'_>> } }, all_inductives: [Ptr { raw: 1, ph: PhantomData<&nanoda_lib::name::Name<'_>> }], num_params: 0, num_indices: 0, num_motives: 1, num_minors: 0, rec_rules: [], is_k: false })\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.3%)\n"
+      }
+    },
+    {
+      "case": "eq-poly-aliases",
+      "fixture_sha256": "43126463829ccada789bf6d286b1db32b37fa6696bcac94954eee9b17f1322b7",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.1%)\n"
+      }
+    },
+    {
+      "case": "eq-three-aliases",
+      "fixture_sha256": "3f33690f15e504e86f2a551ca754226c5f4aa8ed82759774e7e1ee30ce45670a",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (89.5%)\n"
+      }
+    },
+    {
+      "case": "bool-iota-false",
+      "fixture_sha256": "4f3a45f0193ac1fb6d437533e7e23a7ea00e400b11f5fe03f3eb43b41e61c06d",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.4%)\n"
+      }
+    },
+    {
+      "case": "bool-iota-false-wrong",
+      "fixture_sha256": "bd264f77bb4e68935b45c058d6004edf9ca4610a7e834daa0ccfb462df4cd4fb",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219277144) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.0%)\ncon-leche: invalid: type mismatch in definition selected [at def selected, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "bool-iota-true",
+      "fixture_sha256": "70dcee792df9de93013d09a171e69c9e56d6f9141f078fe02a07160f1dcaf2b7",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.0%)\n"
+      }
+    },
+    {
+      "case": "bool-iota-true-wrong",
+      "fixture_sha256": "dfcdb58f5779364f5da27b498dc546afe1f9d19488fc920b04b937832afe83c2",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219277160) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.6%)\ncon-leche: invalid: type mismatch in definition selected [at def selected, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "eq-iota",
+      "fixture_sha256": "0d8c5b878af8595746ed5fd952f7db4509b0ecbe8b727d5382e3f46607de3722",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.9%)\n"
+      }
+    },
+    {
+      "case": "eq-neutral",
+      "fixture_sha256": "b46164e6afac02ce56848893e55c51b8fab434ffcb302046f2b29b40b7dce25b",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.8%)\n"
+      }
+    },
+    {
+      "case": "group-name",
+      "fixture_sha256": "918e767497789c66ab8d521972f63a266bbc051ff515aa863ee0e819da37a959",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219277189) panicked at src/inductive.rs:173:13:\nfor inductive type Eq,\nexpected recursors [Eq.rec],\nwhile export file contained recursors [u_1]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (77.1%)\ncon-leche: invalid: target rec: the block's recursor names are not the generated ones (one T.rec per member) [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "group-isRec",
+      "fixture_sha256": "59545120f0dc0f131d123222158827145d58e6c0d40072724dd6292134b6e081",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219277197) panicked at src/inductive.rs:40:17:\nassertion `left == right` failed\n  left: true\n right: false\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.3%)\n"
+      }
+    },
+    {
+      "case": "group-isReflexive",
+      "fixture_sha256": "257c67e2f4f972a66687429c86b679d08d9327a0c8c1c3da5958fc0c1c048e04",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.2%)\n"
+      }
+    },
+    {
+      "case": "group-name-reused",
+      "fixture_sha256": "219087170b6e0c5eab759f0d0fec43b23de701fbf2a93500f51110c336f15156",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219277212) panicked at src/parser.rs:869:17:\nassertion failed: self.declars.insert(name, definition).is_none()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.1%)\ncon-leche: invalid: duplicate declaration Eq [at def Eq, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "group-use-bad-arity",
+      "fixture_sha256": "558d1c0e2bfea37dba4fd13d3e8a9c284e01fb50ea72300bcb94d1c2611aaca8",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219277220) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 1\n right: 0\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.8%)\ncon-leche: invalid: incorrect number of universe levels for Eq [at def badArity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "group-after-definition",
+      "fixture_sha256": "570c6a72b61ab6213e197581fa5c8e991dbd15aebdafeb2e42e25260cd18966a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219277227) panicked at src/parser.rs:923:21:\nassertion failed: self.declars.insert(name, inductive).is_none()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.9%)\ncon-leche: invalid: duplicate declaration Bool [at inductive Bool, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "bad-definition-before-group",
+      "fixture_sha256": "1bd20306a6a263fdca0c81de3b32dac013cef11fb1eb1d106a07fee2dc75d045",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219277234) panicked at src/parser.rs:923:21:\nassertion failed: self.declars.insert(name, inductive).is_none()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.5%)\ncon-leche: invalid: type mismatch in definition badEarlier [at def badEarlier, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "atomic-28",
+      "fixture_sha256": "3d8e2698afb4aac9c072d519b619631e0d48888a857edb56e02c1482d1b6d148",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 32 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 29 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 39 records, busy 0.000s (89.4%)\n"
+      }
+    },
+    {
+      "case": "atomic-29",
+      "fixture_sha256": "81586ea462f1eb48e57988a7f66c575e80b048155426e6c4399c2899110dcdeb",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 33 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 30 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 40 records, busy 0.000s (88.7%)\n"
+      }
+    },
+    {
+      "case": "atomic-2",
+      "fixture_sha256": "0d925b5ad443ec83faa84ece729bf7d759f93de6411d5364ad7ca57090315c3a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219277258) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.1%)\ncon-leche: invalid: the recursor Bool.rec's rule for Bool.true has a right-hand side whose type is not the generated one's [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "baseline-upstream-punit-prefix",
+      "fixture_sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.9%)\n"
+      }
+    },
+    {
+      "case": "reserved-family-eq",
+      "fixture_sha256": "a17a595c3e75e5f89221243956ef2b89b842d74dcbd6a408d937693fe17c399f",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (77.6%)\ncon-leche: invalid: reserved basis name in the block of Eq [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "reserved-family-false",
+      "fixture_sha256": "1a9e523d806dc5227e3f5df800bbd962803e20920f6baa5e8d752f3d9bcaff03",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 4 records, busy 0.000s (87.1%)\ncon-leche: invalid: reserved basis name in the block of False [at inductive False, fold position 3] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "reserved-family-empty",
+      "fixture_sha256": "dc39e60985d0a3de50274a1dc2654715f6411cf2b2504dcd22f430695bd12de3",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 3 records, busy 0.000s (89.1%)\ncon-leche: invalid: reserved basis name in the block of Empty [at inductive Empty, fold position 2] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "reserved-family-nat",
+      "fixture_sha256": "2dfc8f9b638859b24de42309c27debb07ed360fc5ec1921b664f229b80a40ea1",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 2 records, busy 0.000s (85.5%)\ncon-leche: invalid: reserved basis name in the block of Nat [at inductive Nat, fold position 1] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "reserved-family-quot",
+      "fixture_sha256": "b584429bb145bc5efa459a56943cd811bc24423afeac03b53eecf769e8c242b7",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (88.4%)\ncon-leche: invalid: reserved basis name in the block of Quot [at inductive Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "reserved-free-definition",
+      "fixture_sha256": "b870f094326d11faf33468dd1f1deb66eac11e777a5a8f392e05637834fbd6dd",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 4 records, busy 0.000s (88.5%)\ncon-leche: invalid: reserved basis name False [at def False, fold position 3] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "readable-first-quot",
+      "fixture_sha256": "7d35aefa5ec6b64b1eec8a9a1950191c0e8a3906aff34d885c00b15f4544147b",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.6%)\n"
+      }
+    },
+    {
+      "case": "reserved-empty-false",
+      "fixture_sha256": "dc975841238c5f968f69e7c581d21c9403e99df44e4be218663f7916d03eaf70",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.1%)\n"
+      }
+    },
+    {
+      "case": "reserved-empty-empty",
+      "fixture_sha256": "ea677daca5a338d587d55395486cd35745c1563e59b127a50ca142dfcc4e440a",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 2 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.8%)\n"
+      }
+    },
+    {
+      "case": "flat-dotted-name",
+      "fixture_sha256": "2ee47f506b05ffda08e5abbe6bd14adf667de286d56cf650b7ad0deeed249213",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.3%)\n"
+      }
+    }
+  ]
+}

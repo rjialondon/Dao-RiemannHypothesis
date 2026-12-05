@@ -41,8 +41,17 @@ def main():
         ('nul', good + b'{}\x00\n', 'input-error', end+1, 1),
         ('bad-utf8', b'{"x":"\xff"}\n', 'input-error', 1, 0),
         ('empty', b'', 'input-error', 0, 0),
-        ('Eq', eq, 'unsupported', 60, 0),
+        ('Eq', eq, 'accepted', 60, 3),
     ]
+    # 十一段同一份试卷经逐行入口再跑一次，核对组提交、错行和构造子归约。
+    manifest = json.loads((ROOT/'试卷/十一段/清单.json').read_text())
+    names = {'eq-iota', 'eq-neutral', 'bool-iota-true-wrong', 'atomic-2', 'atomic-28',
+             'atomic-29', 'bad-definition-before-group', 'readable-first-quot'}
+    for case in manifest['cases']:
+        if case['name'] in names:
+            raw = (ROOT/case['fixture']).read_bytes()
+            assert hashlib.sha256(raw).hexdigest() == case['sha256']
+            tests.append((case['name'], raw, case['expected'], case['line'], case['checked']))
     rows = []
     def check(name, data, result, expected):
         report = json.loads(result.stdout)

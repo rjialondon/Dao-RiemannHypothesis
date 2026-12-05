@@ -1,0 +1,459 @@
+{
+  "extends": "试卷/十段/清单.json",
+  "cases": [
+    {
+      "name": "renamed-family",
+      "fixture": "试卷/八段/导出/renamed-family.jsonl",
+      "sha256": "83a4d22ae00785e5817d7efb618e14f3cc54ac0109d08bec45c9f2abf0cf9d13",
+      "expected": "accepted",
+      "checked": 3,
+      "line": 60,
+      "purpose": "重建依赖消去签形并核无字段分支",
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "ctor-beta-index",
+      "fixture": "试卷/八段/导出/ctor-beta-index.jsonl",
+      "sha256": "de128e699daf488ca115379a65d50b87c31f79a6b9c43cc41c171881c44ec0ee",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 65,
+      "purpose": "重建依赖消去签形并核无字段分支",
+      "reason": "构造索引归约后次前提才对合，暂缓入账"
+    },
+    {
+      "name": "readable-first-Eq",
+      "fixture": "试卷/五段/导出/readable-first-Eq.jsonl",
+      "sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "expected": "accepted",
+      "checked": 3,
+      "line": 60,
+      "reason": "支持范围内声明均通过",
+      "purpose": "重建依赖消去签形并核无字段分支"
+    },
+    {
+      "name": "bool-first",
+      "fixture": "试卷/八段/导出/bool-first.jsonl",
+      "sha256": "d26568869d87510e7b12ec478a547c834bed3f687e22ec5da5f6fadd7085ecbe",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 35,
+      "reason": "支持范围内声明均通过",
+      "purpose": "重建依赖消去签形并核无字段分支",
+      "source": "eta_partial_ctor_bad.ndjson"
+    },
+    {
+      "name": "rec-beta-projection",
+      "fixture": "试卷/九段/导出/rec-beta-projection.jsonl",
+      "sha256": "87b2d0a0b7f1f404fe21f6afcd0d6afe4ae88d458bd6c7106a9dd7bad5c7f3db",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 42,
+      "purpose": "true 分支经恒等函数归约后仍选 true",
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "rec-two-beta-projections",
+      "fixture": "试卷/九段/导出/rec-two-beta-projections.jsonl",
+      "sha256": "27a1a73adea432e749ec3cfccd1a06aa023835691161b108686b3b9255157b6b",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 48,
+      "purpose": "两支各自归约有型恒等式，分支之间的局部状态独立",
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "elim-zero-0",
+      "fixture": "试卷/十段/导出/elim-zero-0.jsonl",
+      "sha256": "2a4cb5913a4393b9cecef8d1335d3cbf592bb15c0e0c96bbcceea68a28d905c2",
+      "expected": "accepted",
+      "line": 18,
+      "checked": 2,
+      "reason": "支持范围内声明均通过",
+      "purpose": "zero 层、0 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-zero-1",
+      "fixture": "试卷/十段/导出/elim-zero-1.jsonl",
+      "sha256": "bf7bc330206a64ab72d59b670235cb18abf9119ad4edb2abd23c36929307751c",
+      "expected": "accepted",
+      "line": 25,
+      "checked": 3,
+      "reason": "支持范围内声明均通过",
+      "purpose": "zero 层、1 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-zero-2",
+      "fixture": "试卷/十段/导出/elim-zero-2.jsonl",
+      "sha256": "ee4c7d57ebccfb91304a8080dde4805684190a3063e4b5b795c74eda3504e3c3",
+      "expected": "accepted",
+      "line": 33,
+      "checked": 4,
+      "reason": "支持范围内声明均通过",
+      "purpose": "zero 层、2 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-one-0",
+      "fixture": "试卷/十段/导出/elim-one-0.jsonl",
+      "sha256": "8118d4e74dd8e58bcd6d30b9e750118fd2d31533b655051dda551bc775c1a18a",
+      "expected": "accepted",
+      "line": 19,
+      "checked": 2,
+      "reason": "支持范围内声明均通过",
+      "purpose": "one 层、0 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-one-1",
+      "fixture": "试卷/十段/导出/elim-one-1.jsonl",
+      "sha256": "6d0af5551afa1a0fb96a1d403dbf6a50c5ba33199afa133d6e83030151ddf400",
+      "expected": "accepted",
+      "line": 26,
+      "checked": 3,
+      "reason": "支持范围内声明均通过",
+      "purpose": "one 层、1 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-one-2",
+      "fixture": "试卷/十段/导出/elim-one-2.jsonl",
+      "sha256": "3a68f99c0595e46b12f29c29fffd8729c9056b951594d68afa69e5fb8ac02d2a",
+      "expected": "accepted",
+      "line": 36,
+      "checked": 4,
+      "reason": "支持范围内声明均通过",
+      "purpose": "one 层、2 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-u-0",
+      "fixture": "试卷/十段/导出/elim-u-0.jsonl",
+      "sha256": "6a3af71040e03b37528f278a7dfa4767816a81c1a94e5a5a8b7c82b74124970d",
+      "expected": "accepted",
+      "line": 19,
+      "checked": 2,
+      "reason": "支持范围内声明均通过",
+      "purpose": "u 层、0 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-u-1",
+      "fixture": "试卷/十段/导出/elim-u-1.jsonl",
+      "sha256": "e83382b72bf6b67f4c74eb37b676a3c6d47d73bba5263785a6242e08199331fc",
+      "expected": "accepted",
+      "line": 26,
+      "checked": 3,
+      "reason": "支持范围内声明均通过",
+      "purpose": "u 层、1 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-u-2",
+      "fixture": "试卷/十段/导出/elim-u-2.jsonl",
+      "sha256": "560900955a6f0498be6aa7b9a2907504edc032269a2c4edb0e57e323adb67d41",
+      "expected": "accepted",
+      "line": 35,
+      "checked": 4,
+      "reason": "支持范围内声明均通过",
+      "purpose": "u 层、2 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-uplus1-0",
+      "fixture": "试卷/十段/导出/elim-uplus1-0.jsonl",
+      "sha256": "f3cc78d93b01901401b1ed7dd03c2d20602228e94d0b63d1f7b442b02e4c2c2e",
+      "expected": "accepted",
+      "line": 20,
+      "checked": 2,
+      "reason": "支持范围内声明均通过",
+      "purpose": "u+1 层、0 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-uplus1-1",
+      "fixture": "试卷/十段/导出/elim-uplus1-1.jsonl",
+      "sha256": "ad9a7c2f1527552863ba51d45e6679459286e7dc6eeeb25714ed21f2e1b2d1f9",
+      "expected": "accepted",
+      "line": 27,
+      "checked": 3,
+      "reason": "支持范围内声明均通过",
+      "purpose": "u+1 层、1 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "elim-uplus1-2",
+      "fixture": "试卷/十段/导出/elim-uplus1-2.jsonl",
+      "sha256": "49e319bdc6049c3d7c381ea921937a40302335d996ae676eaad595dddf18ac8d",
+      "expected": "accepted",
+      "line": 37,
+      "checked": 4,
+      "reason": "支持范围内声明均通过",
+      "purpose": "u+1 层、2 个无字段构造子，使用应有的消去层和 K 标记"
+    },
+    {
+      "name": "empty-identical-binders",
+      "fixture": "试卷/十段/导出/empty-identical-binders.jsonl",
+      "sha256": "77b7b4e3027ec37788f4bac08be91056bac421c3cd15aad5648ada65af65295a",
+      "expected": "accepted",
+      "line": 18,
+      "checked": 2,
+      "reason": "支持范围内声明均通过",
+      "purpose": "空族绑定名与原器内建生成名相同，观测冻结调试断言"
+    },
+    {
+      "name": "eq-poly-aliases",
+      "fixture": "试卷/十一段/导出/eq-poly-aliases.jsonl",
+      "sha256": "43126463829ccada789bf6d286b1db32b37fa6696bcac94954eee9b17f1322b7",
+      "expected": "unsupported",
+      "checked": 3,
+      "line": 62,
+      "purpose": "在一般符号层上声明别名，保留 imax 的既有边界"
+    },
+    {
+      "name": "eq-three-aliases",
+      "fixture": "试卷/十一段/导出/eq-three-aliases.jsonl",
+      "sha256": "3f33690f15e504e86f2a551ca754226c5f4aa8ed82759774e7e1ee30ce45670a",
+      "expected": "accepted",
+      "checked": 6,
+      "line": 94,
+      "purpose": "分别用具体层实例化 Eq、Eq.refl、Eq.rec 并建立三个新定义"
+    },
+    {
+      "name": "bool-iota-false",
+      "fixture": "试卷/十一段/导出/bool-iota-false.jsonl",
+      "sha256": "4f3a45f0193ac1fb6d437533e7e23a7ea00e400b11f5fe03f3eb43b41e61c06d",
+      "expected": "accepted",
+      "checked": 6,
+      "line": 49,
+      "purpose": "两分支分别返回 Bool 与 Bool → Bool，经透明定义取得主前提，按选中类型核实值"
+    },
+    {
+      "name": "bool-iota-false-wrong",
+      "fixture": "试卷/十一段/导出/bool-iota-false-wrong.jsonl",
+      "sha256": "bd264f77bb4e68935b45c058d6004edf9ca4610a7e834daa0ccfb462df4cd4fb",
+      "expected": "invalid",
+      "checked": 5,
+      "line": 50,
+      "purpose": "两分支分别返回 Bool 与 Bool → Bool，经透明定义取得主前提，按选中类型核实值"
+    },
+    {
+      "name": "bool-iota-true",
+      "fixture": "试卷/十一段/导出/bool-iota-true.jsonl",
+      "sha256": "70dcee792df9de93013d09a171e69c9e56d6f9141f078fe02a07160f1dcaf2b7",
+      "expected": "accepted",
+      "checked": 6,
+      "line": 50,
+      "purpose": "两分支分别返回 Bool 与 Bool → Bool，经透明定义取得主前提，按选中类型核实值"
+    },
+    {
+      "name": "bool-iota-true-wrong",
+      "fixture": "试卷/十一段/导出/bool-iota-true-wrong.jsonl",
+      "sha256": "dfcdb58f5779364f5da27b498dc546afe1f9d19488fc920b04b937832afe83c2",
+      "expected": "invalid",
+      "checked": 5,
+      "line": 49,
+      "purpose": "两分支分别返回 Bool 与 Bool → Bool，经透明定义取得主前提，按选中类型核实值"
+    },
+    {
+      "name": "eq-iota",
+      "fixture": "试卷/十一段/导出/eq-iota.jsonl",
+      "sha256": "0d8c5b878af8595746ed5fd952f7db4509b0ecbe8b727d5382e3f46607de3722",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 85,
+      "purpose": "用有参数、有索引的 Eq.rec 产生类型，并交付该类型的恒等证明"
+    },
+    {
+      "name": "eq-neutral",
+      "fixture": "试卷/十一段/导出/eq-neutral.jsonl",
+      "sha256": "b46164e6afac02ce56848893e55c51b8fab434ffcb302046f2b29b40b7dce25b",
+      "expected": "unsupported",
+      "checked": 3,
+      "line": 84,
+      "purpose": "用有参数、有索引的 Eq.rec 产生类型，并交付该类型的恒等证明"
+    },
+    {
+      "name": "group-name",
+      "fixture": "试卷/十一段/导出/group-name.jsonl",
+      "sha256": "918e767497789c66ab8d521972f63a266bbc051ff515aa863ee0e819da37a959",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 60,
+      "purpose": "入环境前检查族或递归器元数据"
+    },
+    {
+      "name": "group-isRec",
+      "fixture": "试卷/十一段/导出/group-isRec.jsonl",
+      "sha256": "59545120f0dc0f131d123222158827145d58e6c0d40072724dd6292134b6e081",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 60,
+      "purpose": "入环境前检查族或递归器元数据"
+    },
+    {
+      "name": "group-isReflexive",
+      "fixture": "试卷/十一段/导出/group-isReflexive.jsonl",
+      "sha256": "257c67e2f4f972a66687429c86b679d08d9327a0c8c1c3da5958fc0c1c048e04",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 60,
+      "purpose": "入环境前检查族或递归器元数据"
+    },
+    {
+      "name": "group-name-reused",
+      "fixture": "试卷/十一段/导出/group-name-reused.jsonl",
+      "sha256": "219087170b6e0c5eab759f0d0fec43b23de701fbf2a93500f51110c336f15156",
+      "expected": "input-error",
+      "checked": 3,
+      "line": 61,
+      "purpose": "后继普通声明与已入账的族名碰撞"
+    },
+    {
+      "name": "group-use-bad-arity",
+      "fixture": "试卷/十一段/导出/group-use-bad-arity.jsonl",
+      "sha256": "558d1c0e2bfea37dba4fd13d3e8a9c284e01fb50ea72300bcb94d1c2611aaca8",
+      "expected": "invalid",
+      "checked": 3,
+      "line": 63,
+      "purpose": "后继声明少给族一个层实参"
+    },
+    {
+      "name": "group-after-definition",
+      "fixture": "试卷/十一段/导出/group-after-definition.jsonl",
+      "sha256": "570c6a72b61ab6213e197581fa5c8e991dbd15aebdafeb2e42e25260cd18966a",
+      "expected": "input-error",
+      "checked": 5,
+      "line": 38,
+      "purpose": "批读与流读都先核前序定义，再拒绝第二次登记同名族"
+    },
+    {
+      "name": "bad-definition-before-group",
+      "fixture": "试卷/十一段/导出/bad-definition-before-group.jsonl",
+      "sha256": "1bd20306a6a263fdca0c81de3b32dac013cef11fb1eb1d106a07fee2dc75d045",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 39,
+      "purpose": "前序定义有错时保留最先出错的声明行"
+    },
+    {
+      "name": "atomic-28",
+      "fixture": "试卷/十一段/导出/atomic-28.jsonl",
+      "sha256": "3d8e2698afb4aac9c072d519b619631e0d48888a857edb56e02c1482d1b6d148",
+      "expected": "accepted",
+      "checked": 32,
+      "line": 97,
+      "purpose": "检验先前已核数、32项容量及全组提交边界"
+    },
+    {
+      "name": "atomic-29",
+      "fixture": "试卷/十一段/导出/atomic-29.jsonl",
+      "sha256": "81586ea462f1eb48e57988a7f66c575e80b048155426e6c4399c2899110dcdeb",
+      "expected": "incomplete",
+      "checked": 29,
+      "line": 99,
+      "purpose": "检验先前已核数、32项容量及全组提交边界"
+    },
+    {
+      "name": "atomic-2",
+      "fixture": "试卷/十一段/导出/atomic-2.jsonl",
+      "sha256": "0d925b5ad443ec83faa84ece729bf7d759f93de6411d5364ad7ca57090315c3a",
+      "expected": "invalid",
+      "checked": 2,
+      "line": 45,
+      "purpose": "检验先前已核数、32项容量及全组提交边界"
+    },
+    {
+      "name": "baseline-upstream-punit-prefix",
+      "fixture": "../验器-原/baseline/fixtures/upstream-punit-prefix.jsonl",
+      "sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
+      "expected": "accepted",
+      "checked": 3,
+      "purpose": "首批真实 PUnit 族、构造子和递归器均入账",
+      "reason": "支持范围内声明均通过",
+      "line": 26
+    },
+    {
+      "name": "reserved-family-eq",
+      "fixture": "试卷/十一段/导出/reserved-family-eq.jsonl",
+      "sha256": "a17a595c3e75e5f89221243956ef2b89b842d74dcbd6a408d937693fe17c399f",
+      "expected": "policy-rejected",
+      "checked": 0,
+      "line": 35,
+      "purpose": "把双构造子的 Bool 族改名占用保留基础族 Eq"
+    },
+    {
+      "name": "reserved-family-false",
+      "fixture": "试卷/十一段/导出/reserved-family-false.jsonl",
+      "sha256": "1a9e523d806dc5227e3f5df800bbd962803e20920f6baa5e8d752f3d9bcaff03",
+      "expected": "policy-rejected",
+      "checked": 0,
+      "line": 35,
+      "purpose": "把双构造子的 Bool 族改名占用保留基础族 False"
+    },
+    {
+      "name": "reserved-family-empty",
+      "fixture": "试卷/十一段/导出/reserved-family-empty.jsonl",
+      "sha256": "dc39e60985d0a3de50274a1dc2654715f6411cf2b2504dcd22f430695bd12de3",
+      "expected": "policy-rejected",
+      "checked": 0,
+      "line": 35,
+      "purpose": "把双构造子的 Bool 族改名占用保留基础族 Empty"
+    },
+    {
+      "name": "reserved-family-nat",
+      "fixture": "试卷/十一段/导出/reserved-family-nat.jsonl",
+      "sha256": "2dfc8f9b638859b24de42309c27debb07ed360fc5ec1921b664f229b80a40ea1",
+      "expected": "policy-rejected",
+      "checked": 0,
+      "line": 35,
+      "purpose": "把双构造子的 Bool 族改名占用保留基础族 Nat"
+    },
+    {
+      "name": "reserved-family-quot",
+      "fixture": "试卷/十一段/导出/reserved-family-quot.jsonl",
+      "sha256": "b584429bb145bc5efa459a56943cd811bc24423afeac03b53eecf769e8c242b7",
+      "expected": "policy-rejected",
+      "checked": 0,
+      "line": 35,
+      "purpose": "把双构造子的 Bool 族改名占用保留基础族 Quot"
+    },
+    {
+      "name": "reserved-free-definition",
+      "fixture": "试卷/十一段/导出/reserved-free-definition.jsonl",
+      "sha256": "b870f094326d11faf33468dd1f1deb66eac11e777a5a8f392e05637834fbd6dd",
+      "expected": "policy-rejected",
+      "checked": 0,
+      "line": 42,
+      "purpose": "普通定义试图占用 False 名字"
+    },
+    {
+      "name": "readable-first-quot",
+      "fixture": "试卷/十一段/导出/readable-first-quot.jsonl",
+      "sha256": "7d35aefa5ec6b64b1eec8a9a1950191c0e8a3906aff34d885c00b15f4544147b",
+      "expected": "unsupported",
+      "checked": 3,
+      "line": 65,
+      "purpose": "完整正文原字节到第一个 Quot 声明",
+      "reason": "导出记录种类尚未支持"
+    },
+    {
+      "name": "reserved-empty-false",
+      "fixture": "试卷/十一段/导出/reserved-empty-false.jsonl",
+      "sha256": "dc975841238c5f968f69e7c581d21c9403e99df44e4be218663f7916d03eaf70",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 18,
+      "purpose": "固定空族 False 的正确结果层和零构造子"
+    },
+    {
+      "name": "reserved-empty-empty",
+      "fixture": "试卷/十一段/导出/reserved-empty-empty.jsonl",
+      "sha256": "ea677daca5a338d587d55395486cd35745c1563e59b127a50ca142dfcc4e440a",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 19,
+      "purpose": "固定空族 Empty 的正确结果层和零构造子"
+    },
+    {
+      "name": "flat-dotted-name",
+      "fixture": "试卷/十一段/导出/flat-dotted-name.jsonl",
+      "sha256": "2ee47f506b05ffda08e5abbe6bd14adf667de286d56cf650b7ad0deeed249213",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 64,
+      "purpose": "普通名的一段字面 Eq.rec 与两段保留名互不混同"
+    }
+  ]
+}

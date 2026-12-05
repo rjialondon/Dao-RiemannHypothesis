@@ -58,3 +58,5 @@
 第九段沿用上述 Bool 片段，改动规则元数据、分支返回值与恒等函数输入域，用于核对各验器的判定。道码消去器按族与构造子的绑定次序重建签形，参考同一冻结 nanoda 的 src/inductive.rs。[试卷与出处](道码-验器/证据/九段/README.md)
 
 第十段的层与 K 规则对照冻结 nanoda 的 src/inductive.rs 中 large_elim_test、large_elim_test_aux 和 init_k_target。十段组合题自行构造导出记录，另有一题从已收存的 Eq 首组只翻转 K 标记。[规则、试卷与证据](道码-验器/说明/十段.md)
+
+第十一段的基础保留名、Eq、Empty 与 False 的签形参考冻结 con-leche 的 ConLeche/Kernel/Basis/Names.lean、Eq.lean、Empty.lean 与 False.lean。道码按已核族与构造子信息独立登记并计算。十一段另截取冻结完整正文前 65 行供首个 Quot 记录对照。[试卷与证据](道码-验器/证据/十一段/README.md)

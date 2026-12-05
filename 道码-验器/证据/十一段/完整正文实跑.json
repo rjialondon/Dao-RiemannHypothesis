@@ -1,0 +1,49 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "sources": {
+    "源码/核验/小核.dao": "876206bff6c96bf54d94fcbff7327c47b3779b71545bc17686b54d63b23afee2",
+    "源码/核验/无字段递归器.dao": "929c3a2d08cbc497ce207ffd110ae985731fcbcc7019d60179d4e467943e1383",
+    "源码/核验导出.dao": "cc04f5f12a0927cd92f504496f82cc14ab862f77d30f5acf3ab3d15310325d25",
+    "源码/表示/导出.dao": "1f5062c0d1a44344942576e64d5d1ff30e46e582ea1a2bffe2c00fa14e0252e9",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "measurement": "单次实测。进程峰值取 macOS 子进程 ru_maxrss，喂入文件位置含缓冲预读。",
+  "runs": [
+    {
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 4.712,
+      "checker_peak_rss_bytes": 26181632,
+      "feeder_bytes_read": 249076,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "导出记录种类尚未支持",
+        "line": 65,
+        "checked": 3,
+        "fragment": "fieldless-env-iota-v11"
+      },
+      "stdout_sha256": "4673e263c023438144186a1fbc2991e7783bba2e605d0a21055a5c99954d812b"
+    },
+    {
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.019,
+      "checker_peak_rss_bytes": 4915200,
+      "feeder_bytes_read": 124851,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "导出记录种类尚未支持",
+        "line": 65,
+        "checked": 3,
+        "fragment": "fieldless-env-iota-v11"
+      },
+      "stdout_sha256": "4673e263c023438144186a1fbc2991e7783bba2e605d0a21055a5c99954d812b"
+    }
+  ]
+}

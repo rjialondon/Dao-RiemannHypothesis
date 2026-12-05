@@ -1,6 +1,6 @@
 # 道码证明核验器：全量迁移覆盖清单
 
-2026-12-05：本表是现役验器规则的覆盖账，第十段增量见[无字段族的消去层与 K 标记](../道码-验器/说明/十段.md)。数学正文的进度仍由[正文关系网](../道码-正文/关系网.md)记录。
+2026-12-05：本表是现役验器规则的覆盖账，第十一段增量见[归纳组入环境与构造子归约](../道码-验器/说明/十一段.md)。数学正文的进度仍由[正文关系网](../道码-正文/关系网.md)记录。
 
 盘点日：2026-12-04。第二段盘点基准：`main 4e88aa6888eddbbb50991ff08132df70e5d8d717`（第二段）。下方逐文件表保留第二段盘点基准；第三段增量另列，不把历史底表冒充现役。完整逐文件 SHA、物理行数、Rust `fn` 文本索引和道码 `益` 索引见[第二段范围盘点](../道码-验器/证据/三段/范围/全量范围盘点.json)。
 
@@ -55,7 +55,7 @@
 | `src/expr.rs`（926） | `inst:217`、`abstr:388`、`subst_expr_levels:446` | de Bruijn 变量、移位、避捕获单绑定代入，六形 | 一般多替换/抽象、局部自由变量方案、层替换、Const/Proj/Nat/String、归纳所需 telescope/名称转换 |
 | `src/env.rs`（328） | `Declar:54`、`EnvLimit:205`、`get_declar:258`、`get_old_declar:269` | 只验证当前无常量定理，未建立一般可见声明环境 | 前序可见性、八类内部声明、Definition/Theorem/Opaque 区别、临时扩展供嵌套归纳 |
 | `src/tc.rs`（1,418） | `check_declar:82`、`infer:543`、`whnf:794`、`def_eq:1008` | Sort/Var/Pi/Lam/App/Let、βζ、证明无关、函数η；精确具体层相等 | `infer_const:228`、δ `unfold_def:1209`、投影、结构η、单元类型相等、递归器/商归约、Nat/String；声明规则与完整可见性 |
-| `src/inductive.rs`（1,832） | `check_inductive_declar:34`、`check_positivity1:776`、`check_ctor:899`、`mk_recursors:1418` | 单族无字段的族头、构造子与消去签形已局部接入，整组验收待齐 | 正性、参数/索引、构造子、消去层、派生递归器、互递归、嵌套变换与恢复逐层验 |
+| `src/inductive.rs`（1,832） | `check_inductive_declar:34`、`check_positivity1:776`、`check_ctor:899`、`mk_recursors:1418` | 单族无字段已可整组登记及按构造子归约，递归字段及中性 K 等待齐 | 正性、参数/索引、构造子、消去层、派生递归器、互递归、嵌套变换与恢复逐层验 |
 | `src/quot.rs`（316） | `check_eq:67`、`check_quot:123` | 未接 | Eq/Quot 声明形、许可依赖、商的构造/提升/归约，并与 `tc::reduce_quot` 配套 |
 | `src/util.rs`（1,036） | `LeanDag`、`TcCtx`、节点构造、`TcCache:845`、`Config` | 道码列/籍承接受限项与上下文；固定资源界 | 共享 DAG、节点去重、跨声明缓存与失效、名字缓存、精确大自然数、完整配置；不能直接移 Rust 指针 |
 | `src/unique_hasher.rs`（41） | `UniqueHasher:4`、`set_digest:16` | 未逐字移植；道码不用此指针/散列器 | 可替换的性能实现；相等不可只判 hash，必须明确碰撞/节点同一约定 |
@@ -86,7 +86,7 @@
 | `axiom` | 当前固定空许可表，政策拒绝；不等于已经实现通用公理声明验证 |
 | `def/opaque` | 未接；必须区分可展开定义与不展开的 opaque |
 | `quot` | 未接 |
-| `inductive` | 单族无字段已能部分检查，整组入环境待齐 |
+| `inductive` | 合规无字段单族可整组入环境，带字段、互归纳与嵌套仍有缺口 |
 
 尚有容易被“大规则”掩盖的小口：`BinderStyle` 原器有 `default/implicit/strictImplicit/instImplicit` 四种（`expr.rs:141`），第二段道码后三种未接；它们是形式项的绑定提示，不应靠测试样本都用 default 就略去。Unsafe/partial 声明被 nanoda 自己拒绝（`parser.rs:835/858/880`），迁移要保留其边界，不把支持危险声明当成完成度。
 
@@ -142,3 +142,5 @@
 第九段在 Eq 和 Bool 上重建依赖消去签形与计算分支，保留消去层与 K 标记缺口。[当次对照](../道码-验器/证据/九段/README.md)
 
 第十段支持单族无字段时的消去层与 K 资格判断。收窄递归器的两原器分歧、空族的冻结原器断言及整组入环境边界见[当次对照](../道码-验器/证据/十段/README.md)。
+
+第十一段真实 Eq 首组与 PUnit 首组通过。首个未支持的正文记录推进到第 65 行 Quot。[当次对照](../道码-验器/证据/十一段/README.md)
