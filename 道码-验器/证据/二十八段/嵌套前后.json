@@ -1,0 +1,374 @@
+{
+  "previous_commit": "ddb01493a96651da15c59c1816d283491bd5245d",
+  "previous_engine": "7389752b9de72101e5bd3b31a3ae4637e114a95f5eb47a59da8cf9194c2364b6",
+  "cases": [
+    {
+      "case": "nest28-corner_rptie_order_base",
+      "input_sha256": "1450d105f8f836f18121c7c2a2b4934c7376bc9cd5689f67f403f86ea1f6bfff",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 171,
+        "checked": 7,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "含参数、索引或可落Prop的嵌套动机尚待重建",
+        "line": 171,
+        "checked": 7,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "2d2204ac3f3312e765d841b3a1fb00aac44262cf0b60fb9adb1c1267884f23e9",
+      "nanoda_exit": 0,
+      "con_leche_exit": 0
+    },
+    {
+      "case": "nest28-corner_tshadow_aux_good",
+      "input_sha256": "6aa56e7e8da493bc1528851bdbfee55f58b17e2552978a3937289c901f9cd8d3",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 161,
+        "checked": 4,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "ef409dcf6d92e4d0b39915100a321923bbf21efd9abdd34d56c19fa90ed41cd0",
+      "nanoda_exit": 0,
+      "con_leche_exit": 0
+    },
+    {
+      "case": "nest28-corner_tshadow_aux_nonfield_bad",
+      "input_sha256": "b3f0508cd77f6088c53043a042839f55cb38854688199e45e2decd001aa81cc5",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 164,
+        "checked": 4,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 164,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "1b58b1bc5f7ad9e104f1b3ce448195cf84372bff07f532c731f95b80c713e583",
+      "nanoda_exit": 0,
+      "con_leche_exit": 0
+    },
+    {
+      "case": "nest28-nested_nonuniform_param",
+      "input_sha256": "aaab3a45abbef89db7b24cef96e7ca6a6901e87a38baeec56118846c64a75c56",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 142,
+        "checked": 10,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "含参数、索引或可落Prop的嵌套动机尚待重建",
+        "line": 142,
+        "checked": 10,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "ebab6377eaf7ab9b594fae410e4849048606b03449c858ec26644a99a1ef3dad",
+      "nanoda_exit": 0,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "nest28-nested_p13",
+      "input_sha256": "08565921ac4af30138a38deef0e96e3a2f27ab386db1ac3e17035869f8179de5",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 137,
+        "checked": 3,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "含参数、索引或可落Prop的嵌套动机尚待重建",
+        "line": 137,
+        "checked": 3,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "03aa8cad63f83630b2f66eed3c2a606976062a95c9c1a2c8ab7531a900a5bf81",
+      "nanoda_exit": 0,
+      "con_leche_exit": 0
+    },
+    {
+      "case": "nest28-restrict_a01_ctorless_container",
+      "input_sha256": "c42d743bbeaffb7bba59b40977bf47bc4f9700316418245edf7c617e78b34046",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "ebb154d0a88636d98449b2eba1a95edf38ce953819ec0029c70e9ac1cf4a17e5",
+      "nanoda_exit": 0,
+      "con_leche_exit": 0
+    },
+    {
+      "case": "nest28-restrict_l9c1_nest_ctorless_illtyped",
+      "input_sha256": "7ea0602b48201c1fbf4db75182b30e89062d60c8ca361ff50d0d650c4148b1bd",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 66,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 66,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "09a1a485d432edcd4d9b1814aecef88cd1cf0adf0b8dd8ec62c2340808f45ed0",
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "nest28-reverse",
+      "input_sha256": "dc45bbe025c3b94a6bda8cd3e0f8a7815483d9285a714c046455a390a4f7d30e",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "ebb154d0a88636d98449b2eba1a95edf38ce953819ec0029c70e9ac1cf4a17e5",
+      "nanoda_exit": 0,
+      "con_leche_exit": 0
+    },
+    {
+      "case": "nest28-rhs-sort",
+      "input_sha256": "19039485871bcdc7537c72b45062a3a00bca90c0fef4777b048b6e7728fbef4a",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "ebb154d0a88636d98449b2eba1a95edf38ce953819ec0029c70e9ac1cf4a17e5",
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "nest28-duplicate",
+      "input_sha256": "3c908ce6c597ea4c2b66cc416ce3cbf60ae4ad01eaa918c4dcb8cb69923dccb7",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "嵌套递归器匿名或重名",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "c418bb141614515c49cde59f02cf23e8aaa3be05a6766f054cc458522c06ac44",
+      "nanoda_exit": 1,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "nest28-motive-count",
+      "input_sha256": "d48fccc514ad44e67d6acd984ae10a2e2648874381e8f236c89cb5fe582ff501",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套递归器动机数与构造字段不合",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "f54eed07c5f4dcd554b619a46d09b78f6bf25105aa9df84e19a6726901618a74",
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "nest28-minor-count",
+      "input_sha256": "69071b317bc8a8313245c6cc01da664e3ee7867ded9e1e3e843e2d81f319c3cd",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套递归器次前提数与各族构造子不合",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "4ea9923de8d01093330bebd02cd537bc9bd41ce455f972f73d412fe924fc26fb",
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "nest28-nfields",
+      "input_sha256": "239a1bfe6a72962dc6a2289a30680f3de30ae031b619028a56ea8f3f1f24a82f",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套计算分支字段数与构造子不合",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "1c88fd6e5b33857a1ca2a5321fbd3e6344d1d321fa6a37285a8fa350ee8632a9",
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "nest28-no-rule",
+      "input_sha256": "674c9c2cfbba59d4d90cab99b75dea63693a87c4eb965750811a13203997651a",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套计算分支数与主项族的构造子数不合",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "a858c83036622877a4404ec4334586f72918037060c10e457ccae6aa1bef01c3",
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "nest28-other-owner",
+      "input_sha256": "c51d118d25d0209eaa2802bdac753b2fcbbd1bc129847720321165751a46a3de",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套计算分支数与主项族的构造子数不合",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "a858c83036622877a4404ec4334586f72918037060c10e457ccae6aa1bef01c3",
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "nest28-ind_nest_key_own_ctor",
+      "input_sha256": "fa56e0872bab40dd91a099d87c12e03caaac8f0715f2033ed87c5802f3ebec9a",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 131,
+        "checked": 3,
+        "fragment": "binder-domain-v27"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套组的引用尚未在临时环境中解析",
+        "line": 131,
+        "checked": 3,
+        "fragment": "nested-signatures-v28"
+      },
+      "both_stdout_sha256": "132a3e3fe7439dd0dccd9c4b9e28e99fcca1482ee92f8393216702562fe18da7",
+      "nanoda_exit": 0,
+      "con_leche_exit": 1
+    }
+  ]
+}

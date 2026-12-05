@@ -1,0 +1,165 @@
+{
+  "extends": "试卷/二十七段/清单.json",
+  "cases": [
+    {
+      "name": "nest28-corner_rptie_order_base",
+      "fixture": "试卷/二十八段/导出/nest28-corner_rptie_order_base.jsonl",
+      "sha256": "1450d105f8f836f18121c7c2a2b4934c7376bc9cd5689f67f403f86ea1f6bfff",
+      "expected": "unsupported",
+      "line": 171,
+      "checked": 7,
+      "reason": "含参数、索引或可落Prop的嵌套动机尚待重建",
+      "purpose": "tests/e2e/corner_rptie_order_base.ndjson"
+    },
+    {
+      "name": "nest28-corner_tshadow_aux_good",
+      "fixture": "试卷/二十八段/导出/nest28-corner_tshadow_aux_good.jsonl",
+      "sha256": "6aa56e7e8da493bc1528851bdbfee55f58b17e2552978a3937289c901f9cd8d3",
+      "expected": "unsupported",
+      "line": 161,
+      "checked": 4,
+      "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+      "purpose": "tests/e2e/corner_tshadow_aux_good.ndjson"
+    },
+    {
+      "name": "nest28-corner_tshadow_aux_nonfield_bad",
+      "fixture": "试卷/二十八段/导出/nest28-corner_tshadow_aux_nonfield_bad.jsonl",
+      "sha256": "b3f0508cd77f6088c53043a042839f55cb38854688199e45e2decd001aa81cc5",
+      "expected": "unsupported",
+      "line": 164,
+      "checked": 4,
+      "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+      "purpose": "tests/e2e/corner_tshadow_aux_nonfield_bad.ndjson"
+    },
+    {
+      "name": "nest28-nested_nonuniform_param",
+      "fixture": "试卷/二十八段/导出/nest28-nested_nonuniform_param.jsonl",
+      "sha256": "aaab3a45abbef89db7b24cef96e7ca6a6901e87a38baeec56118846c64a75c56",
+      "expected": "unsupported",
+      "line": 142,
+      "checked": 10,
+      "reason": "含参数、索引或可落Prop的嵌套动机尚待重建",
+      "purpose": "tests/e2e/nested_nonuniform_param.ndjson"
+    },
+    {
+      "name": "nest28-nested_p13",
+      "fixture": "试卷/二十八段/导出/nest28-nested_p13.jsonl",
+      "sha256": "08565921ac4af30138a38deef0e96e3a2f27ab386db1ac3e17035869f8179de5",
+      "expected": "unsupported",
+      "line": 137,
+      "checked": 3,
+      "reason": "含参数、索引或可落Prop的嵌套动机尚待重建",
+      "purpose": "tests/e2e/nested_p13.ndjson"
+    },
+    {
+      "name": "nest28-restrict_a01_ctorless_container",
+      "fixture": "试卷/二十八段/导出/nest28-restrict_a01_ctorless_container.jsonl",
+      "sha256": "c42d743bbeaffb7bba59b40977bf47bc4f9700316418245edf7c617e78b34046",
+      "expected": "unsupported",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+      "purpose": "tests/e2e/restrict_a01_ctorless_container.ndjson"
+    },
+    {
+      "name": "nest28-restrict_l9c1_nest_ctorless_illtyped",
+      "fixture": "试卷/二十八段/导出/nest28-restrict_l9c1_nest_ctorless_illtyped.jsonl",
+      "sha256": "7ea0602b48201c1fbf4db75182b30e89062d60c8ca361ff50d0d650c4148b1bd",
+      "expected": "invalid",
+      "line": 66,
+      "checked": 2,
+      "reason": "应用实参类型不合",
+      "purpose": "tests/e2e/restrict_l9c1_nest_ctorless_illtyped.ndjson"
+    },
+    {
+      "name": "nest28-reverse",
+      "fixture": "试卷/二十八段/导出/nest28-reverse.jsonl",
+      "sha256": "dc45bbe025c3b94a6bda8cd3e0f8a7815483d9285a714c046455a390a4f7d30e",
+      "expected": "unsupported",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+      "purpose": "交换两条递归器记录的顺序"
+    },
+    {
+      "name": "nest28-rhs-sort",
+      "fixture": "试卷/二十八段/导出/nest28-rhs-sort.jsonl",
+      "sha256": "19039485871bcdc7537c72b45062a3a00bca90c0fef4777b048b6e7728fbef4a",
+      "expected": "unsupported",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+      "purpose": "将计算体换成已声明的宇宙表达式"
+    },
+    {
+      "name": "nest28-duplicate",
+      "fixture": "试卷/二十八段/导出/nest28-duplicate.jsonl",
+      "sha256": "3c908ce6c597ea4c2b66cc416ce3cbf60ae4ad01eaa918c4dcb8cb69923dccb7",
+      "expected": "input-error",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套递归器匿名或重名",
+      "purpose": "辅助器占用主递归器的名字"
+    },
+    {
+      "name": "nest28-motive-count",
+      "fixture": "试卷/二十八段/导出/nest28-motive-count.jsonl",
+      "sha256": "d48fccc514ad44e67d6acd984ae10a2e2648874381e8f236c89cb5fe582ff501",
+      "expected": "invalid",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套递归器动机数与构造字段不合",
+      "purpose": "主递归器少报一个动机"
+    },
+    {
+      "name": "nest28-minor-count",
+      "fixture": "试卷/二十八段/导出/nest28-minor-count.jsonl",
+      "sha256": "69071b317bc8a8313245c6cc01da664e3ee7867ded9e1e3e843e2d81f319c3cd",
+      "expected": "invalid",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套递归器次前提数与各族构造子不合",
+      "purpose": "辅助器多报一个次前提"
+    },
+    {
+      "name": "nest28-nfields",
+      "fixture": "试卷/二十八段/导出/nest28-nfields.jsonl",
+      "sha256": "239a1bfe6a72962dc6a2289a30680f3de30ae031b619028a56ea8f3f1f24a82f",
+      "expected": "invalid",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套计算分支字段数与构造子不合",
+      "purpose": "计算分支把字段数从一改为零"
+    },
+    {
+      "name": "nest28-no-rule",
+      "fixture": "试卷/二十八段/导出/nest28-no-rule.jsonl",
+      "sha256": "674c9c2cfbba59d4d90cab99b75dea63693a87c4eb965750811a13203997651a",
+      "expected": "invalid",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套计算分支数与主项族的构造子数不合",
+      "purpose": "删除主递归器的唯一计算分支"
+    },
+    {
+      "name": "nest28-other-owner",
+      "fixture": "试卷/二十八段/导出/nest28-other-owner.jsonl",
+      "sha256": "c51d118d25d0209eaa2802bdac753b2fcbbd1bc129847720321165751a46a3de",
+      "expected": "invalid",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套计算分支数与主项族的构造子数不合",
+      "purpose": "把主递归器的分支交给无构造子的辅助器"
+    },
+    {
+      "name": "nest28-ind_nest_key_own_ctor",
+      "fixture": "试卷/二十八段/导出/nest28-ind_nest_key_own_ctor.jsonl",
+      "sha256": "fa56e0872bab40dd91a099d87c12e03caaac8f0715f2033ed87c5802f3ebec9a",
+      "expected": "unsupported",
+      "line": 131,
+      "checked": 3,
+      "reason": "嵌套组的引用尚未在临时环境中解析",
+      "purpose": "tests/e2e/ind_nest_key_own_ctor.ndjson"
+    }
+  ]
+}

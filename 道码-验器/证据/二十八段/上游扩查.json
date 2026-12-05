@@ -1,0 +1,82 @@
+{
+  "commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78",
+  "selection": "tests/e2e/*.ndjson，最多512行，含numNested大于零的类型。对上版在嵌套入口停下的题复跑；本版明确判定的逐题对照两件原器。",
+  "eligible": 116,
+  "at_previous_stop": 92,
+  "statuses": {
+    "unsupported": 87,
+    "invalid": 5
+  },
+  "decided": [
+    {
+      "path": "tests/e2e/corner_nestpos_levelcount_bad.ndjson",
+      "sha256": "1c8ef4cc2e3055ab33deb2ef38d1f7f27f35450d9b5c2f2abe787eeb0b902b09",
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 168,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "nanoda": 101,
+      "con-leche": 1
+    },
+    {
+      "path": "tests/e2e/restrict_big_nest_level_illtyped_large.ndjson",
+      "sha256": "590fb4cce966ec3a49043fac3dd984fc6bfd478d7ef5fd467aa0692c1b0a61cb",
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 94,
+        "checked": 3,
+        "fragment": "nested-signatures-v28"
+      },
+      "nanoda": 101,
+      "con-leche": 1
+    },
+    {
+      "path": "tests/e2e/restrict_l9_nest_level_illtyped.ndjson",
+      "sha256": "4dad38002041089a9c5c4801886511036936c94bd926ff0041f8bf14bc5db70b",
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 90,
+        "checked": 3,
+        "fragment": "nested-signatures-v28"
+      },
+      "nanoda": 101,
+      "con-leche": 1
+    },
+    {
+      "path": "tests/e2e/restrict_l9c1_nest_ctorless_illtyped.ndjson",
+      "sha256": "7ea0602b48201c1fbf4db75182b30e89062d60c8ca361ff50d0d650c4148b1bd",
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 66,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "nanoda": 101,
+      "con-leche": 1
+    },
+    {
+      "path": "tests/e2e/restrict_l9c2_nest_phantom_illtyped.ndjson",
+      "sha256": "8511e3c2e5440668df9b64bd27979fdbb9084205feab6266d2eab956d74b14bc",
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 87,
+        "checked": 3,
+        "fragment": "nested-signatures-v28"
+      },
+      "nanoda": 101,
+      "con-leche": 1
+    }
+  ]
+}

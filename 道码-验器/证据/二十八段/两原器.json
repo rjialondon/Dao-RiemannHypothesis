@@ -1,0 +1,278 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "case": "nest28-corner_rptie_order_base",
+      "fixture": "试卷/二十八段/导出/nest28-corner_rptie_order_base.jsonl",
+      "sha256": "1450d105f8f836f18121c7c2a2b4934c7376bc9cd5689f67f403f86ea1f6bfff",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 12 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 15 records, busy 0.000s (93.8%)\n"
+      }
+    },
+    {
+      "case": "nest28-corner_tshadow_aux_good",
+      "fixture": "试卷/二十八段/导出/nest28-corner_tshadow_aux_good.jsonl",
+      "sha256": "6aa56e7e8da493bc1528851bdbfee55f58b17e2552978a3937289c901f9cd8d3",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (94.1%)\n"
+      }
+    },
+    {
+      "case": "nest28-corner_tshadow_aux_nonfield_bad",
+      "fixture": "试卷/二十八段/导出/nest28-corner_tshadow_aux_nonfield_bad.jsonl",
+      "sha256": "b3f0508cd77f6088c53043a042839f55cb38854688199e45e2decd001aa81cc5",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 13 records, busy 0.000s (94.8%)\n"
+      }
+    },
+    {
+      "case": "nest28-nested_nonuniform_param",
+      "fixture": "试卷/二十八段/导出/nest28-nested_nonuniform_param.jsonl",
+      "sha256": "aaab3a45abbef89db7b24cef96e7ca6a6901e87a38baeec56118846c64a75c56",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 14 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.7%)\ncon-leche: invalid: invalid occurrence of a datatype being declared in the type of E.mk: it must be applied to the parameters and universe levels of the mutual declaration [at inductive E, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest28-nested_p13",
+      "fixture": "试卷/二十八段/导出/nest28-nested_p13.jsonl",
+      "sha256": "08565921ac4af30138a38deef0e96e3a2f27ab386db1ac3e17035869f8179de5",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.4%)\n"
+      }
+    },
+    {
+      "case": "nest28-restrict_a01_ctorless_container",
+      "fixture": "试卷/二十八段/导出/nest28-restrict_a01_ctorless_container.jsonl",
+      "sha256": "c42d743bbeaffb7bba59b40977bf47bc4f9700316418245edf7c617e78b34046",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.6%)\n"
+      }
+    },
+    {
+      "case": "nest28-restrict_l9c1_nest_ctorless_illtyped",
+      "fixture": "试卷/二十八段/导出/nest28-restrict_l9c1_nest_ctorless_illtyped.jsonl",
+      "sha256": "7ea0602b48201c1fbf4db75182b30e89062d60c8ca361ff50d0d650c4148b1bd",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219711308) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.2%)\ncon-leche: invalid: application type mismatch [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest28-reverse",
+      "fixture": "试卷/二十八段/导出/nest28-reverse.jsonl",
+      "sha256": "dc45bbe025c3b94a6bda8cd3e0f8a7815483d9285a714c046455a390a4f7d30e",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.6%)\n"
+      }
+    },
+    {
+      "case": "nest28-rhs-sort",
+      "fixture": "试卷/二十八段/导出/nest28-rhs-sort.jsonl",
+      "sha256": "19039485871bcdc7537c72b45062a3a00bca90c0fef4777b048b6e7728fbef4a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219711326) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.8%)\ncon-leche: invalid: the recursor T.rec's rule for T.mk is not written as a function of the recursor's 3 leading arguments and the constructor's 1 fields [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest28-duplicate",
+      "fixture": "试卷/二十八段/导出/nest28-duplicate.jsonl",
+      "sha256": "3c908ce6c597ea4c2b66cc416ce3cbf60ae4ad01eaa918c4dcb8cb69923dccb7",
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid inductive block at line 73: duplicate declaration name index 23\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.5%)\ncon-leche: invalid: target rec: the block's auxiliary recursor names are not the generated ones (T.rec_1 … T.rec_n) [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest28-motive-count",
+      "fixture": "试卷/二十八段/导出/nest28-motive-count.jsonl",
+      "sha256": "d48fccc514ad44e67d6acd984ae10a2e2648874381e8f236c89cb5fe582ff501",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219711341) panicked at src/inductive.rs:1719:17:\nassertion failed: original.aux_data_ck(&restored)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.1%)\ncon-leche: invalid: generated recursor: the recursor family is not of the generated shape (official: invalid recursor) [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest28-minor-count",
+      "fixture": "试卷/二十八段/导出/nest28-minor-count.jsonl",
+      "sha256": "69071b317bc8a8313245c6cc01da664e3ee7867ded9e1e3e843e2d81f319c3cd",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219711350) panicked at src/inductive.rs:1719:17:\nassertion failed: original.aux_data_ck(&restored)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.2%)\ncon-leche: invalid: generated recursor: the recursor family is not of the generated shape (official: invalid recursor) [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest28-nfields",
+      "fixture": "试卷/二十八段/导出/nest28-nfields.jsonl",
+      "sha256": "239a1bfe6a72962dc6a2289a30680f3de30ae031b619028a56ea8f3f1f24a82f",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219711358) panicked at src/inductive.rs:1741:21:\nassertion `left == right` failed: recursor rule field count mismatch for T.mk in T.rec\n  left: 0\n right: 1\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.7%)\ncon-leche: invalid: the recursor T.rec's rule for T.mk is not the generated one's (constructor T.mk, 1 fields) [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest28-no-rule",
+      "fixture": "试卷/二十八段/导出/nest28-no-rule.jsonl",
+      "sha256": "674c9c2cfbba59d4d90cab99b75dea63693a87c4eb965750811a13203997651a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219711367) panicked at src/inductive.rs:1734:17:\nassertion `left == right` failed\n  left: 0\n right: 1\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.0%)\ncon-leche: invalid: the recursor T.rec carries 0 more or fewer rules than the generated one (1 unmatched) [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest28-other-owner",
+      "fixture": "试卷/二十八段/导出/nest28-other-owner.jsonl",
+      "sha256": "c51d118d25d0209eaa2802bdac753b2fcbbd1bc129847720321165751a46a3de",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219711376) panicked at src/inductive.rs:1734:17:\nassertion `left == right` failed\n  left: 1\n right: 0\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.5%)\ncon-leche: invalid: the recursor T.rec_1 carries 1 more or fewer rules than the generated one (0 unmatched) [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest28-ind_nest_key_own_ctor",
+      "fixture": "试卷/二十八段/导出/nest28-ind_nest_key_own_ctor.jsonl",
+      "sha256": "fa56e0872bab40dd91a099d87c12e03caaac8f0715f2033ed87c5802f3ebec9a",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.3%)\ncon-leche: invalid: unknown constant in type of T.mk [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nested-closure-10297",
+      "fixture": "试卷/二十七段/导出/nested-closure-10297.jsonl",
+      "sha256": "bf5bd62a131eb01ef853068ad74b73538c4950b41efa373162863b5426e53df6",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 378 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 273 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.037s wall, 1 worker, 279 records, busy 0.037s (99.5%)\n"
+      }
+    }
+  ]
+}

@@ -60,7 +60,7 @@ def main():
     names.update({"hadd-258", "hadd-265", "baseline-upstream-proj-from-prop"})
     names.update(c["name"] for c in cases if c["name"].startswith(("tree-", "rec-")))
     names.update({"nat-first", "expression-count-limit", "expression-depth-limit", "imax-symbolic-open", "eq-poly-aliases"})
-    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -86,11 +86,15 @@ def main():
                   'input-error', 16384, 5))
     tests.append(('convert-lines-16385', before_last + last + b'{"ie":16367,"natVal":"0"}\n',
                   'incomplete', 16385, 5))
+    reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith('nest28-')}
+    reasons['nested-closure-10297-524288'] = '嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建'
     rows = []
     def check(name, data, result, expected):
         report = json.loads(result.stdout)
         actual = [report[k] for k in ('status', 'line', 'checked')]
         passed = actual == list(expected) and result.returncode == 0 and not result.stderr
+        if name in reasons:
+            passed = passed and report.get('reason') == reasons[name]
         rows.append(dict(case=name, input_sha256=hashlib.sha256(data).hexdigest(),
                          stdout_sha256=hashlib.sha256(result.stdout).hexdigest(),
                          actual=actual, expected=expected, passed=passed))

@@ -1,0 +1,69 @@
+{
+  "base": "试卷/二十七段/导出/nested-closure-10297.jsonl",
+  "budget": 524288,
+  "cases": [
+    {
+      "change": "原样",
+      "path": null,
+      "old": null,
+      "new": null,
+      "sha256": "bf5bd62a131eb01ef853068ad74b73538c4950b41efa373162863b5426e53df6",
+      "both_stdout_sha256": "e981ad35eabba0f3b147b646369930f79c221f7843c22e768937303ad2253c08",
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 10165,
+        "checked": 370,
+        "fragment": "nested-signatures-v28",
+        "declaration_steps": 524288
+      },
+      "originals_exit": {
+        "nanoda": 0,
+        "con-leche": 0
+      }
+    },
+    {
+      "change": "首个辅助递归器少报一个动机",
+      "path": "inductive.recs[0].numMotives",
+      "old": 3,
+      "new": 2,
+      "sha256": "09f09171a0304d59912a78b6fee2c98b7d7be6200610df4d9a9ff49eb5d348bf",
+      "both_stdout_sha256": "fbc5828ca7fbfd7228685d262ed024a604d4f130f5fdc2d11253302e2ef77c36",
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套递归器动机数与构造字段不合",
+        "line": 10165,
+        "checked": 370,
+        "fragment": "nested-signatures-v28",
+        "declaration_steps": 524288
+      },
+      "originals_exit": {
+        "nanoda": 101,
+        "con-leche": 1
+      }
+    },
+    {
+      "change": "首个辅助递归器的首个构造分支多报一个字段",
+      "path": "inductive.recs[0].rules[0].nfields",
+      "old": 0,
+      "new": 1,
+      "sha256": "39289f270ac07f12fefbbfd5bc133637681ff2aa64fc432d8d472f52ac6548b0",
+      "both_stdout_sha256": "6528e4e2be8ddf440d159fe6ac341d2fd21a0c9dbdfa571386a1748260259e28",
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套计算分支字段数与构造子不合",
+        "line": 10165,
+        "checked": 370,
+        "fragment": "nested-signatures-v28",
+        "declaration_steps": 524288
+      },
+      "originals_exit": {
+        "nanoda": 101,
+        "con-leche": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "232b7948162f9572dcf77e8e5e7f9560f1d75abe72891a49e222207044335c54",
+    "源码/表示/导出.dao": "e18e09d10e3af940d3887b2c2bb53b090de3025aad04cf628b37a3e612db634a",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "d22b6bbb0975fa34a7b4e2f6b6a9b17b3da577c844a424012c07962145fdd40b",
+    "源码/核验/小核.dao": "cbfcfc23bf27efac6556e79380b37fd3bd2c9abec5b1b675488e9e1ff6bd8eac",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/嵌套递归器.dao": "073e8811f89e0f314379d99cd39e21c70f03a427ec1dcc6e13a231f3f954a9f7"
+  },
+  "engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "c993a1d835818653d1555918ef9f47830ea79cf37fc03ce72b3fcf8344ab49e4"
+  },
+  "entry": "工具/核文件.py",
+  "runs": [
+    {
+      "engine": "香炉",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "nested-signatures-v28"
+      },
+      "stdout_sha256": "c5b97e71d95996b4c74684b5bbbe5aaf08a20a34dcfb00eea772b828fbce5bd6"
+    },
+    {
+      "engine": "四方",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "nested-signatures-v28"
+      },
+      "stdout_sha256": "c5b97e71d95996b4c74684b5bbbe5aaf08a20a34dcfb00eea772b828fbce5bd6"
+    },
+    {
+      "engine": "香炉",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "nested-signatures-v28",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "57a418902f90744ce059c11dc363211051f33461d39a71e0c5ded02650a37527"
+    },
+    {
+      "engine": "四方",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "nested-signatures-v28",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "57a418902f90744ce059c11dc363211051f33461d39a71e0c5ded02650a37527"
+    },
+    {
+      "engine": "香炉",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 10297,
+        "checked": 382,
+        "fragment": "nested-signatures-v28",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "e21f4f01de820a07bc572c25c39c6995066c9e3bbaab9d631c392560def4b453"
+    },
+    {
+      "engine": "四方",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 10297,
+        "checked": 382,
+        "fragment": "nested-signatures-v28",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "e21f4f01de820a07bc572c25c39c6995066c9e3bbaab9d631c392560def4b453"
+    }
+  ]
+}
