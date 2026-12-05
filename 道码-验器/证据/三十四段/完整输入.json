@@ -1,0 +1,41 @@
+{
+  "正文": "readable-solution.ndjson",
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "四方": {
+    "status": "unsupported",
+    "code": 2,
+    "reason": "正递归或嵌套字段的递归假设尚待核验",
+    "line": 19271,
+    "checked": 682,
+    "fragment": "input-nodes-v34",
+    "declaration_steps": 524288,
+    "input_nodes": 8192,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext"
+    ],
+    "used_axioms": [
+      "propext"
+    ]
+  },
+  "香炉": {
+    "status": "unsupported",
+    "code": 2,
+    "reason": "正递归或嵌套字段的递归假设尚待核验",
+    "line": 19271,
+    "checked": 682,
+    "fragment": "input-nodes-v34",
+    "declaration_steps": 524288,
+    "input_nodes": 8192,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext"
+    ],
+    "used_axioms": [
+      "propext"
+    ]
+  },
+  "最近登记": "Nat.dvd_antisymm",
+  "最近登记行": 19197,
+  "下一归纳族": "Acc"
+}

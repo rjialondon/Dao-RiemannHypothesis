@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith("axiom33-"))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -92,6 +92,7 @@ def main():
     reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith(('nest28-', 'nest29-', 'arith31-'))}
     reasons['nested-closure-10297-524288'] = '支持范围内声明均通过'
     policy_cases = {c['name']: c for c in cases if 'axiom_policy' in c}
+    node_cases = {c['name']: c for c in cases if c['name'].startswith('nodes34-')}
     rows = []
     def check(name, data, result, expected):
         report = json.loads(result.stdout)
@@ -101,6 +102,9 @@ def main():
             case = policy_cases[name]
             passed = (passed and report.get('permitted_axioms') == [case['axiom_policy']]
                       and report.get('used_axioms') == case['used_axioms'] and report['reason'] == case['reason'])
+        if name in node_cases:
+            case = node_cases[name]
+            passed &= report.get('input_nodes') == case.get('input_nodes') and report.get('reason') == case['reason']
         if name in reasons:
             passed = passed and report.get('reason') == reasons[name]
         rows.append(dict(case=name, input_sha256=hashlib.sha256(data).hexdigest(),
@@ -111,6 +115,8 @@ def main():
         for name, data, status, line, checked in tests:
             path.write_bytes(data)
             flags = ['--公理许可', policy_cases[name]['axiom_policy']] if name in policy_cases else []
+            if name in node_cases and 'input_nodes' in node_cases[name]:
+                flags.extend(['--输入节点', str(node_cases[name]['input_nodes'])])
             proc = subprocess.run([*launch, *flags, path], capture_output=True, timeout=45)
             check(name, data, proc, (status, line, checked))
         # 显式扩容只改行数，刚好到限仍须读完最后一条，越限保留前序已核数。
@@ -148,6 +154,16 @@ def main():
         check(f'{name}-{budget}', path.read_bytes(), proc, (status, line, checked))
         rows[-1]['declaration_steps'] = json.loads(proc.stdout).get('declaration_steps')
         rows[-1]['passed'] = rows[-1]['passed'] and rows[-1]['declaration_steps'] == budget
+    for label, fixture, status, line, count in [
+        ('succ-mul', '三十三段/正文/nat-succ-mul.jsonl', 'accepted', 1809, 73),
+        ('succ-mul-wrong-addend', '三十四段/succ-mul-wrong-addend.jsonl', 'invalid', 1812, 72),
+    ]:
+        path = ROOT / '试卷' / fixture
+        proc = subprocess.run([*launch, '--输入节点', '8192', '--声明步数', '524288', path],
+                              capture_output=True, timeout=180)
+        check(label, path.read_bytes(), proc, (status, line, count))
+        report = json.loads(proc.stdout)
+        rows[-1]['passed'] &= report.get('input_nodes') == 8192 and report.get('declaration_steps') == 524288
     frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())
     for name, data, status, line, checked in [
         ('source-interrupted', frames, 'execution-error', end+1, 1),

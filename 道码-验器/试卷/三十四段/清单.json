@@ -1,0 +1,102 @@
+{
+  "extends": "试卷/三十三段/清单.json",
+  "cases": [
+    {
+      "name": "nodes34-at-4096",
+      "fixture": "试卷/三十四段/expr-4096.jsonl",
+      "sha256": "6b66dc7ce553327a3fd6d64bc03ff4d89c87a4663bfbe7d659c911044d602e28",
+      "expected": "accepted",
+      "line": 33,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 4096
+    },
+    {
+      "name": "nodes34-over-4096",
+      "fixture": "试卷/三十四段/expr-4097.jsonl",
+      "sha256": "decf74bd3ac636c134c67e13346aa21f0acd3716f76eb631239e3d8ca944ea54",
+      "expected": "incomplete",
+      "line": 32,
+      "checked": 0,
+      "reason": "展开项超4096节点",
+      "input_nodes": 4096
+    },
+    {
+      "name": "nodes34-at-8192",
+      "fixture": "试卷/三十四段/expr-8192.jsonl",
+      "sha256": "2f2c080a4193be7cff3cb97c772261e70b2b17c0bb0390d5614f7e6377684322",
+      "expected": "accepted",
+      "line": 35,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 8192
+    },
+    {
+      "name": "nodes34-over-8192",
+      "fixture": "试卷/三十四段/expr-8193.jsonl",
+      "sha256": "7bb78d2b7e95a13a6823833e15232b8190324ad55b7b4cc71b806454de4e5814",
+      "expected": "incomplete",
+      "line": 34,
+      "checked": 0,
+      "reason": "展开项超8192节点",
+      "input_nodes": 8192
+    },
+    {
+      "name": "nodes34-default",
+      "fixture": "试卷/三十四段/expr-4097.jsonl",
+      "sha256": "decf74bd3ac636c134c67e13346aa21f0acd3716f76eb631239e3d8ca944ea54",
+      "expected": "incomplete",
+      "line": 32,
+      "checked": 0,
+      "reason": "展开项超4096节点"
+    },
+    {
+      "name": "nodes34-admit-4097",
+      "fixture": "试卷/三十四段/expr-4097.jsonl",
+      "sha256": "decf74bd3ac636c134c67e13346aa21f0acd3716f76eb631239e3d8ca944ea54",
+      "expected": "accepted",
+      "line": 33,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 8192
+    },
+    {
+      "name": "nodes34-sum-at",
+      "fixture": "试卷/三十四段/decl-8192.jsonl",
+      "sha256": "4dd15049f612d6011db94a1ce136f218f420fef93a579094e752961845b7a4d1",
+      "expected": "invalid",
+      "line": 33,
+      "checked": 0,
+      "reason": "应用的函数型不是Pi",
+      "input_nodes": 8192
+    },
+    {
+      "name": "nodes34-sum-over",
+      "fixture": "试卷/三十四段/decl-8193.jsonl",
+      "sha256": "2274e8154a1a70d10ff440bea8bbfbc98700fa2b86de0776cf2a216f762c0ba3",
+      "expected": "incomplete",
+      "line": 35,
+      "checked": 0,
+      "reason": "声明与证明合计超过8192节点",
+      "input_nodes": 8192
+    },
+    {
+      "name": "nodes34-acc",
+      "fixture": "试卷/三十四段/acc.jsonl",
+      "sha256": "ff06c4dc695e014e084f40aae6ae1392ec98dd3e2c8c741a670f48a3e6b113d9",
+      "expected": "unsupported",
+      "line": 116,
+      "checked": 0,
+      "reason": "正递归或嵌套字段的递归假设尚待核验"
+    },
+    {
+      "name": "nodes34-acc-mutated",
+      "fixture": "试卷/三十四段/acc-wrong.jsonl",
+      "sha256": "c457ad52d90b66422e6b83932581b4257aaacdf7ec5e2afa9f182e063cfb0275",
+      "expected": "unsupported",
+      "line": 116,
+      "checked": 0,
+      "reason": "正递归或嵌套字段的递归假设尚待核验"
+    }
+  ]
+}
