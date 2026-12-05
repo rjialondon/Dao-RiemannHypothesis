@@ -1,0 +1,80 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "946f014396e88cc53c53e73d699daf0aa0a96cfdfe42d6c26d8c1c886ff5dce8",
+    "源码/表示/导出.dao": "cef94f41f8ea172499dea97b4f7f07c7c82cb22cc2c746991f81878f5e1a4192",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "49657188c9f2964e8d7135ce6b96c2623c89486ca8c6e89cbf9899f4ce096aa7",
+    "源码/核验/小核.dao": "6ed14c058ee169a89d1f38f37eb49e58a16aeea3f7254d004f6a1ec2d47e3e88",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+  },
+  "engines": {
+    "四方": "5ef0da6477ecb0dbefdd53530f4e8e180782004748f12338e978eaae2fba0c38",
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+  },
+  "entry": "工具/核文件.py",
+  "runs": [
+    {
+      "engine": "四方",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "neutral-major-v24"
+      },
+      "stdout_sha256": "0f6a3dbfaadc1bbf7faa6015b708ad35b45df9b05d258987c46ae47712ccc919"
+    },
+    {
+      "engine": "四方",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "逐行输入超过8192条记录",
+        "line": 8193,
+        "checked": 307,
+        "fragment": "neutral-major-v24",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "66a95988c0d790db81c5aadd1311248a90f0cbadbd92a6356c43f685750480f5"
+    },
+    {
+      "engine": "香炉",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "neutral-major-v24"
+      },
+      "stdout_sha256": "0f6a3dbfaadc1bbf7faa6015b708ad35b45df9b05d258987c46ae47712ccc919"
+    },
+    {
+      "engine": "香炉",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "逐行输入超过8192条记录",
+        "line": 8193,
+        "checked": 307,
+        "fragment": "neutral-major-v24",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "66a95988c0d790db81c5aadd1311248a90f0cbadbd92a6356c43f685750480f5"
+    }
+  ]
+}

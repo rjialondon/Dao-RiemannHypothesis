@@ -1,0 +1,46 @@
+{
+  "diagnostic": {
+    "modified": "只将逐行8192条读限改成16384，随改轮数和提示",
+    "sources": {
+      "源码/核验导出.dao": "946f014396e88cc53c53e73d699daf0aa0a96cfdfe42d6c26d8c1c886ff5dce8",
+      "源码/表示/导出.dao": "f4a27063b6f7c3289820000e3dcb563c221630641ac8e0c5329093a4301d15ed",
+      "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+      "源码/核验/无字段递归器.dao": "49657188c9f2964e8d7135ce6b96c2623c89486ca8c6e89cbf9899f4ce096aa7",
+      "源码/核验/小核.dao": "6ed14c058ee169a89d1f38f37eb49e58a16aeea3f7254d004f6a1ec2d47e3e88",
+      "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+    },
+    "binary_sha256": "b4cc3ac2c55e57d6899094bd2e91c081d5523e61a5c2ad1e145b0c47c3e05731",
+    "input": {
+      "bytes": 4485867644,
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+    },
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项超过4096节点",
+      "line": 8736,
+      "checked": 315,
+      "fragment": "neutral-major-v24",
+      "declaration_steps": 262144
+    },
+    "stdout_sha256": "12ff30dc27249f01efb0fe00300bfc441e1b3bc4249f863469ce35e8f3808b1c"
+  },
+  "normal": {
+    "fixture": "试卷/二十四段/旁读/closure-8736.jsonl",
+    "sha256": "89692df3b83b36258f346050eaa40293f084ccdaac02d75d48bbc24f548329be",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项超过4096节点",
+      "line": 6499,
+      "checked": 199,
+      "fragment": "neutral-major-v24",
+      "declaration_steps": 262144
+    },
+    "engines": {
+      "四方": "5ef0da6477ecb0dbefdd53530f4e8e180782004748f12338e978eaae2fba0c38",
+      "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+    },
+    "both_stdout_sha256": "d32b8b915620fdb5701bf6347303db671d7809e6d1be10f047c0ad93068a7b38"
+  }
+}

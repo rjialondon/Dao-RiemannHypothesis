@@ -1,0 +1,154 @@
+{
+  "engines": {
+    "四方": "5ef0da6477ecb0dbefdd53530f4e8e180782004748f12338e978eaae2fba0c38",
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+  },
+  "test_sha256": "2742057338a4bc79632b1e06250cc1c8888cff0aabe3aa3c9e3fd46b03f90933",
+  "both_stdout_sha256": "672c04add491ef0757b1817bbffb0fdc94e1157b5202b3f76096b917adfc2182",
+  "cases": [
+    {
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "budget": null,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 986,
+        "checked": 55,
+        "fragment": "neutral-major-v24"
+      },
+      "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "stdout_sha256": "42bac0eb078c8f7ad28acad8d9b99ff05d9e738aa883d1e59ba7c66c1d3a479f"
+    },
+    {
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "budget": 65536,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 986,
+        "checked": 55,
+        "fragment": "neutral-major-v24",
+        "declaration_steps": 65536
+      },
+      "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "stdout_sha256": "3422b872b361a5cc830563594c8acaf497fd429dc24dded999133a81759cd28a"
+    },
+    {
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "budget": 131072,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "移位资源用尽",
+        "line": 986,
+        "checked": 55,
+        "fragment": "neutral-major-v24",
+        "declaration_steps": 131072
+      },
+      "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "stdout_sha256": "475d30cb4ebefee2445c2b548d6f6f47d4d8ca4d94802614d35bf0925a7ba6b5"
+    },
+    {
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "budget": 262144,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 986,
+        "checked": 56,
+        "fragment": "neutral-major-v24",
+        "declaration_steps": 262144
+      },
+      "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "stdout_sha256": "2765fea9b3dcc20f66789c05a29498c7b8bbb0dc3efd44c489373ebf72703705"
+    },
+    {
+      "fixture": "试卷/二十四段/导出/major-7151-wrong.jsonl",
+      "budget": 262144,
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 986,
+        "checked": 55,
+        "fragment": "neutral-major-v24",
+        "declaration_steps": 262144
+      },
+      "input_sha256": "09f7fd7f4bacad79518f268da5a173210774866f865500013f810042b6fd51c0",
+      "stdout_sha256": "d27c7b1ff193764fb22b6234dbddd262fb2194e8b245f2ea4df1afa3bdcc3783"
+    },
+    {
+      "fixture": "试卷/二十四段/导出/major-body-8192.jsonl",
+      "budget": 262144,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 8192,
+        "checked": 307,
+        "fragment": "neutral-major-v24",
+        "declaration_steps": 262144
+      },
+      "input_sha256": "7adeef6cbbb26f18b9c6e25ed87cc70d402fedec4c89255931c53bb5a8c80b8d",
+      "stdout_sha256": "6ea1e1c57aec59235344ad7474c35b759cd6afe689a5fbc0a81d04873e19847c"
+    },
+    {
+      "rejected_option": "0",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "rejected_option": "65537",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "rejected_option": "262145",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "rejected_option": "-1",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "rejected_option": "many",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "neutral-major-v24"
+      }
+    }
+  ]
+}

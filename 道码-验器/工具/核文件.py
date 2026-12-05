@@ -32,14 +32,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('file', type=Path)
     parser.add_argument('--compiled', type=Path, help='本地同源编译的验器，默认用冻结香炉')
+    parser.add_argument('--声明步数', type=int, choices=(65536, 131072, 262144),
+                        help='每项声明的步数预算；省略时保留固定默认回单')
     args = parser.parse_args()
     if args.compiled:
         cmd = [str(args.compiled.resolve(strict=True))]
     else:
         engine = subprocess.check_output(['sh', ROOT / '香炉成品/取用.sh'], text=True).strip()
         cmd = [engine, ROOT / '源码/核验导出.dao']
+    stream_args = ['--行流', '1']
+    if args.声明步数 is not None:
+        stream_args.extend(['--声明步数', str(args.声明步数)])
     with args.file.open('rb') as source, subprocess.Popen(
-        [*cmd, '--行流', '1'], stdin=subprocess.PIPE
+        [*cmd, *stream_args], stdin=subprocess.PIPE
     ) as child:
         try:
             with child.stdin as pipe:

@@ -1,0 +1,169 @@
+{
+  "previous_commit": "f2584ed7b23ba75b75c2683fe4391046febaa26b",
+  "old_executable_sha256": "354cfae1e96255f473accc7fb8d27a42bb6e58e829e1d164669d999e41aeeffa",
+  "default_cases": [
+    {
+      "case": "major-nested-equal",
+      "sha256": "c3c4ad4dd51dbfccc1d524ec86df1eb618c314141a3d085cc5011a21e034ffbd",
+      "old": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 85,
+        "checked": 4,
+        "fragment": "telescope-application-v23"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 85,
+        "checked": 5,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "case": "major-nested-other",
+      "sha256": "71ce16b040229613ff6164db65c40bbcfa2b5778f53b1d78c663833a950db65e",
+      "old": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 85,
+        "checked": 4,
+        "fragment": "telescope-application-v23"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 85,
+        "checked": 4,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "case": "major-nested-succ",
+      "sha256": "f6d7987e355c7da92ad05105c29e162cd12756321e1f585122e8cb6b003b0570",
+      "old": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 82,
+        "checked": 4,
+        "fragment": "telescope-application-v23"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 82,
+        "checked": 4,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "case": "major-nested-zero",
+      "sha256": "76577226abaa80d30c1116dd22cad1dfbbd1cb4017a3fbddeaaea7a09a99c9a2",
+      "old": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 81,
+        "checked": 4,
+        "fragment": "telescope-application-v23"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 81,
+        "checked": 4,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "case": "major-opaque-equal",
+      "sha256": "df622dabbcc060979499c59af7342211d89267f2f535d03f82208e8c739d2570",
+      "old": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 81,
+        "checked": 5,
+        "fragment": "telescope-application-v23"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 81,
+        "checked": 6,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "case": "major-opaque-other",
+      "sha256": "10c176a3a49b9b2a4ef0d9bc64dce438627a94951f62999b7b5e23540ad57767",
+      "old": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 84,
+        "checked": 6,
+        "fragment": "telescope-application-v23"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 84,
+        "checked": 6,
+        "fragment": "neutral-major-v24"
+      }
+    },
+    {
+      "case": "major-opaque-zero",
+      "sha256": "c9159679f517e9087fb0e0066c54693f6fb2d0f6c38b3947e090848366f39de7",
+      "old": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 80,
+        "checked": 5,
+        "fragment": "telescope-application-v23"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 80,
+        "checked": 5,
+        "fragment": "neutral-major-v24"
+      }
+    }
+  ],
+  "closure_7151_at_262144": {
+    "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+    "source_sha256": "5f8b17b78fd6184c15d0ccc23166618f2b2c18e0a3c460dff1958b35d0e89b1b",
+    "modified_previous_kernel": "两个声明初始步数由65536换成262144",
+    "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "old_report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "主前提尚未化为本族构造子，未执行归约",
+      "line": 986,
+      "checked": 55,
+      "fragment": "telescope-application-v23"
+    },
+    "current_report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 986,
+      "checked": 56,
+      "fragment": "neutral-major-v24",
+      "declaration_steps": 262144
+    }
+  }
+}

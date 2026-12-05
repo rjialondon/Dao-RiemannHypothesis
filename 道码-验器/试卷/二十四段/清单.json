@@ -1,0 +1,155 @@
+{
+  "extends": "试卷/二十三段/清单.json",
+  "cases": [
+    {
+      "name": "major-7151-wrong",
+      "fixture": "试卷/二十四段/导出/major-7151-wrong.jsonl",
+      "sha256": "09f7fd7f4bacad79518f268da5a173210774866f865500013f810042b6fd51c0",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "purpose": "上游定理的证明换为 Sort 0，其余记录与引用不变",
+      "stream_status": "invalid",
+      "stream_line": 986,
+      "stream_checked": 55
+    },
+    {
+      "name": "major-beta-extra",
+      "fixture": "试卷/二十四段/导出/major-beta-extra.jsonl",
+      "sha256": "34749de5a974aa8d9b7cb29b11fd4de3b82911a2a38130a83a1741d5e879da67",
+      "expected": "accepted",
+      "line": 80,
+      "checked": 5,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-beta-first",
+      "fixture": "试卷/二十四段/导出/major-beta-first.jsonl",
+      "sha256": "c4e031e003fe951dc23692cbef26fdaffe6ef6b0414e398fb42e99bf531066d6",
+      "expected": "accepted",
+      "line": 72,
+      "checked": 5,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-beta-last",
+      "fixture": "试卷/二十四段/导出/major-beta-last.jsonl",
+      "sha256": "e38b570e2d35c04f668d820d288f01071c435ea4137cdf8ca1d1a6a268ef9ac6",
+      "expected": "accepted",
+      "line": 72,
+      "checked": 5,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-beta-partial",
+      "fixture": "试卷/二十四段/导出/major-beta-partial.jsonl",
+      "sha256": "2bfd579b2f3635a1657b386763b4a5238bdb5bb3f0115b85a422d21725ec5e06",
+      "expected": "accepted",
+      "line": 81,
+      "checked": 5,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-beta-wrong",
+      "fixture": "试卷/二十四段/导出/major-beta-wrong.jsonl",
+      "sha256": "2d4e7d3c6c915b015ced1060a83f2caac016679e131832bf4c1376e46f9f7315",
+      "expected": "invalid",
+      "line": 72,
+      "checked": 4,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-known-succ",
+      "fixture": "试卷/二十四段/导出/major-known-succ.jsonl",
+      "sha256": "676307a8307614f87f2b45669474958ef7dc15f3d769b3bb0b9d26e3e3517575",
+      "expected": "accepted",
+      "line": 77,
+      "checked": 5,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-known-zero",
+      "fixture": "试卷/二十四段/导出/major-known-zero.jsonl",
+      "sha256": "81bc457327c68752e1803febdfe3c5c13d0c0693e8c4321a22b4ab6a80c1862b",
+      "expected": "accepted",
+      "line": 76,
+      "checked": 5,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-nested-equal",
+      "fixture": "试卷/二十四段/导出/major-nested-equal.jsonl",
+      "sha256": "c3c4ad4dd51dbfccc1d524ec86df1eb618c314141a3d085cc5011a21e034ffbd",
+      "expected": "accepted",
+      "line": 85,
+      "checked": 5,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-nested-other",
+      "fixture": "试卷/二十四段/导出/major-nested-other.jsonl",
+      "sha256": "71ce16b040229613ff6164db65c40bbcfa2b5778f53b1d78c663833a950db65e",
+      "expected": "invalid",
+      "line": 85,
+      "checked": 4,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-nested-succ",
+      "fixture": "试卷/二十四段/导出/major-nested-succ.jsonl",
+      "sha256": "f6d7987e355c7da92ad05105c29e162cd12756321e1f585122e8cb6b003b0570",
+      "expected": "invalid",
+      "line": 82,
+      "checked": 4,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-nested-zero",
+      "fixture": "试卷/二十四段/导出/major-nested-zero.jsonl",
+      "sha256": "76577226abaa80d30c1116dd22cad1dfbbd1cb4017a3fbddeaaea7a09a99c9a2",
+      "expected": "invalid",
+      "line": 81,
+      "checked": 4,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-opaque-equal",
+      "fixture": "试卷/二十四段/导出/major-opaque-equal.jsonl",
+      "sha256": "df622dabbcc060979499c59af7342211d89267f2f535d03f82208e8c739d2570",
+      "expected": "accepted",
+      "line": 81,
+      "checked": 6,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-opaque-other",
+      "fixture": "试卷/二十四段/导出/major-opaque-other.jsonl",
+      "sha256": "10c176a3a49b9b2a4ef0d9bc64dce438627a94951f62999b7b5e23540ad57767",
+      "expected": "invalid",
+      "line": 84,
+      "checked": 6,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-opaque-zero",
+      "fixture": "试卷/二十四段/导出/major-opaque-zero.jsonl",
+      "sha256": "c9159679f517e9087fb0e0066c54693f6fb2d0f6c38b3947e090848366f39de7",
+      "expected": "invalid",
+      "line": 80,
+      "checked": 5,
+      "purpose": "逐项比较含未知自然数的递归结果，或核对已知构造子与函数代入"
+    },
+    {
+      "name": "major-body-8192",
+      "fixture": "试卷/二十四段/导出/major-body-8192.jsonl",
+      "sha256": "7adeef6cbbb26f18b9c6e25ed87cc70d402fedec4c89255931c53bb5a8c80b8d",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "stream_status": "incomplete",
+      "stream_line": 7151,
+      "stream_checked": 277,
+      "purpose": "正文逐字节前8192行。用于在不同声明预算下复验同一前缀。"
+    }
+  ]
+}
