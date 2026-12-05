@@ -1,0 +1,94 @@
+{
+  "正文": "readable-solution.ndjson",
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "bytes": 4485867644,
+  "四方": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "生成项超过4096节点",
+    "line": 49948,
+    "checked": 1418,
+    "fragment": "classical-choice-v42",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "香炉": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "生成项超过4096节点",
+    "line": 49948,
+    "checked": 1418,
+    "fragment": "classical-choice-v42",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "前缀": {
+    "sha256": "17b3923a3c987a4fa5effce0ad366987c6690e61f449c77e52b4e5c01012e501",
+    "回单": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 49947,
+      "checked": 1418,
+      "fragment": "classical-choice-v42",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "最后声明组": [
+    49628,
+    "thm",
+    "LT.lt.le"
+  ],
+  "首个未收记录": {
+    "thm": {
+      "all": [
+        5504
+      ],
+      "levelParams": [
+        2165
+      ],
+      "name": 5504,
+      "type": 42983,
+      "value": 43243
+    }
+  },
+  "随后声明": [
+    49948,
+    "thm",
+    "inv_pos"
+  ]
+}

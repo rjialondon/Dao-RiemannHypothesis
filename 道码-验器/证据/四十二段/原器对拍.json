@@ -1,0 +1,458 @@
+{
+  "小题": {
+    "oracles": {
+      "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+      "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+    },
+    "nanoda_base": {
+      "num_threads": 1,
+      "permitted_axioms": [],
+      "unpermitted_axiom_hard_error": true,
+      "unsafe_permit_all_axioms": false,
+      "nat_extension": true,
+      "string_extension": true,
+      "print_success_message": true,
+      "pp_to_stdout": true,
+      "print_axioms": true
+    },
+    "lean_args": [
+      "--verified",
+      "--jobs=1"
+    ],
+    "cases": {
+      "choice42-alone": {
+        "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.5%)\n"
+        }
+      },
+      "choice42-with-propext": {
+        "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.7%)\n"
+        }
+      },
+      "choice42-with-quot": {
+        "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+        "permitted_axioms_nanoda": [
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.0%)\n"
+        }
+      },
+      "choice42-all": {
+        "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.9%)\n"
+        }
+      },
+      "choice42-two-deny": {
+        "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound"
+        ],
+        "nanoda": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "Error: export file declares unpermitted axiom \"Classical.choice\"\n\nrun with `-h` or `--help` for help\n"
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.2%)\n"
+        }
+      },
+      "choice42-default-deny": {
+        "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "Error: export file declares unpermitted axiom \"Classical.choice\"\n\nrun with `-h` or `--help` for help\n"
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.9%)\n"
+        }
+      },
+      "choice42-binder": {
+        "sha256": "9e490151080729acb8b800bb9303f28ebb394abf4a4b8cc76056f6071cbe7b46",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} {«» : Sort u} : Nonempty «» → «»\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.8%)\n"
+        }
+      },
+      "choice42-carrier": {
+        "sha256": "60a3eeed522dd59b0d711db379fff9d6a5e90e982c377e67d5a29b2a7fb26b15",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} {α : Sort u} : WitnessBox α → α\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.9%)\ncon-leche: not implemented yet: standard axiom shape mismatch (Classical.choice) [at axiom Classical.choice, fold position 12] (--verified) t=0.0s\n"
+        }
+      },
+      "choice42-prop": {
+        "sha256": "c79d54b1f350d6b5bda0a4bd2fc607b5bf8dd7b0bf92b1c9218f100b917aa448",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} : Prop\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.0%)\ncon-leche: not implemented yet: standard axiom shape mismatch (Classical.choice) [at axiom Classical.choice, fold position 12] (--verified) t=0.0s\n"
+        }
+      },
+      "choice42-unsafe": {
+        "sha256": "2acb153f61ee01f3ab0bff078da55c28c255a4ed918084cb461ffb8a3c1e5558",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "unsafe axioms not supported\n"
+        },
+        "con-leche": {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "con-leche: declined: unsafe axiom (--verified)\n"
+        }
+      },
+      "choice42-unbound": {
+        "sha256": "b0894a8e21d9b131a832577f1bc56397513b56b6bcaacbf9a05400d2a98420f4",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220050126) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.2%)\ncon-leche: invalid: undeclared universe parameter in type of Classical.choice [at axiom Classical.choice, fold position 12] (--verified) t=0.0s\n"
+        }
+      },
+      "choice42-ctor": {
+        "sha256": "68521f7c71226f39ea38a703ea5ebc7ef6b7ed23757a704be087b2a055f46b39",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.4%)\ncon-leche: not implemented yet: standard axiom shape mismatch (Classical.choice) [at axiom Classical.choice, fold position 12] (--verified) t=0.0s\n"
+        }
+      },
+      "choice42-universe": {
+        "sha256": "837def1b4897ae8a554abc79d7f906ac0640adc09f1d5f72d727f5f8a569b59e",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{v} {α : Sort v} : Nonempty α → α\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.1%)\ncon-leche: not implemented yet: standard axiom shape mismatch (Classical.choice) [at axiom Classical.choice, fold position 12] (--verified) t=0.0s\n"
+        }
+      },
+      "choice42-use": {
+        "sha256": "fa43f9c6d5cf0437bf74c1cb615a575e9fd495bb92faff1443e20e1cb8d0092b",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 5 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.5%)\n"
+        }
+      },
+      "choice42-misuse": {
+        "sha256": "e1cef6f664cde8713e347593744d49d62deffa43e7f82394d9b1fd1535938d12",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220050160) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.0%)\ncon-leche: invalid: type mismatch in definition chooseAgain [at def chooseAgain, fold position 13] (--verified) t=0.0s\n"
+        }
+      },
+      "choice42-duplicate": {
+        "sha256": "dddfca9eff35d6c3d17e1851c3bf7b4a58fb99420c714219a135f9d8b461b863",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'main' (220050167) panicked at src/parser.rs:847:21:\nassertion failed: self.declars.insert(name, axiom).is_none()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.3%)\ncon-leche: invalid: duplicate declaration Classical.choice [at axiom Classical.choice, fold position 13] (--verified) t=0.0s\n"
+        }
+      },
+      "choice42-dotted": {
+        "sha256": "1dc9ea4fdd107da670c047bdeac9ad5c268727487030a2bd34e4e0088fb2c2fe",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom «Classical.choice».{u} {α : Sort u} : Nonempty α → α\n\nChecked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.6%)\ncon-leche: not implemented yet: non-standard axiom («Classical.choice»); con-leche does not support such axioms at the moment [at axiom «Classical.choice», fold position 12] (--verified) t=0.0s\n"
+        }
+      },
+      "choice42-reserve": {
+        "sha256": "1d0994be90d35db15d0991b1dce00840e6f9dc22f967f19d216d9d51f045d854",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+        }
+      },
+      "choice42-no-propext": {
+        "sha256": "ef7391dcb93acd74018506d113f0780697a93328887e537dcb7fb9f24efd6c0c",
+        "permitted_axioms_nanoda": [
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.1%)\n"
+        }
+      },
+      "choice42-no-quot": {
+        "sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "Error: export file declares unpermitted axiom \"Quot.sound\"\n\nrun with `-h` or `--help` for help\n"
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.1%)\n"
+        }
+      },
+      "choice42-apply": {
+        "sha256": "6e2c99be33004a9315f300b52115ee248edb8e6930aa2a06172709fc35f0b056",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 5 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.4%)\n"
+        }
+      },
+      "choice42-bad-argument": {
+        "sha256": "9db2331ff24db8bc4c3e68e14cb666fe110a114d1fbdee6eb37f60e97e2683fe",
+        "permitted_axioms_nanoda": [
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220050215) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.6%)\ncon-leche: invalid: application type mismatch [at def pick, fold position 13] (--verified) t=0.0s\n"
+        }
+      }
+    }
+  },
+  "原样前缀": {
+    "至上一行": {
+      "sha256": "17b3923a3c987a4fa5effce0ad366987c6690e61f449c77e52b4e5c01012e501",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 1418 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1134 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.1s\ncon-leche: stats: check (one worker): 0.160s wall, 1 worker, 1135 records, busy 0.160s (99.6%)\n"
+      }
+    },
+    "至本定理": {
+      "sha256": "ecdde2e34a2b39600c972d49e75c7b68b6c20a8df00aac7fe42576c27a2410e0",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 1419 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1135 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.1s\ncon-leche: stats: check (one worker): 0.160s wall, 1 worker, 1136 records, busy 0.159s (99.7%)\n"
+      }
+    }
+  },
+  "独立定理": {
+    "含串": {
+      "sha256": "ae1996e61d3ba0a8c33158398d02a5ed04c15369b76e94e86b53ab9c2bae41a8",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 718 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 546 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.072s wall, 1 worker, 548 records, busy 0.072s (99.5%)\n"
+      }
+    },
+    "含串错": {
+      "sha256": "336ed10ca7e3027993e4175f07ed3d40e7e4cecca462729af72fc52ea365508c",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (220055611) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.071s wall, 1 worker, 548 records, busy 0.071s (99.6%)\ncon-leche: invalid: type mismatch in theorem inv_pos [at theorem inv_pos, fold position 547] (--verified) t=0.0s\n"
+      }
+    }
+  }
+}

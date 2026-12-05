@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-", "choice42-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:

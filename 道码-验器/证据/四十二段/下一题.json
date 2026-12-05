@@ -1,0 +1,142 @@
+{
+  "定理": "inv_pos",
+  "原证": {
+    "sha256": "ae1996e61d3ba0a8c33158398d02a5ed04c15369b76e94e86b53ab9c2bae41a8",
+    "回单": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项超过4096节点",
+      "line": 21508,
+      "checked": 717,
+      "fragment": "classical-choice-v42",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "换类型作证": {
+    "sha256": "336ed10ca7e3027993e4175f07ed3d40e7e4cecca462729af72fc52ea365508c",
+    "回单": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 21508,
+      "checked": 717,
+      "fragment": "classical-choice-v42",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "定位副本": {
+    "小核签": "aae89c82a667df474ff56e4bb6ff683786ad6a105b3738ccc627b9c10c66fe5e",
+    "回单": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "单项代入构造过界",
+      "line": 21508,
+      "checked": 717,
+      "fragment": "classical-choice-v42",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "诊断副本": {
+    "小核签": "f429f21cf6ed33031b0fc9644356bbceb8f2414138b9aa1dfe00ba2c6f928172",
+    "生成项上限": 8192,
+    "正题": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 21508,
+      "checked": 718,
+      "fragment": "classical-choice-v42",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "错证": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 21508,
+      "checked": 717,
+      "fragment": "classical-choice-v42",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "正文": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "层实例化资源用尽",
+      "line": 64951,
+      "checked": 1788,
+      "fragment": "classical-choice-v42",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  }
+}

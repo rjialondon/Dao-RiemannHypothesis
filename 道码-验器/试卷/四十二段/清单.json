@@ -1,0 +1,265 @@
+{
+  "extends": "试卷/四十一段/清单.json",
+  "cases": [
+    {
+      "name": "choice42-alone",
+      "fixture": "试卷/四十一段/choice.jsonl",
+      "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+      "expected": "accepted",
+      "line": 51,
+      "checked": 4,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "choice42-with-propext",
+      "fixture": "试卷/四十一段/choice.jsonl",
+      "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+      "expected": "accepted",
+      "line": 51,
+      "checked": 4,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "propext,Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "choice42-with-quot",
+      "fixture": "试卷/四十一段/choice.jsonl",
+      "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+      "expected": "accepted",
+      "line": 51,
+      "checked": 4,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "Quot.sound,Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "choice42-all",
+      "fixture": "试卷/四十一段/choice.jsonl",
+      "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+      "expected": "accepted",
+      "line": 51,
+      "checked": 4,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "propext,Quot.sound,Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "choice42-two-deny",
+      "fixture": "试卷/四十一段/choice.jsonl",
+      "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+      "expected": "policy-rejected",
+      "line": 51,
+      "checked": 3,
+      "reason": "本次公理许可仅含 propext、Quot.sound",
+      "axiom_policy": "propext,Quot.sound",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-default-deny",
+      "fixture": "试卷/四十一段/choice.jsonl",
+      "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+      "expected": "policy-rejected",
+      "line": 51,
+      "checked": 3,
+      "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则"
+    },
+    {
+      "name": "choice42-binder",
+      "fixture": "试卷/四十一段/choice-binder.jsonl",
+      "sha256": "9e490151080729acb8b800bb9303f28ebb394abf4a4b8cc76056f6071cbe7b46",
+      "expected": "accepted",
+      "line": 51,
+      "checked": 4,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "choice42-carrier",
+      "fixture": "试卷/四十一段/choice-carrier.jsonl",
+      "sha256": "60a3eeed522dd59b0d711db379fff9d6a5e90e982c377e67d5a29b2a7fb26b15",
+      "expected": "policy-rejected",
+      "line": 51,
+      "checked": 3,
+      "reason": "Classical.choice 或前序 Nonempty 族的签形不合许可",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-prop",
+      "fixture": "试卷/四十二段/choice-prop.jsonl",
+      "sha256": "c79d54b1f350d6b5bda0a4bd2fc607b5bf8dd7b0bf92b1c9218f100b917aa448",
+      "expected": "policy-rejected",
+      "line": 51,
+      "checked": 3,
+      "reason": "Classical.choice 或前序 Nonempty 族的签形不合许可",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-unsafe",
+      "fixture": "试卷/四十二段/unsafe.jsonl",
+      "sha256": "2acb153f61ee01f3ab0bff078da55c28c255a4ed918084cb461ffb8a3c1e5558",
+      "expected": "policy-rejected",
+      "line": 51,
+      "checked": 3,
+      "reason": "公理许可限安全声明",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-unbound",
+      "fixture": "试卷/四十二段/unbound.jsonl",
+      "sha256": "b0894a8e21d9b131a832577f1bc56397513b56b6bcaacbf9a05400d2a98420f4",
+      "expected": "policy-rejected",
+      "line": 51,
+      "checked": 3,
+      "reason": "公理类型出现未声明层参数",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-ctor",
+      "fixture": "试卷/四十二段/ctor.jsonl",
+      "sha256": "68521f7c71226f39ea38a703ea5ebc7ef6b7ed23757a704be087b2a055f46b39",
+      "expected": "policy-rejected",
+      "line": 51,
+      "checked": 3,
+      "reason": "Classical.choice 或前序 Nonempty 族的签形不合许可",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-universe",
+      "fixture": "试卷/四十二段/universe.jsonl",
+      "sha256": "837def1b4897ae8a554abc79d7f906ac0640adc09f1d5f72d727f5f8a569b59e",
+      "expected": "policy-rejected",
+      "line": 51,
+      "checked": 3,
+      "reason": "Classical.choice 或前序 Nonempty 族的签形不合许可",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-use",
+      "fixture": "试卷/四十二段/use.jsonl",
+      "sha256": "fa43f9c6d5cf0437bf74c1cb615a575e9fd495bb92faff1443e20e1cb8d0092b",
+      "expected": "accepted",
+      "line": 54,
+      "checked": 5,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "choice42-misuse",
+      "fixture": "试卷/四十二段/misuse.jsonl",
+      "sha256": "e1cef6f664cde8713e347593744d49d62deffa43e7f82394d9b1fd1535938d12",
+      "expected": "invalid",
+      "line": 54,
+      "checked": 4,
+      "reason": "证明的推得型不等于声明型",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "choice42-duplicate",
+      "fixture": "试卷/四十二段/duplicate.jsonl",
+      "sha256": "dddfca9eff35d6c3d17e1851c3bf7b4a58fb99420c714219a135f9d8b461b863",
+      "expected": "input-error",
+      "line": 52,
+      "checked": 4,
+      "reason": "公理全名重复",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ]
+    },
+    {
+      "name": "choice42-dotted",
+      "fixture": "试卷/四十二段/dotted.jsonl",
+      "sha256": "1dc9ea4fdd107da670c047bdeac9ad5c268727487030a2bd34e4e0088fb2c2fe",
+      "expected": "policy-rejected",
+      "line": 51,
+      "checked": 3,
+      "reason": "本次公理许可仅含 Classical.choice",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-reserve",
+      "fixture": "试卷/四十二段/reserve.jsonl",
+      "sha256": "1d0994be90d35db15d0991b1dce00840e6f9dc22f967f19d216d9d51f045d854",
+      "expected": "policy-rejected",
+      "line": 14,
+      "checked": 0,
+      "reason": "许可的 Classical.choice 须为公理声明",
+      "axiom_policy": "Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-no-propext",
+      "fixture": "试卷/三十三段/propext.jsonl",
+      "sha256": "ef7391dcb93acd74018506d113f0780697a93328887e537dcb7fb9f24efd6c0c",
+      "expected": "policy-rejected",
+      "line": 119,
+      "checked": 6,
+      "reason": "本次公理许可仅含 Quot.sound、Classical.choice",
+      "axiom_policy": "Quot.sound,Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-no-quot",
+      "fixture": "试卷/三十五段/quot-sound.jsonl",
+      "sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+      "expected": "policy-rejected",
+      "line": 94,
+      "checked": 5,
+      "reason": "本次公理许可仅含 propext、Classical.choice",
+      "axiom_policy": "propext,Classical.choice",
+      "used_axioms": []
+    },
+    {
+      "name": "choice42-apply",
+      "fixture": "试卷/四十二段/apply.jsonl",
+      "sha256": "6e2c99be33004a9315f300b52115ee248edb8e6930aa2a06172709fc35f0b056",
+      "expected": "accepted",
+      "line": 58,
+      "checked": 5,
+      "axiom_policy": "Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ],
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "choice42-bad-argument",
+      "fixture": "试卷/四十二段/bad-argument.jsonl",
+      "sha256": "9db2331ff24db8bc4c3e68e14cb666fe110a114d1fbdee6eb37f60e97e2683fe",
+      "expected": "invalid",
+      "line": 58,
+      "checked": 4,
+      "axiom_policy": "Classical.choice",
+      "used_axioms": [
+        "Classical.choice"
+      ],
+      "reason": "应用实参类型不合"
+    }
+  ]
+}
