@@ -1,0 +1,96 @@
+{
+  "commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78",
+  "selection": "tests/e2e/*.ndjson，最多512行，含numNested大于零的类型。对上版判未支持的题复跑；本版明确判定的逐题对照两件原器。",
+  "eligible": 116,
+  "at_previous_stop": 107,
+  "statuses": {
+    "unsupported": 101,
+    "accepted": 6
+  },
+  "decided": [
+    {
+      "path": "tests/e2e/corner_nestind_d_dep.ndjson",
+      "sha256": "277a6fe376a3a9d1a9b25c95044f8469a2447ac48266b1b5dcd02437104cb21c",
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 161,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "nanoda": 0,
+      "con-leche": 0
+    },
+    {
+      "path": "tests/e2e/corner_nestind_d_free.ndjson",
+      "sha256": "521c50f9abd17cc3fe80e869ec5aa14034fc293f57d54b3c6a37b26d61a33dbb",
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 134,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "nanoda": 0,
+      "con-leche": 0
+    },
+    {
+      "path": "tests/e2e/corner_nestw_u4_beta.ndjson",
+      "sha256": "e69cc14be44ee18d9c6d609aa17f54207c2f9e8cf5388de8ebd9c11344287ac1",
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 209,
+        "checked": 12,
+        "fragment": "nested-rules-v29"
+      },
+      "nanoda": 0,
+      "con-leche": 0
+    },
+    {
+      "path": "tests/e2e/corner_tshadow_aux_good.ndjson",
+      "sha256": "6aa56e7e8da493bc1528851bdbfee55f58b17e2552978a3937289c901f9cd8d3",
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 161,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "nanoda": 0,
+      "con-leche": 0
+    },
+    {
+      "path": "tests/e2e/corner_tshadow_aux_nonfield_bad.ndjson",
+      "sha256": "b3f0508cd77f6088c53043a042839f55cb38854688199e45e2decd001aa81cc5",
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 164,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "nanoda": 0,
+      "con-leche": 0
+    },
+    {
+      "path": "tests/e2e/restrict_a01_ctorless_container.ndjson",
+      "sha256": "c42d743bbeaffb7bba59b40977bf47bc4f9700316418245edf7c617e78b34046",
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 73,
+        "checked": 6,
+        "fragment": "nested-rules-v29"
+      },
+      "nanoda": 0,
+      "con-leche": 0
+    }
+  ]
+}

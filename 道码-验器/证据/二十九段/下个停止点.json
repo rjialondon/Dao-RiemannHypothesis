@@ -1,0 +1,54 @@
+{
+  "source": "readable-solution.ndjson",
+  "original_line": 11406,
+  "declaration": "_private.Init.Prelude.0.isValidChar_UInt32",
+  "lines": 4631,
+  "sha256": "4573e8f6cb81325bc99e926e618b12c3385728c9ca27f798cb3dc94fb194f257",
+  "oracle": {
+    "nanoda": {
+      "exit": 0,
+      "stdout": "Checked 148 declarations with no errors\n",
+      "stderr": ""
+    },
+    "con-leche": {
+      "exit": 0,
+      "stdout": "con-leche: accepted 108 declarations (--verified)\n",
+      "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 114 records, busy 0.004s (98.3%)\n"
+    }
+  },
+  "dao": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "弱头归约资源用尽",
+    "line": 4631,
+    "checked": 147,
+    "fragment": "nested-rules-v29",
+    "declaration_steps": 524288
+  },
+  "both_stdout_sha256": "e193e0a05b5fa6242a7780f8c7782fd4e961c8a49a17fe423e5109eca1c5b484",
+  "fixture": "试卷/二十九段/正文/char-valid-11406.jsonl",
+  "diagnostic_only": {
+    "change": "仅将弱头在域的深度出口和步数出口分开回报，保留原限额与返回码。",
+    "source_sha256": "61705757701d2d6b5e466be1ed04db758f9c9e60bd6c57bb52161f6529420e1b",
+    "compiled_sha256": "aef987c4051e2cace6aa49d75401ad1251889f24b589a6a49c5dc338fa80500e",
+    "full": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "观察：弱头深度超过64",
+      "line": 11406,
+      "checked": 426,
+      "fragment": "nested-rules-v29",
+      "declaration_steps": 524288
+    },
+    "closure": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "观察：弱头深度超过64",
+      "line": 4631,
+      "checked": 147,
+      "fragment": "nested-rules-v29",
+      "declaration_steps": 524288
+    },
+    "source_diff": "--- 道码-验器/源码/核验/小核.dao\n+++ 诊/道码-验器/源码/核验/小核.dao\n@@ -1531,6 +1531,8 @@\n     召 核步回 3 0 \"弱头归约资源用尽\" 余步 = \"果\"\n     复 1 {\n-        艮 深 > 64 { 破 }\n-        艮 余步 <= 0 { 破 }\n+        艮 深 > 64 { 召 核步回 3 0 \"观察：弱头深度超过64\" 余步 = \"果\"\n+            破 }\n+        艮 余步 <= 0 { 召 核步回 3 0 \"观察：弱头步数耗尽\" 余步 = \"果\"\n+            破 }\n         震 \"余步\" - 1\n         召 \"标\" 【巽为风卦】 项 项 0\n"
+  }
+}

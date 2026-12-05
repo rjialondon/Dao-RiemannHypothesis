@@ -1,0 +1,614 @@
+{
+  "previous_commit": "f058a32911bef036d8979a3b06337bce7186513e",
+  "previous_engine": "c993a1d835818653d1555918ef9f47830ea79cf37fc03ce72b3fcf8344ab49e4",
+  "current_engine": "341f205af8428ae29f53652a619dc148ed2353a7905ad50f1cd480824e6a9b70",
+  "cases": [
+    {
+      "case": "nest28-corner_tshadow_aux_good",
+      "sha256": "6aa56e7e8da493bc1528851bdbfee55f58b17e2552978a3937289c901f9cd8d3",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 161,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "5b55814c503d68177a0d1b259bd380de34e6e9b91e576e5716699edfdc35de78",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest28-corner_tshadow_aux_nonfield_bad",
+      "sha256": "b3f0508cd77f6088c53043a042839f55cb38854688199e45e2decd001aa81cc5",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 164,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 164,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "6abdae3bccdc93fc83b23bff523630d528718cc03b265dc59e8fb17642be8148",
+      "xianglu_stream_stdout_sha256": "6abdae3bccdc93fc83b23bff523630d528718cc03b265dc59e8fb17642be8148",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest28-restrict_a01_ctorless_container",
+      "sha256": "c42d743bbeaffb7bba59b40977bf47bc4f9700316418245edf7c617e78b34046",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 73,
+        "checked": 6,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "6cd9fe4cd46b5ffa8aa9d634a3c460858b58db7fc1230feffb6bfdc0cd663035",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest28-reverse",
+      "sha256": "dc45bbe025c3b94a6bda8cd3e0f8a7815483d9285a714c046455a390a4f7d30e",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 73,
+        "checked": 6,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "6cd9fe4cd46b5ffa8aa9d634a3c460858b58db7fc1230feffb6bfdc0cd663035",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest28-rhs-sort",
+      "sha256": "19039485871bcdc7537c72b45062a3a00bca90c0fef4777b048b6e7728fbef4a",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套计算体应有函数类型，实得宇宙",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "909985a0c9f2173f8d57cbc5fcf14d5c17a5d7d48610c699b17cb7d126e71bf5",
+      "xianglu_stream_stdout_sha256": "909985a0c9f2173f8d57cbc5fcf14d5c17a5d7d48610c699b17cb7d126e71bf5",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-aux-cons-bad",
+      "sha256": "94eaf11d21ca83ac5b03abcc05bb269469acd98ba9eecd8163d8f35f6553047d",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 191,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "c65c836a24033c65e4115390706a844cdf6e89d8c973d4d78bdd7823a12f1def",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-aux-cons-good",
+      "sha256": "fa0594fe85c63aa842101fb582c7c980ea8b4857e0a930651940925730aac414",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 191,
+        "checked": 9,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "63ef6b07bb9d0f860a219fcac7070c66f8038b834c9d8c39447aee3621565fe4",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest29-aux-nil-bad",
+      "sha256": "f252cc2b10c88f024aa26f78587288a4ebf6b66060d62efc6fc01c1845a97c69",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 191,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "c65c836a24033c65e4115390706a844cdf6e89d8c973d4d78bdd7823a12f1def",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-aux-nil-good",
+      "sha256": "914434238a585cbc58b0ba5c17a9302341518356c9a0fdda3546060480f97357",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 191,
+        "checked": 9,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "63ef6b07bb9d0f860a219fcac7070c66f8038b834c9d8c39447aee3621565fe4",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest29-head-bad",
+      "sha256": "cb5a3ed68543b3e3ae2e23d2ecb1793534044761f5555051a7945923047cdd7d",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 201,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "959b3f57944f4fcaebeb9537d2828c1a389fe50bda7e00960bbc36c6d5822649",
+      "xianglu_stream_stdout_sha256": "959b3f57944f4fcaebeb9537d2828c1a389fe50bda7e00960bbc36c6d5822649",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-head-good",
+      "sha256": "99df44ebcac481f3e947b297f7587012c66cd8204ab40fba2ab560135491c7e8",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 201,
+        "checked": 9,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "300dea241f2759db17a09b5b67f9030cd88f1b19e7a9cbf8b444b8167245e820",
+      "xianglu_stream_stdout_sha256": "300dea241f2759db17a09b5b67f9030cd88f1b19e7a9cbf8b444b8167245e820",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest29-neutral-bad",
+      "sha256": "8da817a68ad58fade42c4f92281ff1b0e7080c950804104d213205a452475a4d",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 197,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "2b05202df59ab27c94931e1844470ac0e9182214a604020fa4cee4e7316c30fb",
+      "xianglu_stream_stdout_sha256": "2b05202df59ab27c94931e1844470ac0e9182214a604020fa4cee4e7316c30fb",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-neutral-good",
+      "sha256": "704316e6040c8eec1321fc4eb3586e6220f8160862eca0b4a1129bc6cac8431f",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 197,
+        "checked": 9,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "e3682b3241a6504186f30662aaee52f385a06bb913ec443d955c2e611ca95c13",
+      "xianglu_stream_stdout_sha256": "e3682b3241a6504186f30662aaee52f385a06bb913ec443d955c2e611ca95c13",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest29-no-rec-flag",
+      "sha256": "ec53031b9db0c8142c6096f29d2da861aa6bba1d48b19c80d3acb2e665a5f37e",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "直接递归字段未报递归标记",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "23fc7f77a2e7c3b79636cfb653e5ce700146087c96c0850affa1c7f0620ed53b",
+      "nanoda_exit": 101,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest29-node-cons-bad",
+      "sha256": "fee6706b077fd750309efd6dea364a8d4fe9d1a79d1613261b68ca7da0e4e629",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 191,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "c65c836a24033c65e4115390706a844cdf6e89d8c973d4d78bdd7823a12f1def",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-node-cons-good",
+      "sha256": "58d6eb4fe2197037c00e8de2b078d588661242b6ff832735f912c3f082bd9d42",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 191,
+        "checked": 9,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "63ef6b07bb9d0f860a219fcac7070c66f8038b834c9d8c39447aee3621565fe4",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest29-node-nil-bad",
+      "sha256": "73c4fbec698ffe663e265ffaca4de0494049b5268b4926138faf21ef3cda517a",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 191,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "c65c836a24033c65e4115390706a844cdf6e89d8c973d4d78bdd7823a12f1def",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-node-nil-good",
+      "sha256": "8082e8c04a3ad0f3ec86ab669ed63416ebc2a06db3aebb4d434f997693855987",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 191,
+        "checked": 9,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "63ef6b07bb9d0f860a219fcac7070c66f8038b834c9d8c39447aee3621565fe4",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest29-reflexive-flag",
+      "sha256": "40d7def079547536060a5e330e562df0d8520633590ead92209933c048639875",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "反身族标记的语义尚待核验",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "6380aec30f1b302b2a184e7061bcd74a3ca0e5924cb26be2f5f23fa6b4286ae8",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest29-rename-aux",
+      "sha256": "56d3997892d3567b91cf7cd0928b93a2174cc7519c9f8b534e5e90add8c68a4f",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套辅助器名与承项序号尚未对合",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "e28050d67e1c9ce91cf3349490f600a7cee3aee875e7fb37a7c763a80192cc23",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-rhs-family",
+      "sha256": "929cc3f82cbf796b3f999a9bf30f8a00f25f1ae7ca60b4785f9d5323b736b2f0",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套计算体应有函数类型，实得宇宙",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "909985a0c9f2173f8d57cbc5fcf14d5c17a5d7d48610c699b17cb7d126e71bf5",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-rhs-returns-universe",
+      "sha256": "91c95464d4d109ac77c2a6cf139fd25047296232c05b816ea006201c104854ff",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 77,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套计算体应返回本动机的实例，实得宇宙",
+        "line": 77,
+        "checked": 2,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "fc0c20b28cda6281077f2aaebbdad14c36084fd8eeb221d687b42539ba88194b",
+      "xianglu_stream_stdout_sha256": "fc0c20b28cda6281077f2aaebbdad14c36084fd8eeb221d687b42539ba88194b",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-tail-bad",
+      "sha256": "163bc7cf4fe06182ef98c263289dd902ea34adbe4407838b4addbacb95e45dab",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 200,
+        "checked": 8,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "ac6aab04dccb8a0947f5321ce2d936c7a0f29edb4626b57b045d93d44e37177f",
+      "xianglu_stream_stdout_sha256": "ac6aab04dccb8a0947f5321ce2d936c7a0f29edb4626b57b045d93d44e37177f",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-tail-good",
+      "sha256": "2a57abe78a15998b54801ceb3a99ef90f9203dcc228701e6cd6a37cbe095e13d",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 161,
+        "checked": 4,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 200,
+        "checked": 9,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "f010db9c60f9a2b3b8b56876146a60b0bea97622239c66ec1eeed47d64ebade9",
+      "xianglu_stream_stdout_sha256": "f010db9c60f9a2b3b8b56876146a60b0bea97622239c66ec1eeed47d64ebade9",
+      "nanoda_exit": 0,
+      "con-leche_exit": 0
+    },
+    {
+      "case": "nest29-wrong-k",
+      "sha256": "9160c0903ed5c444614ac60b035a2c1be33e19dcb125b9b444aa70ef6baf35f1",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "嵌套Type族不具备K消去资格",
+        "line": 73,
+        "checked": 2,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "aff279cfe6a07e89c6ae1e175fc7364baf98fb818a828a343277047632059b51",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    },
+    {
+      "case": "nest29-wrong-minor",
+      "sha256": "82c3a28b14bea275b3f3be9ba33ed9c606e3d17eb0f30281d79dcb3329935139",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套动机、主项、结论与分支归属已对合，次前提和计算体尚未重建",
+        "line": 79,
+        "checked": 2,
+        "fragment": "nested-signatures-v28"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套次前提的字段、归纳假设或结论尚未证同",
+        "line": 79,
+        "checked": 2,
+        "fragment": "nested-rules-v29"
+      },
+      "compiled_stdout_sha256": "1c268959e3e4de2a832a85d06406fd577c9bab28f06c67b34dc93a28a0088cab",
+      "nanoda_exit": 101,
+      "con-leche_exit": 1
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "extends": "试卷/二十八段/清单.json",
+  "cases": [
+    {
+      "name": "nest28-corner_tshadow_aux_good",
+      "fixture": "试卷/二十八段/导出/nest28-corner_tshadow_aux_good.jsonl",
+      "sha256": "6aa56e7e8da493bc1528851bdbfee55f58b17e2552978a3937289c901f9cd8d3",
+      "expected": "accepted",
+      "line": 161,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "tests/e2e/corner_tshadow_aux_good.ndjson"
+    },
+    {
+      "name": "nest28-corner_tshadow_aux_nonfield_bad",
+      "fixture": "试卷/二十八段/导出/nest28-corner_tshadow_aux_nonfield_bad.jsonl",
+      "sha256": "b3f0508cd77f6088c53043a042839f55cb38854688199e45e2decd001aa81cc5",
+      "expected": "accepted",
+      "line": 164,
+      "checked": 8,
+      "reason": "支持范围内声明均通过",
+      "purpose": "tests/e2e/corner_tshadow_aux_nonfield_bad.ndjson"
+    },
+    {
+      "name": "nest28-restrict_a01_ctorless_container",
+      "fixture": "试卷/二十八段/导出/nest28-restrict_a01_ctorless_container.jsonl",
+      "sha256": "c42d743bbeaffb7bba59b40977bf47bc4f9700316418245edf7c617e78b34046",
+      "expected": "accepted",
+      "line": 73,
+      "checked": 6,
+      "reason": "支持范围内声明均通过",
+      "purpose": "tests/e2e/restrict_a01_ctorless_container.ndjson"
+    },
+    {
+      "name": "nest28-reverse",
+      "fixture": "试卷/二十八段/导出/nest28-reverse.jsonl",
+      "sha256": "dc45bbe025c3b94a6bda8cd3e0f8a7815483d9285a714c046455a390a4f7d30e",
+      "expected": "accepted",
+      "line": 73,
+      "checked": 6,
+      "reason": "支持范围内声明均通过",
+      "purpose": "交换两条递归器记录的顺序"
+    },
+    {
+      "name": "nest28-rhs-sort",
+      "fixture": "试卷/二十八段/导出/nest28-rhs-sort.jsonl",
+      "sha256": "19039485871bcdc7537c72b45062a3a00bca90c0fef4777b048b6e7728fbef4a",
+      "expected": "invalid",
+      "line": 73,
+      "checked": 2,
+      "reason": "嵌套计算体应有函数类型，实得宇宙",
+      "purpose": "将计算体换成已声明的宇宙表达式"
+    },
+    {
+      "name": "nest29-aux-cons-bad",
+      "fixture": "试卷/二十九段/导出/nest29-aux-cons-bad.jsonl",
+      "sha256": "94eaf11d21ca83ac5b03abcc05bb269469acd98ba9eecd8163d8f35f6553047d",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 191,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "登记后强制归约 aux-cons，cons 取 list，配错见证"
+    },
+    {
+      "name": "nest29-aux-cons-good",
+      "fixture": "试卷/二十九段/导出/nest29-aux-cons-good.jsonl",
+      "sha256": "fa0594fe85c63aa842101fb582c7c980ea8b4857e0a930651940925730aac414",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 191,
+      "reason": "支持范围内声明均通过",
+      "purpose": "登记后强制归约 aux-cons，cons 取 list，配正确见证"
+    },
+    {
+      "name": "nest29-aux-nil-bad",
+      "fixture": "试卷/二十九段/导出/nest29-aux-nil-bad.jsonl",
+      "sha256": "f252cc2b10c88f024aa26f78587288a4ebf6b66060d62efc6fc01c1845a97c69",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 191,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "登记后强制归约 aux-nil，cons 取 list，配错见证"
+    },
+    {
+      "name": "nest29-aux-nil-good",
+      "fixture": "试卷/二十九段/导出/nest29-aux-nil-good.jsonl",
+      "sha256": "914434238a585cbc58b0ba5c17a9302341518356c9a0fdda3546060480f97357",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 191,
+      "reason": "支持范围内声明均通过",
+      "purpose": "登记后强制归约 aux-nil，cons 取 list，配正确见证"
+    },
+    {
+      "name": "nest29-head-bad",
+      "fixture": "试卷/二十九段/导出/nest29-head-bad.jsonl",
+      "sha256": "cb5a3ed68543b3e3ae2e23d2ecb1793534044761f5555051a7945923047cdd7d",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 201,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "登记后强制归约 head，cons 取 head，配错见证"
+    },
+    {
+      "name": "nest29-head-good",
+      "fixture": "试卷/二十九段/导出/nest29-head-good.jsonl",
+      "sha256": "99df44ebcac481f3e947b297f7587012c66cd8204ab40fba2ab560135491c7e8",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 201,
+      "reason": "支持范围内声明均通过",
+      "purpose": "登记后强制归约 head，cons 取 head，配正确见证"
+    },
+    {
+      "name": "nest29-neutral-bad",
+      "fixture": "试卷/二十九段/导出/nest29-neutral-bad.jsonl",
+      "sha256": "8da817a68ad58fade42c4f92281ff1b0e7080c950804104d213205a452475a4d",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 197,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "登记后强制归约 neutral，cons 取 list，配错见证"
+    },
+    {
+      "name": "nest29-neutral-good",
+      "fixture": "试卷/二十九段/导出/nest29-neutral-good.jsonl",
+      "sha256": "704316e6040c8eec1321fc4eb3586e6220f8160862eca0b4a1129bc6cac8431f",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 197,
+      "reason": "支持范围内声明均通过",
+      "purpose": "登记后强制归约 neutral，cons 取 list，配正确见证"
+    },
+    {
+      "name": "nest29-no-rec-flag",
+      "fixture": "试卷/二十九段/导出/nest29-no-rec-flag.jsonl",
+      "sha256": "ec53031b9db0c8142c6096f29d2da861aa6bba1d48b19c80d3acb2e665a5f37e",
+      "expected": "unsupported",
+      "checked": 2,
+      "line": 73,
+      "reason": "直接递归字段未报递归标记",
+      "purpose": "去掉主族的递归标记"
+    },
+    {
+      "name": "nest29-node-cons-bad",
+      "fixture": "试卷/二十九段/导出/nest29-node-cons-bad.jsonl",
+      "sha256": "fee6706b077fd750309efd6dea364a8d4fe9d1a79d1613261b68ca7da0e4e629",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 191,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "登记后强制归约 node-cons，cons 取 list，配错见证"
+    },
+    {
+      "name": "nest29-node-cons-good",
+      "fixture": "试卷/二十九段/导出/nest29-node-cons-good.jsonl",
+      "sha256": "58d6eb4fe2197037c00e8de2b078d588661242b6ff832735f912c3f082bd9d42",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 191,
+      "reason": "支持范围内声明均通过",
+      "purpose": "登记后强制归约 node-cons，cons 取 list，配正确见证"
+    },
+    {
+      "name": "nest29-node-nil-bad",
+      "fixture": "试卷/二十九段/导出/nest29-node-nil-bad.jsonl",
+      "sha256": "73c4fbec698ffe663e265ffaca4de0494049b5268b4926138faf21ef3cda517a",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 191,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "登记后强制归约 node-nil，cons 取 list，配错见证"
+    },
+    {
+      "name": "nest29-node-nil-good",
+      "fixture": "试卷/二十九段/导出/nest29-node-nil-good.jsonl",
+      "sha256": "8082e8c04a3ad0f3ec86ab669ed63416ebc2a06db3aebb4d434f997693855987",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 191,
+      "reason": "支持范围内声明均通过",
+      "purpose": "登记后强制归约 node-nil，cons 取 list，配正确见证"
+    },
+    {
+      "name": "nest29-reflexive-flag",
+      "fixture": "试卷/二十九段/导出/nest29-reflexive-flag.jsonl",
+      "sha256": "40d7def079547536060a5e330e562df0d8520633590ead92209933c048639875",
+      "expected": "unsupported",
+      "checked": 2,
+      "line": 73,
+      "reason": "反身族标记的语义尚待核验",
+      "purpose": "给主族增报尚未支持的反身标记"
+    },
+    {
+      "name": "nest29-rename-aux",
+      "fixture": "试卷/二十九段/导出/nest29-rename-aux.jsonl",
+      "sha256": "56d3997892d3567b91cf7cd0928b93a2174cc7519c9f8b534e5e90add8c68a4f",
+      "expected": "unsupported",
+      "checked": 2,
+      "line": 73,
+      "reason": "嵌套辅助器名与承项序号尚未对合",
+      "purpose": "改变辅助器名并同时改变调用处"
+    },
+    {
+      "name": "nest29-rhs-family",
+      "fixture": "试卷/二十九段/导出/nest29-rhs-family.jsonl",
+      "sha256": "929cc3f82cbf796b3f999a9bf30f8a00f25f1ae7ca60b4785f9d5323b736b2f0",
+      "expected": "invalid",
+      "checked": 2,
+      "line": 73,
+      "reason": "嵌套计算体应有函数类型，实得宇宙",
+      "purpose": "计算规则换成本族类型常量 T"
+    },
+    {
+      "name": "nest29-rhs-returns-universe",
+      "fixture": "试卷/二十九段/导出/nest29-rhs-returns-universe.jsonl",
+      "sha256": "91c95464d4d109ac77c2a6cf139fd25047296232c05b816ea006201c104854ff",
+      "expected": "invalid",
+      "checked": 2,
+      "line": 77,
+      "reason": "嵌套计算体应返回本动机的实例，实得宇宙",
+      "purpose": "保留四个参数，计算体返回 Sort"
+    },
+    {
+      "name": "nest29-tail-bad",
+      "fixture": "试卷/二十九段/导出/nest29-tail-bad.jsonl",
+      "sha256": "163bc7cf4fe06182ef98c263289dd902ea34adbe4407838b4addbacb95e45dab",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 200,
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "登记后强制归约 tail，cons 取 tail，配错见证"
+    },
+    {
+      "name": "nest29-tail-good",
+      "fixture": "试卷/二十九段/导出/nest29-tail-good.jsonl",
+      "sha256": "2a57abe78a15998b54801ceb3a99ef90f9203dcc228701e6cd6a37cbe095e13d",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 200,
+      "reason": "支持范围内声明均通过",
+      "purpose": "登记后强制归约 tail，cons 取 tail，配正确见证"
+    },
+    {
+      "name": "nest29-wrong-k",
+      "fixture": "试卷/二十九段/导出/nest29-wrong-k.jsonl",
+      "sha256": "9160c0903ed5c444614ac60b035a2c1be33e19dcb125b9b444aa70ef6baf35f1",
+      "expected": "invalid",
+      "checked": 2,
+      "line": 73,
+      "reason": "嵌套Type族不具备K消去资格",
+      "purpose": "将辅助递归器标为 K 消去"
+    },
+    {
+      "name": "nest29-wrong-minor",
+      "fixture": "试卷/二十九段/导出/nest29-wrong-minor.jsonl",
+      "sha256": "82c3a28b14bea275b3f3be9ba33ed9c606e3d17eb0f30281d79dcb3329935139",
+      "expected": "unsupported",
+      "checked": 2,
+      "line": 79,
+      "reason": "嵌套次前提的字段、归纳假设或结论尚未证同",
+      "purpose": "改两器的次前提类型并给主分支闭合右项"
+    }
+  ]
+}

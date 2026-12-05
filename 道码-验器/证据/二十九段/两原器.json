@@ -1,0 +1,428 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "case": "nest28-corner_tshadow_aux_good",
+      "fixture": "试卷/二十八段/导出/nest28-corner_tshadow_aux_good.jsonl",
+      "sha256": "6aa56e7e8da493bc1528851bdbfee55f58b17e2552978a3937289c901f9cd8d3",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.4%)\n"
+      }
+    },
+    {
+      "case": "nest28-corner_tshadow_aux_nonfield_bad",
+      "fixture": "试卷/二十八段/导出/nest28-corner_tshadow_aux_nonfield_bad.jsonl",
+      "sha256": "b3f0508cd77f6088c53043a042839f55cb38854688199e45e2decd001aa81cc5",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    {
+      "case": "nest28-restrict_a01_ctorless_container",
+      "fixture": "试卷/二十八段/导出/nest28-restrict_a01_ctorless_container.jsonl",
+      "sha256": "c42d743bbeaffb7bba59b40977bf47bc4f9700316418245edf7c617e78b34046",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.6%)\n"
+      }
+    },
+    {
+      "case": "nest28-reverse",
+      "fixture": "试卷/二十八段/导出/nest28-reverse.jsonl",
+      "sha256": "dc45bbe025c3b94a6bda8cd3e0f8a7815483d9285a714c046455a390a4f7d30e",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.6%)\n"
+      }
+    },
+    {
+      "case": "nest28-rhs-sort",
+      "fixture": "试卷/二十八段/导出/nest28-rhs-sort.jsonl",
+      "sha256": "19039485871bcdc7537c72b45062a3a00bca90c0fef4777b048b6e7728fbef4a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736730) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.3%)\ncon-leche: invalid: the recursor T.rec's rule for T.mk is not written as a function of the recursor's 3 leading arguments and the constructor's 1 fields [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-aux-cons-bad",
+      "fixture": "试卷/二十九段/导出/nest29-aux-cons-bad.jsonl",
+      "sha256": "94eaf11d21ca83ac5b03abcc05bb269469acd98ba9eecd8163d8f35f6553047d",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736738) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.2%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-aux-cons-good",
+      "fixture": "试卷/二十九段/导出/nest29-aux-cons-good.jsonl",
+      "sha256": "fa0594fe85c63aa842101fb582c7c980ea8b4857e0a930651940925730aac414",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.2%)\n"
+      }
+    },
+    {
+      "case": "nest29-aux-nil-bad",
+      "fixture": "试卷/二十九段/导出/nest29-aux-nil-bad.jsonl",
+      "sha256": "f252cc2b10c88f024aa26f78587288a4ebf6b66060d62efc6fc01c1845a97c69",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736754) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.3%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-aux-nil-good",
+      "fixture": "试卷/二十九段/导出/nest29-aux-nil-good.jsonl",
+      "sha256": "914434238a585cbc58b0ba5c17a9302341518356c9a0fdda3546060480f97357",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.9%)\n"
+      }
+    },
+    {
+      "case": "nest29-head-bad",
+      "fixture": "试卷/二十九段/导出/nest29-head-bad.jsonl",
+      "sha256": "cb5a3ed68543b3e3ae2e23d2ecb1793534044761f5555051a7945923047cdd7d",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736770) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.9%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-head-good",
+      "fixture": "试卷/二十九段/导出/nest29-head-good.jsonl",
+      "sha256": "99df44ebcac481f3e947b297f7587012c66cd8204ab40fba2ab560135491c7e8",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.6%)\n"
+      }
+    },
+    {
+      "case": "nest29-neutral-bad",
+      "fixture": "试卷/二十九段/导出/nest29-neutral-bad.jsonl",
+      "sha256": "8da817a68ad58fade42c4f92281ff1b0e7080c950804104d213205a452475a4d",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736787) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.5%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-neutral-good",
+      "fixture": "试卷/二十九段/导出/nest29-neutral-good.jsonl",
+      "sha256": "704316e6040c8eec1321fc4eb3586e6220f8160862eca0b4a1129bc6cac8431f",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.9%)\n"
+      }
+    },
+    {
+      "case": "nest29-no-rec-flag",
+      "fixture": "试卷/二十九段/导出/nest29-no-rec-flag.jsonl",
+      "sha256": "ec53031b9db0c8142c6096f29d2da861aa6bba1d48b19c80d3acb2e665a5f37e",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736803) panicked at src/inductive.rs:40:17:\nassertion `left == right` failed\n  left: false\n right: true\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.3%)\n"
+      }
+    },
+    {
+      "case": "nest29-node-cons-bad",
+      "fixture": "试卷/二十九段/导出/nest29-node-cons-bad.jsonl",
+      "sha256": "fee6706b077fd750309efd6dea364a8d4fe9d1a79d1613261b68ca7da0e4e629",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736811) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (94.0%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-node-cons-good",
+      "fixture": "试卷/二十九段/导出/nest29-node-cons-good.jsonl",
+      "sha256": "58d6eb4fe2197037c00e8de2b078d588661242b6ff832735f912c3f082bd9d42",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.2%)\n"
+      }
+    },
+    {
+      "case": "nest29-node-nil-bad",
+      "fixture": "试卷/二十九段/导出/nest29-node-nil-bad.jsonl",
+      "sha256": "73c4fbec698ffe663e265ffaca4de0494049b5268b4926138faf21ef3cda517a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736827) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.6%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-node-nil-good",
+      "fixture": "试卷/二十九段/导出/nest29-node-nil-good.jsonl",
+      "sha256": "8082e8c04a3ad0f3ec86ab669ed63416ebc2a06db3aebb4d434f997693855987",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.1%)\n"
+      }
+    },
+    {
+      "case": "nest29-reflexive-flag",
+      "fixture": "试卷/二十九段/导出/nest29-reflexive-flag.jsonl",
+      "sha256": "40d7def079547536060a5e330e562df0d8520633590ead92209933c048639875",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    {
+      "case": "nest29-rename-aux",
+      "fixture": "试卷/二十九段/导出/nest29-rename-aux.jsonl",
+      "sha256": "56d3997892d3567b91cf7cd0928b93a2174cc7519c9f8b534e5e90add8c68a4f",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736851) panicked at src/inductive.rs:173:13:\nfor inductive type T,\nexpected recursors [T.rec_1, T.rec],\nwhile export file contained recursors [T.other, T.rec]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.0%)\ncon-leche: invalid: target rec: the block's auxiliary recursor names are not the generated ones (T.rec_1 … T.rec_n) [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-rhs-family",
+      "fixture": "试卷/二十九段/导出/nest29-rhs-family.jsonl",
+      "sha256": "929cc3f82cbf796b3f999a9bf30f8a00f25f1ae7ca60b4785f9d5323b736b2f0",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736859) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.1%)\ncon-leche: invalid: the recursor T.rec's rule for T.mk is not written as a function of the recursor's 3 leading arguments and the constructor's 1 fields [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-rhs-returns-universe",
+      "fixture": "试卷/二十九段/导出/nest29-rhs-returns-universe.jsonl",
+      "sha256": "91c95464d4d109ac77c2a6cf139fd25047296232c05b816ea006201c104854ff",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736867) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.4%)\ncon-leche: invalid: the recursor T.rec's rule for T.mk has a right-hand side whose type is not the generated one's [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-tail-bad",
+      "fixture": "试卷/二十九段/导出/nest29-tail-bad.jsonl",
+      "sha256": "163bc7cf4fe06182ef98c263289dd902ea34adbe4407838b4addbacb95e45dab",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736875) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.5%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-tail-good",
+      "fixture": "试卷/二十九段/导出/nest29-tail-good.jsonl",
+      "sha256": "2a57abe78a15998b54801ceb3a99ef90f9203dcc228701e6cd6a37cbe095e13d",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (93.4%)\n"
+      }
+    },
+    {
+      "case": "nest29-wrong-k",
+      "fixture": "试卷/二十九段/导出/nest29-wrong-k.jsonl",
+      "sha256": "9160c0903ed5c444614ac60b035a2c1be33e19dcb125b9b444aa70ef6baf35f1",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736891) panicked at src/inductive.rs:1719:17:\nassertion failed: original.aux_data_ck(&restored)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.0%)\ncon-leche: invalid: recursor T.rec_1 declares k := true; the generated recursor of this block is not K-like [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nest29-wrong-minor",
+      "fixture": "试卷/二十九段/导出/nest29-wrong-minor.jsonl",
+      "sha256": "82c3a28b14bea275b3f3be9ba33ed9c606e3d17eb0f30281d79dcb3329935139",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219736899) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (88.8%)\ncon-leche: invalid: generated recursor: the recursor family does not have exactly one class per member (official: invalid recursor) [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "nested-closure-10297",
+      "fixture": "试卷/二十七段/导出/nested-closure-10297.jsonl",
+      "sha256": "bf5bd62a131eb01ef853068ad74b73538c4950b41efa373162863b5426e53df6",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 378 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 273 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.020s wall, 1 worker, 279 records, busy 0.020s (99.5%)\n"
+      }
+    }
+  ]
+}
