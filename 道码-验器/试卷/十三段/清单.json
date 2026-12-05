@@ -1,0 +1,287 @@
+{
+  "extends": "试卷/十二段/清单.json",
+  "cases": [
+    {
+      "name": "quot-prefix-150",
+      "fixture": "试卷/十二段/导出/quot-prefix-150.jsonl",
+      "sha256": "f589427e97fd4095c5f7ed478e7ba2b276a1db378ba0a66895acbc458dc08f21",
+      "expected": "accepted",
+      "checked": 10,
+      "purpose": "正文 Zero 的整组通过",
+      "line": 150
+    },
+    {
+      "name": "nat-first",
+      "fixture": "试卷/八段/导出/nat-first.jsonl",
+      "sha256": "f30c6b6b2c62d9c2b3298a029ab313e08c7aa5d072b2f6aad88c7aed6bb30c8c",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 51,
+      "reason": "正递归或嵌套字段的递归假设尚待核验",
+      "purpose": "Nat.succ 含一个递归字段",
+      "source": "eager_open_nat.ndjson"
+    },
+    {
+      "name": "field-prefix-181",
+      "fixture": "试卷/十三段/导出/field-prefix-181.jsonl",
+      "sha256": "9884bcd8deacf95eb6528818e7521ecabd416037da79f45e096fcf216664005c",
+      "expected": "accepted",
+      "checked": 13,
+      "purpose": "正文原字节前缀",
+      "line": 181
+    },
+    {
+      "name": "field-prefix-185",
+      "fixture": "试卷/十三段/导出/field-prefix-185.jsonl",
+      "sha256": "4adbbc26fd671775b599d8bb87a62a4d7f239fc01738236ed38f93362ec3e736",
+      "expected": "accepted",
+      "checked": 14,
+      "purpose": "正文原字节前缀",
+      "line": 185
+    },
+    {
+      "name": "field-prefix-197",
+      "fixture": "试卷/十三段/导出/field-prefix-197.jsonl",
+      "sha256": "1159abd28d4dc146c79e0427bfe314df56f88ae26ddcc56c1a6e004a883ec111",
+      "expected": "unsupported",
+      "checked": 13,
+      "purpose": "正文原字节前缀",
+      "line": 197,
+      "reason": "显式符号max/imax尚未支持"
+    },
+    {
+      "name": "field-count-only",
+      "fixture": "试卷/十三段/导出/field-count-only.jsonl",
+      "sha256": "0367ea23cadd7f486f394a14c2acde4356a04e2a1d36252c522245fe17cc1012",
+      "expected": "invalid",
+      "checked": 7,
+      "purpose": "十二段已封存的同字节单处变异",
+      "line": 150
+    },
+    {
+      "name": "field-larger-sort",
+      "fixture": "试卷/十三段/导出/field-larger-sort.jsonl",
+      "sha256": "869c01aab2c84a299eedfd97f7c49300dcd77da83c32554992c5f9190def37aa",
+      "expected": "invalid",
+      "checked": 7,
+      "purpose": "十二段已封存的同字节单处变异",
+      "line": 152
+    },
+    {
+      "name": "field-negative-occurrence",
+      "fixture": "试卷/十三段/导出/field-negative-occurrence.jsonl",
+      "sha256": "b4244b52bf8b3e4d5d9133c8cdc60fe38b320b5755f428735327ed04992d606b",
+      "expected": "invalid",
+      "checked": 7,
+      "purpose": "十二段已封存的同字节单处变异",
+      "line": 153
+    },
+    {
+      "name": "def-all-no-all",
+      "fixture": "试卷/十三段/导出/def-all-no-all.jsonl",
+      "sha256": "d231b56600df9d2ec7f67eadfa4b382f47006b4668ee161279da8a89580f1d22",
+      "expected": "accepted",
+      "checked": 14,
+      "purpose": "只改 outParam 的可选定义组元数据",
+      "line": 185
+    },
+    {
+      "name": "def-all-empty",
+      "fixture": "试卷/十三段/导出/def-all-empty.jsonl",
+      "sha256": "d18bff37cc3bf08a8188200cf7c05e342e2649df405b406b64de9c6304d4ea01",
+      "expected": "input-error",
+      "checked": 13,
+      "purpose": "只改 outParam 的可选定义组元数据",
+      "line": 185
+    },
+    {
+      "name": "def-all-another",
+      "fixture": "试卷/十三段/导出/def-all-another.jsonl",
+      "sha256": "c0419a8269a0c66fd655b9fe3234e8e51fb6032f1aab9a33d69391674ab3daa9",
+      "expected": "input-error",
+      "checked": 13,
+      "purpose": "只改 outParam 的可选定义组元数据",
+      "line": 185
+    },
+    {
+      "name": "def-all-multiple",
+      "fixture": "试卷/十三段/导出/def-all-multiple.jsonl",
+      "sha256": "c9935144084535869318e46949c091facf22f150997a156aa9ececf96c1b8da1",
+      "expected": "unsupported",
+      "checked": 13,
+      "purpose": "只改 outParam 的可选定义组元数据",
+      "line": 185
+    },
+    {
+      "name": "def-all-wrong-kind",
+      "fixture": "试卷/十三段/导出/def-all-wrong-kind.jsonl",
+      "sha256": "50a8af2ff49849af5bc254a8296c7c4c5bd0ad060225b8254fba1078ed5795b8",
+      "expected": "input-error",
+      "checked": 13,
+      "purpose": "只改 outParam 的可选定义组元数据",
+      "line": 185
+    },
+    {
+      "name": "field-use-zero-good",
+      "fixture": "试卷/十三段/导出/field-use-zero-good.jsonl",
+      "sha256": "9370098f6d6a8eb5bf8e7231270aaeb75faf970a353b58553fbea9d4aea8c532",
+      "expected": "accepted",
+      "checked": 12,
+      "purpose": "从透明别名取构造子，经消去器交出字段，核对见证",
+      "line": 174
+    },
+    {
+      "name": "field-use-zero-wrong",
+      "fixture": "试卷/十三段/导出/field-use-zero-wrong.jsonl",
+      "sha256": "51612104f7db292a67a489e8139eaa1219d4b3ac450a8f578ae24c770ed39dd0",
+      "expected": "invalid",
+      "checked": 11,
+      "purpose": "从透明别名取构造子，经消去器交出字段，核对见证",
+      "line": 174
+    },
+    {
+      "name": "field-use-add-good",
+      "fixture": "试卷/十三段/导出/field-use-add-good.jsonl",
+      "sha256": "f35364428180dc60b644b2abbaf6a519e00e4f89375ad4ef369775736ff38cf9",
+      "expected": "accepted",
+      "checked": 15,
+      "purpose": "从透明别名取构造子，经消去器交出字段，核对见证",
+      "line": 211
+    },
+    {
+      "name": "field-use-add-wrong",
+      "fixture": "试卷/十三段/导出/field-use-add-wrong.jsonl",
+      "sha256": "f1176e14188077101c2107bceab752399e0ef56e2e7c2441516be7753820260c",
+      "expected": "invalid",
+      "checked": 14,
+      "purpose": "从透明别名取构造子，经消去器交出字段，核对见证",
+      "line": 211
+    },
+    {
+      "name": "fields-many",
+      "fixture": "试卷/十三段/导出/fields-many.jsonl",
+      "sha256": "fa3045a84980ef759ce065dbaccdcd673dfac64fcc45c50ecb57c14888459b2a",
+      "expected": "accepted",
+      "checked": 4,
+      "purpose": "双构造依赖三字段或单构造 Prop 消去许可",
+      "line": 50
+    },
+    {
+      "name": "fields-many-k",
+      "fixture": "试卷/十三段/导出/fields-many-k.jsonl",
+      "sha256": "ad9488078a6a546ff8a1dc47c5d00082ed30eb93df62e1c0bc47c90c1477dc26",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "带字段构造子翻转 K 标志",
+      "line": 50
+    },
+    {
+      "name": "fields-many-elim",
+      "fixture": "试卷/十三段/导出/fields-many-elim.jsonl",
+      "sha256": "bd34f09d2597dd7681d14ddf25ae6e4dcae576bbaa49b74f89b5775a710b5911",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "翻转消去目标层，保留完整次前提",
+      "line": 49
+    },
+    {
+      "name": "fields-proof",
+      "fixture": "试卷/十三段/导出/fields-proof.jsonl",
+      "sha256": "90d9474f7c249a869d0fc87eb9e400e440ea2bb9667454f9b93ca3c5683f713a",
+      "expected": "accepted",
+      "checked": 3,
+      "purpose": "双构造依赖三字段或单构造 Prop 消去许可",
+      "line": 37
+    },
+    {
+      "name": "fields-proof-k",
+      "fixture": "试卷/十三段/导出/fields-proof-k.jsonl",
+      "sha256": "18c290d7fa865344c272492f2263a83ae095326aad4212fb14c1718863fe0fa9",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "带字段构造子翻转 K 标志",
+      "line": 37
+    },
+    {
+      "name": "fields-proof-elim",
+      "fixture": "试卷/十三段/导出/fields-proof-elim.jsonl",
+      "sha256": "f881c008b66b5febd24bae8d953b56a529b734a19432f0671011dbb4eabbe982",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "翻转消去目标层，保留完整次前提",
+      "line": 36
+    },
+    {
+      "name": "fields-indexed",
+      "fixture": "试卷/十三段/导出/fields-indexed.jsonl",
+      "sha256": "43278695573c794db41020e0840d3709853426f18c682f71aaa35919490be03a",
+      "expected": "accepted",
+      "checked": 3,
+      "purpose": "双构造依赖三字段或单构造 Prop 消去许可",
+      "line": 34
+    },
+    {
+      "name": "fields-indexed-k",
+      "fixture": "试卷/十三段/导出/fields-indexed-k.jsonl",
+      "sha256": "899d0b5c2cb33f9332ecc3cf17284a9c8f0dcf6417540788fc693b35a6ed31bd",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "带字段构造子翻转 K 标志",
+      "line": 34
+    },
+    {
+      "name": "fields-indexed-elim",
+      "fixture": "试卷/十三段/导出/fields-indexed-elim.jsonl",
+      "sha256": "1fc3357e198c2d0aac2d2f57e5131472486ca4faa723f27a4dfa243881a4ceb4",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "翻转消去目标层，保留完整次前提",
+      "line": 33
+    },
+    {
+      "name": "fields-hidden",
+      "fixture": "试卷/十三段/导出/fields-hidden.jsonl",
+      "sha256": "795c56e48be5e8d46c546652bd9d4ce9ee9eb48120fe35ebe567eaf3ab1e6bdb",
+      "expected": "accepted",
+      "checked": 3,
+      "purpose": "双构造依赖三字段或单构造 Prop 消去许可",
+      "line": 28
+    },
+    {
+      "name": "fields-hidden-k",
+      "fixture": "试卷/十三段/导出/fields-hidden-k.jsonl",
+      "sha256": "2284949d9e54773cb7a75316a41cef4eb6cccb045f26366263c4e60e63eddb64",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "带字段构造子翻转 K 标志",
+      "line": 28
+    },
+    {
+      "name": "fields-hidden-elim",
+      "fixture": "试卷/十三段/导出/fields-hidden-elim.jsonl",
+      "sha256": "de0b3f277d82a5d22112a3f55fb99cb11179225c6696f081df911f4a9ceda71b",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "翻转消去目标层，保留完整次前提",
+      "line": 29
+    },
+    {
+      "name": "fields-many-use-good",
+      "fixture": "试卷/十三段/导出/fields-many-use-good.jsonl",
+      "sha256": "4688fe8af36c9f9bea7ed7699e994ae60e7186b203367db964cab6ccc39abbd8",
+      "expected": "accepted",
+      "checked": 5,
+      "purpose": "两个命题字段与依赖第一字段的证明；选择第一个或第二个命题",
+      "line": 69
+    },
+    {
+      "name": "fields-many-use-wrong",
+      "fixture": "试卷/十三段/导出/fields-many-use-wrong.jsonl",
+      "sha256": "84a8d53e06313349500bdafded1cd7c3b67b4a74a07d8a05dc1a53457439edad",
+      "expected": "invalid",
+      "checked": 4,
+      "purpose": "两个命题字段与依赖第一字段的证明；选择第一个或第二个命题",
+      "line": 69
+    }
+  ]
+}

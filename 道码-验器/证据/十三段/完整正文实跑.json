@@ -1,0 +1,50 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "sources": {
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/小核.dao": "43d33dc4ed273618fcc13b417b2613cae880551e2d11c2c101b7214f09cbaef8",
+    "源码/核验/无字段递归器.dao": "4993bf7160c7b3cb3a35208e3ca9ca297672475ad906da5a42312341b73af957",
+    "源码/核验导出.dao": "23af87e636fb006988fda6c1b4254ac490c51781cfbb862920c9bd40426580a2",
+    "源码/表示/导出.dao": "80935a8d27e5481fabe5883d36690dd4a1210cdd0316a2245db6730acfbc5c6c",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "measurement": "单次实测。进程峰值取 macOS 子进程 ru_maxrss，喂入文件位置含缓冲预读。",
+  "runs": [
+    {
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 5.143,
+      "checker_peak_rss_bytes": 27131904,
+      "feeder_bytes_read": 249076,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 197,
+        "checked": 14,
+        "fragment": "nonrecursive-fields-v13"
+      },
+      "stdout_sha256": "e4c7e42cf1b2e24128911a7ef6e6fe8240c385751ff4829b4d5b9591184427dc"
+    },
+    {
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.038,
+      "checker_peak_rss_bytes": 8798208,
+      "feeder_bytes_read": 124851,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 197,
+        "checked": 14,
+        "fragment": "nonrecursive-fields-v13"
+      },
+      "stdout_sha256": "e4c7e42cf1b2e24128911a7ef6e6fe8240c385751ff4829b4d5b9591184427dc"
+    }
+  ]
+}

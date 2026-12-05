@@ -1,0 +1,169 @@
+{
+  "source": "readable-solution.ndjson",
+  "source_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "prefix_lines": 246,
+  "recipe": "保留原行与 LF。仅把列出的行按新 max 操作数重写为按键排序的紧凑 JSON。",
+  "cases": [
+    {
+      "name": "原件",
+      "replace_max_arguments": [],
+      "sha256": "7a1b5068be36075165db535fffb757fb32560e350c5541491836fce78b044dc8",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 17 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 15 records, busy 0.001s (95.1%)\n"
+      },
+      "dao_stream": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 197,
+        "checked": 14,
+        "fragment": "nonrecursive-fields-v13"
+      }
+    },
+    {
+      "name": "交换两处操作数",
+      "replace_max_arguments": [
+        [
+          197,
+          [
+            6,
+            4
+          ]
+        ],
+        [
+          198,
+          [
+            7,
+            9
+          ]
+        ]
+      ],
+      "sha256": "6bce5a556aa4f67caa1ca1a4091202f9676d109d74db74be8354c5ed41871efc",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 17 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (92.3%)\n"
+      },
+      "dao_stream": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 197,
+        "checked": 14,
+        "fragment": "nonrecursive-fields-v13"
+      }
+    },
+    {
+      "name": "改括号",
+      "replace_max_arguments": [
+        [
+          197,
+          [
+            6,
+            7
+          ]
+        ],
+        [
+          198,
+          [
+            4,
+            9
+          ]
+        ]
+      ],
+      "sha256": "516758cce39c702c866048bb396e2b593b9a645e3de79a5660c8ab8c1ef42471",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 17 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 15 records, busy 0.000s (94.6%)\n"
+      },
+      "dao_stream": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 197,
+        "checked": 14,
+        "fragment": "nonrecursive-fields-v13"
+      }
+    },
+    {
+      "name": "漏第二个独立层",
+      "replace_max_arguments": [
+        [
+          197,
+          [
+            4,
+            4
+          ]
+        ]
+      ],
+      "sha256": "54e81217eb63d0d4c43c460ef1717d2ee34914ad8fb6e74d2e0ac98232fd1aaf",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219342542) panicked at src/inductive.rs:923:17:\nConstructor argument was too large for the corresponding inductive type\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.3%)\ncon-leche: invalid: direct sum: field universe too large [at inductive HAdd, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao_stream": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 197,
+        "checked": 14,
+        "fragment": "nonrecursive-fields-v13"
+      }
+    },
+    {
+      "name": "漏第三个独立层",
+      "replace_max_arguments": [
+        [
+          198,
+          [
+            9,
+            9
+          ]
+        ]
+      ],
+      "sha256": "6c2d29918071a629535f2f2fb6da50b5ac4d233d314f16b89cc8ddcde3f95372",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219342563) panicked at src/inductive.rs:923:17:\nConstructor argument was too large for the corresponding inductive type\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (94.1%)\ncon-leche: invalid: direct sum: field universe too large [at inductive HAdd, fold position 14] (--verified) t=0.0s\n"
+      },
+      "dao_stream": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 197,
+        "checked": 14,
+        "fragment": "nonrecursive-fields-v13"
+      }
+    }
+  ]
+}

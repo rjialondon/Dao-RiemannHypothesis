@@ -1,0 +1,44 @@
+{
+  "entry": "试卷/十三段/归约/字段次序.dao",
+  "entry_sha256": "0b9f635e20d0b05041893a48de27b7c4369506b88c919b6a047796a61876f23b",
+  "sources": {
+    "源码/核验导出.dao": "23af87e636fb006988fda6c1b4254ac490c51781cfbb862920c9bd40426580a2",
+    "源码/表示/导出.dao": "80935a8d27e5481fabe5883d36690dd4a1210cdd0316a2245db6730acfbc5c6c",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "4993bf7160c7b3cb3a35208e3ca9ca297672475ad906da5a42312341b73af957",
+    "源码/核验/小核.dao": "43d33dc4ed273618fcc13b417b2613cae880551e2d11c2c101b7214f09cbaef8",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "<entry>": "0b9f635e20d0b05041893a48de27b7c4369506b88c919b6a047796a61876f23b"
+  },
+  "compiled_entry_sha256": "0f55b9f8946920a68bfcce30ebb57220cef6bd47fe035310a3a77f53eb2a2073",
+  "xianglu_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "both_stdout_sha256": "5561c6ddf2320617b6748923699e94a87dff3703c8d91472505c7fa3d147647e",
+  "expected_and_observed": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "order": [
+    "空字段刚足",
+    "空字段续参",
+    "空字段少参",
+    "三字段刚足",
+    "三字段续参",
+    "三字段少参",
+    "u+1 ≤ u+2",
+    "u+2 ≤ u+1",
+    "u+1 ≤ v+2",
+    "1 ≤ u+1",
+    "2 ≤ u+1",
+    "u+1 ≤ 2"
+  ]
+}

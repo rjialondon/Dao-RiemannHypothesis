@@ -62,3 +62,5 @@
 第十一段的基础保留名、Eq、Empty 与 False 的签形参考冻结 con-leche 的 ConLeche/Kernel/Basis/Names.lean、Eq.lean、Empty.lean 与 False.lean。道码按已核族与构造子信息独立登记并计算。十一段另截取冻结完整正文前 65 行供首个 Quot 记录对照。[试卷与证据](道码-验器/证据/十一段/README.md)
 
 第十二段由道码重建商类型四签形，参照冻结 con-leche 的 ConLeche/Kernel/Basis/Quot.lean，并对照 nanoda 的 src/quot.rs 与 src/tc.rs 的 reduce_quot。真实前缀来自已收存可读版导出。[规则与回单](道码-验器/说明/十二段.md)
+
+第十三段参照冻结 nanoda 的 src/inductive.rs 中的 check_ctor、check_positivity1、large_elim_test_aux 及 src/tc.rs 的 reduce_rec。正文前缀来自已收存的可读导出，新增正反例及字段小尺在本项目构造。[规则范围](道码-验器/说明/十三段.md)

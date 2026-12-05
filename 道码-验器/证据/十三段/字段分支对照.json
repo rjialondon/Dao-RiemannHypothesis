@@ -1,0 +1,283 @@
+{
+  "source": "试卷/十三段/导出/fields-many.jsonl",
+  "source_sha256": "fa3045a84980ef759ce065dbaccdcd673dfac64fcc45c50ecb57c14888459b2a",
+  "recipe": "在末行组前插入给定表达式，用给定规则替换第二个计算分支；改写行按键排序、紧凑 JSON、LF。",
+  "cases": [
+    {
+      "name": "nfields",
+      "insert_before_group": [],
+      "second_rule": {
+        "ctor": 5,
+        "nfields": 2,
+        "rhs": 34
+      },
+      "sha256": "e14c188cd1a16355792edf906563ce30ec2fe4d79394bd8c9674be712cd64525",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219351520) panicked at src/inductive.rs:1341:9:\nassertion `left == right` failed\n  left: 2\n right: 3\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.3%)\ncon-leche: invalid: the recursor Chest.rec's rule for Constructor1 is not the generated one's (constructor Constructor1, 3 fields) [at inductive Chest, fold position 11] (--verified) t=0.0s\n"
+      },
+      "compiled": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器或分支计数与族不合",
+        "line": 50,
+        "checked": 0,
+        "fragment": "nonrecursive-fields-v13"
+      },
+      "xianglu": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "递归器或分支计数与族不合",
+        "line": 50,
+        "checked": 0,
+        "fragment": "nonrecursive-fields-v13"
+      }
+    },
+    {
+      "name": "swap",
+      "insert_before_group": [
+        {
+          "ie": 40,
+          "app": {
+            "fn": 25,
+            "arg": 6
+          }
+        },
+        {
+          "ie": 41,
+          "app": {
+            "fn": 40,
+            "arg": 14
+          }
+        },
+        {
+          "ie": 42,
+          "app": {
+            "fn": 41,
+            "arg": 11
+          }
+        },
+        {
+          "ie": 43,
+          "lam": {
+            "binderInfo": "default",
+            "body": 42,
+            "name": 6,
+            "type": 6
+          }
+        },
+        {
+          "ie": 44,
+          "lam": {
+            "binderInfo": "default",
+            "body": 43,
+            "name": 6,
+            "type": 0
+          }
+        },
+        {
+          "ie": 45,
+          "lam": {
+            "binderInfo": "default",
+            "body": 44,
+            "name": 6,
+            "type": 0
+          }
+        },
+        {
+          "ie": 46,
+          "lam": {
+            "binderInfo": "default",
+            "body": 45,
+            "name": 6,
+            "type": 21
+          }
+        },
+        {
+          "ie": 47,
+          "lam": {
+            "binderInfo": "default",
+            "body": 46,
+            "name": 6,
+            "type": 12
+          }
+        },
+        {
+          "ie": 48,
+          "lam": {
+            "binderInfo": "default",
+            "body": 47,
+            "name": 6,
+            "type": 10
+          }
+        }
+      ],
+      "second_rule": {
+        "ctor": 5,
+        "nfields": 3,
+        "rhs": 48
+      },
+      "sha256": "f276054411b360da7d363475ddd6addc274c532a0d44bbddc53a8a1ccc452ef8",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219351979) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.8%)\ncon-leche: invalid: application type mismatch [at inductive Chest, fold position 11] (--verified) t=0.0s\n"
+      },
+      "compiled": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 59,
+        "checked": 0,
+        "fragment": "nonrecursive-fields-v13"
+      },
+      "xianglu": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 59,
+        "checked": 0,
+        "fragment": "nonrecursive-fields-v13"
+      }
+    },
+    {
+      "name": "beta",
+      "insert_before_group": [
+        {
+          "ie": 40,
+          "lam": {
+            "binderInfo": "default",
+            "name": 6,
+            "type": 0,
+            "body": 11
+          }
+        },
+        {
+          "ie": 41,
+          "app": {
+            "fn": 40,
+            "arg": 14
+          }
+        },
+        {
+          "ie": 42,
+          "app": {
+            "fn": 25,
+            "arg": 41
+          }
+        },
+        {
+          "ie": 43,
+          "app": {
+            "fn": 42,
+            "arg": 6
+          }
+        },
+        {
+          "ie": 44,
+          "app": {
+            "fn": 43,
+            "arg": 11
+          }
+        },
+        {
+          "ie": 45,
+          "lam": {
+            "binderInfo": "default",
+            "body": 44,
+            "name": 6,
+            "type": 6
+          }
+        },
+        {
+          "ie": 46,
+          "lam": {
+            "binderInfo": "default",
+            "body": 45,
+            "name": 6,
+            "type": 0
+          }
+        },
+        {
+          "ie": 47,
+          "lam": {
+            "binderInfo": "default",
+            "body": 46,
+            "name": 6,
+            "type": 0
+          }
+        },
+        {
+          "ie": 48,
+          "lam": {
+            "binderInfo": "default",
+            "body": 47,
+            "name": 6,
+            "type": 21
+          }
+        },
+        {
+          "ie": 49,
+          "lam": {
+            "binderInfo": "default",
+            "body": 48,
+            "name": 6,
+            "type": 12
+          }
+        },
+        {
+          "ie": 50,
+          "lam": {
+            "binderInfo": "default",
+            "body": 49,
+            "name": 6,
+            "type": 10
+          }
+        }
+      ],
+      "second_rule": {
+        "ctor": 5,
+        "nfields": 3,
+        "rhs": 50
+      },
+      "sha256": "03badc6d73b7042be2b936550d9e1ec33303f49c9c920002853d8cdc1a8bc0f9",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.9%)\n"
+      },
+      "compiled": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 61,
+        "checked": 0,
+        "fragment": "nonrecursive-fields-v13"
+      },
+      "xianglu": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 61,
+        "checked": 0,
+        "fragment": "nonrecursive-fields-v13"
+      }
+    }
+  ]
+}
