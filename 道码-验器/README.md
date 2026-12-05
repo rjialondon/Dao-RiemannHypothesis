@@ -2,7 +2,7 @@
 
 2026-12-05：当前主线转到道码核验器。按[验器施工计划](../docs/PORTING_PLAN.md)推进，正文的手抄成果与交接仍见[正文关系网](../道码-正文/关系网.md)。
 
-道码可按签形接纳 `Classical.choice`，并在后续定义里核验它的应用。三项公理显式许可下，完整导出登记 1418 项，停在第 49948 行的 `inv_pos`。[第四十二段实测](说明/四十二段.md)
+显式选 8192 个生成节点后，完整导出中的 `inv_pos` 已通过。三项公理获准时共登记 1788 项，停在第 64951 行的 `rat_add_continuous_lemma`。默认生成额度仍为 4096。[第四十三段实测](说明/四十三段.md)
 
 核验业务道码在 `源码/`；`试卷/` 各阶段留独立题和生成工具；`证据/` 按阶段保留，当次来源与输出摘要不覆盖旧卷。香炉发行包与许可在 `香炉成品/`，只适用于macOS arm64。四方鼎源码、成品及中间件不公开。
 
@@ -12,7 +12,7 @@
 sh 道码-验器/运行.sh 道码-验器/源码/核验导出.dao 验器-原/baseline/fixtures/identity-good.jsonl
 python3 道码-验器/工具/核文件.py /path/to/readable-solution.ndjson
 python3 道码-验器/工具/核文件.py --声明步数 262144 /path/to/readable-solution.ndjson
-python3 道码-验器/工具/核文件.py --声明步数 1048576 --行限 65536 --输入节点 16384 --公理许可 propext,Quot.sound,Classical.choice /path/to/readable-solution.ndjson
+python3 道码-验器/工具/核文件.py --声明步数 1048576 --行限 65536 --输入节点 16384 --生成节点 8192 --公理许可 propext,Quot.sound,Classical.choice /path/to/readable-solution.ndjson
 python3 道码-验器/试卷/二十四段/验声明步数.py
 python3 道码-验器/试卷/七段/验行流.py
 python3 道码-验器/工具/验首段.py

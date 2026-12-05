@@ -1,0 +1,223 @@
+{
+  "inv_pos": {
+    "oracles": {
+      "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+      "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+    },
+    "nanoda_base": {
+      "num_threads": 1,
+      "permitted_axioms": [],
+      "unpermitted_axiom_hard_error": true,
+      "unsafe_permit_all_axioms": false,
+      "nat_extension": true,
+      "string_extension": true,
+      "print_success_message": true,
+      "pp_to_stdout": true,
+      "print_axioms": true
+    },
+    "lean_args": [
+      "--verified",
+      "--jobs=1"
+    ],
+    "cases": {
+      "inv_pos": {
+        "sha256": "ae1996e61d3ba0a8c33158398d02a5ed04c15369b76e94e86b53ab9c2bae41a8",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 718 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 546 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.043s wall, 1 worker, 548 records, busy 0.043s (99.5%)\n"
+        }
+      },
+      "inv_pos错证": {
+        "sha256": "336ed10ca7e3027993e4175f07ed3d40e7e4cecca462729af72fc52ea365508c",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220076868) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.041s wall, 1 worker, 548 records, busy 0.041s (99.5%)\ncon-leche: invalid: type mismatch in theorem inv_pos [at theorem inv_pos, fold position 547] (--verified) t=0.0s\n"
+        }
+      }
+    }
+  },
+  "道码": {
+    "常额": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项超过4096节点",
+      "line": 21508,
+      "checked": 717,
+      "fragment": "generated-nodes-v43",
+      "generated_nodes": 4096,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "宽额": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 21508,
+      "checked": 718,
+      "fragment": "generated-nodes-v43",
+      "generated_nodes": 8192,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "宽额错证": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 21508,
+      "checked": 717,
+      "fragment": "generated-nodes-v43",
+      "generated_nodes": 8192,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "下一题原样前缀": {
+    "正文前": {
+      "sha256": "25dd11471a7b2447ca5e3c00f1879fb7f884da1c1cd15a3c0e29c53d85afe85b",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 1788 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1450 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.1s\ncon-leche: stats: check (one worker): 0.118s wall, 1 worker, 1451 records, busy 0.118s (99.7%)\n"
+      }
+    },
+    "正文后": {
+      "sha256": "c0755659f69736466f5201d7ac37f732b12edf21cd5245a7f93f4eb10b3e084c",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 1789 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1451 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.1s\ncon-leche: stats: check (one worker): 0.129s wall, 1 worker, 1452 records, busy 0.128s (99.6%)\n"
+      }
+    },
+    "正文错": {
+      "sha256": "b6f3fd194098ed9f448d14ee79cf4283ceb551f18c02eacfd1e6b49da1d3f327",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (220083449) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.1s\ncon-leche: stats: check (one worker): 0.128s wall, 1 worker, 1452 records, busy 0.127s (99.7%)\ncon-leche: invalid: type mismatch in theorem rat_add_continuous_lemma [at theorem rat_add_continuous_lemma, fold position 1451] (--verified) t=0.1s\n"
+      }
+    }
+  },
+  "下一题独立题": {
+    "下题": {
+      "sha256": "d58123790a38315580d577fe2d7dd4a44809caedf0356b84764423470b284315",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 1772 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1438 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.1s\ncon-leche: stats: check (one worker): 0.109s wall, 1 worker, 1440 records, busy 0.108s (99.6%)\n"
+      }
+    },
+    "下题错": {
+      "sha256": "83b8d80e6e170dc8043aef37e9e402d7d2733ced65b5120a1da30d4fa07b8c5d",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (220071729) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.1s\ncon-leche: stats: check (one worker): 0.111s wall, 1 worker, 1440 records, busy 0.110s (99.7%)\ncon-leche: invalid: type mismatch in theorem rat_add_continuous_lemma [at theorem rat_add_continuous_lemma, fold position 1439] (--verified) t=0.1s\n"
+      }
+    }
+  }
+}

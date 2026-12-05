@@ -35,6 +35,7 @@ def main():
     parser.add_argument('--声明步数', type=int, choices=(65536, 131072, 262144, 524288, 1048576),
                         help='每项声明的步数预算；省略时保留固定默认回单')
     parser.add_argument('--输入节点', type=int, choices=(4096, 8192, 16384), help='一项声明及证明允许的展开节点数')
+    parser.add_argument('--生成节点', type=int, choices=(4096, 8192), help='一次移位、代入或核内构造允许的节点数')
     parser.add_argument('--行限', type=int, choices=(16384, 32768, 65536), help='逐行最多接收多少条记录')
     parser.add_argument('--公理许可', choices=('propext', 'Quot.sound', 'propext,Quot.sound', 'Classical.choice',
                                              'propext,Classical.choice', 'Quot.sound,Classical.choice',
@@ -50,6 +51,8 @@ def main():
         stream_args.extend(['--声明步数', str(args.声明步数)])
     if args.输入节点 is not None:
         stream_args.extend(['--输入节点', str(args.输入节点)])
+    if args.生成节点 is not None:
+        stream_args.extend(['--生成节点', str(args.生成节点)])
     if args.行限 is not None:
         stream_args.extend(['--行限', str(args.行限)])
     if args.公理许可 is not None:

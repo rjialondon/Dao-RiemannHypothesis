@@ -1,0 +1,169 @@
+{
+  "正文": "readable-solution.ndjson",
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "bytes": 4485867644,
+  "默认": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "生成项超过4096节点",
+    "line": 49948,
+    "checked": 1418,
+    "fragment": "generated-nodes-v43",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "四方": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "层实例化资源用尽",
+    "line": 64951,
+    "checked": 1788,
+    "fragment": "generated-nodes-v43",
+    "generated_nodes": 8192,
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "香炉": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "层实例化资源用尽",
+    "line": 64951,
+    "checked": 1788,
+    "fragment": "generated-nodes-v43",
+    "generated_nodes": 8192,
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "原样前缀": {
+    "sha256": "25dd11471a7b2447ca5e3c00f1879fb7f884da1c1cd15a3c0e29c53d85afe85b",
+    "回单": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 64950,
+      "checked": 1788,
+      "fragment": "generated-nodes-v43",
+      "generated_nodes": 8192,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "停点错证": {
+    "sha256": "b6f3fd194098ed9f448d14ee79cf4283ceb551f18c02eacfd1e6b49da1d3f327",
+    "回单": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 64951,
+      "checked": 1788,
+      "fragment": "generated-nodes-v43",
+      "generated_nodes": 8192,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "局部诊断": {
+    "小核签": "0977e45f7107ff6efd2d26956f46fe7432c1a31ff59f4b1c98c2689ea13731f3",
+    "回单": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "层实例化入口无步",
+      "line": 64951,
+      "checked": 1788,
+      "fragment": "generated-nodes-v43",
+      "generated_nodes": 8192,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "最后声明组": [
+    64325,
+    "thm",
+    "ZeroLEOneClass.neZero.two"
+  ],
+  "首个未收记录": {
+    "thm": {
+      "all": [
+        7404
+      ],
+      "levelParams": [
+        2,
+        82
+      ],
+      "name": 7404,
+      "type": 55489,
+      "value": 56026
+    }
+  },
+  "随后声明": [
+    64951,
+    "thm",
+    "rat_add_continuous_lemma"
+  ]
+}

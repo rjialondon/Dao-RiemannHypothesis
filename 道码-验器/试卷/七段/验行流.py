@@ -237,6 +237,30 @@ def main():
             path.write_bytes(raw)
             proc = subprocess.run([*launch, path], capture_output=True, timeout=90)
             check('names41-dense-' + case, raw, proc, (status, 4111, checked))
+    # 同一输入，单独变更生成项的上限。错证保留原定理类型和所有前序声明。
+    original = (ROOT / '试卷/四十二段/inv-pos.jsonl').read_bytes()
+    prefix, last = original.rstrip(b'\n').rsplit(b'\n', 1)
+    theorem = json.loads(last)
+    theorem['thm']['value'] = theorem['thm']['type']
+    wrong = prefix + b'\n' + json.dumps(theorem, sort_keys=True, separators=(',', ':')).encode() + b'\n'
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / '代入题'
+        for label, data, limit, status, count in [
+            ('explicit-low', original, 4096, 'incomplete', 717),
+            ('explicit-high', original, 8192, 'accepted', 718),
+            ('wrong-proof', wrong, 8192, 'invalid', 717),
+        ]:
+            path.write_bytes(data)
+            cmd = [*launch, '--输入节点', '16384', '--声明步数', '1048576', '--行限', '65536',
+                   '--公理许可', 'propext,Quot.sound,Classical.choice', '--生成节点', str(limit), path]
+            proc = subprocess.run(cmd, capture_output=True, timeout=180)
+            check('generated43-' + label, data, proc, (status, 21508, count))
+            report = json.loads(proc.stdout)
+            rows[-1]['passed'] &= (report.get('generated_nodes') == limit
+                                   and report.get('input_nodes') == 16384
+                                   and report.get('used_axioms') == ['propext', 'Quot.sound', 'Classical.choice'])
+            if status == 'incomplete':
+                rows[-1]['passed'] &= report['reason'] == '生成项超过4096节点'
     frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())
     for name, data, status, line, checked in [
         ('source-interrupted', frames, 'execution-error', end+1, 1),
