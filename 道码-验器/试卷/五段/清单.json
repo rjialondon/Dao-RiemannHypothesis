@@ -1,0 +1,102 @@
+{
+  "extends": "试卷/四段/清单.json",
+  "cases": [
+    {
+      "name": "theorem-level-parameters",
+      "fixture": "试卷/首段/边界/theorem-level-parameters.jsonl",
+      "sha256": "0dada10bc82e3232c0d86d4726fd312bb952a53f8113f8829f31adfe3aff9805",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "有形参名但缺先行 param 记录"
+    },
+    {
+      "name": "v2-level-parameter",
+      "fixture": "试卷/二段/边界/level-parameter.jsonl",
+      "sha256": "26f901a3e98f5732167ffcd74dc2cb02b5cde71f87d6389a2a925f14eeb52a1b",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "独立参数记录可登记"
+    },
+    {
+      "name": "vacuous-inst-twice",
+      "fixture": "试卷/五段/导出/vacuous-inst-twice.jsonl",
+      "sha256": "230ee1cecf05c3b69ecfda47264a045ecb6f6204def5cfa8d7563bc41cc0a3e6",
+      "expected": "accepted",
+      "checked": 3,
+      "purpose": "同一双形参定理，互换两次具体层实参，各证一条定理"
+    },
+    {
+      "name": "vacuous-inst-missing",
+      "fixture": "试卷/五段/导出/vacuous-inst-missing.jsonl",
+      "sha256": "a7e45020a617945b03518cf715321e2276948f13d3c1811469bed966cb8803ad",
+      "expected": "invalid",
+      "checked": 1,
+      "purpose": "引用少给一参"
+    },
+    {
+      "name": "vacuous-inst-extra",
+      "fixture": "试卷/五段/导出/vacuous-inst-extra.jsonl",
+      "sha256": "ae0b22487592d3a35136c0d84ab71ff0601db7a97afdff59154bb5a15243bd37",
+      "expected": "invalid",
+      "checked": 1,
+      "purpose": "引用多给一参"
+    },
+    {
+      "name": "param-duplicate",
+      "fixture": "试卷/五段/导出/param-duplicate.jsonl",
+      "sha256": "5831245b1bd0ed0f13e5be14555741f1efeb8324ae289f37635584293e4b6b74",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "重复形参"
+    },
+    {
+      "name": "param-unknown-name",
+      "fixture": "试卷/五段/导出/param-unknown-name.jsonl",
+      "sha256": "4c198b65d390285e7c57b861608f3907d583638bd04da95a24b2bd3a9a9341c5",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "参数引用尚未存在的名"
+    },
+    {
+      "name": "param-bad-proof",
+      "fixture": "试卷/五段/导出/param-bad-proof.jsonl",
+      "sha256": "1bfd14e6789de7bcf6449f6f292bf39948323a122e6c7f98a6dab0acea5b9d01",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "带形参仍须核验闭合证明体"
+    },
+    {
+      "name": "param-symbolic-instance",
+      "fixture": "试卷/五段/导出/param-symbolic-instance.jsonl",
+      "sha256": "13ceb9fd0e5565d0f20b24bef82f1bb92261b8490e61ce01734682d0af380f62",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "符号实参仍不能交给具体层小核"
+    },
+    {
+      "name": "param-symbolic-sort",
+      "fixture": "试卷/五段/导出/param-symbolic-sort.jsonl",
+      "sha256": "05b8a4c275c204f7081856dd945c068650ecc9db557afb3b8423371e0bca453b",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "未识的符号 Sort 不能冒充具体层"
+    },
+    {
+      "name": "param-symbolic-succ",
+      "fixture": "试卷/五段/导出/param-symbolic-succ.jsonl",
+      "sha256": "38cc596396257f7cd4ec38a6984bcf19d653a578d394dde01a1c660662c65094",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "原器能核的 Sort u : Sort (succ u) 留明缺口"
+    },
+    {
+      "name": "readable-first-Eq",
+      "fixture": "试卷/五段/导出/readable-first-Eq.jsonl",
+      "sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 6,
+      "purpose": "可读版正文逐字节前60行，首个归纳声明 Eq；首个未覆盖记录是第6行 Sort u_1"
+    }
+  ]
+}

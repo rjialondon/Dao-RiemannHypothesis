@@ -14,7 +14,7 @@ def load_cases(manifest):
     if base is None:
         return cases, None
     base_path = ROOT / base
-    inherited = json.loads(base_path.read_text())['cases']
+    inherited, _ = load_cases(base_path)
     by_name = {case['name']: case for case in inherited}
     for case in cases:
         previous = by_name.get(case['name'])
@@ -32,7 +32,7 @@ def main():
     args=ap.parse_args()
     out=args.output.resolve() if args.output else Path(tempfile.mkdtemp(prefix='dao-riemann-first-'))
     if args.output:out.mkdir(parents=True,exist_ok=False)
-    current=next((ROOT/f'试卷/{stage}/清单.json' for stage in ('四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
+    current=next((ROOT/f'试卷/{stage}/清单.json' for stage in ('五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
     manifest=args.manifest.resolve(strict=True) if args.manifest else (current if current.exists() else ROOT/'试卷/首段/清单.json')
     cases, base_digest = load_cases(manifest)
     if args.case:
@@ -63,6 +63,7 @@ def main():
         valid=isinstance(report,dict) and set(report)=={'code','status','reason','line','checked','fragment'}
         passed=not timed_out and code==0 and not stderr and valid and report['status']==c['expected'] and report['code']==CODES[c['expected']]
         if passed and c['checked'] is not None:passed=report['checked']==c['checked']
+        if passed and 'line' in c:passed=report['line']==c['line']
         stdout_name=c['name']+'.stdout';stderr_name=c['name']+'.stderr'
         (out/stdout_name).write_bytes(stdout);(out/stderr_name).write_bytes(stderr)
         receipt['cases'].append(dict(name=c['name'],fixture=c['fixture'],input_sha256=c['sha256'],expected=c['expected'],command=['<compiled-checker>',c['fixture']] if args.compiled else ['<bundled-xianglu>','源码/核验导出.dao',c['fixture']],exit_code=code,timed_out=timed_out,stdout=stdout_name,stderr=stderr_name,stdout_sha256=hashlib.sha256(stdout).hexdigest(),stderr_sha256=hashlib.sha256(stderr).hexdigest(),result=report,seconds=round(time.monotonic()-started,6),passed=bool(passed)))
