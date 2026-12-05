@@ -34,8 +34,9 @@ def main():
     parser.add_argument("--manifest", type=Path, default=现役清单())
     parser.add_argument("--output", type=Path, required=True, help="写入一个新目录")
     parser.add_argument("--nat-extension", action="store_true", help="启用 nanoda 自然数字面量，其余冻结配置不变")
+    parser.add_argument("--string-extension", action="store_true", help="启用 nanoda 字符串字面量")
     args = parser.parse_args()
-    rust_policy = dict(RUST_POLICY, nat_extension=args.nat_extension)
+    rust_policy = dict(RUST_POLICY, nat_extension=args.nat_extension, string_extension=args.string_extension)
     if args.output.exists():
         parser.error("输出目录已存在")
     receipt = json.loads(args.receipt.read_text())

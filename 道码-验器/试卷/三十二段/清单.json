@@ -1,0 +1,47 @@
+{
+  "extends": "试卷/三十一段/清单.json",
+  "cases": [
+    {
+      "name": "str32-absent",
+      "fixture": "试卷/三十二段/absent.jsonl",
+      "sha256": "ee3acacb96667538dea097e7a217e449c98c86e783387f2da7c0e1b2eb8c524e",
+      "expected": "unsupported",
+      "line": 176,
+      "checked": 14,
+      "reason": "字符串所需基元签形未齐",
+      "purpose": "缺 String.ofList"
+    },
+    {
+      "name": "str32-empty",
+      "fixture": "试卷/三十二段/empty.jsonl",
+      "sha256": "74e11cdef7f99615b79efad036c9138ecbff0b36ec451ab4804959b234970323",
+      "expected": "unsupported",
+      "line": 194,
+      "checked": 15,
+      "reason": "字符串所需基元签形未齐",
+      "purpose": "Char 和 String 是用户类型别名，拒给它们内建构造相等"
+    },
+    {
+      "name": "str32-bad-type",
+      "fixture": "试卷/三十二段/bad-type.jsonl",
+      "sha256": "f6c461042476746e555e738423fa495fd390bd636868b13bb895cd493a32e37a",
+      "expected": "input-error",
+      "line": 178,
+      "checked": 11,
+      "reason": "strVal 必须是字符串",
+      "purpose": "strVal 收到 JSON 数值",
+      "stream_checked": 15
+    },
+    {
+      "name": "str32-nul",
+      "fixture": "试卷/三十二段/nul.jsonl",
+      "sha256": "bfbb9b87d44ee78bd0a76b621994ba61d2d69743e983159e250a98c31f1bf42b",
+      "expected": "unsupported",
+      "line": 178,
+      "checked": 11,
+      "reason": "NUL 不能表示为道码文字",
+      "purpose": "转义 NUL 超出当前道码文字边界",
+      "stream_checked": 15
+    }
+  ]
+}

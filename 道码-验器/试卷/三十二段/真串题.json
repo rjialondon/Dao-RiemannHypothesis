@@ -1,0 +1,918 @@
+{
+  "base": "../三十一段/正文/string-prefix-11578.jsonl",
+  "base_sha256": "a6e51e3c98bd2f9191a0ae762cd4f47fdba439a6278ca72ab04d91c1e99a5fd2",
+  "prefix_lines": 11529,
+  "base_checked": 435,
+  "cases": [
+    {
+      "name": "unicode",
+      "expected": "accepted",
+      "checked": 435,
+      "suffix": [
+        {
+          "ie": 9194,
+          "strVal": "道🌧"
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1378
+          },
+          "ie": 9195
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1383
+          },
+          "ie": 9196
+        },
+        {
+          "const": {
+            "name": 1981,
+            "us": []
+          },
+          "ie": 9197
+        },
+        {
+          "ie": 9198,
+          "natVal": "127783"
+        },
+        {
+          "app": {
+            "arg": 9198,
+            "fn": 9197
+          },
+          "ie": 9199
+        },
+        {
+          "app": {
+            "arg": 9199,
+            "fn": 9196
+          },
+          "ie": 9200
+        },
+        {
+          "app": {
+            "arg": 9195,
+            "fn": 9200
+          },
+          "ie": 9201
+        },
+        {
+          "ie": 9202,
+          "natVal": "36947"
+        },
+        {
+          "app": {
+            "arg": 9202,
+            "fn": 9197
+          },
+          "ie": 9203
+        },
+        {
+          "app": {
+            "arg": 9203,
+            "fn": 9196
+          },
+          "ie": 9204
+        },
+        {
+          "app": {
+            "arg": 9201,
+            "fn": 9204
+          },
+          "ie": 9205
+        },
+        {
+          "const": {
+            "name": 1988,
+            "us": []
+          },
+          "ie": 9206
+        },
+        {
+          "app": {
+            "arg": 9205,
+            "fn": 9206
+          },
+          "ie": 9207
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2238
+          },
+          "ie": 9208
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9208
+          },
+          "ie": 9209
+        },
+        {
+          "app": {
+            "arg": 9207,
+            "fn": 9209
+          },
+          "ie": 9210
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2262
+          },
+          "ie": 9211
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9211
+          },
+          "ie": 9212
+        },
+        {
+          "in": 1990,
+          "str": {
+            "pre": 0,
+            "str": "TestString"
+          }
+        },
+        {
+          "def": {
+            "all": [
+              1990
+            ],
+            "hints": {
+              "regular": 7
+            },
+            "levelParams": [],
+            "name": 1990,
+            "safety": "safe",
+            "type": 9210,
+            "value": 9212
+          }
+        }
+      ],
+      "ensure_ascii": false,
+      "sha256": "89e1400b94e6f5445843d26fdd0d1d2d55854c3b90456926d314e2cc7bf37fb9"
+    },
+    {
+      "name": "reverse",
+      "expected": "accepted",
+      "checked": 435,
+      "suffix": [
+        {
+          "ie": 9194,
+          "strVal": "道🌧"
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1378
+          },
+          "ie": 9195
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1383
+          },
+          "ie": 9196
+        },
+        {
+          "const": {
+            "name": 1981,
+            "us": []
+          },
+          "ie": 9197
+        },
+        {
+          "ie": 9198,
+          "natVal": "127783"
+        },
+        {
+          "app": {
+            "arg": 9198,
+            "fn": 9197
+          },
+          "ie": 9199
+        },
+        {
+          "app": {
+            "arg": 9199,
+            "fn": 9196
+          },
+          "ie": 9200
+        },
+        {
+          "app": {
+            "arg": 9195,
+            "fn": 9200
+          },
+          "ie": 9201
+        },
+        {
+          "ie": 9202,
+          "natVal": "36947"
+        },
+        {
+          "app": {
+            "arg": 9202,
+            "fn": 9197
+          },
+          "ie": 9203
+        },
+        {
+          "app": {
+            "arg": 9203,
+            "fn": 9196
+          },
+          "ie": 9204
+        },
+        {
+          "app": {
+            "arg": 9201,
+            "fn": 9204
+          },
+          "ie": 9205
+        },
+        {
+          "const": {
+            "name": 1988,
+            "us": []
+          },
+          "ie": 9206
+        },
+        {
+          "app": {
+            "arg": 9205,
+            "fn": 9206
+          },
+          "ie": 9207
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2238
+          },
+          "ie": 9208
+        },
+        {
+          "app": {
+            "arg": 9207,
+            "fn": 9208
+          },
+          "ie": 9209
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9209
+          },
+          "ie": 9210
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2262
+          },
+          "ie": 9211
+        },
+        {
+          "app": {
+            "arg": 9207,
+            "fn": 9211
+          },
+          "ie": 9212
+        },
+        {
+          "in": 1990,
+          "str": {
+            "pre": 0,
+            "str": "TestString"
+          }
+        },
+        {
+          "def": {
+            "all": [
+              1990
+            ],
+            "hints": {
+              "regular": 7
+            },
+            "levelParams": [],
+            "name": 1990,
+            "safety": "safe",
+            "type": 9210,
+            "value": 9212
+          }
+        }
+      ],
+      "ensure_ascii": false,
+      "sha256": "ed710a29c46f009190f324f64f6eba4ad69463db7ec8a53c98ae206a7bbbc42b"
+    },
+    {
+      "name": "empty",
+      "expected": "accepted",
+      "checked": 435,
+      "suffix": [
+        {
+          "ie": 9194,
+          "strVal": ""
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1378
+          },
+          "ie": 9195
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1383
+          },
+          "ie": 9196
+        },
+        {
+          "const": {
+            "name": 1981,
+            "us": []
+          },
+          "ie": 9197
+        },
+        {
+          "const": {
+            "name": 1988,
+            "us": []
+          },
+          "ie": 9198
+        },
+        {
+          "app": {
+            "arg": 9195,
+            "fn": 9198
+          },
+          "ie": 9199
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2238
+          },
+          "ie": 9200
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9200
+          },
+          "ie": 9201
+        },
+        {
+          "app": {
+            "arg": 9199,
+            "fn": 9201
+          },
+          "ie": 9202
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2262
+          },
+          "ie": 9203
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9203
+          },
+          "ie": 9204
+        },
+        {
+          "in": 1990,
+          "str": {
+            "pre": 0,
+            "str": "TestString"
+          }
+        },
+        {
+          "def": {
+            "all": [
+              1990
+            ],
+            "hints": {
+              "regular": 7
+            },
+            "levelParams": [],
+            "name": 1990,
+            "safety": "safe",
+            "type": 9202,
+            "value": 9204
+          }
+        }
+      ],
+      "ensure_ascii": false,
+      "sha256": "08c005062d7269d5c350b0dc9ef798c1236d3f95b160e4528508dd216e80cb06"
+    },
+    {
+      "name": "order",
+      "expected": "incomplete",
+      "checked": 434,
+      "suffix": [
+        {
+          "ie": 9194,
+          "strVal": "道文"
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1378
+          },
+          "ie": 9195
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1383
+          },
+          "ie": 9196
+        },
+        {
+          "const": {
+            "name": 1981,
+            "us": []
+          },
+          "ie": 9197
+        },
+        {
+          "ie": 9198,
+          "natVal": "36947"
+        },
+        {
+          "app": {
+            "arg": 9198,
+            "fn": 9197
+          },
+          "ie": 9199
+        },
+        {
+          "app": {
+            "arg": 9199,
+            "fn": 9196
+          },
+          "ie": 9200
+        },
+        {
+          "app": {
+            "arg": 9195,
+            "fn": 9200
+          },
+          "ie": 9201
+        },
+        {
+          "ie": 9202,
+          "natVal": "25991"
+        },
+        {
+          "app": {
+            "arg": 9202,
+            "fn": 9197
+          },
+          "ie": 9203
+        },
+        {
+          "app": {
+            "arg": 9203,
+            "fn": 9196
+          },
+          "ie": 9204
+        },
+        {
+          "app": {
+            "arg": 9201,
+            "fn": 9204
+          },
+          "ie": 9205
+        },
+        {
+          "const": {
+            "name": 1988,
+            "us": []
+          },
+          "ie": 9206
+        },
+        {
+          "app": {
+            "arg": 9205,
+            "fn": 9206
+          },
+          "ie": 9207
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2238
+          },
+          "ie": 9208
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9208
+          },
+          "ie": 9209
+        },
+        {
+          "app": {
+            "arg": 9207,
+            "fn": 9209
+          },
+          "ie": 9210
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2262
+          },
+          "ie": 9211
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9211
+          },
+          "ie": 9212
+        },
+        {
+          "in": 1990,
+          "str": {
+            "pre": 0,
+            "str": "TestString"
+          }
+        },
+        {
+          "def": {
+            "all": [
+              1990
+            ],
+            "hints": {
+              "regular": 7
+            },
+            "levelParams": [],
+            "name": 1990,
+            "safety": "safe",
+            "type": 9210,
+            "value": 9212
+          }
+        }
+      ],
+      "ensure_ascii": false,
+      "sha256": "40215e9294807a8cbb6e98782273efc65e9615d9121328d7cdd52ed612516d51",
+      "reason": "弱头归约资源用尽",
+      "reference": "两原器均拒绝交换字序的见证"
+    },
+    {
+      "name": "distinct",
+      "expected": "invalid",
+      "checked": 434,
+      "suffix": [
+        {
+          "ie": 9194,
+          "strVal": "茜"
+        },
+        {
+          "ie": 9195,
+          "strVal": "草"
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2238
+          },
+          "ie": 9196
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9196
+          },
+          "ie": 9197
+        },
+        {
+          "app": {
+            "arg": 9195,
+            "fn": 9197
+          },
+          "ie": 9198
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2262
+          },
+          "ie": 9199
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9199
+          },
+          "ie": 9200
+        },
+        {
+          "in": 1990,
+          "str": {
+            "pre": 0,
+            "str": "TestString"
+          }
+        },
+        {
+          "def": {
+            "all": [
+              1990
+            ],
+            "hints": {
+              "regular": 7
+            },
+            "levelParams": [],
+            "name": 1990,
+            "safety": "safe",
+            "type": 9198,
+            "value": 9200
+          }
+        }
+      ],
+      "ensure_ascii": false,
+      "sha256": "acdf86406cca1ed28e1886ebfa85e5aa766399468064b903f3120f8e7f06b219"
+    },
+    {
+      "name": "nfc",
+      "expected": "invalid",
+      "checked": 434,
+      "suffix": [
+        {
+          "ie": 9194,
+          "strVal": "é"
+        },
+        {
+          "ie": 9195,
+          "strVal": "é"
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2238
+          },
+          "ie": 9196
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9196
+          },
+          "ie": 9197
+        },
+        {
+          "app": {
+            "arg": 9195,
+            "fn": 9197
+          },
+          "ie": 9198
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2262
+          },
+          "ie": 9199
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9199
+          },
+          "ie": 9200
+        },
+        {
+          "in": 1990,
+          "str": {
+            "pre": 0,
+            "str": "TestString"
+          }
+        },
+        {
+          "def": {
+            "all": [
+              1990
+            ],
+            "hints": {
+              "regular": 7
+            },
+            "levelParams": [],
+            "name": 1990,
+            "safety": "safe",
+            "type": 9198,
+            "value": 9200
+          }
+        }
+      ],
+      "ensure_ascii": false,
+      "sha256": "52ea79130a234ac9f1c9b74e441b274f277c503133c8a1c2dda105be6bf7fa16"
+    },
+    {
+      "name": "wrong",
+      "expected": "invalid",
+      "checked": 434,
+      "suffix": [
+        {
+          "ie": 9194,
+          "strVal": "字"
+        },
+        {
+          "in": 1990,
+          "str": {
+            "pre": 0,
+            "str": "TestString"
+          }
+        },
+        {
+          "def": {
+            "all": [
+              1990
+            ],
+            "hints": {
+              "regular": 7
+            },
+            "levelParams": [],
+            "name": 1990,
+            "safety": "safe",
+            "type": 224,
+            "value": 9194
+          }
+        }
+      ],
+      "ensure_ascii": false,
+      "sha256": "eb954063327fb5d6fa5489de4739d94582bb8e95ce394bb0bdb8767409231f6a"
+    },
+    {
+      "name": "escape",
+      "expected": "accepted",
+      "checked": 435,
+      "suffix": [
+        {
+          "ie": 9194,
+          "strVal": "道🌧"
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1378
+          },
+          "ie": 9195
+        },
+        {
+          "app": {
+            "arg": 1230,
+            "fn": 1383
+          },
+          "ie": 9196
+        },
+        {
+          "const": {
+            "name": 1981,
+            "us": []
+          },
+          "ie": 9197
+        },
+        {
+          "ie": 9198,
+          "natVal": "127783"
+        },
+        {
+          "app": {
+            "arg": 9198,
+            "fn": 9197
+          },
+          "ie": 9199
+        },
+        {
+          "app": {
+            "arg": 9199,
+            "fn": 9196
+          },
+          "ie": 9200
+        },
+        {
+          "app": {
+            "arg": 9195,
+            "fn": 9200
+          },
+          "ie": 9201
+        },
+        {
+          "ie": 9202,
+          "natVal": "36947"
+        },
+        {
+          "app": {
+            "arg": 9202,
+            "fn": 9197
+          },
+          "ie": 9203
+        },
+        {
+          "app": {
+            "arg": 9203,
+            "fn": 9196
+          },
+          "ie": 9204
+        },
+        {
+          "app": {
+            "arg": 9201,
+            "fn": 9204
+          },
+          "ie": 9205
+        },
+        {
+          "const": {
+            "name": 1988,
+            "us": []
+          },
+          "ie": 9206
+        },
+        {
+          "app": {
+            "arg": 9205,
+            "fn": 9206
+          },
+          "ie": 9207
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2238
+          },
+          "ie": 9208
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9208
+          },
+          "ie": 9209
+        },
+        {
+          "app": {
+            "arg": 9207,
+            "fn": 9209
+          },
+          "ie": 9210
+        },
+        {
+          "app": {
+            "arg": 7797,
+            "fn": 2262
+          },
+          "ie": 9211
+        },
+        {
+          "app": {
+            "arg": 9194,
+            "fn": 9211
+          },
+          "ie": 9212
+        },
+        {
+          "in": 1990,
+          "str": {
+            "pre": 0,
+            "str": "TestString"
+          }
+        },
+        {
+          "def": {
+            "all": [
+              1990
+            ],
+            "hints": {
+              "regular": 7
+            },
+            "levelParams": [],
+            "name": 1990,
+            "safety": "safe",
+            "type": 9210,
+            "value": 9212
+          }
+        }
+      ],
+      "ensure_ascii": true,
+      "sha256": "07365a0a62b5f6ba01ed71dc05180282a6917df1efd7a11a41a30a57edcb136c"
+    }
+  ]
+}

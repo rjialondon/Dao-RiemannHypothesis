@@ -1,0 +1,114 @@
+{
+  "absent": {
+    "四方": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "字符串所需基元签形未齐",
+      "line": 176,
+      "checked": 14,
+      "fragment": "string-literals-v32"
+    },
+    "香炉": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "字符串所需基元签形未齐",
+      "line": 176,
+      "checked": 14,
+      "fragment": "string-literals-v32"
+    },
+    "nanoda": {
+      "exit": 0,
+      "stdout": "Checked 15 declarations with no errors\n",
+      "stderr": ""
+    },
+    "con-leche": {
+      "exit": 2,
+      "stdout": "",
+      "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 16 records, busy 0.000s (92.6%)\ncon-leche: not implemented yet: string literals before the String support declarations [at def TestString, fold position 15] (--verified) t=0.0s\n"
+    }
+  },
+  "empty": {
+    "四方": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "字符串所需基元签形未齐",
+      "line": 194,
+      "checked": 15,
+      "fragment": "string-literals-v32"
+    },
+    "香炉": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "字符串所需基元签形未齐",
+      "line": 194,
+      "checked": 15,
+      "fragment": "string-literals-v32"
+    },
+    "nanoda": {
+      "exit": 101,
+      "stdout": "",
+      "stderr": "\nthread 'thread_0' (219836790) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+    },
+    "con-leche": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 17 records, busy 0.000s (93.7%)\ncon-leche: invalid: type mismatch in definition TestString [at def TestString, fold position 16] (--verified) t=0.0s\n"
+    }
+  },
+  "bad-type": {
+    "四方": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "strVal 必须是字符串",
+      "line": 178,
+      "checked": 11,
+      "fragment": "string-literals-v32"
+    },
+    "香炉": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "strVal 必须是字符串",
+      "line": 178,
+      "checked": 11,
+      "fragment": "string-literals-v32"
+    },
+    "nanoda": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: invalid type: integer `12`, expected a string at line 1 column 22\n\nrun with `-h` or `--help` for help\n"
+    },
+    "con-leche": {
+      "exit": 3,
+      "stdout": "",
+      "stderr": "con-leche: _input_:178: expected a JSON string (byte 19)\n"
+    }
+  },
+  "nul": {
+    "四方": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "NUL 不能表示为道码文字",
+      "line": 178,
+      "checked": 11,
+      "fragment": "string-literals-v32"
+    },
+    "香炉": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "NUL 不能表示为道码文字",
+      "line": 178,
+      "checked": 11,
+      "fragment": "string-literals-v32"
+    },
+    "nanoda": {
+      "exit": 101,
+      "stdout": "",
+      "stderr": "\nthread 'thread_0' (219840193) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+    },
+    "con-leche": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 17 records, busy 0.000s (93.2%)\ncon-leche: invalid: type mismatch in definition TestString [at def TestString, fold position 16] (--verified) t=0.0s\n"
+    }
+  }
+}

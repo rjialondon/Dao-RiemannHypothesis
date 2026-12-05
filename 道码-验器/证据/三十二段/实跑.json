@@ -1,0 +1,498 @@
+{
+  "engines": {
+    "四方": "a3a1872c6ff5a1e75ad389219cc5562ee3ec54a30ab6090eb64cde761b5d0a05",
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+  },
+  "sources": {
+    "源码/核验导出.dao": "ce4528186ad39a3887be6b357012665f3bedfb2a03b175dd99e343634f1a15b5",
+    "源码/表示/导出.dao": "b5aaba2863f4d4bb0ed4e361eb6f71618c25b66c981777a84b222f5849dc08ef",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "d22b6bbb0975fa34a7b4e2f6b6a9b17b3da577c844a424012c07962145fdd40b",
+    "源码/核验/自然数递推.dao": "d30029efa146d5a912e6bdbd57f4c1a4a94a3d61c19dff2dabd94a2fc016ed2e",
+    "源码/核验/小核.dao": "3ed544abbc410ffe680ca79d8170ea4306b90769f404edbf9ef32df60912d73b",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/自然数算文.dao": "0ea63726d641d3a43bcb9b57c6640a96236ad17e80f46cce908d12e36fcf37d6",
+    "源码/核验/嵌套递归器.dao": "8c7f0f9ea7c42f21592d1ea770901d1811d25801d5eda8bc8c13cb85356ee848",
+    "源码/核验/字符串.dao": "f032c4557180c3492a46d08f2ac739b69ec7e06b23b816a59632a4d63d5a3bec"
+  },
+  "compiled_with": {
+    "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+    "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f"
+  },
+  "reference_binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "reference_config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "runs": {
+    "unicode": {
+      "sha256": "89e1400b94e6f5445843d26fdd0d1d2d55854c3b90456926d314e2cc7bf37fb9",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11550,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11550,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 435 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.046s wall, 1 worker, 324 records, busy 0.046s (99.5%)\n"
+      }
+    },
+    "reverse": {
+      "sha256": "ed710a29c46f009190f324f64f6eba4ad69463db7ec8a53c98ae206a7bbbc42b",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11550,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11550,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 435 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.045s wall, 1 worker, 324 records, busy 0.045s (99.4%)\n"
+      }
+    },
+    "empty": {
+      "sha256": "08c005062d7269d5c350b0dc9ef798c1236d3f95b160e4528508dd216e80cb06",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11542,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11542,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 435 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.045s wall, 1 worker, 324 records, busy 0.045s (99.5%)\n"
+      }
+    },
+    "order": {
+      "sha256": "40215e9294807a8cbb6e98782273efc65e9615d9121328d7cdd52ed612516d51",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "弱头归约资源用尽",
+        "line": 11550,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "弱头归约资源用尽",
+        "line": 11550,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219842662) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.038s wall, 1 worker, 324 records, busy 0.038s (99.5%)\ncon-leche: invalid: type mismatch in definition TestString [at def TestString, fold position 323] (--verified) t=0.0s\n"
+      }
+    },
+    "distinct": {
+      "sha256": "acdf86406cca1ed28e1886ebfa85e5aa766399468064b903f3120f8e7f06b219",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 11538,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 11538,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219845080) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.033s wall, 1 worker, 324 records, busy 0.033s (99.4%)\ncon-leche: invalid: type mismatch in definition TestString [at def TestString, fold position 323] (--verified) t=0.0s\n"
+      }
+    },
+    "nfc": {
+      "sha256": "52ea79130a234ac9f1c9b74e441b274f277c503133c8a1c2dda105be6bf7fa16",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 11538,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 11538,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219842906) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.036s wall, 1 worker, 324 records, busy 0.036s (99.5%)\ncon-leche: invalid: type mismatch in definition TestString [at def TestString, fold position 323] (--verified) t=0.0s\n"
+      }
+    },
+    "wrong": {
+      "sha256": "eb954063327fb5d6fa5489de4739d94582bb8e95ce394bb0bdb8767409231f6a",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 11532,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 11532,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219842982) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.037s wall, 1 worker, 324 records, busy 0.037s (99.4%)\ncon-leche: invalid: type mismatch in definition TestString [at def TestString, fold position 323] (--verified) t=0.0s\n"
+      }
+    },
+    "escape": {
+      "sha256": "07365a0a62b5f6ba01ed71dc05180282a6917df1efd7a11a41a30a57edcb136c",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11550,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11550,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 435 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.039s wall, 1 worker, 324 records, busy 0.039s (99.5%)\n"
+      }
+    },
+    "long": {
+      "sha256": "16767ccc8bb04951ef335a80237e665abf4aa121ff13f478be3cd9e6a44b83d9",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "字符串构造展开超过深度或步额",
+        "line": 11550,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "字符串构造展开超过深度或步额",
+        "line": 11550,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219846626) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.048s wall, 1 worker, 324 records, busy 0.048s (99.6%)\ncon-leche: invalid: type mismatch in definition TestString [at def TestString, fold position 323] (--verified) t=0.0s\n"
+      }
+    },
+    "full": {
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "逐行输入超过16384条记录",
+        "line": 16385,
+        "checked": 615,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "逐行输入超过16384条记录",
+        "line": 16385,
+        "checked": 615,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      }
+    },
+    "prefix16384": {
+      "sha256": "84f337f7620bdd1164cd028f9133e986e526fe81e9b93e2fd9418542465ef010",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16384,
+        "checked": 615,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16384,
+        "checked": 615,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 615 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 459 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.058s wall, 1 worker, 461 records, busy 0.058s (99.5%)\n"
+      }
+    },
+    "prefix11578": {
+      "sha256": "a6e51e3c98bd2f9191a0ae762cd4f47fdba439a6278ca72ab04d91c1e99a5fd2",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11578,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11578,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 435 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.040s wall, 1 worker, 324 records, busy 0.040s (99.5%)\n"
+      }
+    },
+    "Chinese": {
+      "sha256": "862fedf8d96b9cf918a742ad129352c624fbb0635e09e2152975186305b0f668",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11578,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11578,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 435 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.041s wall, 1 worker, 324 records, busy 0.040s (99.5%)\n"
+      }
+    },
+    "empty-edit": {
+      "sha256": "f1ade002093f79ecb294d8578a3c11f07069b50c062906d5cd05516c89ed4101",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11578,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11578,
+        "checked": 435,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 435 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 322 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.033s wall, 1 worker, 324 records, busy 0.033s (99.4%)\n"
+      }
+    },
+    "wrong-type": {
+      "sha256": "a1ce0352f2e7b386eef4d7da1cc004793d2aa40786a6e6d3a2b77f1b0a2be3bb",
+      "四方": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "strVal 必须是字符串",
+        "line": 11530,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "strVal 必须是字符串",
+        "line": 11530,
+        "checked": 434,
+        "fragment": "string-literals-v32",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid type: integer `12`, expected a string at line 1 column 23\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: _input_:11530: expected a JSON string (byte 20)\n"
+      }
+    }
+  }
+}

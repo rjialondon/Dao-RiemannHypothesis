@@ -1,0 +1,49 @@
+{
+  "official_line_limit": 16384,
+  "temporary_line_limit": 32768,
+  "change": "只在临时副本替换行限及读 END 的下一轮次数。相同完整导出、声明步额与空公理许可。",
+  "tmp_export_source_sha256": "eaca658ffc1345e8ed082c8873bc3967db0b1d8c2d7138c2eaaaf12f3f289cb7",
+  "tmp_binary_sha256": "20372133d13671131ab54aa6757b2fc57e4394bfd6b58ea4c4caff4f1a876cb4",
+  "input_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "report": {
+    "status": "policy-rejected",
+    "code": 5,
+    "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+    "line": 17372,
+    "checked": 645,
+    "fragment": "string-literals-v32",
+    "declaration_steps": 524288
+  },
+  "prefix_lines": 17372,
+  "prefix_sha256": "c115c05d36878c01aadd9dff6c0a045a5aeb10bd31f181ae8b98cd50f556c63f",
+  "record": {
+    "axiom": {
+      "isUnsafe": false,
+      "levelParams": [],
+      "name": 2774,
+      "type": 14083
+    }
+  },
+  "axiom": "propext",
+  "oracles": {
+    "空许可": {
+      "permitted_axioms": [],
+      "exit": 1,
+      "stdout": "",
+      "stderr": "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+    },
+    "只许本条": {
+      "permitted_axioms": [
+        "propext"
+      ],
+      "exit": 0,
+      "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 646 declarations with no errors\n",
+      "stderr": ""
+    },
+    "con-leche": {
+      "exit": 0,
+      "stdout": "con-leche: accepted 486 declarations (--verified)\n",
+      "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.065s wall, 1 worker, 488 records, busy 0.065s (99.6%)\n"
+    }
+  }
+}
