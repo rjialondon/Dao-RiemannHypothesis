@@ -1,0 +1,140 @@
+{
+  "source": "readable-solution.ndjson",
+  "original_line": 11428,
+  "declaration": "Char.ofNatAux",
+  "lines": 5151,
+  "sha256": "712d6eab5b063e9f55d3afafb8a3fc472b71916e4906c69fb6ca55ef609be5ad",
+  "oracle": {
+    "nanoda": {
+      "exit": 0,
+      "stdout": "Checked 190 declarations with no errors\n",
+      "stderr": ""
+    },
+    "con-leche": {
+      "exit": 0,
+      "stdout": "con-leche: accepted 136 declarations (--verified)\n",
+      "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.008s wall, 1 worker, 142 records, busy 0.008s (98.9%)\n"
+    }
+  },
+  "dao": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "弱头归约资源用尽",
+    "line": 5151,
+    "checked": 189,
+    "fragment": "nat-recurrence-v30",
+    "declaration_steps": 524288
+  },
+  "both_stdout_sha256": "b3070dd8b0e3c79296aa0f4859bb567c692ea2eafc557e5ebbb5ef2da105edec",
+  "fixture": "试卷/三十段/正文/char-ofNatAux-11428.jsonl",
+  "diagnostic": {
+    "fields": [
+      "深度",
+      "余步",
+      "项形",
+      "头部"
+    ],
+    "pow_steps": [
+      [
+        41,
+        490132,
+        "app",
+        "[\"Nat\",\"pow\",\"_f\"]"
+      ],
+      [
+        44,
+        490127,
+        "const",
+        "[\"Nat\",\"pow\",\"_f\"]"
+      ],
+      [
+        42,
+        489935,
+        "app",
+        "[\"Nat\",\"pow\",\"match_1\"]"
+      ],
+      [
+        47,
+        489928,
+        "const",
+        "[\"Nat\",\"pow\",\"match_1\"]"
+      ],
+      [
+        53,
+        479650,
+        "app",
+        "[\"Nat\",\"pow\",\"_f\"]"
+      ]
+    ],
+    "last_steps": [
+      [
+        60,
+        478321,
+        "const",
+        "[\"Nat\",\"brecOn\"]"
+      ],
+      [
+        61,
+        478290,
+        "lam",
+        "lam"
+      ],
+      [
+        58,
+        478266,
+        "proj",
+        "proj"
+      ],
+      [
+        59,
+        478265,
+        "app",
+        "[\"Nat\",\"brecOn\",\"go\"]"
+      ],
+      [
+        62,
+        478260,
+        "const",
+        "[\"Nat\",\"brecOn\",\"go\"]"
+      ],
+      [
+        63,
+        478144,
+        "lam",
+        "lam"
+      ],
+      [
+        60,
+        478015,
+        "app",
+        "[\"Nat\",\"rec\"]"
+      ],
+      [
+        64,
+        478009,
+        "const",
+        "[\"Nat\",\"rec\"]"
+      ],
+      [
+        61,
+        477702,
+        "app",
+        "[\"OfNat\",\"ofNat\"]"
+      ],
+      [
+        64,
+        477697,
+        "const",
+        "[\"OfNat\",\"ofNat\"]"
+      ],
+      [
+        65,
+        477681,
+        "lam",
+        "lam"
+      ]
+    ],
+    "trace_sha256": "562a21b2a17bbf1f6700267a88fe2701508bf0efda81d42d40be00f8f547bd28",
+    "diff": "--- 小核.dao\n+++ 临时诊断副本\n@@ -1667,4 +1667,19 @@\n # 弱头处理 beta、zeta、delta、递归器和结构投影；调用者先核类型和值。\n 益 \"弱头在域\" \"项\" \"深\" \"余步\" \"全境\" \"境\" {\n+    艮 深 >= 40 {\n+        召 \"标\" 【巽为风卦】 项 项 0\n+        乾 \"头\" 项\n+        复 64 {\n+            召 \"形\" 【巽为风卦】 项 头 0\n+            艮 形 != \"app\" { 破 }\n+            召 \"头\" 【巽为风卦】 项 头 1\n+        }\n+        召 \"形\" 【巽为风卦】 项 头 0\n+        乾 \"键\" 形\n+        艮 形 == \"const\" { 召 \"键\" 【巽为风卦】 项 头 1 }\n+        小畜 \"迹\" 深 余步 标 键\n+        召 \"文\" 【山火贲卦】 序列化 迹\n+        兑 文\n+    }\n     召 核步回 3 0 \"弱头归约资源用尽\" 余步 = \"果\"\n     复 1 {\n"
+  }
+}

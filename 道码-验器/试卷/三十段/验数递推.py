@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""从固定正文闭包复原每道题，按行送道码；只比对公开的预期。"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+HERE = Path(__file__).resolve().parent
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compiled', type=Path)
+    args = parser.parse_args()
+    launch = [sys.executable, HERE.parents[1] / '工具/核文件.py', '--声明步数', '524288']
+    if args.compiled:
+        launch.extend(['--compiled', args.compiled.resolve(strict=True)])
+
+    spec = json.loads((HERE / '递推题.json').read_text())
+    base = (HERE / spec['base']).read_bytes()
+    if hashlib.sha256(base).hexdigest() != spec['base_sha256']:
+        raise ValueError('原题签不合')
+    prefix, _ = base.rstrip(b'\n').rsplit(b'\n', 1)
+    checks = [(base, 'char-valid-11406', 'accepted', 148)]
+    for case in spec['cases']:
+        suffix = [json.dumps(row, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()
+                  for row in case['suffix']]
+        data = b'\n'.join([prefix, *suffix]) + b'\n'
+        if hashlib.sha256(data).hexdigest() != case['sha256']:
+            raise ValueError(case['name'] + ' 输入签不合')
+        checks.append((data, case['name'], case['expected'], case['checked']))
+
+    with tempfile.TemporaryDirectory() as directory:
+        path = Path(directory) / '数题.jsonl'
+        for data, name, expected, checked in checks:
+            path.write_bytes(data)
+            proc = subprocess.run([*launch, path], capture_output=True, check=True, timeout=180)
+            report = json.loads(proc.stdout)
+            passed = (not proc.stderr and report['status'] == expected and
+                      report['checked'] == checked and report['line'] == data.count(b'\n') and
+                      report['declaration_steps'] == 524288)
+            print(json.dumps(dict(name=name, passed=passed, report=report), ensure_ascii=False), flush=True)
+            if not passed:
+                return 1
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

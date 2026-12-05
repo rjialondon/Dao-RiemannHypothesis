@@ -1,0 +1,339 @@
+{
+  "engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "0ba4b5a7fec1bf698b3ef14a35691627b429c9d902e12a135562f8f7d60e7c0d"
+  },
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "fixture": "char-valid-11406.jsonl",
+      "sha256": "4573e8f6cb81325bc99e926e618b12c3385728c9ca27f798cb3dc94fb194f257",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 148 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 108 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.007s wall, 1 worker, 114 records, busy 0.007s (98.7%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 4631,
+        "checked": 148,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "clamp-bad.jsonl",
+      "sha256": "093ea94af107ec468be6aee0d85d605dd0acf9c54c7637d4138999407fd3a858",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219762764) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 115 records, busy 0.004s (98.0%)\ncon-leche: invalid: type mismatch in theorem CompareWitness [at theorem CompareWitness, fold position 114] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 4652,
+        "checked": 148,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "clamp-good.jsonl",
+      "sha256": "39ae9b2d6423d0ccc5701599bea0affc39855b37cb42f00f152cd9ef034e429e",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 149 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 109 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 115 records, busy 0.004s (97.7%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 4652,
+        "checked": 149,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "eq-bad.jsonl",
+      "sha256": "bc449bdcea71fda7cedc82479a611e240bcc2dd480e94d65e25365e6b80ce371",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219762845) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 114 records, busy 0.004s (97.6%)\ncon-leche: invalid: type mismatch in theorem CompareWitness [at theorem CompareWitness, fold position 113] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 4637,
+        "checked": 147,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "eq-good.jsonl",
+      "sha256": "157342c134414a7fceb6773826bee542caadb7b5d2c8ca3c9bdf17456fbc38aa",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 148 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 108 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 114 records, busy 0.004s (98.1%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 4637,
+        "checked": 148,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "less-bad.jsonl",
+      "sha256": "6ae6b47221290094d92f4c48bda9df052b98203d79bb2df139a8d9f01b9b9825",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219762932) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 114 records, busy 0.004s (98.0%)\ncon-leche: invalid: type mismatch in theorem CompareWitness [at theorem CompareWitness, fold position 113] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 4639,
+        "checked": 147,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "less-good.jsonl",
+      "sha256": "624042ea2dde41cacaab0b8a28125712cc83ad610ef1de5ccb457d07ad6c5329",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 148 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 108 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 114 records, busy 0.004s (97.7%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 4639,
+        "checked": 148,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "more-bad.jsonl",
+      "sha256": "7058ff504d0896c7e9983ca01dafb354c1456fa0c1fd8d1d877309af4e6399cc",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219763047) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 114 records, busy 0.004s (98.3%)\ncon-leche: invalid: type mismatch in theorem CompareWitness [at theorem CompareWitness, fold position 113] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 4639,
+        "checked": 147,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "more-good.jsonl",
+      "sha256": "a1bf14bee83d5bff38cbcc5cbe26d5db8ade73f21fe6b3ca441c3d7ed2b451d7",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 148 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 108 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 114 records, busy 0.004s (98.1%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 4639,
+        "checked": 148,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "renamed-bad.jsonl",
+      "sha256": "45fddcc947bc157db74a3a7102404288d8e786f603cf89832c9ea98db3148e87",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219763339) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.007s wall, 1 worker, 115 records, busy 0.007s (98.8%)\ncon-leche: invalid: type mismatch in theorem CompareWitness [at theorem CompareWitness, fold position 114] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 4642,
+        "checked": 148,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "renamed-good.jsonl",
+      "sha256": "8a7cbcea78a25b5fcadeec9e38a323d385290a6f5ddb1cd3cc1032bd971bb3ff",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 149 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 109 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 115 records, busy 0.004s (98.3%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 4642,
+        "checked": 149,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "succ-bad.jsonl",
+      "sha256": "81ddf8e529df86acb0be2742954021f15adbc16c30c09b4bcea498a4bf63c8c4",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219763456) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 114 records, busy 0.004s (98.4%)\ncon-leche: invalid: type mismatch in theorem CompareWitness [at theorem CompareWitness, fold position 113] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 4640,
+        "checked": 147,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    },
+    {
+      "fixture": "succ-good.jsonl",
+      "sha256": "cd208082923cbb4c0ce71db58468e014f2ae243119de6dc1d9da010a6e914f58",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 148 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 108 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.007s wall, 1 worker, 114 records, busy 0.007s (98.8%)\n"
+      },
+      "dao": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 4640,
+        "checked": 148,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "xianglu_matches_compiled": true
+    }
+  ]
+}

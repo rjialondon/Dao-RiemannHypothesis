@@ -1,0 +1,121 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "5acea7d24768dad95e1251c17ec4d406cc033add130e94aade7f6e95ea3d0a57",
+    "源码/表示/导出.dao": "a8c88d233f237d93efd2b0975e876f37138a714f3277589b063fe8b1fa2b8602",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "d22b6bbb0975fa34a7b4e2f6b6a9b17b3da577c844a424012c07962145fdd40b",
+    "源码/核验/自然数递推.dao": "b759326af4b8cde51cf4bd82c5ac6fcba26a32bf89c02a165ea5e73f37281c2f",
+    "源码/核验/小核.dao": "890a720b8ce8b78b2d6f813e37ea6608e5526a277e86911d4eda94cdb0377b47",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/嵌套递归器.dao": "8c7f0f9ea7c42f21592d1ea770901d1811d25801d5eda8bc8c13cb85356ee848"
+  },
+  "engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "0ba4b5a7fec1bf698b3ef14a35691627b429c9d902e12a135562f8f7d60e7c0d"
+  },
+  "entry": "工具/核文件.py",
+  "previous_replay": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "弱头归约资源用尽",
+    "line": 11406,
+    "checked": 426,
+    "fragment": "nested-rules-v29",
+    "declaration_steps": 524288
+  },
+  "runs": [
+    {
+      "engine": "香炉",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "nat-recurrence-v30"
+      },
+      "stdout_sha256": "fef77a8ee6bd8e0176fc755c73be3fa9122d4c97b8d09fefad8f2b7dbe364695"
+    },
+    {
+      "engine": "四方",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "nat-recurrence-v30"
+      },
+      "stdout_sha256": "fef77a8ee6bd8e0176fc755c73be3fa9122d4c97b8d09fefad8f2b7dbe364695"
+    },
+    {
+      "engine": "香炉",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "推型资源用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "43b375d7a5eb57b6df8725765b53cbac0c8b6adca3c84552e6ac52a676377751"
+    },
+    {
+      "engine": "四方",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "推型资源用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "43b375d7a5eb57b6df8725765b53cbac0c8b6adca3c84552e6ac52a676377751"
+    },
+    {
+      "engine": "香炉",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "弱头归约资源用尽",
+        "line": 11428,
+        "checked": 428,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "26ca745d66054afab04d9bcec9c36216e431cc29eab35c691b531d9bd0d7a6ec"
+    },
+    {
+      "engine": "四方",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "弱头归约资源用尽",
+        "line": 11428,
+        "checked": 428,
+        "fragment": "nat-recurrence-v30",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "26ca745d66054afab04d9bcec9c36216e431cc29eab35c691b531d9bd0d7a6ec"
+    }
+  ]
+}

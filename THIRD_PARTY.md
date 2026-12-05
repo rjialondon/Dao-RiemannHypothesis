@@ -96,3 +96,5 @@
 第二十八段收录 con-leche 固定提交 f619b39396be03e2a51ee96aa9ff20f9df6f3b78 的八份原样 NDJSON。另有八份改题由 restrict_a01_ctorless_container.ndjson 改写。清单逐题列出上游路径或具体修改，原题与改题均随附上游许可。[上游题库](https://github.com/leanprover/con-leche/tree/f619b39396be03e2a51ee96aa9ff20f9df6f3b78/tests/e2e) · [逐题清单](道码-验器/试卷/二十八段/清单.json) · [许可](道码-验器/试卷/二十八段/LICENSE)
 
 第二十九段的 21 份小题基于上一段所收 con-leche 的 restrict_a01_ctorless_container.ndjson 或 corner_tshadow_aux_good.ndjson 修改和扩写。每份的改动见随题清单。第 11406 行定理及传递依赖取自冻结可读正文，保留依赖次序，重排导出编号。[小题清单](道码-验器/试卷/二十九段/清单.json) · [con-leche 许可](道码-验器/试卷/二十八段/LICENSE) · [正文来源与许可](证明正文/README.md)
+
+第三十段的 Char.ofNatAux 依赖闭包取自同一冻结正文。比较题共用第二十九段字符定理的前序声明，本项目新增的题尾列在递推题清单中。[题尾](道码-验器/试卷/三十段/递推题.json) · [正文来源与许可](证明正文/README.md)
