@@ -1,0 +1,106 @@
+[
+  {
+    "case": "cond-body-3255",
+    "input_sha256": "2e5c46605a3e627a922c6aacfa6223f7cb3f2c3612767dc923bca211531aca35",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 3255,
+      "checked": 189,
+      "fragment": "counted-substitution-v20"
+    },
+    "stdout_sha256": "86d7a99a5d15c826aeb0712b786e5e1d44c38e4afc0d76486f8d9ab635645fc1"
+  },
+  {
+    "case": "cond-closure-3255",
+    "input_sha256": "9b1b99ae32bbda5b302e4b105bc3707794bd0affab1258307fcfd7627ffd72ec",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 553,
+      "checked": 30,
+      "fragment": "counted-substitution-v20"
+    },
+    "stdout_sha256": "2ccda4d2b244e8cf0008cfea74ef08ff10b081948986b8ef881728540a20938d"
+  },
+  {
+    "case": "cost-closure-3255-wrong",
+    "input_sha256": "759aabdebc6aad3b3a33afed814cca0ce8a4dd7ebb8a43724280c5ab37f5e737",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 553,
+      "checked": 29,
+      "fragment": "counted-substitution-v20"
+    },
+    "stdout_sha256": "e335273f98022d86d9eaafb9d9403339476f4a3a5c396e0a5cb21d73895d6274"
+  },
+  {
+    "case": "cost-closure-3575",
+    "input_sha256": "fa313a3cd9fce09fe7279ae74917b07144ad7d0d68fe0e41a2bc8bbaf6962a70",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 1162,
+      "checked": 53,
+      "fragment": "counted-substitution-v20"
+    },
+    "stdout_sha256": "aced76d1cfa2e645622f51952b83af0f363cea0a6bac418143b39d37c63033e2"
+  },
+  {
+    "case": "cost-closure-4075",
+    "input_sha256": "ebfe7e157d2e8b2621d0c0fe3ffac453c96803dabf1138a2df9d7580103983f5",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "主前提尚未化为本族构造子，未执行归约",
+      "line": 257,
+      "checked": 8,
+      "fragment": "counted-substitution-v20"
+    },
+    "stdout_sha256": "6581e2bc507f5f280be6c5b24795946c5b3136051bc9b2e244e40a1a24144e73"
+  },
+  {
+    "case": "expression-depth-limit",
+    "input_sha256": "796bd5d9cad6f5dd2aa649ace3381809ee367e11df3a6cedc7259fcf5227ffcf",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "没有声明，不能报接受",
+      "line": 38,
+      "checked": 0,
+      "fragment": "counted-substitution-v20"
+    },
+    "stdout_sha256": "9140732ceef17fff2467ca89474f5a4059d782b8484b4f5dd0c510d9862c69dc"
+  },
+  {
+    "case": "cost-pi-depth-64",
+    "input_sha256": "821acf0392d54731f4c2a25b79cf54f6ed08dcd970a8e1146d1a778680cc2982",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 71,
+      "checked": 1,
+      "fragment": "counted-substitution-v20"
+    },
+    "stdout_sha256": "33745a9ec0ef33279d2fdd1525f71dc3d2014455fd9ac75739c5cb9b21b3e0df"
+  },
+  {
+    "case": "cost-pi-depth-65",
+    "input_sha256": "306c4e29f8834c8f51d05424d5eedadab1b3b311899171930512d8d1fa2f38fb",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "展开项深度超64",
+      "line": 69,
+      "checked": 0,
+      "fragment": "counted-substitution-v20"
+    },
+    "stdout_sha256": "9bc3a0ce2fddec3614ea692bd71fa9efbf836de6ca0ee698e43c529e905a8d98"
+  }
+]

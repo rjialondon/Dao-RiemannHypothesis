@@ -1,0 +1,44 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "entry": "工具/核文件.py",
+  "sources": {
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/小核.dao": "d6e9ffa3e1c0b6164593d847a614da306d9a82492c67d0418ab00c85bdc656cf",
+    "源码/核验/无字段递归器.dao": "2e36971b0d108efd302ecf17e8c17cb9879578b29ca342cc69602e0c1ae08524",
+    "源码/核验导出.dao": "0e8e71208c182aee00a963451ca10053943056dc74770b8182acccfd59c81574",
+    "源码/表示/导出.dao": "84f4d8e88502a5489c908de58d8e5017157308eea9bce79cc8e3045d82453386",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "runs": [
+    {
+      "backend": "四方",
+      "engine_sha256": "4b4ff1404b58f658bd52ba8e6194ebfdb0b6515fff98ea739792a77860d159b6",
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 4075,
+        "checked": 207,
+        "fragment": "counted-substitution-v20"
+      },
+      "stdout_sha256": "c6a1e01fec628e87cff579ede77f35574df60b941d705dc6137ed8a0e74f72f3"
+    },
+    {
+      "backend": "香炉",
+      "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 4075,
+        "checked": 207,
+        "fragment": "counted-substitution-v20"
+      },
+      "stdout_sha256": "c6a1e01fec628e87cff579ede77f35574df60b941d705dc6137ed8a0e74f72f3"
+    }
+  ]
+}

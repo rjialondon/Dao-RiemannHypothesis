@@ -59,8 +59,8 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("proj-", "readable-prefix-", "hadd-wrong-")))
     names.update({"hadd-258", "hadd-265", "baseline-upstream-proj-from-prop"})
     names.update(c["name"] for c in cases if c["name"].startswith(("tree-", "rec-")))
-    names.update({"nat-first", "expression-count-limit", "imax-symbolic-open", "eq-poly-aliases"})
-    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-")))
+    names.update({"nat-first", "expression-count-limit", "expression-depth-limit", "imax-symbolic-open", "eq-poly-aliases"})
+    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:

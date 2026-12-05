@@ -1,0 +1,92 @@
+{
+  "extends": "试卷/十九段/清单.json",
+  "cases": [
+    {
+      "name": "cond-body-3255",
+      "fixture": "试卷/十九段/导出/body-3255.jsonl",
+      "sha256": "2e5c46605a3e627a922c6aacfa6223f7cb3f2c3612767dc923bca211531aca35",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "冻结可读正文的逐字节前缀",
+      "stream_status": "accepted",
+      "stream_line": 3255,
+      "stream_checked": 189
+    },
+    {
+      "name": "cond-closure-3255",
+      "fixture": "试卷/十九段/导出/closure-3255.jsonl",
+      "sha256": "9b1b99ae32bbda5b302e4b105bc3707794bd0affab1258307fcfd7627ffd72ec",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "从冻结正文取传递依赖并重编引用号；2732-wrong 仅将最后证明的投影字段从1改为0",
+      "stream_status": "accepted",
+      "stream_line": 553,
+      "stream_checked": 30
+    },
+    {
+      "name": "cost-closure-3255-wrong",
+      "fixture": "试卷/二十段/导出/closure-3255-wrong.jsonl",
+      "sha256": "759aabdebc6aad3b3a33afed814cca0ce8a4dd7ebb8a43724280c5ab37f5e737",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "仅将末声明证明替成 Sort 0，声明型保持原样。",
+      "stream_status": "invalid",
+      "stream_line": 553,
+      "stream_checked": 29
+    },
+    {
+      "name": "cost-closure-3575",
+      "fixture": "试卷/二十段/导出/closure-3575.jsonl",
+      "sha256": "fa313a3cd9fce09fe7279ae74917b07144ad7d0d68fe0e41a2bc8bbaf6962a70",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "正文至第3575行的末声明及其传递依赖。",
+      "stream_status": "accepted",
+      "stream_line": 1162,
+      "stream_checked": 53
+    },
+    {
+      "name": "cost-closure-4075",
+      "fixture": "试卷/二十段/导出/closure-4075.jsonl",
+      "sha256": "ebfe7e157d2e8b2621d0c0fe3ffac453c96803dabf1138a2df9d7580103983f5",
+      "expected": "unsupported",
+      "checked": 8,
+      "line": 257,
+      "purpose": "正文 eq_of_heq 及其传递依赖。",
+      "stream_status": "unsupported",
+      "stream_line": 257,
+      "stream_checked": 8
+    },
+    {
+      "name": "expression-depth-limit",
+      "fixture": "试卷/首段/边界/expression-depth-limit.jsonl",
+      "sha256": "796bd5d9cad6f5dd2aa649ace3381809ee367e11df3a6cedc7259fcf5227ffcf",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "旧深度33的空环境现可读到底，仍缺声明。",
+      "line": 38
+    },
+    {
+      "name": "cost-pi-depth-64",
+      "fixture": "试卷/二十段/导出/pi-depth-64.jsonl",
+      "sha256": "821acf0392d54731f4c2a25b79cf54f6ed08dcd970a8e1146d1a778680cc2982",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 71,
+      "purpose": "合法闭合 Pi 类型，展开高度为64"
+    },
+    {
+      "name": "cost-pi-depth-65",
+      "fixture": "试卷/二十段/导出/pi-depth-65.jsonl",
+      "sha256": "306c4e29f8834c8f51d05424d5eedadab1b3b311899171930512d8d1fa2f38fb",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 69,
+      "purpose": "合法闭合 Pi 类型，展开高度为65"
+    }
+  ]
+}
