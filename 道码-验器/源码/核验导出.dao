@@ -101,7 +101,7 @@
 坎籍 "报告" "reason" 因
 坎籍 "报告" "line" 行号
 坎籍 "报告" "checked" 已核
-坎籍 "报告" "fragment" "app-congruence-v39"
+坎籍 "报告" "fragment" "congruence-budget-v40"
 艮 可读 == 1 {
     艮 带步 == 1 { 坎籍 "报告" "declaration_steps" 步额 }
     艮 带输入限 == 1 { 坎籍 "报告" "input_nodes" 输入限 }

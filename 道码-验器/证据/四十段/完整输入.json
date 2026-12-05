@@ -1,0 +1,73 @@
+{
+  "正文": "readable-solution.ndjson",
+  "bytes": 4485867644,
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "四方": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "自然数超首段限额",
+    "line": 30727,
+    "checked": 912,
+    "fragment": "congruence-budget-v40",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "香炉": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "自然数超首段限额",
+    "line": 30727,
+    "checked": 912,
+    "fragment": "congruence-budget-v40",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "前缀": {
+    "sha256": "9f8be23beee1a2a5ac21374e5021d5fb186a3bc22580dcb24d95bf6630b2b694",
+    "回单": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 30726,
+      "checked": 912,
+      "fragment": "congruence-budget-v40",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "最后通过声明组": "IsOrderedAddMonoid",
+  "首个未收记录": {
+    "in": 4097,
+    "num": {
+      "i": 5,
+      "pre": 4096
+    }
+  }
+}

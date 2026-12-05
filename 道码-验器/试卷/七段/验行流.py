@@ -206,6 +206,26 @@ def main():
             rows[-1]['passed'] &= (report.get('input_nodes') == 16384
                                    and report.get('declaration_steps') == 1048576
                                    and report.get('used_axioms') == ['propext'])
+    # 保留 gcd_rec 原证明。两道变式改等式右侧，另有一题用命题自身充当证明。
+    gcd_source = (ROOT / '试卷/三十九段/next.jsonl').read_bytes()
+    leading, last = gcd_source.rstrip(b'\n').rsplit(b'\n', 1)
+    assert json.loads(last)['thm']['type'] == 10939
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / 'gcd.jsonl'
+        for case, tail, expected in [
+            ('gcd-rec', None, ('accepted', 13362, 334)),
+            ('gcd-rec-add-zero', '加零', ('accepted', 13368, 334)),
+            ('gcd-rec-wrong-proof', '错证', ('invalid', 13362, 333)),
+            ('gcd-rec-rem-reversed', '反余', ('incomplete', 13366, 333)),
+        ]:
+            raw = gcd_source
+            if tail:
+                raw = leading + b'\n' + (ROOT / f'试卷/四十段/{tail}.tail.jsonl').read_bytes()
+            path.write_bytes(raw)
+            proc = subprocess.run([*launch, '--输入节点', '16384', '--声明步数', '1048576',
+                                   '--公理许可', 'propext,Quot.sound', path], capture_output=True, timeout=180)
+            check(case, raw, proc, expected)
+            rows[-1]['passed'] &= json.loads(proc.stdout).get('used_axioms') == ['propext', 'Quot.sound']
     frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())
     for name, data, status, line, checked in [
         ('source-interrupted', frames, 'execution-error', end+1, 1),

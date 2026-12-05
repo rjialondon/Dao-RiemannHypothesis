@@ -1,0 +1,123 @@
+{
+  "真实题": {
+    "原题": {
+      "sha256": "738a64ea9df0c91984f8d149e2ce7836431ed794831cf0476f55e8326452783f",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13362,
+        "checked": 334,
+        "fragment": "congruence-budget-v40",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "加零": {
+      "sha256": "d1ea1fa7de45a34aec6b0b986ba21d325d15961d8810755a2189236c47705d0f",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13368,
+        "checked": 334,
+        "fragment": "congruence-budget-v40",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "反余": {
+      "sha256": "897f2870f32ac9616f2e3229dabb724ef20d7d808967c6e51bc3c01ca413ab92",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "移位资源用尽",
+        "line": 13366,
+        "checked": 333,
+        "fragment": "congruence-budget-v40",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "错证": {
+      "sha256": "34e762b75212442b97d8b5145e58acffd8ff2e8e929bf616955eae9b79cf7d6a",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 13362,
+        "checked": 333,
+        "fragment": "congruence-budget-v40",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "名号边界": {
+    "4096": {
+      "sha256": "7729e3937ad7f46a1556fb083b107b4423a5f4421a4c286ee26df97287157889",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 4105,
+        "checked": 1,
+        "fragment": "congruence-budget-v40"
+      }
+    },
+    "4097": {
+      "sha256": "8d988114c91bb4ec63fb761c7c5bbba82f0ce9f1f1102c38fb31595213a6d1de",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "自然数超首段限额",
+        "line": 4106,
+        "checked": 1,
+        "fragment": "congruence-budget-v40"
+      }
+    }
+  },
+  "上一段诊断": {
+    "声明预算": 1048576,
+    "同首比较支出": 1013439,
+    "被比函数": "Nat.gcd",
+    "旧试比上限": 8192,
+    "现役试比上限": 65536
+  }
+}

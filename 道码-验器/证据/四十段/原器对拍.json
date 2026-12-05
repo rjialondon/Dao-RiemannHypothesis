@@ -1,0 +1,153 @@
+{
+  "oracles": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": {
+    "原题.jsonl": {
+      "sha256": "738a64ea9df0c91984f8d149e2ce7836431ed794831cf0476f55e8326452783f",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 334 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 282 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.027s wall, 1 worker, 284 records, busy 0.027s (99.4%)\n"
+      }
+    },
+    "加零.jsonl": {
+      "sha256": "d1ea1fa7de45a34aec6b0b986ba21d325d15961d8810755a2189236c47705d0f",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 334 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 282 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.027s wall, 1 worker, 284 records, busy 0.027s (99.5%)\n"
+      }
+    },
+    "反余.jsonl": {
+      "sha256": "897f2870f32ac9616f2e3229dabb724ef20d7d808967c6e51bc3c01ca413ab92",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (220017272) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.028s wall, 1 worker, 284 records, busy 0.028s (99.5%)\ncon-leche: invalid: type mismatch in theorem Nat.gcd_rec [at theorem Nat.gcd_rec, fold position 283] (--verified) t=0.0s\n"
+      }
+    },
+    "错证.jsonl": {
+      "sha256": "34e762b75212442b97d8b5145e58acffd8ff2e8e929bf616955eae9b79cf7d6a",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (220017280) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.028s wall, 1 worker, 284 records, busy 0.027s (99.5%)\ncon-leche: invalid: type mismatch in theorem Nat.gcd_rec [at theorem Nat.gcd_rec, fold position 283] (--verified) t=0.0s\n"
+      }
+    },
+    "名字4096.jsonl": {
+      "sha256": "7729e3937ad7f46a1556fb083b107b4423a5f4421a4c286ee26df97287157889",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.4%)\n"
+      }
+    },
+    "名字4097.jsonl": {
+      "sha256": "8d988114c91bb4ec63fb761c7c5bbba82f0ce9f1f1102c38fb31595213a6d1de",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.5%)\n"
+      }
+    },
+    "前30726.jsonl": {
+      "sha256": "9f8be23beee1a2a5ac21374e5021d5fb186a3bc22580dcb24d95bf6630b2b694",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 912 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 716 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.064s wall, 1 worker, 717 records, busy 0.064s (99.6%)\n"
+      }
+    },
+    "前30727.jsonl": {
+      "sha256": "c1e5b245bfcaf6a96f95d0c139bdbd8f41f0f0d7c9551a79a299b887acc86855",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 912 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 716 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.064s wall, 1 worker, 717 records, busy 0.064s (99.6%)\n"
+      }
+    }
+  }
+}
