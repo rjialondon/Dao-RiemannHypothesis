@@ -1,0 +1,184 @@
+[
+  {
+    "case": "cond-table-4097",
+    "input_sha256": "49b0f87758af0cf28c4347957b6a0ae94ba3ab8235258087115bc251b3f88ce1",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 4112,
+      "checked": 4,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "54f5f1a716b0401fd2d0a0ac0be682f65e0cab04ad9b1e76aa035940d941b46b"
+  },
+  {
+    "case": "k-body-5239",
+    "input_sha256": "13b0edd844819da8d31e6b5f9c2efc3867a9c19faf123616269471dba2723c35",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 5239,
+      "checked": 236,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "e75cba448699399b78825671c7a5bcedef190d6724823e238cbf2a64029cc15d"
+  },
+  {
+    "case": "keys-identity",
+    "input_sha256": "1f9d4372067dca8240db68d64c21909bf2553c04f3d908f2388f1c31691af772",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 12,
+      "checked": 1,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "2d035ab07f0219bf1492bdf0f0b16aaf6395cacd503b650ed47de05625964060"
+  },
+  {
+    "case": "keys-let",
+    "input_sha256": "846e4c96ffd9f401cbf01e6b0ef10cf55442cc38946ca782862affeda0d51e02",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 19,
+      "checked": 1,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "5e7bcfd7daa84d15cf5b284f8adef8fae43ed66794ed0bc948b56982c83d1641"
+  },
+  {
+    "case": "keys-proj",
+    "input_sha256": "daffec5f2cc568ecdd7004ff06ae2bdcfdfaf7f0beaf0d855a815f5b45e181a9",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 55,
+      "checked": 5,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "77ed6f56945d0121faacef209306bb5fc920d846e398f78567a1cdd4ebe0ad60"
+  },
+  {
+    "case": "keys-quot",
+    "input_sha256": "269efdcf4724688d24dae457445e0070416ead1e7693001e798832470dab3f76",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 150,
+      "checked": 10,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "62328235cdd6d6419e762e1778f8c3b766705d885c023b926ee5f6f68e3f72a7"
+  },
+  {
+    "case": "keys-forward",
+    "input_sha256": "fa0f7199ab0c204f0614636702d8c34f1eec80e3f138a7c4a4d29f0dd7fc4e0e",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "绑定域引用未定义",
+      "line": 8,
+      "checked": 0,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "ce25d944cc8c631015b62649318853a405e51089e9ed90d87aa9dc66ad101075"
+  },
+  {
+    "case": "keys-cycle",
+    "input_sha256": "d874a3f62e5a4628ae3cbe13efc27fa3f93294f5d0181dcb2b85e0a137817ab2",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "绑定域引用未定义",
+      "line": 8,
+      "checked": 0,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "ce25d944cc8c631015b62649318853a405e51089e9ed90d87aa9dc66ad101075"
+  },
+  {
+    "case": "keys-dup",
+    "input_sha256": "d275685918e1792c17fc038c9cc9a4da7cb78dd669f6618e7bd1aa3d5a3b4604",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "表达式号重复",
+      "line": 7,
+      "checked": 0,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "8d6f16fcf30a146614e0757965544fff22a15b20e0fae394704bd479eeb006be"
+  },
+  {
+    "case": "keys-missing",
+    "input_sha256": "f607c6343430cd9a210369c97a4d483f8f0088ff9cfe163b12911cc374f5d4d2",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "声明证引用未定义",
+      "line": 12,
+      "checked": 0,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "605ea4b86436d308404552cf4cc29ec0a8dd472feaaa6cb8d1aa0ad15f7c5703"
+  },
+  {
+    "case": "keys-wrong",
+    "input_sha256": "db2485950cfae599e5885cc8ffdb236254b8d1b02b73ceb8736ade096383be1d",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 12,
+      "checked": 0,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "141a8c2cf63785bd349f30eef8503109f9fa6c9e8bbb281f8ef313bb15f4dd4e"
+  },
+  {
+    "case": "keys-bvar-limit",
+    "input_sha256": "eca7c266624f4578ac8621ab5f57a9f4711fc92ff130ae521d7eff3d99ccf9d4",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "自然数超首段限额",
+      "line": 6,
+      "checked": 0,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "895e6069453e08ad46f0787c4ab7bc65c848704666c75a3db8bdc2b24c605a9e"
+  },
+  {
+    "case": "keys-lines-8192",
+    "input_sha256": "f80bc604dc4bcedc58cccbba7c0f852e393e16a510f1e183912a3e858c6e2879",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 8192,
+      "checked": 5,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "b8b3f7a091c48663ecdc57a9d031e5b94a02cf53c50e188505fe8302ee595993"
+  },
+  {
+    "case": "keys-closure-6182",
+    "input_sha256": "7e261d196b8bb9257d53f03ab84fc98b006231331837aa2ac8aba406cdf7de9f",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "代入资源用尽",
+      "line": 1356,
+      "checked": 29,
+      "fragment": "expression-keys-v22"
+    },
+    "stdout_sha256": "334afe02487b99754ea957b2422c94e0a11565151ee3db70eaff93a3009934cf"
+  }
+]

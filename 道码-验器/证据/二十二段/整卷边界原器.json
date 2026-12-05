@@ -1,0 +1,53 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "case": "keys-lines-8193",
+      "fixture": "试卷/七段/验行流.py#keys-lines-8193",
+      "sha256": "6e3ebb5e2c497756102d2631fc42df8408241f185b69cb4f798af5b721b48d97",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.6%)\n"
+      }
+    },
+    {
+      "case": "keys-lines-wrong-type",
+      "fixture": "试卷/七段/验行流.py#keys-lines-wrong-type",
+      "sha256": "f130f3c98802ca9581a6ea9ad8419d213f4e1dc7381d434ef30237830134c6a9",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219586137) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\ncon-leche: invalid: type mismatch in definition top [at def top, fold position 11] (--verified) t=0.0s\n"
+      }
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "63aef0424539fc278a11692a28736a746ddc8fd66ea5eed54317a1f54ebe4c36",
+    "源码/表示/导出.dao": "871c1c2f699a25a2937d874f1f7bbaec9f9a94081f9ec3bc8acd413e402c6428",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "49657188c9f2964e8d7135ce6b96c2623c89486ca8c6e89cbf9899f4ce096aa7",
+    "源码/核验/小核.dao": "ad068404edae4af628063883521392f13b1221a385c88e886f99e867982a68cb",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+  },
+  "entry": "工具/核文件.py",
+  "runs": [
+    {
+      "backend": "四方",
+      "engine_sha256": "287cdeb1f347fe2e7e50cc891c42deb57854497234ba5dcad02821a1b4042cd5",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "代入资源用尽",
+        "line": 6182,
+        "checked": 255,
+        "fragment": "expression-keys-v22"
+      },
+      "stdout_sha256": "8c29a43c6f678408b73405058de6338733a0ec0eca2cdd60d69f78d53949bda0"
+    },
+    {
+      "backend": "香炉",
+      "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "代入资源用尽",
+        "line": 6182,
+        "checked": 255,
+        "fragment": "expression-keys-v22"
+      },
+      "stdout_sha256": "8c29a43c6f678408b73405058de6338733a0ec0eca2cdd60d69f78d53949bda0"
+    }
+  ]
+}

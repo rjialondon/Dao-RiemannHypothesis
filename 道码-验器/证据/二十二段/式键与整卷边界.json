@@ -1,0 +1,94 @@
+{
+  "key_probe": {
+    "fixture_sha256": "9c16633136540de5a556c74973c3a7111d77412fdc63e90f6c758a236b96daf1",
+    "expected_and_both_stdout_sha256": "7edc6cb648c1d498e270ca20d25518e9c976863e755cda6d540ed9875ca8f957",
+    "rows": [
+      [
+        "4294967294",
+        0,
+        "4294967294",
+        0,
+        "甲"
+      ],
+      [
+        "4294967295",
+        0,
+        "4294967295",
+        0,
+        "乙"
+      ],
+      [
+        "4294967293",
+        0,
+        "4294967293",
+        4,
+        0
+      ],
+      [
+        "4294967296",
+        3,
+        0,
+        3,
+        0
+      ],
+      [
+        "10000000000",
+        3,
+        0,
+        3,
+        0
+      ],
+      [
+        "-0",
+        4,
+        0,
+        4,
+        0
+      ],
+      [
+        "1.0",
+        4,
+        0,
+        4,
+        0
+      ],
+      [
+        "1e2",
+        4,
+        0,
+        4,
+        0
+      ]
+    ],
+    "sifang_sha256": "89fbc538e157b64afa86c53bee4efd14abdc44eff65fa87459180e9e78abddc1",
+    "xianglu_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+  },
+  "stream": [
+    {
+      "case": "keys-lines-8193",
+      "input_sha256": "6e3ebb5e2c497756102d2631fc42df8408241f185b69cb4f798af5b721b48d97",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "逐行输入超过8192条记录",
+        "line": 8193,
+        "checked": 5,
+        "fragment": "expression-keys-v22"
+      },
+      "stdout_sha256": "8dab1d6fc83268d24482ba38bdc7db1d3d9785f2541a2c9853a7fca00d42e8c6"
+    },
+    {
+      "case": "keys-lines-wrong-type",
+      "input_sha256": "f130f3c98802ca9581a6ea9ad8419d213f4e1dc7381d434ef30237830134c6a9",
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 8192,
+        "checked": 4,
+        "fragment": "expression-keys-v22"
+      },
+      "stdout_sha256": "07aa5deb25da405936182432804b684a567bcbf433f4fdd326f94dd73b1f011f"
+    }
+  ]
+}

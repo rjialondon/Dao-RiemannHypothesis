@@ -1,0 +1,143 @@
+{
+  "extends": "试卷/二十一段/清单.json",
+  "cases": [
+    {
+      "name": "cond-table-4097",
+      "fixture": "试卷/十九段/导出/cond-table-4097.jsonl",
+      "sha256": "49b0f87758af0cf28c4347957b6a0ae94ba3ab8235258087115bc251b3f88ce1",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "条件层在零与任意正赋值的语义",
+      "stream_status": "accepted",
+      "stream_line": 4112,
+      "stream_checked": 4
+    },
+    {
+      "name": "k-body-5239",
+      "fixture": "试卷/二十一段/导出/k-body-5239.jsonl",
+      "sha256": "13b0edd844819da8d31e6b5f9c2efc3867a9c19faf123616269471dba2723c35",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "正文逐字节前 5239 行。",
+      "stream_status": "accepted",
+      "stream_line": 5239,
+      "stream_checked": 236
+    },
+    {
+      "name": "keys-identity",
+      "fixture": "试卷/二十二段/导出/keys-identity.jsonl",
+      "sha256": "1f9d4372067dca8240db68d64c21909bf2553c04f3d908f2388f1c31691af772",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 12,
+      "purpose": "高编号的绑定及末声明。"
+    },
+    {
+      "name": "keys-let",
+      "fixture": "试卷/二十二段/导出/keys-let.jsonl",
+      "sha256": "846e4c96ffd9f401cbf01e6b0ef10cf55442cc38946ca782862affeda0d51e02",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 19,
+      "purpose": "高编号 let 的域、值、体和函数应用。"
+    },
+    {
+      "name": "keys-proj",
+      "fixture": "试卷/二十二段/导出/keys-proj.jsonl",
+      "sha256": "daffec5f2cc568ecdd7004ff06ae2bdcfdfaf7f0beaf0d855a815f5b45e181a9",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 55,
+      "purpose": "高编号投影、归纳组签形和递归分支。"
+    },
+    {
+      "name": "keys-quot",
+      "fixture": "试卷/二十二段/导出/keys-quot.jsonl",
+      "sha256": "269efdcf4724688d24dae457445e0070416ead1e7693001e798832470dab3f76",
+      "expected": "accepted",
+      "checked": 10,
+      "line": 150,
+      "purpose": "商类型原语的高编号类型。"
+    },
+    {
+      "name": "keys-forward",
+      "fixture": "试卷/二十二段/导出/keys-forward.jsonl",
+      "sha256": "fa0f7199ab0c204f0614636702d8c34f1eec80e3f138a7c4a4d29f0dd7fc4e0e",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 8,
+      "purpose": "域前指尚未登记的编号。"
+    },
+    {
+      "name": "keys-cycle",
+      "fixture": "试卷/二十二段/导出/keys-cycle.jsonl",
+      "sha256": "d874a3f62e5a4628ae3cbe13efc27fa3f93294f5d0181dcb2b85e0a137817ab2",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 8,
+      "purpose": "本行绑定域自指。"
+    },
+    {
+      "name": "keys-dup",
+      "fixture": "试卷/二十二段/导出/keys-dup.jsonl",
+      "sha256": "d275685918e1792c17fc038c9cc9a4da7cb78dd669f6618e7bd1aa3d5a3b4604",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 7,
+      "purpose": "高编号重复。"
+    },
+    {
+      "name": "keys-missing",
+      "fixture": "试卷/二十二段/导出/keys-missing.jsonl",
+      "sha256": "f607c6343430cd9a210369c97a4d483f8f0088ff9cfe163b12911cc374f5d4d2",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 12,
+      "purpose": "证明编号缺失。"
+    },
+    {
+      "name": "keys-wrong",
+      "fixture": "试卷/二十二段/导出/keys-wrong.jsonl",
+      "sha256": "db2485950cfae599e5885cc8ffdb236254b8d1b02b73ceb8736ade096383be1d",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 12,
+      "purpose": "证明有编号、已登记，类型错误。"
+    },
+    {
+      "name": "keys-bvar-limit",
+      "fixture": "试卷/二十二段/导出/keys-bvar-limit.jsonl",
+      "sha256": "eca7c266624f4578ac8621ab5f57a9f4711fc92ff130ae521d7eff3d99ccf9d4",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 6,
+      "purpose": "高表达式编号不改变绑定变量号的限制。"
+    },
+    {
+      "name": "keys-lines-8192",
+      "fixture": "试卷/二十二段/导出/keys-lines-8192.jsonl",
+      "sha256": "f80bc604dc4bcedc58cccbba7c0f852e393e16a510f1e183912a3e858c6e2879",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "逐行上界，末声明实用编号8174的自然数。",
+      "stream_status": "accepted",
+      "stream_checked": 5,
+      "stream_line": 8192
+    },
+    {
+      "name": "keys-closure-6182",
+      "fixture": "试卷/二十二段/导出/closure-6182.jsonl",
+      "sha256": "7e261d196b8bb9257d53f03ab84fc98b006231331837aa2ac8aba406cdf7de9f",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "正文第6182行声明及其重排的传递依赖。",
+      "stream_status": "incomplete",
+      "stream_checked": 29,
+      "stream_line": 1356
+    }
+  ]
+}

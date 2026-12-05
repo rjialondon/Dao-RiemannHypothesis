@@ -60,13 +60,22 @@ def main():
     names.update({"hadd-258", "hadd-265", "baseline-upstream-proj-from-prop"})
     names.update(c["name"] for c in cases if c["name"].startswith(("tree-", "rec-")))
     names.update({"nat-first", "expression-count-limit", "expression-depth-limit", "imax-symbolic-open", "eq-poly-aliases"})
-    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "k-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
             raw = (ROOT/case['fixture']).read_bytes()
             assert hashlib.sha256(raw).hexdigest() == case['sha256']
             tests.append((case['name'], raw, case.get('stream_status', case['expected']), case.get('stream_line', case['line']), case.get('stream_checked', case['checked'])))
+    # 多一条有效记录时，逐行入口应在解码新记录前报限，并保留前面已核的计数。
+    full = (ROOT/'试卷/二十二段/导出/keys-lines-8192.jsonl').read_bytes()
+    tests.append(('keys-lines-8193', full + b'{"ie":8175,"natVal":"8175"}\n', 'incomplete', 8193, 5))
+    prefix, last = full.rstrip(b'\n').rsplit(b'\n', 1)
+    decl = json.loads(last)
+    assert decl['def']['type'] == 1 and decl['def']['value'] == 8174
+    decl['def']['type'] = 0
+    wrong = prefix + b'\n' + json.dumps(decl, sort_keys=True, separators=(',', ':')).encode() + b'\n'
+    tests.append(('keys-lines-wrong-type', wrong, 'invalid', 8192, 4))
     rows = []
     def check(name, data, result, expected):
         report = json.loads(result.stdout)

@@ -1,0 +1,233 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "case": "cond-table-4097",
+      "fixture": "试卷/十九段/导出/cond-table-4097.jsonl",
+      "sha256": "49b0f87758af0cf28c4347957b6a0ae94ba3ab8235258087115bc251b3f88ce1",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.2%)\n"
+      }
+    },
+    {
+      "case": "k-body-5239",
+      "fixture": "试卷/二十一段/导出/k-body-5239.jsonl",
+      "sha256": "13b0edd844819da8d31e6b5f9c2efc3867a9c19faf123616269471dba2723c35",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 236 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 165 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 167 records, busy 0.004s (98.5%)\n"
+      }
+    },
+    {
+      "case": "keys-identity",
+      "fixture": "试卷/二十二段/导出/keys-identity.jsonl",
+      "sha256": "1f9d4372067dca8240db68d64c21909bf2553c04f3d908f2388f1c31691af772",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    {
+      "case": "keys-let",
+      "fixture": "试卷/二十二段/导出/keys-let.jsonl",
+      "sha256": "846e4c96ffd9f401cbf01e6b0ef10cf55442cc38946ca782862affeda0d51e02",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.2%)\n"
+      }
+    },
+    {
+      "case": "keys-proj",
+      "fixture": "试卷/二十二段/导出/keys-proj.jsonl",
+      "sha256": "daffec5f2cc568ecdd7004ff06ae2bdcfdfaf7f0beaf0d855a815f5b45e181a9",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.6%)\n"
+      }
+    },
+    {
+      "case": "keys-quot",
+      "fixture": "试卷/二十二段/导出/keys-quot.jsonl",
+      "sha256": "269efdcf4724688d24dae457445e0070416ead1e7693001e798832470dab3f76",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 6 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    {
+      "case": "keys-forward",
+      "fixture": "试卷/二十二段/导出/keys-forward.jsonl",
+      "sha256": "fa0f7199ab0c204f0614636702d8c34f1eec80e3f138a7c4a4d29f0dd7fc4e0e",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/二十二段/导出/keys-forward.jsonl:8: undefined expr index 7006\n"
+      }
+    },
+    {
+      "case": "keys-cycle",
+      "fixture": "试卷/二十二段/导出/keys-cycle.jsonl",
+      "sha256": "d874a3f62e5a4628ae3cbe13efc27fa3f93294f5d0181dcb2b85e0a137817ab2",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/二十二段/导出/keys-cycle.jsonl:8: undefined expr index 7003\n"
+      }
+    },
+    {
+      "case": "keys-dup",
+      "fixture": "试卷/二十二段/导出/keys-dup.jsonl",
+      "sha256": "d275685918e1792c17fc038c9cc9a4da7cb78dd669f6618e7bd1aa3d5a3b4604",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/二十二段/导出/keys-dup.jsonl:7: expression index 7001 is already bound\n"
+      }
+    },
+    {
+      "case": "keys-missing",
+      "fixture": "试卷/二十二段/导出/keys-missing.jsonl",
+      "sha256": "f607c6343430cd9a210369c97a4d483f8f0088ff9cfe163b12911cc374f5d4d2",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/二十二段/导出/keys-missing.jsonl:12: undefined expr index 49999\n"
+      }
+    },
+    {
+      "case": "keys-wrong",
+      "fixture": "试卷/二十二段/导出/keys-wrong.jsonl",
+      "sha256": "db2485950cfae599e5885cc8ffdb236254b8d1b02b73ceb8736ade096383be1d",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.9%)\ncon-leche: invalid: type mismatch in theorem identity [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "keys-bvar-limit",
+      "fixture": "试卷/二十二段/导出/keys-bvar-limit.jsonl",
+      "sha256": "eca7c266624f4578ac8621ab5f57a9f4711fc92ff130ae521d7eff3d99ccf9d4",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Declined: Expr back-reference mismatch, expected Ie(0), found Ie(7000). Back-refs must be continuous.\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.8%)\ncon-leche: invalid: loose bound variable in type of identity [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "keys-lines-8192",
+      "fixture": "试卷/二十二段/导出/keys-lines-8192.jsonl",
+      "sha256": "f80bc604dc4bcedc58cccbba7c0f852e393e16a510f1e183912a3e858c6e2879",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.2%)\n"
+      }
+    },
+    {
+      "case": "keys-closure-6182",
+      "fixture": "试卷/二十二段/导出/closure-6182.jsonl",
+      "sha256": "7e261d196b8bb9257d53f03ab84fc98b006231331837aa2ac8aba406cdf7de9f",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 30 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 15 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 24 records, busy 0.001s (96.5%)\n"
+      }
+    }
+  ]
+}

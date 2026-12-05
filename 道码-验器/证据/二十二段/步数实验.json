@@ -1,0 +1,87 @@
+{
+  "fixture": "试卷/二十二段/导出/closure-6182.jsonl",
+  "input_sha256": "7e261d196b8bb9257d53f03ab84fc98b006231331837aa2ac8aba406cdf7de9f",
+  "runs": [
+    {
+      "budget": 65536,
+      "kernel_sha256": "ad068404edae4af628063883521392f13b1221a385c88e886f99e867982a68cb",
+      "backend": "四方",
+      "engine_sha256": "287cdeb1f347fe2e7e50cc891c42deb57854497234ba5dcad02821a1b4042cd5",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "代入资源用尽",
+        "line": 1356,
+        "checked": 29,
+        "fragment": "expression-keys-v22"
+      },
+      "stdout_sha256": "334afe02487b99754ea957b2422c94e0a11565151ee3db70eaff93a3009934cf"
+    },
+    {
+      "budget": 131072,
+      "kernel_sha256": "f37711cfddd4baf81e3f5fe0e73d42a95d45a2b1c8b8a7895ed635efd240f25a",
+      "backend": "四方",
+      "engine_sha256": "ba56f2b1cec31c997ab409569201ccb99d9f1a29a8f72b07fbb765a0aae20d3c",
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 1356,
+        "checked": 30,
+        "fragment": "expression-keys-v22"
+      },
+      "stdout_sha256": "7f08fcebe2fff15da74cfab592fa4ba0cd5474230e6ec4177b81f211db21e540"
+    },
+    {
+      "budget": 74356,
+      "kernel_sha256": "c934a89d04dfe0e33d90341ccbb040e60ce57bb65979f530b2ca9467386a5bea",
+      "backend": "香炉",
+      "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "等型资源用尽",
+        "line": 1356,
+        "checked": 29,
+        "fragment": "expression-keys-v22"
+      },
+      "stdout_sha256": "31ca809552aa6a781cd5f36b88ecb3752deb01e3628ff222cf890ad0d141b8f4"
+    },
+    {
+      "budget": 74357,
+      "kernel_sha256": "9948c69e237a3594ddb9d0edc8c94a7a2a76d3fb013936c1863b95026ce69134",
+      "backend": "香炉",
+      "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 1356,
+        "checked": 30,
+        "fragment": "expression-keys-v22"
+      },
+      "stdout_sha256": "7f08fcebe2fff15da74cfab592fa4ba0cd5474230e6ec4177b81f211db21e540"
+    }
+  ],
+  "diagnostic": {
+    "budget": 131072,
+    "patch_sha256": "27c15d441152e0bddec18a3a421ca32d141ade721f3a27fd34d4cf8a4c7de5fe",
+    "kernel_sha256": "72c0f1610376c48ba5a07560bc72d73f06cc3b71e8e470b17d91b2018fe965bb",
+    "binary_sha256": "344cd358da8cc0a3ceabf20d6306a1ad6f0558f29ae26192de86d0bcd7a5a712",
+    "stdout_sha256": "ffaed1d6c84eb6441002544bbed15cbedce857f92f04a4e6016c7e1cd010b417",
+    "last_declaration_input_nodes": 3148,
+    "remaining_after_each": [
+      126092,
+      126091,
+      56716,
+      56715
+    ],
+    "spent": {
+      "声明型推型": 4980,
+      "声明型所得弱头": 1,
+      "证明值推型": 69375,
+      "最终定义相等比较": 1
+    },
+    "sum": 74357
+  }
+}
