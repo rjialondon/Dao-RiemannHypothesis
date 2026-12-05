@@ -1,0 +1,155 @@
+{
+  "extends": "试卷/二十二段/清单.json",
+  "cases": [
+    {
+      "name": "keys-closure-6182",
+      "fixture": "试卷/二十二段/导出/closure-6182.jsonl",
+      "sha256": "7e261d196b8bb9257d53f03ab84fc98b006231331837aa2ac8aba406cdf7de9f",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "purpose": "原文第6182行及其传递依赖",
+      "stream_status": "accepted",
+      "stream_checked": 30,
+      "stream_line": 1356
+    },
+    {
+      "name": "cond-env-253",
+      "fixture": "试卷/十九段/导出/cond-env-253.jsonl",
+      "sha256": "3ecc4313623a201f7e83b969a6771414024141be88ca23d828cf7d1ebb4daa62",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "purpose": "第257项随归纳组一起入境",
+      "stream_status": "accepted",
+      "stream_checked": 257,
+      "stream_line": 547
+    },
+    {
+      "name": "spine-closure-7151",
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "purpose": "原文第7151行及其传递依赖",
+      "stream_status": "incomplete",
+      "stream_checked": 55,
+      "stream_line": 986
+    },
+    {
+      "name": "spine-6182-wrong",
+      "fixture": "试卷/二十三段/导出/spine-6182-wrong.jsonl",
+      "sha256": "e93f70f0cd45d58247d4433524bdc1a14b37761007f70a84470106c3b87f22a4",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "purpose": "将真实定义末值换成 Sort 0",
+      "stream_status": "invalid",
+      "stream_checked": 29,
+      "stream_line": 1356
+    },
+    {
+      "name": "spine-bad-first",
+      "fixture": "试卷/二十三段/导出/spine-bad-first.jsonl",
+      "sha256": "7aa6067b2364f8f0bc312bfce828eec8d51f6ac99f60daa7f93d0e06959af928",
+      "expected": "invalid",
+      "line": 30,
+      "checked": 1,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    },
+    {
+      "name": "spine-bad-middle",
+      "fixture": "试卷/二十三段/导出/spine-bad-middle.jsonl",
+      "sha256": "5ea394a112731a4cc930ea31e85981153049fdce38d52cbbb6a8df46e4509dcf",
+      "expected": "invalid",
+      "line": 30,
+      "checked": 1,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    },
+    {
+      "name": "spine-bad-unused-last",
+      "fixture": "试卷/二十三段/导出/spine-bad-unused-last.jsonl",
+      "sha256": "9b1e4816c2b68d15eef562e4f05518e9d82b4490dd4f11a39dde34dcc5a11c3c",
+      "expected": "invalid",
+      "line": 30,
+      "checked": 1,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    },
+    {
+      "name": "spine-env-wrong",
+      "fixture": "试卷/二十三段/导出/spine-env-wrong.jsonl",
+      "sha256": "6d6e98fb165c242d122e5b401034eac55ea94d841454f5293a4d04f0d75ac41b",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "purpose": "跨第256项的归纳组末规则错用第一支",
+      "stream_status": "invalid",
+      "stream_checked": 253,
+      "stream_line": 547
+    },
+    {
+      "name": "spine-first",
+      "fixture": "试卷/二十三段/导出/spine-first.jsonl",
+      "sha256": "133784cdd5595c4b86d986032942765043b34b18ff875149ed26df3354bb8f1c",
+      "expected": "accepted",
+      "line": 30,
+      "checked": 2,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    },
+    {
+      "name": "spine-last",
+      "fixture": "试卷/二十三段/导出/spine-last.jsonl",
+      "sha256": "cdb04a1cbf05e78cc2f6d18885f254679f510d8992dc87bce3df92ad7baccb2d",
+      "expected": "accepted",
+      "line": 30,
+      "checked": 2,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    },
+    {
+      "name": "spine-overapply",
+      "fixture": "试卷/二十三段/导出/spine-overapply.jsonl",
+      "sha256": "0496156cb9dbbfba0c54d359291afd72b36e09758e5d34f2984bd2a54a4f04bc",
+      "expected": "invalid",
+      "line": 23,
+      "checked": 1,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    },
+    {
+      "name": "spine-partial-wrong",
+      "fixture": "试卷/二十三段/导出/spine-partial-wrong.jsonl",
+      "sha256": "368f3aaa950f9eb88686f3cc0ac27e150b2283a23b223ff67fcccdc4d2c61272",
+      "expected": "invalid",
+      "line": 32,
+      "checked": 1,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    },
+    {
+      "name": "spine-partial",
+      "fixture": "试卷/二十三段/导出/spine-partial.jsonl",
+      "sha256": "9ce4c685f0d65a413ab3eccd6ac310a44a95cef44de7ecd57e8a07c621ace362",
+      "expected": "accepted",
+      "line": 28,
+      "checked": 2,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    },
+    {
+      "name": "spine-revealed-bad",
+      "fixture": "试卷/二十三段/导出/spine-revealed-bad.jsonl",
+      "sha256": "797f5f870f33a7ae9c17b6d414bd8202d5bb63b3faf28f4baff3909372f649b7",
+      "expected": "invalid",
+      "line": 22,
+      "checked": 1,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    },
+    {
+      "name": "spine-revealed",
+      "fixture": "试卷/二十三段/导出/spine-revealed.jsonl",
+      "sha256": "5842b92f951d72c1f000795983b6fe737c0c3dd4596b427c065ed925e142b30f",
+      "expected": "accepted",
+      "line": 22,
+      "checked": 2,
+      "purpose": "连续应用的实参、偏应用及归约后出现的函数型"
+    }
+  ]
+}

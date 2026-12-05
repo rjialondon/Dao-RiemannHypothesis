@@ -1,0 +1,44 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "2e73e49d183620c5f9dc7a7f817f6fe11900015843983b84dec1b1a419d5f310",
+    "源码/表示/导出.dao": "96ae66132c9216ccf227708893c8513924b93576e23ecda39de037ed2857286a",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "49657188c9f2964e8d7135ce6b96c2623c89486ca8c6e89cbf9899f4ce096aa7",
+    "源码/核验/小核.dao": "b4b40fd969b80a07f979894d8062478961a58150c645ed926326f05cb32acd23",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+  },
+  "entry": "工具/核文件.py",
+  "runs": [
+    {
+      "backend": "四方",
+      "engine_sha256": "354cfae1e96255f473accc7fb8d27a42bb6e58e829e1d164669d999e41aeeffa",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "telescope-application-v23"
+      },
+      "stdout_sha256": "2ad3f7c6ac41a7c8b9a96ab2eacca1a6f19a094ecab9ac22f6c31d7311cea9d2"
+    },
+    {
+      "backend": "香炉",
+      "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "telescope-application-v23"
+      },
+      "stdout_sha256": "2ad3f7c6ac41a7c8b9a96ab2eacca1a6f19a094ecab9ac22f6c31d7311cea9d2"
+    }
+  ]
+}

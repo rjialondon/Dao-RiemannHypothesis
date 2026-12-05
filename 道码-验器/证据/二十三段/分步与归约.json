@@ -1,0 +1,57 @@
+{
+  "patch": "试卷/二十二段/旁读余步.patch",
+  "patch_sha256": "27c15d441152e0bddec18a3a421ca32d141ade721f3a27fd34d4cf8a4c7de5fe",
+  "budget": 131072,
+  "diagnostic_binary_sha256": "e9638638c4afe50e2e414a1753ad8a1848704c76527697c437bed37e3c4f7d87",
+  "diagnostic_sources": {
+    "源码/核验导出.dao": "2e73e49d183620c5f9dc7a7f817f6fe11900015843983b84dec1b1a419d5f310",
+    "源码/表示/导出.dao": "96ae66132c9216ccf227708893c8513924b93576e23ecda39de037ed2857286a",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "49657188c9f2964e8d7135ce6b96c2623c89486ca8c6e89cbf9899f4ce096aa7",
+    "源码/核验/小核.dao": "7c9370ad4a7f8cd70097dfda3c65a9efa62d346b0c3ab3b3e93886141612bf8b",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+  },
+  "runs": {
+    "6182闭包": {
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 1356,
+        "checked": 30,
+        "fragment": "telescope-application-v23"
+      },
+      "stdout_sha256": "aa02916b1925a47599f7af37d0058f620e876b80af0ee4563a9c95bf3906acc8",
+      "input_nodes": 3148,
+      "remaining_after_phases": [
+        127664,
+        127663,
+        81316,
+        81315
+      ],
+      "steps": 49757
+    },
+    "7151闭包": {
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 986,
+        "checked": 55,
+        "fragment": "telescope-application-v23"
+      },
+      "stdout_sha256": "9f844ccbde52aa55e140242c918a4f0ea21c2b77959bee07df6f46733bb6f660"
+    },
+    "完整正文": {
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "telescope-application-v23"
+      },
+      "stdout_sha256": "456d6cbdb2d485b4a30f923b1cfc12382f0a6238504f297bca0772b0f102bea9"
+    }
+  }
+}

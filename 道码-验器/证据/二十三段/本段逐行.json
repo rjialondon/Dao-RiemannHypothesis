@@ -1,0 +1,197 @@
+[
+  {
+    "case": "keys-closure-6182",
+    "input_sha256": "7e261d196b8bb9257d53f03ab84fc98b006231331837aa2ac8aba406cdf7de9f",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 1356,
+      "checked": 30,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "3862d26cf1bc31ddc40cd0cefe569db935759302cd6828fb401d1804d2b36aba"
+  },
+  {
+    "case": "cond-env-253",
+    "input_sha256": "3ecc4313623a201f7e83b969a6771414024141be88ca23d828cf7d1ebb4daa62",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 547,
+      "checked": 257,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "aad4ee8d3868bfa1007bf6e370f9174f84194e87a0ea519b888995daebeb9fca"
+  },
+  {
+    "case": "spine-closure-7151",
+    "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项计数的核验步数用尽",
+      "line": 986,
+      "checked": 55,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "b16ec07b5dcbc08587938ea60c3bfaffbf388287fcb622ab78eee0cce03aaa09"
+  },
+  {
+    "case": "spine-6182-wrong",
+    "input_sha256": "e93f70f0cd45d58247d4433524bdc1a14b37761007f70a84470106c3b87f22a4",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 1356,
+      "checked": 29,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "a077fd9a7d581bb134803caea10b647ccda7d81cc37f1f1e02ae64637c56d363"
+  },
+  {
+    "case": "spine-bad-first",
+    "input_sha256": "7aa6067b2364f8f0bc312bfce828eec8d51f6ac99f60daa7f93d0e06959af928",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 30,
+      "checked": 1,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "b170bec9dd0c93efad8ab8c68bcf9a4d36e97c4bbf0dc4d673ba7ae80cb0234c"
+  },
+  {
+    "case": "spine-bad-middle",
+    "input_sha256": "5ea394a112731a4cc930ea31e85981153049fdce38d52cbbb6a8df46e4509dcf",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 30,
+      "checked": 1,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "b170bec9dd0c93efad8ab8c68bcf9a4d36e97c4bbf0dc4d673ba7ae80cb0234c"
+  },
+  {
+    "case": "spine-bad-unused-last",
+    "input_sha256": "9b1e4816c2b68d15eef562e4f05518e9d82b4490dd4f11a39dde34dcc5a11c3c",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 30,
+      "checked": 1,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "b170bec9dd0c93efad8ab8c68bcf9a4d36e97c4bbf0dc4d673ba7ae80cb0234c"
+  },
+  {
+    "case": "spine-env-wrong",
+    "input_sha256": "6d6e98fb165c242d122e5b401034eac55ea94d841454f5293a4d04f0d75ac41b",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "计算分支返回了错误的绑定变量",
+      "line": 547,
+      "checked": 253,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "b569470d99c52612bc338107caaff1410bab5b46048a313b80cc4f2c6bc03f93"
+  },
+  {
+    "case": "spine-first",
+    "input_sha256": "133784cdd5595c4b86d986032942765043b34b18ff875149ed26df3354bb8f1c",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 30,
+      "checked": 2,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "b54576eff962fe1eb967c90386fbc0654274fbb22e921a90b3e0f66f04ba3f46"
+  },
+  {
+    "case": "spine-last",
+    "input_sha256": "cdb04a1cbf05e78cc2f6d18885f254679f510d8992dc87bce3df92ad7baccb2d",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 30,
+      "checked": 2,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "b54576eff962fe1eb967c90386fbc0654274fbb22e921a90b3e0f66f04ba3f46"
+  },
+  {
+    "case": "spine-overapply",
+    "input_sha256": "0496156cb9dbbfba0c54d359291afd72b36e09758e5d34f2984bd2a54a4f04bc",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用的函数型不是Pi",
+      "line": 23,
+      "checked": 1,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "b04656dabb6c26d5259d1ba32ce98b93da1b5e9d557c6e3b130d0f9d88fe562f"
+  },
+  {
+    "case": "spine-partial-wrong",
+    "input_sha256": "368f3aaa950f9eb88686f3cc0ac27e150b2283a23b223ff67fcccdc4d2c61272",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 32,
+      "checked": 1,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "dc8e608531376499971df08ca946933ba4df3124328e0f0e6a867c0a241c5fa3"
+  },
+  {
+    "case": "spine-partial",
+    "input_sha256": "9ce4c685f0d65a413ab3eccd6ac310a44a95cef44de7ecd57e8a07c621ace362",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 28,
+      "checked": 2,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "bf8b2930e1101c06d000740655a231dc0a7c6517e53ae1a790fd09ef811355c5"
+  },
+  {
+    "case": "spine-revealed-bad",
+    "input_sha256": "797f5f870f33a7ae9c17b6d414bd8202d5bb63b3faf28f4baff3909372f649b7",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 22,
+      "checked": 1,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "81467219b77d93f5bd7ade05c4c62c007b1b505578c8896139f0aae745692051"
+  },
+  {
+    "case": "spine-revealed",
+    "input_sha256": "5842b92f951d72c1f000795983b6fe737c0c3dd4596b427c065ed925e142b30f",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 22,
+      "checked": 2,
+      "fragment": "telescope-application-v23"
+    },
+    "stdout_sha256": "4c13ec9c3bb68be185c0470cb2929ad13623c8a0c7fb5633aa0e2f2b0a399697"
+  }
+]
