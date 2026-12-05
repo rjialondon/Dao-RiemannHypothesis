@@ -1,0 +1,80 @@
+{
+  "source": "readable-solution.ndjson",
+  "source_line": 18494,
+  "base": "试卷/三十三段/正文/nat-succ-mul.jsonl",
+  "mutation": "只把最后一条 thm.value 改成同条 thm.type。",
+  "cases": {
+    "原末行": {
+      "fixture": "nat-succ-mul.jsonl",
+      "args": [
+        "--声明步数",
+        "524288"
+      ],
+      "sha256": "52c667ba50746c2b2315a62e0943f32b8e28deb6ebfb6caca077d657eedd7282",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 1802,
+        "checked": 72,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 1802,
+        "checked": 72,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 73 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 54 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 63 records, busy 0.004s (98.2%)\n"
+      }
+    },
+    "错末行": {
+      "fixture": "错下题.jsonl",
+      "args": [
+        "--声明步数",
+        "524288"
+      ],
+      "sha256": "217043fedf7fb3ec5961356e1172c810432e21a11d6d9a67ee94f87ff53fad59",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 1802,
+        "checked": 72,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288
+      },
+      "香炉": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 1802,
+        "checked": 72,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219874281) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.004s wall, 1 worker, 63 records, busy 0.004s (97.9%)\ncon-leche: invalid: type mismatch in theorem Nat.succ_mul [at theorem Nat.succ_mul, fold position 62] (--verified) t=0.0s\n"
+      }
+    }
+  }
+}

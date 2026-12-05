@@ -24,7 +24,7 @@ def load_cases(manifest):
     return list(by_name.values()), digest(base_path)
 
 def 现役清单():
-    return next((ROOT/f'试卷/{stage}/清单.json' for stage in ('三十二段','三十一段','二十九段','二十八段','二十七段','二十六段','二十五段','二十四段','二十三段','二十二段','二十一段','二十段','十九段','十八段','十七段','十六段','十五段','十四段','十三段','十二段','十一段','十段','九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
+    return next((ROOT/f'试卷/{stage}/清单.json' for stage in ('三十三段','三十二段','三十一段','二十九段','二十八段','二十七段','二十六段','二十五段','二十四段','二十三段','二十二段','二十一段','二十段','十九段','十八段','十七段','十六段','十五段','十四段','十三段','十二段','十一段','十段','九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
@@ -54,23 +54,29 @@ def main():
     for c in cases:
         fixture=ROOT/c['fixture']
         if digest(fixture)!=c['sha256']:raise RuntimeError('输入签不合: '+c['name'])
+        flags = ['--公理许可', c['axiom_policy']] if 'axiom_policy' in c else []
         started=time.monotonic();timed_out=False
         try:
-            p=subprocess.run(cmd+[str(fixture.resolve())],capture_output=True,timeout=90)
+            p=subprocess.run(cmd+[str(fixture.resolve()), *flags],capture_output=True,timeout=90)
             stdout,stderr,code=p.stdout,p.stderr,p.returncode
         except subprocess.TimeoutExpired as e:
             stdout,stderr,code=e.stdout or b'',e.stderr or b'',None;timed_out=True
         report=None
         try:report=json.loads(stdout)
         except (ValueError,UnicodeError):pass
-        valid=isinstance(report,dict) and set(report)=={'code','status','reason','line','checked','fragment'}
+        fields = {'code','status','reason','line','checked','fragment'}
+        if flags:
+            fields.update(('permitted_axioms', 'used_axioms'))
+        valid=isinstance(report,dict) and set(report)==fields
+        if valid and flags:
+            valid = report['permitted_axioms'] == [c['axiom_policy']] and report['used_axioms'] == c['used_axioms']
         passed=not timed_out and code==0 and not stderr and valid and report['status']==c['expected'] and report['code']==CODES[c['expected']]
         if passed and c['checked'] is not None:passed=report['checked']==c['checked']
         if passed and 'line' in c:passed=report['line']==c['line']
         if passed and 'reason' in c:passed=report['reason']==c['reason']
         stdout_name=c['name']+'.stdout';stderr_name=c['name']+'.stderr'
         (out/stdout_name).write_bytes(stdout);(out/stderr_name).write_bytes(stderr)
-        receipt['cases'].append(dict(name=c['name'],fixture=c['fixture'],input_sha256=c['sha256'],expected=c['expected'],command=['<compiled-checker>',c['fixture']] if args.compiled else ['<bundled-xianglu>','源码/核验导出.dao',c['fixture']],exit_code=code,timed_out=timed_out,stdout=stdout_name,stderr=stderr_name,stdout_sha256=hashlib.sha256(stdout).hexdigest(),stderr_sha256=hashlib.sha256(stderr).hexdigest(),result=report,seconds=round(time.monotonic()-started,6),passed=bool(passed)))
+        receipt['cases'].append(dict(name=c['name'],fixture=c['fixture'],input_sha256=c['sha256'],expected=c['expected'],command=['<compiled-checker>',c['fixture'], *flags] if args.compiled else ['<bundled-xianglu>','源码/核验导出.dao',c['fixture'], *flags],exit_code=code,timed_out=timed_out,stdout=stdout_name,stderr=stderr_name,stdout_sha256=hashlib.sha256(stdout).hexdigest(),stderr_sha256=hashlib.sha256(stderr).hexdigest(),result=report,seconds=round(time.monotonic()-started,6),passed=bool(passed)))
         print(c['name'], 'PASS' if passed else 'FAIL',flush=True)
     receipt['sources_after']={str(p.relative_to(ROOT)):digest(p) for p in sorted((ROOT/'源码').rglob('*.dao'))}
     receipt['sources_unchanged']=sources==receipt['sources_after']

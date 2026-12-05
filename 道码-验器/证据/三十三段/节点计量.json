@@ -1,0 +1,38 @@
+{
+  "正式限额": 4096,
+  "临时输入限额": 8192,
+  "fixture": "试卷/三十三段/正文/nat-succ-mul.jsonl",
+  "checks": {
+    "只放宽导出计数": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "项节点超过4096",
+      "line": 1809,
+      "checked": 72,
+      "fragment": "propext-policy-v33",
+      "declaration_steps": 524288
+    },
+    "导出与输入查项一起放宽_原题": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "声明与证明合计超过4096节点",
+      "line": 1809,
+      "checked": 72,
+      "fragment": "propext-policy-v33",
+      "declaration_steps": 524288
+    },
+    "导出与输入查项一起放宽_错题": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 1809,
+      "checked": 72,
+      "fragment": "propext-policy-v33",
+      "declaration_steps": 524288
+    }
+  },
+  "changed_sources": {
+    "计量探针/源码/表示/导出.dao": "fd35e3f736a529d4676c252a77ac1831f77047c6feaeb36bad570879c3fd085b",
+    "双界探针/源码/核验/小核.dao": "a124516cc922c66b8ea4e8a32bf7fb8d2794940ced108e20c79c4c8a5129260b"
+  }
+}

@@ -1,0 +1,949 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": {
+    "axiom33-plain": {
+      "fixture": "propext.jsonl",
+      "args": [],
+      "sha256": "ef7391dcb93acd74018506d113f0780697a93328887e537dcb7fb9f24efd6c0c",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33"
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33"
+      },
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.3%)\n"
+      }
+    },
+    "axiom33-plain-definition": {
+      "fixture": "definition-instead.jsonl",
+      "args": [],
+      "sha256": "987312cec5e23a742a3d8aadf263af4f063c8c88bd7025ebd26babbe2a17a528",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 120,
+        "checked": 7,
+        "fragment": "propext-policy-v33"
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 120,
+        "checked": 7,
+        "fragment": "propext-policy-v33"
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.0%)\n"
+      }
+    },
+    "axiom33-propext": {
+      "fixture": "propext.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "ef7391dcb93acd74018506d113f0780697a93328887e537dcb7fb9f24efd6c0c",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 119,
+        "checked": 7,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 119,
+        "checked": 7,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.4%)\n"
+      }
+    },
+    "axiom33-eq-false": {
+      "fixture": "eq-false.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "4874f8181c83d985262c72151df16a2d92c70f2e1c9441579d5140ca303c0532",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 205,
+        "checked": 13,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 205,
+        "checked": 13,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 13 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 8 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 17 records, busy 0.000s (88.9%)\n"
+      }
+    },
+    "axiom33-eq-false-wrong": {
+      "fixture": "eq-false-wrong.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "4785ee2417f0482800d6a1277e6f8c571c447c0a25bf0598f140b5b3f71a97e0",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 205,
+        "checked": 12,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 205,
+        "checked": 12,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219868774) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 17 records, busy 0.000s (92.3%)\ncon-leche: invalid: type mismatch in theorem eq_false [at theorem eq_false, fold position 16] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-foreign-level": {
+      "fixture": "foreign-level.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "3efb1c672c5c2f71e7f5c08b750d0ec65a373286d70bed455df33f2ad98112cb",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 的许可签形无层参数",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 的许可签形无层参数",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext.{u} {a b : Prop} : Iff a b → Eq a b\n\nChecked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.7%)\ncon-leche: not implemented yet: standard axiom shape mismatch (propext) [at axiom propext, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-free-level": {
+      "fixture": "free-level.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "d658c9ed64ef4574e2a25f3c1005a6a7a6d91a0d6cccd2c7e57af2dfe081d81d",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "公理类型出现未声明层参数",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "公理类型出现未声明层参数",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219874570) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.4%)\ncon-leche: invalid: undeclared universe parameter in type of propext [at axiom propext, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-unsafe": {
+      "fixture": "unsafe.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "034cf662060c75731f4e6dfb23fc646beb9e250dfc0991d306f1d84d15baa568",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "公理许可限安全声明",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "公理许可限安全声明",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "unsafe axioms not supported\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: declined: unsafe axiom (--verified)\n"
+      }
+    },
+    "axiom33-anonymous": {
+      "fixture": "anonymous.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "b6e7b5a930de5f44bcb0d9d9ad655c3738c2a282fe04395b973f0d5252f10242",
+      "四方": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理不可使用匿名根名",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理不可使用匿名根名",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: export file declares unpermitted axiom \"\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.1%)\ncon-leche: not implemented yet: non-standard axiom ([anonymous]); con-leche does not support such axioms at the moment [at axiom [anonymous], fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-duplicate": {
+      "fixture": "duplicate.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "2bcaa7f923dbf6792c82faf52342d769f5b9255c3d2911f50c8c561b78747186",
+      "四方": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理全名重复",
+        "line": 120,
+        "checked": 7,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理全名重复",
+        "line": 120,
+        "checked": 7,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219875967) panicked at src/parser.rs:847:21:\nassertion failed: self.declars.insert(name, axiom).is_none()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.7%)\ncon-leche: invalid: duplicate declaration propext [at axiom propext, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-extra-field": {
+      "fixture": "extra-field.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "9b2489ce3e2b44ff0ce2ca55065e07a8fc3470bc0e0b75556a4eb91b8ffc92e6",
+      "四方": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理记录字段不合",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理记录字段不合",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/三十三段/extra-field.jsonl:119: unknown key (byte 64)\n"
+      }
+    },
+    "axiom33-unknown-type": {
+      "fixture": "unknown-type.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "b343d2b434954762ed0420f2f141a38401dd22c6a283b873681507e9d372ee3d",
+      "四方": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理型引用未定义",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理型引用未定义",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219876957) panicked at src/parser.rs:591:9:\nassertion failed: (idx as usize) < self.dag.exprs.len()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/三十三段/unknown-type.jsonl:119: undefined expr index 345\n"
+      }
+    },
+    "axiom33-bad-unsafe": {
+      "fixture": "bad-unsafe.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "9f7ce7f88e1c3c771953dc0e20600ee7124c7a561e862ed55b909d00f55d0bda",
+      "四方": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理记录字段不合",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "公理记录字段不合",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid type: string \"false\", expected a boolean at line 1 column 67\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/三十三段/bad-unsafe.jsonl:119: expected true or false (byte 21)\n"
+      }
+    },
+    "axiom33-later-failure": {
+      "fixture": "later-failure.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "8c13bebc11654898c77c744ea456e73f0cad17956dce3bc16e6d46d1174047ee",
+      "四方": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 120,
+        "checked": 7,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 120,
+        "checked": 7,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219878007) panicked at src/parser.rs:591:9:\nassertion failed: (idx as usize) < self.dag.exprs.len()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/三十三段/later-failure.jsonl:120: undefined expr index 500\n"
+      }
+    },
+    "axiom33-two-axioms": {
+      "fixture": "two-axioms.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "d78fa73cd3aae18a1c0437cdcc558664a5beb2293908e88f832dcdf2a624e1a8",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 121,
+        "checked": 7,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 121,
+        "checked": 7,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: export file declares unpermitted axiom \"unlisted\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (90.9%)\ncon-leche: not implemented yet: non-standard axiom (unlisted); con-leche does not support such axioms at the moment [at axiom unlisted, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-wrong-type": {
+      "fixture": "wrong-type.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "64abae4f178fbd16f44dd7c9192324584e2aba8860a71c11d1a633e602beff54",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 或前序 Eq、Iff 族的签形不合许可",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 或前序 Eq、Iff 族的签形不合许可",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext : Prop\n\nChecked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.5%)\ncon-leche: not implemented yet: standard axiom shape mismatch (propext) [at axiom propext, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-wrong-iff-intro": {
+      "fixture": "wrong-iff-intro.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "ae9969bcf44777314075f39d455d0e8be7d685722c1428a58fc32418ea122d81",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 或前序 Eq、Iff 族的签形不合许可",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 或前序 Eq、Iff 族的签形不合许可",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.5%)\ncon-leche: not implemented yet: standard axiom shape mismatch (propext) [at axiom propext, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-wrong-iff": {
+      "fixture": "wrong-iff.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "9a25cca02171bb6480f47e7f1784c8ac3e71a7cad7c44582c126e74951d37e0d",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 或前序 Eq、Iff 族的签形不合许可",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 或前序 Eq、Iff 族的签形不合许可",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : OtherIff a b → Eq a b\n\nChecked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.1%)\ncon-leche: not implemented yet: standard axiom shape mismatch (propext) [at axiom propext, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-rec-universe": {
+      "fixture": "rec-universe.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "d64079441fa1f8909e76f80f38b365d5b4cf2ad8f6046eb5a9850132176cb8e4",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 或前序 Eq、Iff 族的签形不合许可",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "propext 或前序 Eq、Iff 族的签形不合许可",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.9%)\ncon-leche: not implemented yet: standard axiom shape mismatch (propext) [at axiom propext, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-other-axiom": {
+      "fixture": "other-axiom.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "5f94736343dec098d12a13c7e205edc891efb6956d9716a4924cff232e16df0c",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: export file declares unpermitted axiom \"extraAx\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (88.6%)\ncon-leche: not implemented yet: non-standard axiom (extraAx); con-leche does not support such axioms at the moment [at axiom extraAx, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-dotted-name": {
+      "fixture": "dotted-name.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "aaea854c3151fcdf7180b58962251b2884d63aab4a2b56f53135cf69d3a71108",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 119,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: export file declares unpermitted axiom \"A.propext\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.5%)\ncon-leche: not implemented yet: non-standard axiom («A.propext»); con-leche does not support such axioms at the moment [at axiom «A.propext», fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "axiom33-definition-instead": {
+      "fixture": "definition-instead.jsonl",
+      "args": [
+        "--公理许可",
+        "propext"
+      ],
+      "sha256": "987312cec5e23a742a3d8aadf263af4f063c8c88bd7025ebd26babbe2a17a528",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "许可的 propext 须为公理声明",
+        "line": 120,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "许可的 propext 须为公理声明",
+        "line": 120,
+        "checked": 6,
+        "fragment": "propext-policy-v33",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (88.7%)\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "full_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "oracles": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "base_config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "stopping_expression": {
+    "line": 18487,
+    "record": {
+      "app": {
+        "arg": 14955,
+        "fn": 14836
+      },
+      "ie": 14956
+    },
+    "distinct_expr_ids": 206,
+    "expanded_nodes": 4171,
+    "depth": 25,
+    "previous": {
+      "line": 18318,
+      "kind": "thm",
+      "name": "Nat.add_right_comm"
+    },
+    "consumer": {
+      "line": 18494,
+      "kind": "thm",
+      "name": "Nat.succ_mul"
+    },
+    "prefix_sha256": "889fc391ea275d849c22519c7ab1cdd5409bda5ffd89538d8feab33c67916d4b"
+  },
+  "cases": {
+    "默认行限": {
+      "fixture": "readable-solution.ndjson",
+      "args": [
+        "--公理许可",
+        "propext",
+        "--声明步数",
+        "524288"
+      ],
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "逐行输入超过16384条记录",
+        "line": 16385,
+        "checked": 615,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "逐行输入超过16384条记录",
+        "line": 16385,
+        "checked": 615,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      }
+    },
+    "仅放宽行限": {
+      "fixture": "readable-solution.ndjson",
+      "args": [
+        "--行限",
+        "32768",
+        "--声明步数",
+        "524288"
+      ],
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 17372,
+        "checked": 645,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 17372,
+        "checked": 645,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768
+      }
+    },
+    "完整输入": {
+      "fixture": "readable-solution.ndjson",
+      "args": [
+        "--公理许可",
+        "propext",
+        "--行限",
+        "32768",
+        "--声明步数",
+        "524288"
+      ],
+      "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 18487,
+        "checked": 669,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 18487,
+        "checked": 669,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      }
+    },
+    "17393": {
+      "fixture": "prefix-17393.jsonl",
+      "args": [
+        "--公理许可",
+        "propext",
+        "--行限",
+        "32768",
+        "--声明步数",
+        "524288"
+      ],
+      "sha256": "127ca489591169c9b17d07393b9abe2da4899c9e5bb5532252bbf47794a1e311",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17393,
+        "checked": 647,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17393,
+        "checked": 647,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 647 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 487 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.048s wall, 1 worker, 489 records, busy 0.048s (99.5%)\n"
+      }
+    },
+    "18318": {
+      "fixture": "prefix-18318.jsonl",
+      "args": [
+        "--公理许可",
+        "propext",
+        "--行限",
+        "32768",
+        "--声明步数",
+        "524288"
+      ],
+      "sha256": "4b0e84456b3d18d3d3b16624474ea45ad68d3bee4ee5851659b74fe0a1f502e6",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18318,
+        "checked": 669,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18318,
+        "checked": 669,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 669 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 509 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.032s wall, 1 worker, 511 records, busy 0.032s (99.5%)\n"
+      }
+    },
+    "18494": {
+      "fixture": "下一正文.jsonl",
+      "args": [
+        "--公理许可",
+        "propext",
+        "--行限",
+        "32768",
+        "--声明步数",
+        "524288"
+      ],
+      "sha256": "889fc391ea275d849c22519c7ab1cdd5409bda5ffd89538d8feab33c67916d4b",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 18487,
+        "checked": 669,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 18487,
+        "checked": 669,
+        "fragment": "propext-policy-v33",
+        "declaration_steps": 524288,
+        "line_limit": 32768,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 670 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 510 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.036s wall, 1 worker, 512 records, busy 0.036s (99.6%)\n"
+      }
+    }
+  }
+}

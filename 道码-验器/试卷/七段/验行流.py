@@ -63,6 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
+    names.update(c["name"] for c in cases if c["name"].startswith("axiom33-"))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -90,11 +91,16 @@ def main():
                   'incomplete', 16385, 5))
     reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith(('nest28-', 'nest29-', 'arith31-'))}
     reasons['nested-closure-10297-524288'] = '支持范围内声明均通过'
+    policy_cases = {c['name']: c for c in cases if 'axiom_policy' in c}
     rows = []
     def check(name, data, result, expected):
         report = json.loads(result.stdout)
         actual = [report[k] for k in ('status', 'line', 'checked')]
         passed = actual == list(expected) and result.returncode == 0 and not result.stderr
+        if name in policy_cases:
+            case = policy_cases[name]
+            passed = (passed and report.get('permitted_axioms') == [case['axiom_policy']]
+                      and report.get('used_axioms') == case['used_axioms'] and report['reason'] == case['reason'])
         if name in reasons:
             passed = passed and report.get('reason') == reasons[name]
         rows.append(dict(case=name, input_sha256=hashlib.sha256(data).hexdigest(),
@@ -104,8 +110,22 @@ def main():
         path = Path(tmp) / '原文'
         for name, data, status, line, checked in tests:
             path.write_bytes(data)
-            proc = subprocess.run([*launch, path], capture_output=True, timeout=45)
+            flags = ['--公理许可', policy_cases[name]['axiom_policy']] if name in policy_cases else []
+            proc = subprocess.run([*launch, *flags, path], capture_output=True, timeout=45)
             check(name, data, proc, (status, line, checked))
+        # 显式扩容只改行数，刚好到限仍须读完最后一条，越限保留前序已核数。
+        extended = before_last + last + b''.join(
+            json.dumps({'ie': n, 'natVal': str(n)}, separators=(',', ':')).encode() + b'\n'
+            for n in range(16367, 32751))
+        for name, data, status, line in [
+            ('explicit-32768', extended, 'accepted', 32768),
+            ('explicit-32769', extended + b'{"ie":32751,"natVal":"0"}\n', 'incomplete', 32769),
+        ]:
+            path.write_bytes(data)
+            proc = subprocess.run([*launch, '--行限', '32768', path], capture_output=True, timeout=180)
+            check(name, data, proc, (status, line, 5))
+            report = json.loads(proc.stdout)
+            rows[-1]['passed'] &= report.get('line_limit') == 32768 and 'permitted_axioms' not in report
     # 真实闭包用明示的同一档预算核对正本、错本及下一处未覆盖的规则。
     profiles = [
         ('convert-closure-8736', 262144, 'accepted', 6499, 200),
