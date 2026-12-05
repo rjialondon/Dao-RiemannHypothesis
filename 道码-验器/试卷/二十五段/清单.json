@@ -1,0 +1,113 @@
+{
+  "extends": "试卷/二十四段/清单.json",
+  "cases": [
+    {
+      "name": "convert-closure-8736",
+      "fixture": "试卷/二十四段/旁读/closure-8736.jsonl",
+      "sha256": "89692df3b83b36258f346050eaa40293f084ccdaac02d75d48bbc24f548329be",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "purpose": "第8736行定理及传递依赖",
+      "stream_status": "incomplete",
+      "stream_checked": 170,
+      "stream_line": 5278
+    },
+    {
+      "name": "convert-8736-wrong",
+      "fixture": "试卷/二十五段/导出/convert-8736-wrong.jsonl",
+      "sha256": "496fff5771d16534be53e542fb1ade5f0e4b6c956c22010d5c049ea9b7798197",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "purpose": "替换第8736行证明值",
+      "stream_status": "incomplete",
+      "stream_checked": 170,
+      "stream_line": 5278
+    },
+    {
+      "name": "convert-closure-8805",
+      "fixture": "试卷/二十五段/导出/convert-closure-8805.jsonl",
+      "sha256": "83b6f567b6000417c23c6beff961ca0d761a5c7371c0812286988559211a4e48",
+      "expected": "incomplete",
+      "line": 0,
+      "checked": 0,
+      "purpose": "原文第8805行及依赖",
+      "stream_status": "incomplete",
+      "stream_checked": 171,
+      "stream_line": 5287
+    },
+    {
+      "name": "convert-left-head",
+      "fixture": "试卷/二十五段/导出/convert-left-head.jsonl",
+      "sha256": "f52cccc2b57c9c8bda1c4bd228cc9ab6225f461feacf46237410bcc79c906e2f",
+      "expected": "accepted",
+      "line": 43,
+      "checked": 3,
+      "purpose": "定理应用的命题、证明实参以及左右比较方向"
+    },
+    {
+      "name": "convert-other-head",
+      "fixture": "试卷/二十五段/导出/convert-other-head.jsonl",
+      "sha256": "c8b5d45e0a7dd81b7325c40a21079811cdd427e18661c573a399cc4f84be1b5b",
+      "expected": "accepted",
+      "line": 46,
+      "checked": 3,
+      "purpose": "定理应用的命题、证明实参以及左右比较方向"
+    },
+    {
+      "name": "convert-right-head",
+      "fixture": "试卷/二十五段/导出/convert-right-head.jsonl",
+      "sha256": "fdea4799405ef6c5442f928a7793581d9ac36a16177ae2de044385fd802b9d5d",
+      "expected": "accepted",
+      "line": 43,
+      "checked": 3,
+      "purpose": "定理应用的命题、证明实参以及左右比较方向"
+    },
+    {
+      "name": "convert-same-head",
+      "fixture": "试卷/二十五段/导出/convert-same-head.jsonl",
+      "sha256": "f1ce3edae98893051f12ab4392d660483c9c6ffe84d0a4e4e5fe73039d996992",
+      "expected": "accepted",
+      "line": 45,
+      "checked": 3,
+      "purpose": "定理应用的命题、证明实参以及左右比较方向"
+    },
+    {
+      "name": "convert-wrong-argument",
+      "fixture": "试卷/二十五段/导出/convert-wrong-argument.jsonl",
+      "sha256": "0117aa3368015267fa65880e25e6b531d4d171ce6b972aba1eb88d9199dc4fac",
+      "expected": "invalid",
+      "line": 46,
+      "checked": 2,
+      "purpose": "定理应用的命题、证明实参以及左右比较方向"
+    },
+    {
+      "name": "convert-wrong-domain",
+      "fixture": "试卷/二十五段/导出/convert-wrong-domain.jsonl",
+      "sha256": "d4cc7ace81e7c38971276a08208055d83a84b237f32aa5b83944bdc3457df2d5",
+      "expected": "invalid",
+      "line": 46,
+      "checked": 2,
+      "purpose": "定理应用的命题、证明实参以及左右比较方向"
+    },
+    {
+      "name": "convert-wrong-family",
+      "fixture": "试卷/二十五段/导出/convert-wrong-family.jsonl",
+      "sha256": "8aa189d0234b332a74f343a71909e1553a1f26915d6b35638097a41fba840ccf",
+      "expected": "invalid",
+      "line": 46,
+      "checked": 2,
+      "purpose": "定理应用的命题、证明实参以及左右比较方向"
+    },
+    {
+      "name": "convert-wrong-proof",
+      "fixture": "试卷/二十五段/导出/convert-wrong-proof.jsonl",
+      "sha256": "f09e45210b50c971f8cc62a218b90191693fd10554dcc406746dd024a0c38c9e",
+      "expected": "invalid",
+      "line": 45,
+      "checked": 2,
+      "purpose": "定理应用的命题、证明实参以及左右比较方向"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "c7a3f1ab2e1433d6b1116c5ceb90196614dfb0dc790e85abffcdda9fffc544b8",
+    "源码/表示/导出.dao": "f4a27063b6f7c3289820000e3dcb563c221630641ac8e0c5329093a4301d15ed",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "49657188c9f2964e8d7135ce6b96c2623c89486ca8c6e89cbf9899f4ce096aa7",
+    "源码/核验/小核.dao": "d4bc54bd709679954078fcbd24c766ac15de7fee018433b7f81ae5f583f32d93",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+  },
+  "engines": {
+    "四方": "ad833eb13dbae394e6a443b3764f650051f2c65cde039d10b843496ba454ee88",
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+  },
+  "entry": "工具/核文件.py",
+  "runs": [
+    {
+      "engine": "四方",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "proof-conversion-v25"
+      },
+      "stdout_sha256": "521c0acd0158a659469c0800ec33d68a9c1b8da1b2c601dde756594c97aa76a9"
+    },
+    {
+      "engine": "四方",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "proof-conversion-v25",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "c33053bbfa157ef53f5246da86232bffd44fcb0e3ba0d303945e872ef5e9d06d"
+    },
+    {
+      "engine": "香炉",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "proof-conversion-v25"
+      },
+      "stdout_sha256": "521c0acd0158a659469c0800ec33d68a9c1b8da1b2c601dde756594c97aa76a9"
+    },
+    {
+      "engine": "香炉",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "proof-conversion-v25",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "c33053bbfa157ef53f5246da86232bffd44fcb0e3ba0d303945e872ef5e9d06d"
+    }
+  ]
+}

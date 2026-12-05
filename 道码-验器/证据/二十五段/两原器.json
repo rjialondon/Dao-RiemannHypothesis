@@ -1,0 +1,188 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "case": "convert-closure-8736",
+      "fixture": "试卷/二十四段/旁读/closure-8736.jsonl",
+      "sha256": "89692df3b83b36258f346050eaa40293f084ccdaac02d75d48bbc24f548329be",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 200 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 156 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.006s wall, 1 worker, 162 records, busy 0.006s (98.4%)\n"
+      }
+    },
+    {
+      "case": "convert-8736-wrong",
+      "fixture": "试卷/二十五段/导出/convert-8736-wrong.jsonl",
+      "sha256": "496fff5771d16534be53e542fb1ade5f0e4b6c956c22010d5c049ea9b7798197",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219633068) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.005s wall, 1 worker, 162 records, busy 0.005s (98.0%)\ncon-leche: invalid: type mismatch in theorem Nat.modCoreGo_lt [at theorem Nat.modCoreGo_lt, fold position 161] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "convert-closure-8805",
+      "fixture": "试卷/二十五段/导出/convert-closure-8805.jsonl",
+      "sha256": "83b6f567b6000417c23c6beff961ca0d761a5c7371c0812286988559211a4e48",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 206 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 162 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.006s wall, 1 worker, 168 records, busy 0.006s (98.7%)\n"
+      }
+    },
+    {
+      "case": "convert-left-head",
+      "fixture": "试卷/二十五段/导出/convert-left-head.jsonl",
+      "sha256": "f52cccc2b57c9c8bda1c4bd228cc9ab6225f461feacf46237410bcc79c906e2f",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.8%)\n"
+      }
+    },
+    {
+      "case": "convert-other-head",
+      "fixture": "试卷/二十五段/导出/convert-other-head.jsonl",
+      "sha256": "c8b5d45e0a7dd81b7325c40a21079811cdd427e18661c573a399cc4f84be1b5b",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (90.7%)\n"
+      }
+    },
+    {
+      "case": "convert-right-head",
+      "fixture": "试卷/二十五段/导出/convert-right-head.jsonl",
+      "sha256": "fdea4799405ef6c5442f928a7793581d9ac36a16177ae2de044385fd802b9d5d",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (90.8%)\n"
+      }
+    },
+    {
+      "case": "convert-same-head",
+      "fixture": "试卷/二十五段/导出/convert-same-head.jsonl",
+      "sha256": "f1ce3edae98893051f12ab4392d660483c9c6ffe84d0a4e4e5fe73039d996992",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.4%)\n"
+      }
+    },
+    {
+      "case": "convert-wrong-argument",
+      "fixture": "试卷/二十五段/导出/convert-wrong-argument.jsonl",
+      "sha256": "0117aa3368015267fa65880e25e6b531d4d171ce6b972aba1eb88d9199dc4fac",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219633139) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (90.9%)\ncon-leche: invalid: application type mismatch [at theorem check, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "convert-wrong-domain",
+      "fixture": "试卷/二十五段/导出/convert-wrong-domain.jsonl",
+      "sha256": "d4cc7ace81e7c38971276a08208055d83a84b237f32aa5b83944bdc3457df2d5",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219633148) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (90.7%)\ncon-leche: invalid: application type mismatch [at theorem check, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "convert-wrong-family",
+      "fixture": "试卷/二十五段/导出/convert-wrong-family.jsonl",
+      "sha256": "8aa189d0234b332a74f343a71909e1553a1f26915d6b35638097a41fba840ccf",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219633156) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.6%)\ncon-leche: invalid: type mismatch in theorem check [at theorem check, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "convert-wrong-proof",
+      "fixture": "试卷/二十五段/导出/convert-wrong-proof.jsonl",
+      "sha256": "f09e45210b50c971f8cc62a218b90191693fd10554dcc406746dd024a0c38c9e",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219633164) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.7%)\ncon-leche: invalid: type mismatch in theorem check [at theorem check, fold position 13] (--verified) t=0.0s\n"
+      }
+    }
+  ]
+}

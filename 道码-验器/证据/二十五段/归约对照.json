@@ -1,0 +1,93 @@
+{
+  "previous_commit": "8339fa66c813c1b31d4c31ee3a28292ced64d332",
+  "previous": {
+    "fixture": "试卷/二十四段/旁读/closure-8736.jsonl",
+    "sha256": "89692df3b83b36258f346050eaa40293f084ccdaac02d75d48bbc24f548329be",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项超过4096节点",
+      "line": 6499,
+      "checked": 199,
+      "fragment": "neutral-major-v24",
+      "declaration_steps": 262144
+    },
+    "engines": {
+      "四方": "5ef0da6477ecb0dbefdd53530f4e8e180782004748f12338e978eaae2fba0c38",
+      "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+    },
+    "both_stdout_sha256": "d32b8b915620fdb5701bf6347303db671d7809e6d1be10f047c0ad93068a7b38"
+  },
+  "isolated_variants": [
+    {
+      "change": "仅合并连续代入",
+      "source_kernel_sha256": "0242691dcad2d9b99b3317de5aafbb676ef4f562cf3a37f53a976de215c65fc2",
+      "binary_sha256": "2f8ceee6ecbe63f5db6fb74bc8331943ba58f16230e40c568c6137472f347a2d",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项超过4096节点",
+        "line": 6499,
+        "checked": 199,
+        "fragment": "neutral-major-v24",
+        "declaration_steps": 262144
+      }
+    },
+    {
+      "change": "仅提前比较证明",
+      "source_kernel_sha256": "2fd1d3147ca9cbda93303dacdcb176e59bf8b0a6a8ffd32fc3081c124535a6af",
+      "binary_sha256": "f440b6f362f00974791cf416c754cf0f42a9eadc335219835a4f18d0b0f8debd",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "移位资源用尽",
+        "line": 6499,
+        "checked": 199,
+        "fragment": "neutral-major-v24",
+        "declaration_steps": 262144
+      }
+    }
+  ],
+  "combined": {
+    "case": "convert-closure-8736",
+    "input_sha256": "89692df3b83b36258f346050eaa40293f084ccdaac02d75d48bbc24f548329be",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 6499,
+      "checked": 200,
+      "fragment": "proof-conversion-v25",
+      "declaration_steps": 262144
+    },
+    "stdout_sha256": "70b901fdaae957e7a4ea946709faff777f73d100f7c2446e49502b8d99f472b8"
+  },
+  "next_closure_diagnostic": {
+    "source_kernel_sha256": "49170e95ffdda9ed39cad1c5df0081dda635964cae404d6840ba61ca552a8715",
+    "columns": [
+      "递归器",
+      "主项之首",
+      "构造子名列",
+      "独消"
+    ],
+    "last_observation": [
+      "[\"False\",\"rec\"]",
+      [
+        "const",
+        "[\"Nat\",\"le\",\"rec\"]",
+        []
+      ],
+      [],
+      0
+    ],
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "主前提尚未化为本族构造子，未执行归约",
+      "line": 6683,
+      "checked": 205,
+      "fragment": "proof-conversion-v25",
+      "declaration_steps": 262144
+    }
+  }
+}

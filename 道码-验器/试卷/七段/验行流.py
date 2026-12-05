@@ -60,7 +60,7 @@ def main():
     names.update({"hadd-258", "hadd-265", "baseline-upstream-proj-from-prop"})
     names.update(c["name"] for c in cases if c["name"].startswith(("tree-", "rec-")))
     names.update({"nat-first", "expression-count-limit", "expression-depth-limit", "imax-symbolic-open", "eq-poly-aliases"})
-    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -69,13 +69,23 @@ def main():
             tests.append((case['name'], raw, case.get('stream_status', case['expected']), case.get('stream_line', case['line']), case.get('stream_checked', case['checked'])))
     # 多一条有效记录时，逐行入口应在解码新记录前报限，并保留前面已核的计数。
     full = (ROOT/'试卷/二十二段/导出/keys-lines-8192.jsonl').read_bytes()
-    tests.append(('keys-lines-8193', full + b'{"ie":8175,"natVal":"8175"}\n', 'incomplete', 8193, 5))
+    tests.append(('keys-lines-8193', full + b'{"ie":8175,"natVal":"8175"}\n', 'accepted', 8193, 5))
     prefix, last = full.rstrip(b'\n').rsplit(b'\n', 1)
     decl = json.loads(last)
     assert decl['def']['type'] == 1 and decl['def']['value'] == 8174
     decl['def']['type'] = 0
     wrong = prefix + b'\n' + json.dumps(decl, sort_keys=True, separators=(',', ':')).encode() + b'\n'
     tests.append(('keys-lines-wrong-type', wrong, 'invalid', 8192, 4))
+    # 用连续编号扩至现役整卷上限。最后一条也必须实际读取并检查引用。
+    extra = b''.join(json.dumps({'ie': n, 'natVal': str(n)}, separators=(',', ':')).encode() + b'\n'
+                     for n in range(8175, 8175 + 8191))
+    before_last = full + extra
+    last = b'{"ie":16366,"natVal":"16366"}\n'
+    tests.append(('convert-lines-16384', before_last + last, 'accepted', 16384, 5))
+    tests.append(('convert-lines-bad-last', before_last + b'{"ie":16366,"app":{"fn":16367,"arg":0}}\n',
+                  'input-error', 16384, 5))
+    tests.append(('convert-lines-16385', before_last + last + b'{"ie":16367,"natVal":"0"}\n',
+                  'incomplete', 16385, 5))
     rows = []
     def check(name, data, result, expected):
         report = json.loads(result.stdout)
@@ -90,6 +100,17 @@ def main():
             path.write_bytes(data)
             proc = subprocess.run([*launch, path], capture_output=True, timeout=45)
             check(name, data, proc, (status, line, checked))
+    # 真实闭包用明示的同一档预算核对正本、错本及下一处未覆盖的规则。
+    profiles = {'convert-closure-8736': ('accepted', 6499, 200),
+                'convert-8736-wrong': ('invalid', 6499, 199),
+                'convert-closure-8805': ('unsupported', 6683, 205)}
+    for case in cases:
+        if case['name'] in profiles:
+            path = ROOT / case['fixture']
+            proc = subprocess.run([*launch, '--声明步数', '262144', path], capture_output=True, timeout=180)
+            check(case['name'] + '-262144', path.read_bytes(), proc, profiles[case['name']])
+            rows[-1]['declaration_steps'] = json.loads(proc.stdout).get('declaration_steps')
+            rows[-1]['passed'] = rows[-1]['passed'] and rows[-1]['declaration_steps'] == 262144
     frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())
     for name, data, status, line, checked in [
         ('source-interrupted', frames, 'execution-error', end+1, 1),

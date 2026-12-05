@@ -1,0 +1,145 @@
+[
+  {
+    "case": "convert-closure-8736",
+    "input_sha256": "89692df3b83b36258f346050eaa40293f084ccdaac02d75d48bbc24f548329be",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "应用展开步数用尽",
+      "line": 5278,
+      "checked": 170,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "6c7d80e04459b8947162c20a7e5ca64264e7386bd7a45110616aad6bd87bfc8d"
+  },
+  {
+    "case": "convert-8736-wrong",
+    "input_sha256": "496fff5771d16534be53e542fb1ade5f0e4b6c956c22010d5c049ea9b7798197",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "应用展开步数用尽",
+      "line": 5278,
+      "checked": 170,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "6c7d80e04459b8947162c20a7e5ca64264e7386bd7a45110616aad6bd87bfc8d"
+  },
+  {
+    "case": "convert-closure-8805",
+    "input_sha256": "83b6f567b6000417c23c6beff961ca0d761a5c7371c0812286988559211a4e48",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "应用展开步数用尽",
+      "line": 5287,
+      "checked": 171,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "1d7ac889d5bea4cfbc83ab7bfce6291b3b0762062f019bbef0be9634c6b155f7"
+  },
+  {
+    "case": "convert-left-head",
+    "input_sha256": "f52cccc2b57c9c8bda1c4bd228cc9ab6225f461feacf46237410bcc79c906e2f",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 43,
+      "checked": 3,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "9b49ff5968f11505e13cce0a9ee1c1c28ab1dfb7a92d7d84cbbb8c1a601d2108"
+  },
+  {
+    "case": "convert-other-head",
+    "input_sha256": "c8b5d45e0a7dd81b7325c40a21079811cdd427e18661c573a399cc4f84be1b5b",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 46,
+      "checked": 3,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "804c1a1247c4aa86b815aac4e67ec3cefd9e58dbffca7cf4caa318ea6fe39584"
+  },
+  {
+    "case": "convert-right-head",
+    "input_sha256": "fdea4799405ef6c5442f928a7793581d9ac36a16177ae2de044385fd802b9d5d",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 43,
+      "checked": 3,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "9b49ff5968f11505e13cce0a9ee1c1c28ab1dfb7a92d7d84cbbb8c1a601d2108"
+  },
+  {
+    "case": "convert-same-head",
+    "input_sha256": "f1ce3edae98893051f12ab4392d660483c9c6ffe84d0a4e4e5fe73039d996992",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 45,
+      "checked": 3,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "b31a33edbb174b496a4371394622d45d90f2081224049d68580ad7f6df69d457"
+  },
+  {
+    "case": "convert-wrong-argument",
+    "input_sha256": "0117aa3368015267fa65880e25e6b531d4d171ce6b972aba1eb88d9199dc4fac",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 46,
+      "checked": 2,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "1474a07506bfb273935a5ba5646e5d87e9bac6f7fe680bea1d6c05b9c948100a"
+  },
+  {
+    "case": "convert-wrong-domain",
+    "input_sha256": "d4cc7ace81e7c38971276a08208055d83a84b237f32aa5b83944bdc3457df2d5",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 46,
+      "checked": 2,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "1474a07506bfb273935a5ba5646e5d87e9bac6f7fe680bea1d6c05b9c948100a"
+  },
+  {
+    "case": "convert-wrong-family",
+    "input_sha256": "8aa189d0234b332a74f343a71909e1553a1f26915d6b35638097a41fba840ccf",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 46,
+      "checked": 2,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "40239c9bbf70c0df788146a716acb5be3147fda52d9216110487b2522d59579f"
+  },
+  {
+    "case": "convert-wrong-proof",
+    "input_sha256": "f09e45210b50c971f8cc62a218b90191693fd10554dcc406746dd024a0c38c9e",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 45,
+      "checked": 2,
+      "fragment": "proof-conversion-v25"
+    },
+    "stdout_sha256": "72e6bf54a59f9557f186d16100d31902376cafbc65709160aaef03927592c389"
+  }
+]

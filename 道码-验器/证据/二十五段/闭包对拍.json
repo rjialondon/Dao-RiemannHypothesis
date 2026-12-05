@@ -1,0 +1,51 @@
+{
+  "engines": {
+    "四方": "ad833eb13dbae394e6a443b3764f650051f2c65cde039d10b843496ba454ee88",
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4"
+  },
+  "both_outputs_identical": true,
+  "cases": [
+    {
+      "case": "convert-closure-8736",
+      "input_sha256": "89692df3b83b36258f346050eaa40293f084ccdaac02d75d48bbc24f548329be",
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 6499,
+        "checked": 200,
+        "fragment": "proof-conversion-v25",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "70b901fdaae957e7a4ea946709faff777f73d100f7c2446e49502b8d99f472b8"
+    },
+    {
+      "case": "convert-8736-wrong",
+      "input_sha256": "496fff5771d16534be53e542fb1ade5f0e4b6c956c22010d5c049ea9b7798197",
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 6499,
+        "checked": 199,
+        "fragment": "proof-conversion-v25",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "8011783f9c35ac76e62c4cfe27948383c3dff56e6436c2633ff43413a921bb67"
+    },
+    {
+      "case": "convert-closure-8805",
+      "input_sha256": "83b6f567b6000417c23c6beff961ca0d761a5c7371c0812286988559211a4e48",
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 6683,
+        "checked": 205,
+        "fragment": "proof-conversion-v25",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "0749d05f44d6c80c810a59ff69139cd31ce5f540868696dd04bf328a81726ccc"
+    }
+  ]
+}
