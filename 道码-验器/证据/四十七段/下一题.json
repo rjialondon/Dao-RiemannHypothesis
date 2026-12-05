@@ -1,0 +1,294 @@
+{
+  "最后声明组": [
+    89413,
+    "def",
+    "List.cons.noConfusion"
+  ],
+  "首个未收记录": {
+    "ie": 79759,
+    "lam": {
+      "binderInfo": "implicit",
+      "body": 79758,
+      "name": 9779,
+      "type": 200
+    }
+  },
+  "随后声明": [
+    91626,
+    "def",
+    "_private.Init.Data.List.Sublist.0.List.Sublist.subset.match_1_7"
+  ],
+  "前131072行静态计数": {
+    "口径": "真实正文前131072行的输入表达式静态计数，每个输入边的子树均重复计入展开量。未执行内核推型、代入或判等。",
+    "行数": 131072,
+    "表达式数": 115505,
+    "最大深": 97,
+    "最大展开": 33616,
+    "首见": {
+      "深超96": {
+        "行": 91625,
+        "编号": 79759,
+        "种": "lam",
+        "深": 97,
+        "展开": 10020
+      },
+      "展开超16384": {
+        "行": 105848,
+        "编号": 92322,
+        "种": "app",
+        "深": 33,
+        "展开": 16584
+      }
+    },
+    "条数": {
+      "深超96": 1,
+      "展开超16384": 38
+    }
+  },
+  "展开情况": {
+    "type": {
+      "编号": 78072,
+      "图节点": 470,
+      "展开": 1008,
+      "深": 42
+    },
+    "value": {
+      "编号": 79759,
+      "图节点": 2157,
+      "展开": 10020,
+      "深": 97
+    }
+  },
+  "原器": {
+    "oracles": {
+      "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+      "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+    },
+    "nanoda_base": {
+      "num_threads": 1,
+      "permitted_axioms": [],
+      "unpermitted_axiom_hard_error": true,
+      "unsafe_permit_all_axioms": false,
+      "nat_extension": true,
+      "string_extension": true,
+      "print_success_message": true,
+      "pp_to_stdout": true,
+      "print_axioms": true
+    },
+    "lean_args": [
+      "--verified",
+      "--jobs=1"
+    ],
+    "cases": {
+      "正文前": {
+        "sha256": "2202376a7d1a721417d44d9c3fee92b590c2629114e6d351b0a64cf2b4a6f6bf",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 2275 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1864 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.2s\ncon-leche: stats: check (one worker): 0.271s wall, 1 worker, 1865 records, busy 0.270s (99.7%)\n"
+        }
+      },
+      "正文后": {
+        "sha256": "954d1ba4b28b24025edf009e7913d654d9304af5613eb961f55c6f89e5ba52d2",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 2276 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1865 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.3s\ncon-leche: stats: check (one worker): 0.301s wall, 1 worker, 1866 records, busy 0.301s (99.7%)\n"
+        }
+      },
+      "正文错": {
+        "sha256": "be52dfc8a04e31ae271f37c7f400421e1370dfbc49a6d43756c74f1b9681d1b1",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220176652) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.3s\ncon-leche: stats: check (one worker): 0.303s wall, 1 worker, 1866 records, busy 0.302s (99.7%)\ncon-leche: invalid: type mismatch in definition _private.Init.Data.List.Sublist.0.List.Sublist.subset.match_1_7 [at def _private.Init.Data.List.Sublist.0.List.Sublist.subset.match_1_7, fold position 1865] (--verified) t=0.3s\n"
+        }
+      }
+    }
+  },
+  "临时项深128": {
+    "验器签": "9622b1da36f5bc9c70007d5a91ac25be7458c81e5eb32d048cafa882eab6badc",
+    "源码签": {
+      "核验导出.dao": "c199d9ed5a8739faf96d20e48224ef9483d1580ae81b775a193da3dd01eaa182",
+      "核验/小核.dao": "bfea5f86b2c433973d5f56749f115d904f9e85d580ca248f54c07f90a5803a40",
+      "表示/导出.dao": "d5c91e9d11ca8c4d000f26a45e6ea242e9fc593cef13a846fd19d41874f58a1f"
+    },
+    "原样前缀": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 91626,
+      "checked": 2276,
+      "fragment": "opaque-all-v47",
+      "term_depth": 128,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152,
+      "input_nodes": 16384,
+      "line_limit": 131072,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "错证前缀": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 91626,
+      "checked": 2275,
+      "fragment": "opaque-all-v47",
+      "term_depth": 128,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152,
+      "input_nodes": 16384,
+      "line_limit": 131072,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "整份正文": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "展开项超16384节点",
+      "line": 105848,
+      "checked": 2448,
+      "fragment": "opaque-all-v47",
+      "term_depth": 128,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152,
+      "input_nodes": 16384,
+      "line_limit": 131072,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "停点": {
+      "最后声明组": [
+        105315,
+        "thm",
+        "List.tfae_of_cycle"
+      ],
+      "首个未收记录": {
+        "app": {
+          "arg": 92321,
+          "fn": 92023
+        },
+        "ie": 92322
+      },
+      "随后声明": [
+        105854,
+        "thm",
+        "noZeroDivisors_tfae"
+      ]
+    },
+    "停点原器": {
+      "oracles": {
+        "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+        "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+      },
+      "nanoda_base": {
+        "num_threads": 1,
+        "permitted_axioms": [],
+        "unpermitted_axiom_hard_error": true,
+        "unsafe_permit_all_axioms": false,
+        "nat_extension": true,
+        "string_extension": true,
+        "print_success_message": true,
+        "pp_to_stdout": true,
+        "print_axioms": true
+      },
+      "lean_args": [
+        "--verified",
+        "--jobs=1"
+      ],
+      "cases": {
+        "正文后": {
+          "sha256": "2abe3ba68271c2792758bb1539004d489501c727f41b05b492127a8c86531204",
+          "permitted_axioms_nanoda": [
+            "propext",
+            "Quot.sound",
+            "Classical.choice"
+          ],
+          "nanoda": {
+            "exit": 0,
+            "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 2449 declarations with no errors\n",
+            "stderr": ""
+          },
+          "con-leche": {
+            "exit": 0,
+            "stdout": "con-leche: accepted 2022 declarations (--verified)\n",
+            "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.1s\ncon-leche: stats: check (one worker): 0.141s wall, 1 worker, 2023 records, busy 0.141s (99.7%)\n"
+          }
+        },
+        "正文错": {
+          "sha256": "cb326e2854256efced080778e4bf18d92fa96adc849e72d8218514053f43258d",
+          "permitted_axioms_nanoda": [
+            "propext",
+            "Quot.sound",
+            "Classical.choice"
+          ],
+          "nanoda": {
+            "exit": 101,
+            "stdout": "",
+            "stderr": "\nthread 'thread_0' (220182935) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+          },
+          "con-leche": {
+            "exit": 1,
+            "stdout": "",
+            "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.1s\ncon-leche: stats: check (one worker): 0.140s wall, 1 worker, 2023 records, busy 0.139s (99.7%)\ncon-leche: invalid: type mismatch in theorem noZeroDivisors_tfae [at theorem noZeroDivisors_tfae, fold position 2022] (--verified) t=0.1s\n"
+          }
+        }
+      }
+    }
+  }
+}

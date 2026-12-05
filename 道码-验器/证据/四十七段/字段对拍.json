@@ -1,0 +1,287 @@
+{
+  "原器": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": {
+    "opaque47-self": {
+      "道码": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 6,
+        "checked": 1,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "55a87048ee86a4ea37fac1ecc9626a03590f6615585e7d038dc46b78284611cd",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.3%)\n"
+        }
+      }
+    },
+    "opaque47-body-wrong": {
+      "道码": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "a2562c23785c3971d749437ba0e7d5af8d78d7c49b3e1e4e1ff0191c3abf8afc",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220161923) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.0%)\ncon-leche: invalid: type mismatch in opaque bad [at opaque bad, fold position 11] (--verified) t=0.0s\n"
+        }
+      }
+    },
+    "opaque47-reference": {
+      "道码": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "b9d58317010dca0813d396896745d112e9ad225d9871784fb2afb3d0940e0f4e",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 2 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.1%)\n"
+        }
+      }
+    },
+    "opaque47-no-unfold": {
+      "道码": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "绑定域不是类型",
+        "line": 17,
+        "checked": 1,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "9e49f7a6995b9b932d41ef07f6c3e20d06f3c09821275936889475e1d8cc33ff",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220161939) panicked at src/tc.rs:315:18:\ninfer_sort_of could not infer a sort\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.1%)\ncon-leche: invalid: expected a sort [at theorem use, fold position 12] (--verified) t=0.0s\n"
+        }
+      }
+    },
+    "opaque47-unsafe": {
+      "道码": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe不透明声明尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "dcc01dd7432c15d4a6ac7a0ed5c2cf471c51fd570946f1d75eac447f9f5994bc",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "unsafe opaques not supported\n"
+        },
+        "con-leche": {
+          "exit": 2,
+          "stdout": "",
+          "stderr": "con-leche: declined: unsafe opaque declaration (--verified)\n"
+        }
+      }
+    },
+    "opaque47-empty": {
+      "道码": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明all列为空",
+        "line": 6,
+        "checked": 0,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "20767cab04917db122b1ab33839986c7c526476faab4c62191271a48f5001f2d",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.0%)\n"
+        }
+      }
+    },
+    "opaque47-other": {
+      "道码": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明all单成员与本名不合",
+        "line": 6,
+        "checked": 0,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "d21995df6d2697dafbca8d5e214fc7e46c7324df0a628b2aa349b0710782aed9",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.1%)\n"
+        }
+      }
+    },
+    "opaque47-group": {
+      "道码": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "多成员声明all列尚待核验",
+        "line": 6,
+        "checked": 0,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "01182f5d88574a56a153dfdd8658bb4f7a90d3e628f912ea3c2d13b1e053f1a4",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.0%)\n"
+        }
+      }
+    },
+    "opaque47-scalar": {
+      "道码": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 6,
+        "checked": 0,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "863c8e19a7935f4d04a6d82395c54f7b336a6fa711daaf2baf75ae91bf49bc80",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 3,
+          "stdout": "",
+          "stderr": "con-leche: <input>:6: expected a JSON list (byte 79)\n"
+        }
+      }
+    },
+    "opaque47-text": {
+      "道码": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 6,
+        "checked": 0,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "98f654798d99f03946745688d008bcacea6c575c557f1f99e4d90f0d8efb78e9",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 3,
+          "stdout": "",
+          "stderr": "con-leche: <input>:6: expected a JSON list (byte 80)\n"
+        }
+      }
+    },
+    "opaque47-overflow": {
+      "道码": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "名称编号超本机32位无符号范围",
+        "line": 6,
+        "checked": 0,
+        "fragment": "opaque-all-v47"
+      },
+      "两件原器": {
+        "sha256": "52c59370bdfa84ade24805e188f25f067199b3cc6ce91d6f7385ca54bbfdc77c",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.7%)\n"
+        }
+      }
+    }
+  }
+}

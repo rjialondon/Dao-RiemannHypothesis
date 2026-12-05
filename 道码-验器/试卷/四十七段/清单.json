@@ -1,0 +1,104 @@
+{
+  "extends": "试卷/四十六段/清单.json",
+  "cases": [
+    {
+      "name": "opaque47-self",
+      "fixture": "试卷/四十七段/self.jsonl",
+      "sha256": "55a87048ee86a4ea37fac1ecc9626a03590f6615585e7d038dc46b78284611cd",
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "line": 6,
+      "checked": 1
+    },
+    {
+      "name": "opaque47-body-wrong",
+      "fixture": "试卷/四十七段/body-wrong.jsonl",
+      "sha256": "a2562c23785c3971d749437ba0e7d5af8d78d7c49b3e1e4e1ff0191c3abf8afc",
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "line": 10,
+      "checked": 0
+    },
+    {
+      "name": "opaque47-reference",
+      "fixture": "试卷/四十七段/reference.jsonl",
+      "sha256": "b9d58317010dca0813d396896745d112e9ad225d9871784fb2afb3d0940e0f4e",
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "line": 15,
+      "checked": 2
+    },
+    {
+      "name": "opaque47-no-unfold",
+      "fixture": "试卷/四十七段/no-unfold.jsonl",
+      "sha256": "9e49f7a6995b9b932d41ef07f6c3e20d06f3c09821275936889475e1d8cc33ff",
+      "expected": "invalid",
+      "reason": "绑定域不是类型",
+      "line": 17,
+      "checked": 1
+    },
+    {
+      "name": "opaque47-unsafe",
+      "fixture": "试卷/四十七段/unsafe.jsonl",
+      "sha256": "dcc01dd7432c15d4a6ac7a0ed5c2cf471c51fd570946f1d75eac447f9f5994bc",
+      "expected": "unsupported",
+      "reason": "unsafe不透明声明尚未支持",
+      "line": 12,
+      "checked": 0
+    },
+    {
+      "name": "opaque47-empty",
+      "fixture": "试卷/四十七段/empty.jsonl",
+      "sha256": "20767cab04917db122b1ab33839986c7c526476faab4c62191271a48f5001f2d",
+      "expected": "input-error",
+      "reason": "声明all列为空",
+      "line": 6,
+      "checked": 0
+    },
+    {
+      "name": "opaque47-other",
+      "fixture": "试卷/四十七段/other.jsonl",
+      "sha256": "d21995df6d2697dafbca8d5e214fc7e46c7324df0a628b2aa349b0710782aed9",
+      "expected": "input-error",
+      "reason": "声明all单成员与本名不合",
+      "line": 6,
+      "checked": 0
+    },
+    {
+      "name": "opaque47-group",
+      "fixture": "试卷/四十七段/group.jsonl",
+      "sha256": "01182f5d88574a56a153dfdd8658bb4f7a90d3e628f912ea3c2d13b1e053f1a4",
+      "expected": "unsupported",
+      "reason": "多成员声明all列尚待核验",
+      "line": 6,
+      "checked": 0
+    },
+    {
+      "name": "opaque47-scalar",
+      "fixture": "试卷/四十七段/scalar.jsonl",
+      "sha256": "863c8e19a7935f4d04a6d82395c54f7b336a6fa711daaf2baf75ae91bf49bc80",
+      "expected": "input-error",
+      "reason": "声明内部字段不合",
+      "line": 6,
+      "checked": 0
+    },
+    {
+      "name": "opaque47-text",
+      "fixture": "试卷/四十七段/text.jsonl",
+      "sha256": "98f654798d99f03946745688d008bcacea6c575c557f1f99e4d90f0d8efb78e9",
+      "expected": "input-error",
+      "reason": "需要十进自然数字面",
+      "line": 6,
+      "checked": 0
+    },
+    {
+      "name": "opaque47-overflow",
+      "fixture": "试卷/四十七段/overflow.jsonl",
+      "sha256": "52c59370bdfa84ade24805e188f25f067199b3cc6ce91d6f7385ca54bbfdc77c",
+      "expected": "incomplete",
+      "reason": "名称编号超本机32位无符号范围",
+      "line": 6,
+      "checked": 0
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "尺签": "265e7376d8d7eac896ebeaa84f378ff46b64daeb9c5fa9a8bdc4dfafe535ce8e",
+  "同源编译签": "16aed8ff455f32fae2183528cb85f21caf825b150177d890a2bb8e30ea0b4d30",
+  "两链同出": [
+    [
+      4096,
+      0,
+      ""
+    ],
+    [
+      4096,
+      3,
+      "生成项超过4096节点"
+    ],
+    [
+      8192,
+      0,
+      ""
+    ],
+    [
+      8192,
+      3,
+      "生成项超过8192节点"
+    ],
+    [
+      16384,
+      0,
+      ""
+    ],
+    [
+      16384,
+      3,
+      "生成项超过16384节点"
+    ]
+  ],
+  "直接入口": {
+    "缺省": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 12,
+      "checked": 1,
+      "fragment": "opaque-all-v47"
+    },
+    "--生成节点 16384": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 12,
+      "checked": 1,
+      "fragment": "opaque-all-v47",
+      "generated_nodes": 16384
+    },
+    "--生成节点 16385": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "用法：核验导出.dao 导出文件.jsonl",
+      "line": 0,
+      "checked": 0,
+      "fragment": "opaque-all-v47"
+    },
+    "--生成节点 4096 --生成节点 16384": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "用法：核验导出.dao 导出文件.jsonl",
+      "line": 0,
+      "checked": 0,
+      "fragment": "opaque-all-v47"
+    }
+  }
+}
