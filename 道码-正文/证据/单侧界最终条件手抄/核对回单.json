@@ -1,0 +1,59 @@
+{
+  "原稿": "New/Reduction/OneSidedBound.lean:214–222",
+  "声明": [
+    {
+      "声明": "Daocode_OneSidedEventually",
+      "实跑SHA256": "6a882bdb7ad838c99b64287cd389770136ca307466f69fc9f698c20b7b79a46e",
+      "送核与实跑逐项一致": true
+    },
+    {
+      "声明": "Daocode_OneSidedExponentBounds",
+      "实跑SHA256": "0486a1e65026c7b67f9da97f044ca7f9827d3098a5a4e96dfcd24c40697e87b1",
+      "送核与实跑逐项一致": true
+    }
+  ],
+  "最终条件验卷前六域与原稿逐项一致": [
+    {
+      "绑定": "模数",
+      "原稿域编号": 224,
+      "形态": "implicit"
+    },
+    {
+      "绑定": "模数非零实例",
+      "原稿域编号": 5512053,
+      "形态": "instImplicit"
+    },
+    {
+      "绑定": "18480整除证",
+      "原稿域编号": 7080919,
+      "形态": "default"
+    },
+    {
+      "绑定": "素数",
+      "原稿域编号": 224,
+      "形态": "implicit"
+    },
+    {
+      "绑定": "素性实例",
+      "原稿域编号": 7049376,
+      "形态": "instImplicit"
+    },
+    {
+      "绑定": "素数同余证",
+      "原稿域编号": 80558002,
+      "形态": "default"
+    }
+  ],
+  "最终条件核对的直接调用": [
+    "New.Parameters.mk",
+    "New.eventually_primeRemainder_natCast_le",
+    "tendsto_nat_floor_atTop",
+    "Filter.Tendsto.eventually",
+    "tendsto_rpow_atTop",
+    "Filter.Tendsto.eventually_ge_atTop",
+    "Filter.eventually_ge_atTop",
+    "Filter.Eventually.and"
+  ],
+  "送核增量行数": 801,
+  "送核增量SHA256": "191dc07f9c7821ed197a37831cb2a01ba8050f292aa37b2e5a8243691518575a"
+}
