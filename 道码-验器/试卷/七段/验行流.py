@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -185,6 +185,25 @@ def main():
             check(name, raw, proc, expected)
             report = json.loads(proc.stdout)
             rows[-1]['passed'] &= (report.get('input_nodes') == nodes
+                                   and report.get('declaration_steps') == 1048576
+                                   and report.get('used_axioms') == ['propext'])
+    # 两次调用的实参可归约到同一值。错题保留原证明，把等式右侧改成其后继。
+    source = (ROOT / '试卷/三十八段/next.jsonl').read_bytes()
+    prefix, theorem = source.rstrip(b'\n').rsplit(b'\n', 1)
+    assert json.loads(theorem)['thm']['type'] == 7027
+    suffix = (ROOT / '试卷/三十九段/mod-eq-succ.tail.jsonl').read_bytes()
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / '同首题'
+        for name, raw, expected in [
+            ('modCore-eq-mod', source, ('accepted', 8882, 249)),
+            ('modCore-eq-succ', prefix + b'\n' + suffix, ('invalid', 8886, 248)),
+        ]:
+            path.write_bytes(raw)
+            cmd = [*launch, '--输入节点', '16384', '--声明步数', '1048576', '--公理许可', 'propext', path]
+            proc = subprocess.run(cmd, capture_output=True, timeout=180)
+            check(name, raw, proc, expected)
+            report = json.loads(proc.stdout)
+            rows[-1]['passed'] &= (report.get('input_nodes') == 16384
                                    and report.get('declaration_steps') == 1048576
                                    and report.get('used_axioms') == ['propext'])
     frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())

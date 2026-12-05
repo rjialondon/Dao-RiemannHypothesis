@@ -1,0 +1,5 @@
+{"app":{"arg":7024,"fn":171},"ie":7204}
+{"app":{"arg":7204,"fn":6503},"ie":7205}
+{"forallE":{"binderInfo":"default","body":7205,"name":74,"type":166},"ie":7206}
+{"forallE":{"binderInfo":"default","body":7206,"name":48,"type":166},"ie":7207}
+{"thm":{"all":[1456],"levelParams":[],"name":1456,"type":7207,"value":7203}}

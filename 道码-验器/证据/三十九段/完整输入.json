@@ -1,0 +1,67 @@
+{
+  "正文": "readable-solution.ndjson",
+  "bytes": 4485867644,
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "四方": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "移位资源用尽",
+    "line": 23906,
+    "checked": 756,
+    "fragment": "app-congruence-v39",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "香炉": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "移位资源用尽",
+    "line": 23906,
+    "checked": 756,
+    "fragment": "app-congruence-v39",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "前缀": {
+    "sha256": "c556a4b39f25d22992516d7b9fe52661dbcac6184d493aaf285890b5238b7974",
+    "回单": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 23793,
+      "checked": 756,
+      "fragment": "app-congruence-v39",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "最后登记": "Nat.gcd_zero_right",
+  "下一声明": "Nat.gcd_rec"
+}

@@ -1,0 +1,68 @@
+{
+  "congr39-convert": {
+    "sha256": "b362a33698812e4811f454586e96d0cc554335b5b7ef6567030321b2f7f0b62b",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 41,
+      "checked": 4,
+      "fragment": "app-congruence-v39"
+    }
+  },
+  "congr39-ignore": {
+    "sha256": "c1796b311c4dd0edb9fd6c964d4c8af56c65ce474a783fc8fe3b0b628a59e3ed",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 39,
+      "checked": 4,
+      "fragment": "app-congruence-v39"
+    }
+  },
+  "congr39-wrong-field": {
+    "sha256": "3b9382ba88e7308805de5352b17830525d2043d2e08134eaaef6ade7f03ae31c",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 38,
+      "checked": 3,
+      "fragment": "app-congruence-v39"
+    }
+  },
+  "congr39-two-differences": {
+    "sha256": "fff3c05da0be65a273c149afe48dcfe998c2803a4cb6971dfa3bce7057cc2314",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 42,
+      "checked": 4,
+      "fragment": "app-congruence-v39"
+    }
+  },
+  "congr39-different-heads": {
+    "sha256": "c90f23fccf7f854fbfdd777e68d2d1ca5433918526223cd777a9f8fdac3bb12f",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 40,
+      "checked": 4,
+      "fragment": "app-congruence-v39"
+    }
+  },
+  "congr39-different-heads-wrong": {
+    "sha256": "28a3639bebf2467814d1fcbb042c372774950b78bf5e5d03afb502d6216d485f",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 40,
+      "checked": 3,
+      "fragment": "app-congruence-v39"
+    }
+  }
+}

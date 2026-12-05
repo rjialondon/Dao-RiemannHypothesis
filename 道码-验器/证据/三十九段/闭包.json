@@ -1,0 +1,228 @@
+{
+  "真实题": {
+    "原题": {
+      "sha256": "b62adb2dab0bbad00478fb24e26b2dcfc0597bfa4be02a8c8053d759ed8c54df",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 8882,
+        "checked": 249,
+        "fragment": "app-congruence-v39",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 8882,
+        "checked": 249,
+        "fragment": "app-congruence-v39",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      }
+    },
+    "错证": {
+      "sha256": "6c18ff586c006c50530ebd1e968532dba390571a0d4b88db08bfb3904f7f9943",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 8882,
+        "checked": 248,
+        "fragment": "app-congruence-v39",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      }
+    },
+    "错型": {
+      "sha256": "a2495dadc66be119cb73439f41c337917f0c9dc336a29a2140a90df278088cab",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 8886,
+        "checked": 248,
+        "fragment": "app-congruence-v39",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 8886,
+        "checked": 248,
+        "fragment": "app-congruence-v39",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      }
+    },
+    "下一题": {
+      "sha256": "738a64ea9df0c91984f8d149e2ce7836431ed794831cf0476f55e8326452783f",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "移位资源用尽",
+        "line": 13362,
+        "checked": 333,
+        "fragment": "app-congruence-v39",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    "下一错": {
+      "sha256": "34e762b75212442b97d8b5145e58acffd8ff2e8e929bf616955eae9b79cf7d6a",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 13362,
+        "checked": 333,
+        "fragment": "app-congruence-v39",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "原核等型诊断": {
+    "两头": "Nat.modCore.go",
+    "同形实参": [
+      1,
+      2
+    ],
+    "不同表达式实参": [
+      3,
+      4,
+      5
+    ],
+    "定位比较对sha256": "e440d384e72fe158f597470067ffafa334e73c83ce51a81055fd40acdc911706",
+    "定位源码签": "c6c35620ebac49ed354043a6db1530adc6ca0af1c2a7afb8b39909ba259a567d"
+  },
+  "旧策略临时放宽": {
+    "生成节点": 8192,
+    "源码签": "975656ff086b2913b3b6248cfd68e4a8a8fac0dee4bf70a65dda37ab7ff0ea39",
+    "两档": [
+      {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 8882,
+        "checked": 248,
+        "fragment": "input-nodes-v38",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 8882,
+        "checked": 248,
+        "fragment": "input-nodes-v38",
+        "declaration_steps": 4194304,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      }
+    ]
+  },
+  "下一题临时步数": {
+    "入口签": "ca59ebc1c575355cfc8f499e37372d699274828488d24d0e32f232e075f80cd8",
+    "两档": {
+      "2097152": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 13362,
+        "checked": 333,
+        "fragment": "app-congruence-v39",
+        "declaration_steps": 2097152,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "4194304": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 13362,
+        "checked": 333,
+        "fragment": "app-congruence-v39",
+        "declaration_steps": 4194304,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}

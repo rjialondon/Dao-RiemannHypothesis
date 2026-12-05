@@ -112,3 +112,5 @@
 第三十七段的结构归约对照固定版 nanoda 的 `src/tc.rs`（`iota_try_eta_struct`）、`src/env.rs`（`can_be_struct`）和 con-leche 的 `ConLeche/Kernel/Core.lean`（`majorToCtor`）。七份字段题在本项目构造，真实定理复用第三十六段收存的导出闭包。[规则与试卷](道码-验器/说明/三十七段.md)
 
 第三十八段的 `Nat.modCore_eq`、`Nat.modCore_eq_mod` 依赖闭包取自同一冻结可读版导出，保留原记录顺序并重编引用编号。人工节点界题沿用本仓恒等证明的小样本。[闭包来源](证明正文/README.md) · [本段对拍](道码-验器/说明/三十八段.md)
+
+第三十九段的同一函数应用比较参照冻结 nanoda `src/tc.rs` 的 `try_eq_const_app`、`lazy_delta_step` 以及 con-leche `ConLeche/Kernel/Core.lean` 的 `lazyDeltaStep`。六道小题在本项目构造，真实错型保留原导出的证明项，另构等式右侧的自然数后继。[实测与范围](道码-验器/说明/三十九段.md) · [正文来源](证明正文/README.md)
