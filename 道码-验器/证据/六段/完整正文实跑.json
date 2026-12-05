@@ -1,0 +1,88 @@
+{
+  "checker_commit": "9f98438a15e71821b6473f51fed1712280ff2bd2",
+  "input_name": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "prefix": {
+    "lines": 60,
+    "bytes": 3182,
+    "sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84"
+  },
+  "sources": {
+    "源码/核验导出.dao": "372c9b47a0b730dbcada6f88d3cadad70492b41a3b21f73cde06830ee2771fdd",
+    "源码/表示/导出.dao": "2c067b013bd0486b06c4ec4e10aff6014e4f8386926cc802f17e171b2591436b",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "0042cd292f853d2ebd203a8c0ac8237586052e2ef9648248d91b445a3db6f82b"
+  },
+  "compiled_sha256": "b69f5c58ce3cf34e16b28dff8b41f29b46041b3f5d5a129d4238733922c834be",
+  "xianglu_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "measurement": "一次本机实跑。计时为各次子进程墙钟耗时，峰值为 macOS 子进程 ru_maxrss 字节。",
+  "runs": [
+    {
+      "input": "全文",
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 18.116,
+      "peak_rss_bytes": 13467123712,
+      "stdout_sha256": "ffcc7f8827b445d4c3079aaa94a779eb3e133a184524aba26113b27a2d2fe897",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "全文超262144字节限额；此检查在全文读取后",
+        "line": 0,
+        "checked": 0,
+        "fragment": "affine-level-const-env-v6"
+      }
+    },
+    {
+      "input": "全文",
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 3.312,
+      "peak_rss_bytes": 8973271040,
+      "stdout_sha256": "ffcc7f8827b445d4c3079aaa94a779eb3e133a184524aba26113b27a2d2fe897",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "全文超262144字节限额；此检查在全文读取后",
+        "line": 0,
+        "checked": 0,
+        "fragment": "affine-level-const-env-v6"
+      }
+    },
+    {
+      "input": "前缀",
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 1.554,
+      "peak_rss_bytes": 18989056,
+      "stdout_sha256": "c81cfdd06a1107876235b66995081944f28d1fc6b5cdb483f26a933344948180",
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "导出记录种类尚未支持",
+        "line": 60,
+        "checked": 0,
+        "fragment": "affine-level-const-env-v6"
+      }
+    },
+    {
+      "input": "前缀",
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.018,
+      "peak_rss_bytes": 4014080,
+      "stdout_sha256": "c81cfdd06a1107876235b66995081944f28d1fc6b5cdb483f26a933344948180",
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "导出记录种类尚未支持",
+        "line": 60,
+        "checked": 0,
+        "fragment": "affine-level-const-env-v6"
+      }
+    }
+  ]
+}
