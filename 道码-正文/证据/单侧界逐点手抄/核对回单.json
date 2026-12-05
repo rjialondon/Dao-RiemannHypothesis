@@ -1,0 +1,35 @@
+{
+  "原稿": "New/Reduction/OneSidedBound.lean:223–235",
+  "声明": [
+    {
+      "声明": "Daocode_OneSidedPointError",
+      "命题绑定数": 7,
+      "核对的推导调用": [
+        "New.primeRemainder_sub_primeRemainder_floor_le",
+        "New.natFloor_rpow_le_two_mul_rpow",
+        "Real.rpow_le_rpow_of_exponent_le",
+        "Real.rpow_neg_one"
+      ],
+      "实跑SHA256": "fde7b6f79dc98933fc84d54d5f8304bdbe76b2ee7f89f06ef06afd06e5490e71",
+      "送核与实跑逐项一致": true
+    },
+    {
+      "声明": "Daocode_OneSidedPointComplete",
+      "命题绑定数": 10,
+      "核对的推导调用": [
+        "New.primeRemainder_sub_primeRemainder_floor_le",
+        "New.natFloor_rpow_le_two_mul_rpow",
+        "Real.rpow_le_rpow_of_exponent_le",
+        "Real.rpow_neg_one",
+        "Real.rpow_add",
+        "Nat.cast_add",
+        "add_left_comm",
+        "mul_le_mul_of_nonneg_right"
+      ],
+      "实跑SHA256": "9cf8825ce3c21010ade1b3e27c056663d318ab49de4d03d656c21587425a657d",
+      "送核与实跑逐项一致": true
+    }
+  ],
+  "送核增量行数": 994,
+  "送核增量SHA256": "1888b2fbadfb490e30622b5665f142bfdfc956e846fb9b527278d81b85fa5c77"
+}
