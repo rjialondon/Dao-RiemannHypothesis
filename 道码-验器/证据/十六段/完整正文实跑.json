@@ -1,0 +1,50 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "sources": {
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/小核.dao": "7e8c444f6402ab30e69459f89ccbe50e423b1f1ab8fa8e2cddef502c357b2f7a",
+    "源码/核验/无字段递归器.dao": "252f422226708776ef5df0c187e9a9ab5b4a30c86ce30ddd0a9b1ac77b60bc16",
+    "源码/核验导出.dao": "b87a14c79875a1b95720b0d4109e35a49296bee842d45cc0e8ad7ffd127b85f9",
+    "源码/表示/导出.dao": "243604c44211758c8ee5135fbe75585c75e77075f03c3392a91711224102a98f",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "measurement": "双链各一次，喂入量含预读，实际核验进度取 report.line 与 checked。",
+  "runs": [
+    {
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 11.489,
+      "checker_peak_rss_bytes": 40173568,
+      "feeder_bytes_read": 249076,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 407,
+        "checked": 29,
+        "fragment": "direct-rec-v16"
+      },
+      "stdout_sha256": "e77cbac323d103a66302443a77badb028446f35b376de4833a686ef39aaac882"
+    },
+    {
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.159,
+      "checker_peak_rss_bytes": 17088512,
+      "feeder_bytes_read": 124851,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 407,
+        "checked": 29,
+        "fragment": "direct-rec-v16"
+      },
+      "stdout_sha256": "e77cbac323d103a66302443a77badb028446f35b376de4833a686ef39aaac882"
+    }
+  ]
+}

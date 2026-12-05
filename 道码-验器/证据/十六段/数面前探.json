@@ -1,0 +1,325 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": false,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "nanoda_changed_setting": "nat_extension",
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "dao_engine_sha256": "1d1c624b80de338e8cbc9a29de84cedf2b246da3f75e60ebf50a83df2e546322",
+  "cases": [
+    {
+      "case": "prefix-407",
+      "fixture": "试卷/十六段/导出/rec-prefix-407.jsonl",
+      "sha256": "dcb98ec06d805b8fb4a0e7fdb3398b9dd806c46ff65d8ede23b64d2a086e1302",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":297,\\\"natVal\\\":\\\"0\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 0,
+        "stdout": "Checked 29 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 16 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 21 records, busy 0.000s (93.2%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":407,\"checked\":27,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "prefix-420",
+      "fixture": "试卷/十六段/数面前探/prefix-420.jsonl",
+      "sha256": "66dce883ee5747a4ea3bd1db41ad2a4873d551687e1ea019f11411e55b868b3e",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":297,\\\"natVal\\\":\\\"0\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 0,
+        "stdout": "Checked 30 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 17 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 22 records, busy 0.001s (94.7%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":407,\"checked\":27,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "zero",
+      "fixture": "试卷/十六段/数面前探/zero.jsonl",
+      "sha256": "b3dee654586611c57b1486af929aaffc2bfe8cbf45e411c875c35cc75efd0382",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":37,\\\"natVal\\\":\\\"0\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":53,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "one",
+      "fixture": "试卷/十六段/数面前探/one.jsonl",
+      "sha256": "d657ab8963ae78d2a68d0ed09f3a925b761438afee078aaf47e21ea1bc11c896",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":37,\\\"natVal\\\":\\\"1\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.4%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":53,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "wide",
+      "fixture": "试卷/十六段/数面前探/wide.jsonl",
+      "sha256": "0e0552e17e8880949a07548489f479f8045028fe83998718b5226512f58e8737",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":37,\\\"natVal\\\":\\\"9007199254740993\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.1%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":53,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "wrong-type",
+      "fixture": "试卷/十六段/数面前探/wrong-type.jsonl",
+      "sha256": "a7b8f536754117f06de08fd75873babcd612f02b7ce6bd1f962a2b69f5366eac",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":37,\\\"natVal\\\":\\\"0\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219455755) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\ncon-leche: invalid: type mismatch in definition number [at def number, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":53,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "without-family",
+      "fixture": "试卷/十六段/数面前探/without-family.jsonl",
+      "sha256": "fecd90692c6c2955097b1a59a590a82983f923dd06c7f4ea7387cec5ce9631ee",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":5,\\\"natVal\\\":\\\"0\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219455775) panicked at src/tc.rs:238:17:\ninfer_const: declaration number depends on Nat which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":8,\"checked\":0,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "leading-zero",
+      "fixture": "试卷/十六段/数面前探/leading-zero.jsonl",
+      "sha256": "6f8e31898f68e591e84055be114eee8cf42b1c8b6f1d8242d8fc248fedc4c770",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":37,\\\"natVal\\\":\\\"01\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.2%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":53,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "one-as-succ",
+      "fixture": "试卷/十六段/数面前探/one-as-succ.jsonl",
+      "sha256": "ff82a91889f08313e3065973ee97c1a6193d0ccd4032f2714701060fef02b5d3",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":37,\\\"natVal\\\":\\\"1\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":53,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "two-not-one",
+      "fixture": "试卷/十六段/数面前探/two-not-one.jsonl",
+      "sha256": "ecb26534312d34923a32d62b45130ffcd716fd8084962914d694525d005ea642",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":37,\\\"natVal\\\":\\\"1\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219455839) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\ncon-leche: invalid: type mismatch in definition transport [at def transport, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":53,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "wide-equal",
+      "fixture": "试卷/十六段/数面前探/wide-equal.jsonl",
+      "sha256": "dd7a83ddadb63f01d5a271a4868f172e70d70ee48d4cd61b4d4afbcc3bae3ef8",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":37,\\\"natVal\\\":\\\"9007199254740993\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.0%)\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":53,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "case": "wide-adjacent",
+      "fixture": "试卷/十六段/数面前探/wide-adjacent.jsonl",
+      "sha256": "1c29f0b3b19c60243be1ce8d8ba015d3d6695f96b873cb391b358d23767117a9",
+      "nanoda_without_nat": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: Nat lit extension disallowed by checker execution config, but export file contains a nat literal \"{\\\"ie\\\":37,\\\"natVal\\\":\\\"9007199254740993\\\"}\\n\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "nanoda_with_nat": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219455870) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.5%)\ncon-leche: invalid: type mismatch in definition transport [at def transport, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "exit": 0,
+        "stdout": "{\"status\":\"unsupported\",\"code\":2,\"reason\":\"表达式种类尚未支持\",\"line\":53,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": false,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "fixture": "试卷/十六段/自然数加法/0+0=0.jsonl",
+      "sha256": "50ab511a05d0b51601bd5a139c21b38194e7246a4a36af441bf101e34fafc159",
+      "a": 0,
+      "b": 0,
+      "claimed_sum": 0,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\n"
+      },
+      "sifang": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":71,\"checked\":5,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      },
+      "xianglu": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":71,\"checked\":5,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "fixture": "试卷/十六段/自然数加法/2+0=2.jsonl",
+      "sha256": "55214d646fc41b9bcb0379d2ea3b63143b832559deec4d156dc29f44671bce77",
+      "a": 2,
+      "b": 0,
+      "claimed_sum": 2,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.2%)\n"
+      },
+      "sifang": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":73,\"checked\":5,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      },
+      "xianglu": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":73,\"checked\":5,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "fixture": "试卷/十六段/自然数加法/0+3=3.jsonl",
+      "sha256": "537b1195b99a078547a29c66ef09ccd502758e6b9c6c85344537b591bbc02b9b",
+      "a": 0,
+      "b": 3,
+      "claimed_sum": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+      },
+      "sifang": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":74,\"checked\":5,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      },
+      "xianglu": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":74,\"checked\":5,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "fixture": "试卷/十六段/自然数加法/2+3=5.jsonl",
+      "sha256": "482270b01a2bc1a86d15f231dbce0757f11953af401b110de4ea6439d36d6d51",
+      "a": 2,
+      "b": 3,
+      "claimed_sum": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.9%)\n"
+      },
+      "sifang": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":76,\"checked\":5,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      },
+      "xianglu": {
+        "exit": 0,
+        "stdout": "{\"status\":\"accepted\",\"code\":0,\"reason\":\"支持范围内声明均通过\",\"line\":76,\"checked\":5,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "fixture": "试卷/十六段/自然数加法/2+3=4.jsonl",
+      "sha256": "84258b1dae5d89cf4afc093b688e1d787c2dc485784ccaf38bd605cb45449a04",
+      "a": 2,
+      "b": 3,
+      "claimed_sum": 4,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219465599) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.1%)\ncon-leche: invalid: type mismatch in definition additionTransport [at def additionTransport, fold position 11] (--verified) t=0.0s\n"
+      },
+      "sifang": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":75,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      },
+      "xianglu": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":75,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "fixture": "试卷/十六段/自然数加法/2+3=6.jsonl",
+      "sha256": "600ed3d74231719b0ed5b16e31b575795913f0fb4295dd0e0da14adaedf3f636",
+      "a": 2,
+      "b": 3,
+      "claimed_sum": 6,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219465681) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.7%)\ncon-leche: invalid: type mismatch in definition additionTransport [at def additionTransport, fold position 11] (--verified) t=0.0s\n"
+      },
+      "sifang": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":77,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      },
+      "xianglu": {
+        "exit": 0,
+        "stdout": "{\"status\":\"invalid\",\"code\":1,\"reason\":\"证明的推得型不等于声明型\",\"line\":77,\"checked\":4,\"fragment\":\"direct-rec-v16\"}\n",
+        "stderr": ""
+      }
+    }
+  ]
+}

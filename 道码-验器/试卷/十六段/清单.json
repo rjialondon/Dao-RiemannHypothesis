@@ -1,0 +1,204 @@
+{
+  "extends": "试卷/十五段/清单.json",
+  "cases": [
+    {
+      "name": "nat-first",
+      "fixture": "试卷/八段/导出/nat-first.jsonl",
+      "sha256": "f30c6b6b2c62d9c2b3298a029ab313e08c7aa5d072b2f6aad88c7aed6bb30c8c",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 51,
+      "purpose": "冻结上游用例的 Nat 四成员"
+    },
+    {
+      "name": "readable-prefix-337",
+      "fixture": "试卷/十五段/导出/readable-prefix-337.jsonl",
+      "sha256": "7919a8037fd2d7c9fa6f8062783a7fd30bd9962a7520252ff30270d02e489cab",
+      "expected": "accepted",
+      "checked": 24,
+      "line": 337,
+      "purpose": "完整正文 Nat 四成员经通用递归规则核准"
+    },
+    {
+      "name": "rec-prefix-379",
+      "fixture": "试卷/十六段/导出/rec-prefix-379.jsonl",
+      "sha256": "fb56685c196b96d1d72e61ec56931cd8c5f011c89f835bda5e18d597f68104f1",
+      "expected": "accepted",
+      "checked": 27,
+      "line": 379,
+      "purpose": "完整正文逐字节前缀"
+    },
+    {
+      "name": "rec-prefix-395",
+      "fixture": "试卷/十六段/导出/rec-prefix-395.jsonl",
+      "sha256": "9e2b20401a5cd659dd386997a931e2b480578a72f225a4f5869698188232a5bc",
+      "expected": "accepted",
+      "checked": 29,
+      "line": 395,
+      "purpose": "完整正文逐字节前缀"
+    },
+    {
+      "name": "rec-prefix-407",
+      "fixture": "试卷/十六段/导出/rec-prefix-407.jsonl",
+      "sha256": "dcb98ec06d805b8fb4a0e7fdb3398b9dd806c46ff65d8ede23b64d2a086e1302",
+      "expected": "unsupported",
+      "checked": 27,
+      "line": 407,
+      "purpose": "完整正文逐字节前缀",
+      "stream_checked": 29
+    },
+    {
+      "name": "rec-minor-ih",
+      "fixture": "试卷/十六段/导出/rec-minor-ih.jsonl",
+      "sha256": "72684da74f7de201b46894f891256d70981b8e61062f819d0aae2aed38a0d61c",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 51,
+      "purpose": "更改次前提的归纳假设或计算分支，观察两原器各自回单"
+    },
+    {
+      "name": "rec-step-no-call",
+      "fixture": "试卷/十六段/导出/rec-step-no-call.jsonl",
+      "sha256": "51404f8abfbbd1a7fd37a28c8ab3f5c58b0888815eb9dfcf20d1b34e20a421a5",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 51,
+      "purpose": "更改次前提的归纳假设或计算分支，观察两原器各自回单"
+    },
+    {
+      "name": "rec-step-wrong-minor",
+      "fixture": "试卷/十六段/导出/rec-step-wrong-minor.jsonl",
+      "sha256": "93edb2b2fda0821bf88b588241041a337afec732a6c606de7b445fbb295813ad",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 51,
+      "purpose": "更改次前提的归纳假设或计算分支，观察两原器各自回单"
+    },
+    {
+      "name": "rec-step-wrong-major",
+      "fixture": "试卷/十六段/导出/rec-step-wrong-major.jsonl",
+      "sha256": "7bf6623021602e13037924d35db444bdf838b4d2fedcf14dd70d7a4f55bc37a6",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 51,
+      "purpose": "更改次前提的归纳假设或计算分支，观察两原器各自回单"
+    },
+    {
+      "name": "rec-base-wrong-minor",
+      "fixture": "试卷/十六段/导出/rec-base-wrong-minor.jsonl",
+      "sha256": "73aadd38c5eef10f22cd3faea2ae07823b0e4565abe4fe227c230e0bcba96b4e",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 51,
+      "purpose": "更改次前提的归纳假设或计算分支，观察两原器各自回单"
+    },
+    {
+      "name": "rec-flag-off",
+      "fixture": "试卷/十六段/导出/rec-flag-off.jsonl",
+      "sha256": "11eea909548f14bc2b268f12bb5db8d11c4961255f1ef3a9fdd04d78023605d6",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 51,
+      "purpose": "只改递归标志、构造字段数或分支字段数"
+    },
+    {
+      "name": "rec-claims-extra-field",
+      "fixture": "试卷/十六段/导出/rec-claims-extra-field.jsonl",
+      "sha256": "2d2bcdd10f05a23d051ab82b4a67edcfdd91dcee8e43a00fa608b9c483cf1aa3",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 51,
+      "purpose": "只改递归标志、构造字段数或分支字段数"
+    },
+    {
+      "name": "rec-wrong-rhs-count",
+      "fixture": "试卷/十六段/导出/rec-wrong-rhs-count.jsonl",
+      "sha256": "c715691dd65b3b254becbb1dab7f5185072f0e841e4071b52eac76f9218087cd",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 51,
+      "purpose": "只改递归标志、构造字段数或分支字段数"
+    },
+    {
+      "name": "tree-left",
+      "fixture": "试卷/十六段/导出/tree-left.jsonl",
+      "sha256": "55abcfe5bfd7ebc189ed4ab31c823318c91b18def52ff4e2466bc5cf480fde79",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 116,
+      "purpose": "共享参数、两个递归子项之间有普通字段；嵌套两层，分别取左、右、标签或调换归纳结果"
+    },
+    {
+      "name": "tree-wrong-right",
+      "fixture": "试卷/十六段/导出/tree-wrong-right.jsonl",
+      "sha256": "2d11e359807394ff7bd74f85faa62b0b03fd079c605819ad0904a8094e482c4e",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 115,
+      "purpose": "共享参数、两个递归子项之间有普通字段；嵌套两层，分别取左、右、标签或调换归纳结果"
+    },
+    {
+      "name": "tree-wrong-tag",
+      "fixture": "试卷/十六段/导出/tree-wrong-tag.jsonl",
+      "sha256": "89d66d22e2c291bd1019a36d6b72368e5f61f8a521544732c0a20ec224eedcf9",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 116,
+      "purpose": "共享参数、两个递归子项之间有普通字段；嵌套两层，分别取左、右、标签或调换归纳结果"
+    },
+    {
+      "name": "tree-right-only",
+      "fixture": "试卷/十六段/导出/tree-right-only.jsonl",
+      "sha256": "25a8577186ff1a232d2bd4c25f489916981b0afc0ba5fc85cadfe874e2410a8e",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 113,
+      "purpose": "共享参数、两个递归子项之间有普通字段；嵌套两层，分别取左、右、标签或调换归纳结果"
+    },
+    {
+      "name": "tree-tag-only",
+      "fixture": "试卷/十六段/导出/tree-tag-only.jsonl",
+      "sha256": "0c8bb7f105cb9e2bd7a5e9ef0d4f0395edc1e8932a2eee63affcff321dc06f55",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 112,
+      "purpose": "共享参数、两个递归子项之间有普通字段；嵌套两层，分别取左、右、标签或调换归纳结果"
+    },
+    {
+      "name": "tree-rhs-reversed",
+      "fixture": "试卷/十六段/导出/tree-rhs-reversed.jsonl",
+      "sha256": "5b4d111a5d795b1ff2fe447cdc97ffa6df8e11680b96032936ed3fd30caffa60",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 85,
+      "purpose": "共享参数、两个递归子项之间有普通字段；嵌套两层，分别取左、右、标签或调换归纳结果"
+    },
+    {
+      "name": "rec-table-384",
+      "fixture": "试卷/十六段/导出/rec-table-384.jsonl",
+      "sha256": "b331c51c7466b0488980dfdf23ad0da4b9ab481bc8a532bd2ea28d5b89925b8e",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 399,
+      "purpose": "表达式表限额两侧"
+    },
+    {
+      "name": "rec-table-385",
+      "fixture": "试卷/十六段/导出/rec-table-385.jsonl",
+      "sha256": "5d8dc11270895fd60d6ffa88648a30906532310c0aca54e9ac72c09cee7504eb",
+      "expected": "incomplete",
+      "checked": 4,
+      "line": 400,
+      "purpose": "表达式表限额两侧"
+    },
+    {
+      "name": "expression-count-limit",
+      "fixture": "试卷/首段/边界/expression-count-limit.jsonl",
+      "sha256": "307c1fcf0eb337330a16565e28f33189fd6c0dad71fc1db656de01bf65042f3d",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 261,
+      "purpose": "原表界题现在能读完全部表达式，文件缺少声明"
+    }
+  ]
+}
