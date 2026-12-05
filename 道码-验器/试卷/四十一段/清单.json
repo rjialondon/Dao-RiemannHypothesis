@@ -1,0 +1,98 @@
+{
+  "extends": "试卷/三十九段/清单.json",
+  "cases": [
+    {
+      "name": "names41-high",
+      "fixture": "试卷/四十一段/high.jsonl",
+      "sha256": "6af12c7c85bef044b3fe9ed4717906e492e82a8d7b09acab49bf089c0922f0de",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 15,
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "names41-max",
+      "fixture": "试卷/四十一段/max.jsonl",
+      "sha256": "0ea15e38e3cad49f16f932f58ecf493501d61472baf3e72a5af4c9431fdd1680",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 15,
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "names41-wrong",
+      "fixture": "试卷/四十一段/wrong.jsonl",
+      "sha256": "076a2d89f6d484e42d4a4231675f11dc28ea5b4c97661264cbf8d719bf499407",
+      "expected": "invalid",
+      "checked": 1,
+      "line": 15,
+      "reason": "证明的推得型不等于声明型"
+    },
+    {
+      "name": "names41-missing",
+      "fixture": "试卷/四十一段/missing.jsonl",
+      "sha256": "8c1513eb82a074e0990c62ce13af1bb2985057b4dde7b02f0bb2a67c4d052016",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 15,
+      "reason": "声明名引用未定义",
+      "stream_checked": 1
+    },
+    {
+      "name": "names41-forward",
+      "fixture": "试卷/四十一段/forward.jsonl",
+      "sha256": "7a023972ecb1111e12b50189dc391bc93d4d1355463902b56890620c7771a06e",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 3,
+      "reason": "名称前缀未定义"
+    },
+    {
+      "name": "names41-cycle",
+      "fixture": "试卷/四十一段/cycle.jsonl",
+      "sha256": "e56172e188de5b23d5870ca694ad912273df62e386e30eb4bd9d77711577484b",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 3,
+      "reason": "名称前缀未定义"
+    },
+    {
+      "name": "names41-duplicate",
+      "fixture": "试卷/四十一段/duplicate.jsonl",
+      "sha256": "84c2934ed6337085cba5cfbe7fd50d191885322a2cd34a45bda830b4eecdce3b",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 13,
+      "reason": "名称号重复或改写根名",
+      "stream_checked": 1
+    },
+    {
+      "name": "names41-over",
+      "fixture": "试卷/四十一段/over.jsonl",
+      "sha256": "ece88036533f9c581572f526e17f387910ed6ecac6a665c293ad9e63120ecf38",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 2,
+      "reason": "名称编号超本机32位无符号范围"
+    },
+    {
+      "name": "names41-reference-over",
+      "fixture": "试卷/四十一段/reference-over.jsonl",
+      "sha256": "c7f939636b112fcb26895700b833ee3e40bd9f0533b75e9021240eaff5982542",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 15,
+      "reason": "名称编号超本机32位无符号范围",
+      "stream_checked": 1
+    },
+    {
+      "name": "names41-all-mismatch",
+      "fixture": "试卷/四十一段/all-mismatch.jsonl",
+      "sha256": "4e02c805ce19df553a985fb52ccd407e679629932998d94f2e8b0dda7afcc987",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 12,
+      "reason": "声明all单成员与本名不合"
+    }
+  ]
+}

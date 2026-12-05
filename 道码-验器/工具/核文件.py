@@ -35,7 +35,7 @@ def main():
     parser.add_argument('--声明步数', type=int, choices=(65536, 131072, 262144, 524288, 1048576),
                         help='每项声明的步数预算；省略时保留固定默认回单')
     parser.add_argument('--输入节点', type=int, choices=(4096, 8192, 16384), help='一项声明及证明允许的展开节点数')
-    parser.add_argument('--行限', type=int, choices=(16384, 32768), help='逐行最多接收多少条记录')
+    parser.add_argument('--行限', type=int, choices=(16384, 32768, 65536), help='逐行最多接收多少条记录')
     parser.add_argument('--公理许可', choices=('propext', 'Quot.sound', 'propext,Quot.sound'), help='显式许可此公理；缺省保持空许可')
     args = parser.parse_args()
     if args.compiled:

@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -226,6 +226,17 @@ def main():
                                    '--公理许可', 'propext,Quot.sound', path], capture_output=True, timeout=180)
             check(case, raw, proc, expected)
             rows[-1]['passed'] &= json.loads(proc.stdout).get('used_axioms') == ['propext', 'Quot.sound']
+    # 连续编号与两外家原器共用。填充名字之后，原证明会同时引用高位声明名与绑定名。
+    padding = b''.join(json.dumps({'in': i, 'str': {'pre': 0, 'str': f'z{i}'}}, separators=(',', ':')).encode() + b'\n'
+                       for i in range(1, 4097))
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / '名表'
+        for case, status, checked in [('high', 'accepted', 2), ('wrong', 'invalid', 1)]:
+            meta, body = (ROOT / f'试卷/四十一段/{case}.jsonl').read_bytes().split(b'\n', 1)
+            raw = meta + b'\n' + padding + body
+            path.write_bytes(raw)
+            proc = subprocess.run([*launch, path], capture_output=True, timeout=90)
+            check('names41-dense-' + case, raw, proc, (status, 4111, checked))
     frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())
     for name, data, status, line, checked in [
         ('source-interrupted', frames, 'execution-error', end+1, 1),

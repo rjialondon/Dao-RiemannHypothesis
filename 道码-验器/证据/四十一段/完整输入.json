@@ -1,0 +1,120 @@
+{
+  "正文": "readable-solution.ndjson",
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "bytes": 4485867644,
+  "四方": {
+    "status": "policy-rejected",
+    "code": 5,
+    "reason": "本次公理许可仅含 propext、Quot.sound",
+    "line": 45311,
+    "checked": 1331,
+    "fragment": "name-keys-v41",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "香炉": {
+    "status": "policy-rejected",
+    "code": 5,
+    "reason": "本次公理许可仅含 propext、Quot.sound",
+    "line": 45311,
+    "checked": 1331,
+    "fragment": "name-keys-v41",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "四方原行限": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "逐行输入超过32768条记录",
+    "line": 32769,
+    "checked": 973,
+    "fragment": "name-keys-v41",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "前缀": {
+    "sha256": "e5dc36e0650c369029f9809056c14285d3bb624c612b762b70ef88bede8e7ab3",
+    "回单": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 45310,
+      "checked": 1331,
+      "fragment": "name-keys-v41",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "独立选择公理": {
+    "sha256": "ad15c020aa8069fa84157b40b39e6e5aab5af78a221da088c2c422a1df050d52",
+    "回单": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "本次公理许可仅含 propext、Quot.sound",
+      "line": 51,
+      "checked": 3,
+      "fragment": "name-keys-v41",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  },
+  "最后声明组": [
+    45306,
+    "inductive",
+    "Nonempty"
+  ],
+  "首个未收记录": {
+    "axiom": {
+      "isUnsafe": false,
+      "levelParams": [
+        11
+      ],
+      "name": 5098,
+      "type": 39115
+    }
+  },
+  "随后声明": [
+    45311,
+    "axiom",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,15 @@
+{"meta":{"exporter":{"name":"manual-proof-fixture","version":"1.0.0"},"format":{"version":"3.1.0"},"lean":{"version":"not-generated-by-Lean","githash":"not-applicable"}}}
+{"in":4097,"str":{"pre":0,"str":"identity"}}
+{"in":4098,"str":{"pre":4097,"str":"p"}}
+{"in":4099,"str":{"pre":0,"str":"h"}}
+{"ie":0,"sort":0}
+{"ie":1,"bvar":0}
+{"ie":2,"bvar":1}
+{"ie":3,"forallE":{"binderInfo":"default","body":2,"name":4099,"type":1}}
+{"ie":4,"forallE":{"binderInfo":"default","body":3,"name":4098,"type":0}}
+{"ie":5,"lam":{"binderInfo":"default","body":1,"name":4099,"type":1}}
+{"ie":6,"lam":{"binderInfo":"default","body":5,"name":4098,"type":0}}
+{"thm":{"name":4097,"levelParams":[],"type":4,"value":6,"all":[4097]}}
+{"in":4100,"str":{"pre":4097,"str":"again"}}
+{"ie":7,"const":{"name":4097,"us":[]}}
+{"thm":{"name":4100,"levelParams":[],"type":4,"value":7}}
