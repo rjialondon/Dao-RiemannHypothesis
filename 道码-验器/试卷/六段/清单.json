@@ -1,0 +1,182 @@
+{
+  "extends": "试卷/五段/清单.json",
+  "cases": [
+    {
+      "name": "param-symbolic-instance",
+      "fixture": "试卷/五段/导出/param-symbolic-instance.jsonl",
+      "sha256": "13ceb9fd0e5565d0f20b24bef82f1bb92261b8490e61ce01734682d0af380f62",
+      "expected": "accepted",
+      "checked": 2,
+      "purpose": "使用符号实参"
+    },
+    {
+      "name": "param-symbolic-sort",
+      "fixture": "试卷/五段/导出/param-symbolic-sort.jsonl",
+      "sha256": "05b8a4c275c204f7081856dd945c068650ecc9db557afb3b8423371e0bca453b",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "错误符号类型"
+    },
+    {
+      "name": "param-symbolic-succ",
+      "fixture": "试卷/五段/导出/param-symbolic-succ.jsonl",
+      "sha256": "38cc596396257f7cd4ec38a6984bcf19d653a578d394dde01a1c660662c65094",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "多态宇宙定义"
+    },
+    {
+      "name": "readable-first-Eq",
+      "fixture": "试卷/五段/导出/readable-first-Eq.jsonl",
+      "sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 60,
+      "purpose": "首组原文的归纳声明尚未支持"
+    },
+    {
+      "name": "sort-self",
+      "fixture": "试卷/六段/导出/sort-self.jsonl",
+      "sha256": "a5d38661a9149e1780eaa3d7b66d0decb4ea06ad5c537737dae900ec28c0a48d",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "仅将 Sort (succ u) 改为 Sort u"
+    },
+    {
+      "name": "free-sort",
+      "fixture": "试卷/六段/导出/free-sort.jsonl",
+      "sha256": "c7c0d885d8a7125da3583a9c325f02dde6f178c8adcff4fce3610ca2d7192c20",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "登记 u 不能代替声明绑定 u"
+    },
+    {
+      "name": "different-affine",
+      "fixture": "试卷/六段/导出/different-affine.jsonl",
+      "sha256": "9b36a5d03dc8035ed6169e38907c9360695d93f516cb2e90633acd2969253bd9",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "u+1 与 v+1 不恒等"
+    },
+    {
+      "name": "inst-two-concrete",
+      "fixture": "试卷/六段/导出/inst-two-concrete.jsonl",
+      "sha256": "f7ff50ccf72078206354c92a2f26a6d2ac4299ed8483576b301d5b825991266f",
+      "expected": "accepted",
+      "checked": 3,
+      "purpose": "同一多态定义分别取 0 和 1，得到不同类型"
+    },
+    {
+      "name": "inst-wrong-concrete",
+      "fixture": "试卷/六段/导出/inst-wrong-concrete.jsonl",
+      "sha256": "a3b91af4c7b0d314094d02a44ecf0ad2eac8fcdeef216f1289c3bb8cb17b069b",
+      "expected": "invalid",
+      "checked": 1,
+      "purpose": "取1不能得到取0的类型"
+    },
+    {
+      "name": "inst-delta-nested",
+      "fixture": "试卷/六段/导出/inst-delta-nested.jsonl",
+      "sha256": "827068314ed187fe48c1e9b626ef6a35cd69401b0e6fc2793bc0850baef2189b",
+      "expected": "accepted",
+      "checked": 3,
+      "purpose": "归约外层别名体内的常量实参，最终得到 Sort 1"
+    },
+    {
+      "name": "inst-delta-wrong",
+      "fixture": "试卷/六段/导出/inst-delta-wrong.jsonl",
+      "sha256": "3da29b7ae281b46963dedd54e66663384a8572c5ce88c5fe524b2d66eec9d3c5",
+      "expected": "invalid",
+      "checked": 2,
+      "purpose": "同一别名改用第0层，原见证随即失效"
+    },
+    {
+      "name": "free-const-level",
+      "fixture": "试卷/六段/导出/free-const-level.jsonl",
+      "sha256": "6e18438600bcbddf003345e350b69645212bcb84d5e1892f03b8a349ec1200aa",
+      "expected": "invalid",
+      "checked": 2,
+      "purpose": "旧声明所绑的 u 不得流入下一声明"
+    },
+    {
+      "name": "simultaneous-swap",
+      "fixture": "试卷/六段/导出/simultaneous-swap.jsonl",
+      "sha256": "146db9e0d2ec9510214eaa2cfeebdcd4dbb0479fec18018cac20bd040655e011",
+      "expected": "accepted",
+      "checked": 2,
+      "purpose": "同时以 v,u 替换 u,v"
+    },
+    {
+      "name": "simultaneous-swap-wrong",
+      "fixture": "试卷/六段/导出/simultaneous-swap-wrong.jsonl",
+      "sha256": "01b081109217daae42c640e41050a50df7a36ccd82299cf84d69f1e79d2e9c24",
+      "expected": "invalid",
+      "checked": 1,
+      "purpose": "串行替换会误收的反例"
+    },
+    {
+      "name": "free-actual-only",
+      "fixture": "试卷/六段/导出/free-actual-only.jsonl",
+      "sha256": "63d8a2a696d33dc87f8c7f811871c050d6b7e3f06e1db78d1730da04b6ba67e5",
+      "expected": "invalid",
+      "checked": 1,
+      "purpose": "未绑定 u 只出现在常量实参"
+    },
+    {
+      "name": "max-symbolic-open",
+      "fixture": "试卷/六段/导出/max-symbolic-open.jsonl",
+      "sha256": "520380d9ae7108b1d5a7bac057c96a6c237250ac97dc3f2ca8a5c20d945aa417",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "两个符号的显式 max 保留边界"
+    },
+    {
+      "name": "pi-mixed-levels",
+      "fixture": "试卷/六段/导出/pi-mixed-levels.jsonl",
+      "sha256": "fcc1abf0a93c8184f4771d90b6947bf9a97a314670346ac0ef194a816f9bef69",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "Π 推导需两个不同参数时报告未支持"
+    },
+    {
+      "name": "pi-prop-symbolic-domain",
+      "fixture": "试卷/六段/导出/pi-prop-symbolic-domain.jsonl",
+      "sha256": "8cfb9b3fdd9b8a922236a1f1c71d05df34b14160da5e53a4124a380c7014b7d7",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "Π 的体住在 Prop，符号域仍按 imax 右零核验"
+    },
+    {
+      "name": "symbolic-offset-limit",
+      "fixture": "试卷/六段/导出/symbolic-offset-limit.jsonl",
+      "sha256": "33e0e160195e01df737626b133fcba5684fec4b9504f60ed17c008d373e4a40f",
+      "expected": "incomplete",
+      "checked": 0,
+      "purpose": "显式 u+33 超出输入资源界"
+    },
+    {
+      "name": "unused-let-bound",
+      "fixture": "试卷/六段/导出/unused-let-bound.jsonl",
+      "sha256": "425bfd3c9ef19dcfc1a67f44cafd41d6d9de96c4285ca91344cc4160082fd167",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "未使用的 let 值与类型仍要检查层参数作用域"
+    },
+    {
+      "name": "unused-let-unbound",
+      "fixture": "试卷/六段/导出/unused-let-unbound.jsonl",
+      "sha256": "806e11b92ae0b937341a8095d067de0fb33674478a4c7a85c48f3d01bf5c689f",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "未使用的 let 值与类型仍要检查层参数作用域"
+    },
+    {
+      "name": "imax-symbolic-open",
+      "fixture": "试卷/六段/导出/imax-symbolic-open.jsonl",
+      "sha256": "ffef9586bbb18d0cb05970884826d0ec11263ede086c38c23034792fbbc93c78",
+      "expected": "unsupported",
+      "checked": 0,
+      "purpose": "两个符号的显式 imax 保留边界"
+    }
+  ]
+}
