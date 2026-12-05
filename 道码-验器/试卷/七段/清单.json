@@ -1,0 +1,50 @@
+{
+  "extends": "试卷/六段/清单.json",
+  "cases": [
+    {
+      "name": "family-binder-count",
+      "fixture": "试卷/七段/导出/family-binder-count.jsonl",
+      "sha256": "919c250aa2876a446ff9016559ab943c166f5bd5ca849e79e4d1f9a0ade60a0b",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 60,
+      "purpose": "family-binder-count"
+    },
+    {
+      "name": "family-non-sort",
+      "fixture": "试卷/七段/导出/family-non-sort.jsonl",
+      "sha256": "7f0d17da34ccc64ebff8f82ece77a14475f363bfd2f0c1b858a9e86be8e86ae5",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 60,
+      "purpose": "family-non-sort"
+    },
+    {
+      "name": "family-free-param",
+      "fixture": "试卷/七段/导出/family-free-param.jsonl",
+      "sha256": "a1a6132e5161f508133d7b82706a18656f976eddecea6169c7d32929b6f0c504",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 60,
+      "purpose": "family-free-param"
+    },
+    {
+      "name": "family-unknown-type",
+      "fixture": "试卷/七段/导出/family-unknown-type.jsonl",
+      "sha256": "827db7f3d33e73334a1f0675716fd5e1db138d5f7cd490a0c8d5ecb8de7bf196",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 60,
+      "purpose": "family-unknown-type"
+    },
+    {
+      "name": "family-wrong-domain",
+      "fixture": "试卷/七段/导出/family-wrong-domain.jsonl",
+      "sha256": "6bd2fdb62ed307b46ecf4feb844d482db8262d31f707b9e454b47e80ed86d4d0",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 60,
+      "purpose": "family-wrong-domain"
+    }
+  ]
+}

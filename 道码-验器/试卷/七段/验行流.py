@@ -1,0 +1,72 @@
+"""覆盖文件传输、即时核验、截断和真实的归纳族头。只编排输入与预期。"""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--compiled', type=Path)
+    args = parser.parse_args()
+    launch = [sys.executable, ROOT / '工具/核文件.py']
+    if args.compiled:
+        engine = [args.compiled.resolve(strict=True)]
+        launch.extend(['--compiled', *engine])
+    else:
+        exe = subprocess.check_output(['sh', ROOT / '香炉成品/取用.sh'], text=True).strip()
+        engine = [exe, ROOT / '源码/核验导出.dao']
+    good = (ROOT.parent / '验器-原/baseline/fixtures/identity-good.jsonl').read_bytes()
+    eq = (ROOT / '试卷/五段/导出/readable-first-Eq.jsonl').read_bytes()
+    head, rest = good.split(b'\n', 1)
+    end = good.count(b'\n')
+    future = good + b'{"future":{}}\n'
+    padded = b'\n'.join(row.ljust(24000) for row in good.splitlines()) + b'\n'
+    tests = [
+        ('good', good, 'accepted', end, 1),
+        ('large-good', padded, 'accepted', end, 1),
+        ('last-no-lf', good.rstrip(b'\n'), 'accepted', end, 1),
+        ('crlf', good.replace(b'\n', b'\r\n'), 'accepted', end, 1),
+        ('blank-after-good', good + b'\n', 'input-error', end+1, 1),
+        ('literal-end-after-good', good + b'END\n', 'input-error', end+1, 1),
+        ('pending-rule-after-good', future, 'unsupported', end+1, 1),
+        ('ref-to-earlier', (ROOT/'试卷/六段/导出/inst-delta-nested.jsonl').read_bytes(), 'accepted', 23, 3),
+        ('limit-exact', head.ljust(65536) + b'\n' + rest, 'accepted', end, 1),
+        ('limit-over', head.ljust(65537) + b'\n', 'incomplete', 1, 0),
+        ('nul', good + b'{}\x00\n', 'input-error', end+1, 1),
+        ('bad-utf8', b'{"x":"\xff"}\n', 'input-error', 1, 0),
+        ('empty', b'', 'input-error', 0, 0),
+        ('Eq', eq, 'unsupported', 60, 0),
+    ]
+    rows = []
+    def check(name, data, result, expected):
+        report = json.loads(result.stdout)
+        actual = [report[k] for k in ('status', 'line', 'checked')]
+        passed = actual == list(expected) and result.returncode == 0 and not result.stderr
+        rows.append(dict(case=name, input_sha256=hashlib.sha256(data).hexdigest(),
+                         stdout_sha256=hashlib.sha256(result.stdout).hexdigest(),
+                         actual=actual, expected=expected, passed=passed))
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / '原文'
+        for name, data, status, line, checked in tests:
+            path.write_bytes(data)
+            proc = subprocess.run([*launch, path], capture_output=True, timeout=45)
+            check(name, data, proc, (status, line, checked))
+    frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())
+    for name, data, status, line, checked in [
+        ('source-interrupted', frames, 'execution-error', end+1, 1),
+        ('short-frame', b'99\n{}\n', 'execution-error', 1, 0),
+    ]:
+        proc = subprocess.run([*engine, '--行流', '1'], input=data, capture_output=True, timeout=45)
+        check(name, data, proc, (status, line, checked))
+    print(json.dumps(rows, ensure_ascii=False, indent=2))
+    return 0 if all(x['passed'] for x in rows) else 1
+
+
+if __name__ == '__main__':
+    sys.exit(main())

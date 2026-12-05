@@ -1,0 +1,51 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "transport_sha256": "08a8f778bbd7b51c4ce56a5c4d87e1b7743e13bbec91b5ebc521f71e8ae7164d",
+  "checker_sources": {
+    "源码/核验导出.dao": "c49afd94fc0e80c417b98f5257ab536bf2ddde634c40439a99803508e59927af",
+    "源码/表示/导出.dao": "69c8300412d078aa46e9df870c7ab4393dddf8d5382fb26651cf0e9e175e5e2e",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/小核.dao": "55ee81b1bdeacd341c6d57cf6fba536e84872c9eccfe2ed63832c7bd7ba19ef7"
+  },
+  "compiled_sha256": "b5e4d4182dbdec844715eaa68d0ee8e03547859cf639384fb4a0fb98d8eb0e87",
+  "xianglu_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "measure": "macOS child ru_maxrss bytes; feeder file position includes buffered delivery; SHA verification separate",
+  "runs": [
+    {
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 2.345,
+      "checker_peak_rss_bytes": 22036480,
+      "feeder_bytes_read": 249076,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族绑定域与结果Sort已核；构造子和递归器尚待核验",
+        "line": 60,
+        "checked": 0,
+        "fragment": "affine-level-stream-v7"
+      },
+      "stdout_sha256": "4a00e0f9928a9f905b219fbf601d34a68d7337779718ba85329c98c158351711"
+    },
+    {
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.018,
+      "checker_peak_rss_bytes": 4210688,
+      "feeder_bytes_read": 124851,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族绑定域与结果Sort已核；构造子和递归器尚待核验",
+        "line": 60,
+        "checked": 0,
+        "fragment": "affine-level-stream-v7"
+      },
+      "stdout_sha256": "4a00e0f9928a9f905b219fbf601d34a68d7337779718ba85329c98c158351711"
+    }
+  ]
+}

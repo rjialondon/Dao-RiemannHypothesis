@@ -1,0 +1,261 @@
+{
+  "both_engines_identical": true,
+  "cases": [
+    {
+      "case": "good",
+      "input_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "stdout_sha256": "d36a54cdeff3faed602bab1f95275e836f9283340138a1df040fcd6d7f29f215",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "large-good",
+      "input_sha256": "8d5ba5e8759b4ee7825421ec802435764c0de4bffd73f6555885829a025852ba",
+      "stdout_sha256": "d36a54cdeff3faed602bab1f95275e836f9283340138a1df040fcd6d7f29f215",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "last-no-lf",
+      "input_sha256": "87af1bcfe962d941641edcf09d88ffccb4406cc756729ad2a49abdd74b042250",
+      "stdout_sha256": "d36a54cdeff3faed602bab1f95275e836f9283340138a1df040fcd6d7f29f215",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "crlf",
+      "input_sha256": "3a041d491f7fd350cfecc37343c04db743a8ba9c0cea7e48fbb37d89e4cab9d3",
+      "stdout_sha256": "d36a54cdeff3faed602bab1f95275e836f9283340138a1df040fcd6d7f29f215",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "blank-after-good",
+      "input_sha256": "0c487a5f9616ecc844f328dd6ba249d9794c7a3089bbeb5da77dce4ec0603867",
+      "stdout_sha256": "0f5b74c9ead6cc911795355aa1f6874dd56832c90061976672285fd509354e72",
+      "actual": [
+        "input-error",
+        13,
+        1
+      ],
+      "expected": [
+        "input-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "literal-end-after-good",
+      "input_sha256": "1c979b2ab99bae7bb241c8053614e136f0522e1743ffb1abdf0e5a0d46d00d1c",
+      "stdout_sha256": "26d97649a03dd9e0b391f3e1b0e3d6d6d00fb21060d8f3c9d96d3da44b3a1fd6",
+      "actual": [
+        "input-error",
+        13,
+        1
+      ],
+      "expected": [
+        "input-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "pending-rule-after-good",
+      "input_sha256": "27f43a4c7a34603ca5624901344ad94b997d2d2787c5baf7f3d66116e0528205",
+      "stdout_sha256": "7a70d7766e872e447daf7c3798298ca11dfec33b3bcc7f2291bfb8fcc6efd5d5",
+      "actual": [
+        "unsupported",
+        13,
+        1
+      ],
+      "expected": [
+        "unsupported",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "ref-to-earlier",
+      "input_sha256": "827068314ed187fe48c1e9b626ef6a35cd69401b0e6fc2793bc0850baef2189b",
+      "stdout_sha256": "70794b08e42ae57235f68b49c5b98edcb92ab6f9a42d8c2b59c76e618fbbe8a2",
+      "actual": [
+        "accepted",
+        23,
+        3
+      ],
+      "expected": [
+        "accepted",
+        23,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "case": "limit-exact",
+      "input_sha256": "a943cd4e8a6cb2a252da825a62aefc353b51ef2aa52cb660bfe362ea6a423391",
+      "stdout_sha256": "d36a54cdeff3faed602bab1f95275e836f9283340138a1df040fcd6d7f29f215",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "limit-over",
+      "input_sha256": "539a31359c4d3ec0e10511f0035de89fafc19b7f278c5a2447da741c18d90e3f",
+      "stdout_sha256": "21ce28f6eb1415b74cca2eac97149cab64bc48afc71933ba5dd388e99b8fd3b4",
+      "actual": [
+        "incomplete",
+        1,
+        0
+      ],
+      "expected": [
+        "incomplete",
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "nul",
+      "input_sha256": "a81a71bb3764e164e60f5ce1ee6cf9debbb219526cf6e2e4320039e5972a41f2",
+      "stdout_sha256": "ca9f8c1c2c65abad5cf065f8174c1dc3d8cc11f54e71b96582ebcb63e5d9b74b",
+      "actual": [
+        "input-error",
+        13,
+        1
+      ],
+      "expected": [
+        "input-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "bad-utf8",
+      "input_sha256": "a23333a1f647c223709ce1c650c08e6defca1eac6f3dd11f7fd3e29c5f40d970",
+      "stdout_sha256": "8edb0208c301d5ae87773ac271afc3c1f07c26789f78d29210c65d2a78e46089",
+      "actual": [
+        "input-error",
+        1,
+        0
+      ],
+      "expected": [
+        "input-error",
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "empty",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "2fc5954e19be42c7238b8009cce22b450fddcb788ad03a6763de1973fd14ff3d",
+      "actual": [
+        "input-error",
+        0,
+        0
+      ],
+      "expected": [
+        "input-error",
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "Eq",
+      "input_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "stdout_sha256": "4a00e0f9928a9f905b219fbf601d34a68d7337779718ba85329c98c158351711",
+      "actual": [
+        "unsupported",
+        60,
+        0
+      ],
+      "expected": [
+        "unsupported",
+        60,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "source-interrupted",
+      "input_sha256": "a90dd0a0a763d148c8a20d7e9945c5be601e8116ccef002c052cdb130de7d41a",
+      "stdout_sha256": "8b4557948845840d8f9c4f3f13091c21365780230ab228ad3e6ef4898647a793",
+      "actual": [
+        "execution-error",
+        13,
+        1
+      ],
+      "expected": [
+        "execution-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "short-frame",
+      "input_sha256": "383cf3c991fbf2a03bdcb57d094557a62061484a80e05c42a242e96ed8ef53a7",
+      "stdout_sha256": "068cc7ffbb0421aa49365948e13ab3b480742527d6293f3971d33cc3e8a9a8c9",
+      "actual": [
+        "execution-error",
+        1,
+        0
+      ],
+      "expected": [
+        "execution-error",
+        1,
+        0
+      ],
+      "passed": true
+    }
+  ]
+}
