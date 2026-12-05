@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -92,7 +92,7 @@ def main():
     reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith(('nest28-', 'nest29-', 'arith31-'))}
     reasons['nested-closure-10297-524288'] = '支持范围内声明均通过'
     policy_cases = {c['name']: c for c in cases if 'axiom_policy' in c}
-    node_cases = {c['name']: c for c in cases if c['name'].startswith('nodes34-')}
+    node_cases = {c['name']: c for c in cases if c['name'].startswith(('nodes34-', 'nodes38-'))}
     rows = []
     def check(name, data, result, expected):
         report = json.loads(result.stdout)
@@ -164,6 +164,29 @@ def main():
         check(label, path.read_bytes(), proc, (status, line, count))
         report = json.loads(proc.stdout)
         rows[-1]['passed'] &= report.get('input_nodes') == 8192 and report.get('declaration_steps') == 524288
+    # 真实定理有共享子项。单项预算与核验步数分别传入，相同预算还须拒绝错证。
+    modular = ROOT / '试卷/三十八段/nat-modCore-eq.jsonl'
+    original = modular.read_bytes()
+    prefix, last = original.rstrip(b'\n').rsplit(b'\n', 1)
+    record = json.loads(last)
+    assert record['thm']['type'] == 6323 and record['thm']['value'] == 6711
+    record['thm']['value'] = record['thm']['type']
+    wrong = prefix + b'\n' + json.dumps(record, separators=(',', ':'), sort_keys=True).encode() + b'\n'
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / '定理'
+        for name, raw, nodes, expected in [
+            ('modCore-original-8192', original, 8192, ('incomplete', 8168, 229)),
+            ('modCore-original-16384', original, 16384, ('accepted', 8251, 230)),
+            ('modCore-wrong-16384', wrong, 16384, ('invalid', 8251, 229)),
+        ]:
+            path.write_bytes(raw)
+            cmd = [*launch, '--输入节点', str(nodes), '--声明步数', '1048576', '--公理许可', 'propext', path]
+            proc = subprocess.run(cmd, capture_output=True, timeout=180)
+            check(name, raw, proc, expected)
+            report = json.loads(proc.stdout)
+            rows[-1]['passed'] &= (report.get('input_nodes') == nodes
+                                   and report.get('declaration_steps') == 1048576
+                                   and report.get('used_axioms') == ['propext'])
     frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())
     for name, data, status, line, checked in [
         ('source-interrupted', frames, 'execution-error', end+1, 1),

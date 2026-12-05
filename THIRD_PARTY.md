@@ -110,3 +110,5 @@
 第三十六段的 Quot.sound 固定类型对照锁定版 con-leche 的 ConLeche/Kernel/Basis/Quot.lean（quotSoundA）；道码自行构造类型、核前序依赖与登记许可。funext、Nat.gcd 等式闭包及其变式来自冻结的证明导出，沿用原许可。[本段说明](道码-验器/说明/三十六段.md) · [con-leche 许可](道码-验器/试卷/二十八段/LICENSE) · [正文来源与许可](证明正文/README.md)
 
 第三十七段的结构归约对照固定版 nanoda 的 `src/tc.rs`（`iota_try_eta_struct`）、`src/env.rs`（`can_be_struct`）和 con-leche 的 `ConLeche/Kernel/Core.lean`（`majorToCtor`）。七份字段题在本项目构造，真实定理复用第三十六段收存的导出闭包。[规则与试卷](道码-验器/说明/三十七段.md)
+
+第三十八段的 `Nat.modCore_eq`、`Nat.modCore_eq_mod` 依赖闭包取自同一冻结可读版导出，保留原记录顺序并重编引用编号。人工节点界题沿用本仓恒等证明的小样本。[闭包来源](证明正文/README.md) · [本段对拍](道码-验器/说明/三十八段.md)

@@ -1,0 +1,198 @@
+{
+  "两题": {
+    "原题": {
+      "sha256": "ee91e960cce50c73012fc7b41ee5a3a3ee55b905bfc740ac2ae91f187fa0e0ca",
+      "四方": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 8251,
+        "checked": 230,
+        "fragment": "input-nodes-v38",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 8251,
+        "checked": 230,
+        "fragment": "input-nodes-v38",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      }
+    },
+    "错题": {
+      "sha256": "73afe63926ef22f22d797af298c710b605899b54b621d9aafc56a3a234131b99",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 8251,
+        "checked": 229,
+        "fragment": "input-nodes-v38",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      },
+      "香炉": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 8251,
+        "checked": 229,
+        "fragment": "input-nodes-v38",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      }
+    },
+    "下一原题": {
+      "sha256": "b62adb2dab0bbad00478fb24e26b2dcfc0597bfa4be02a8c8053d759ed8c54df",
+      "四方": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项超过4096节点",
+        "line": 8882,
+        "checked": 248,
+        "fragment": "input-nodes-v38",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      }
+    },
+    "下一错题": {
+      "sha256": "6c18ff586c006c50530ebd1e968532dba390571a0d4b88db08bfb3904f7f9943",
+      "四方": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 8882,
+        "checked": 248,
+        "fragment": "input-nodes-v38",
+        "declaration_steps": 1048576,
+        "input_nodes": 16384,
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": [
+          "propext"
+        ]
+      }
+    }
+  },
+  "输入规模": {
+    "原题.jsonl": {
+      "type": {
+        "expression_id": 6323,
+        "distinct": 64,
+        "expanded": 121,
+        "depth": 16
+      },
+      "value": {
+        "expression_id": 6711,
+        "distinct": 543,
+        "expanded": 11813,
+        "depth": 33
+      }
+    },
+    "下一原题.jsonl": {
+      "type": {
+        "expression_id": 7027,
+        "distinct": 23,
+        "expanded": 31,
+        "depth": 10
+      },
+      "value": {
+        "expression_id": 7203,
+        "distinct": 300,
+        "expanded": 3037,
+        "depth": 31
+      }
+    }
+  },
+  "旧档": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "展开项超8192节点",
+    "line": 8168,
+    "checked": 229,
+    "fragment": "input-nodes-v38",
+    "declaration_steps": 1048576,
+    "input_nodes": 8192,
+    "permitted_axioms": [
+      "propext"
+    ],
+    "used_axioms": [
+      "propext"
+    ]
+  },
+  "定位": {
+    "临时小核签": "84a6790fdd1d6f57b6570464c1e5acfc14ec0ba456b5be8f14e52d5d26c5e654",
+    "道码函数": "核归应用",
+    "收构位置": "规长 == 6，追加递归调用后的分支",
+    "回单": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项超过4096节点/计内/1381",
+      "line": 8882,
+      "checked": 248,
+      "fragment": "input-nodes-v38",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "permitted_axioms": [
+        "propext"
+      ],
+      "used_axioms": [
+        "propext"
+      ]
+    }
+  },
+  "直代试验": {
+    "临时小核签": "0e21ca7e613fde9a191eb3126a8f76e68817f2f0d49f713311b91e389c3f6835",
+    "正题": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项超过4096节点",
+      "line": 8882,
+      "checked": 248,
+      "fragment": "input-nodes-v38",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "permitted_axioms": [
+        "propext"
+      ],
+      "used_axioms": [
+        "propext"
+      ]
+    }
+  }
+}

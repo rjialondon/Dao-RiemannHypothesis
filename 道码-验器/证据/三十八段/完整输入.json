@@ -1,0 +1,67 @@
+{
+  "正文": "readable-solution.ndjson",
+  "bytes": 4485867644,
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "四方": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "生成项超过4096节点",
+    "line": 23482,
+    "checked": 751,
+    "fragment": "input-nodes-v38",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "香炉": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "生成项超过4096节点",
+    "line": 23482,
+    "checked": 751,
+    "fragment": "input-nodes-v38",
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "原样前缀": {
+    "sha256": "250c300073cae404871e75fa1d7aefc2314c34c3e928d37c7cd7af61fa94030d",
+    "回单": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 23297,
+      "checked": 751,
+      "fragment": "input-nodes-v38",
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "最后登记": "_private.Init.Data.Nat.Div.Basic.0.Nat.modCore_eq_mod.match_1_8",
+  "下一声明": "Nat.modCore_eq_mod"
+}

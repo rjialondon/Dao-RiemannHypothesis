@@ -1,0 +1,47 @@
+{
+  "nodes38-exact": {
+    "status": "accepted",
+    "code": 0,
+    "reason": "支持范围内声明均通过",
+    "line": 37,
+    "checked": 1,
+    "fragment": "input-nodes-v38",
+    "input_nodes": 16384
+  },
+  "nodes38-over": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "展开项超16384节点",
+    "line": 36,
+    "checked": 0,
+    "fragment": "input-nodes-v38",
+    "input_nodes": 16384
+  },
+  "nodes38-sum-exact": {
+    "status": "invalid",
+    "code": 1,
+    "reason": "应用的函数型不是Pi",
+    "line": 35,
+    "checked": 0,
+    "fragment": "input-nodes-v38",
+    "input_nodes": 16384
+  },
+  "nodes38-sum-over": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "声明与证明合计超过16384节点",
+    "line": 37,
+    "checked": 0,
+    "fragment": "input-nodes-v38",
+    "input_nodes": 16384
+  },
+  "nodes38-previous-over": {
+    "status": "accepted",
+    "code": 0,
+    "reason": "支持范围内声明均通过",
+    "line": 35,
+    "checked": 1,
+    "fragment": "input-nodes-v38",
+    "input_nodes": 16384
+  }
+}

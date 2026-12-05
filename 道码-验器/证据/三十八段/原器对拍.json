@@ -1,0 +1,104 @@
+{
+  "oracles": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": {
+    "原题.jsonl": {
+      "sha256": "ee91e960cce50c73012fc7b41ee5a3a3ee55b905bfc740ac2ae91f187fa0e0ca",
+      "permitted_axioms_nanoda": [
+        "propext"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 230 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 184 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.013s wall, 1 worker, 190 records, busy 0.013s (99.0%)\n"
+      }
+    },
+    "错题.jsonl": {
+      "sha256": "73afe63926ef22f22d797af298c710b605899b54b621d9aafc56a3a234131b99",
+      "permitted_axioms_nanoda": [
+        "propext"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219968155) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.011s wall, 1 worker, 190 records, busy 0.011s (99.0%)\ncon-leche: invalid: type mismatch in theorem Nat.modCore_eq [at theorem Nat.modCore_eq, fold position 189] (--verified) t=0.0s\n"
+      }
+    },
+    "下一原题.jsonl": {
+      "sha256": "b62adb2dab0bbad00478fb24e26b2dcfc0597bfa4be02a8c8053d759ed8c54df",
+      "permitted_axioms_nanoda": [
+        "propext"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 249 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 199 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.020s wall, 1 worker, 205 records, busy 0.020s (99.2%)\n"
+      }
+    },
+    "下一错题.jsonl": {
+      "sha256": "6c18ff586c006c50530ebd1e968532dba390571a0d4b88db08bfb3904f7f9943",
+      "permitted_axioms_nanoda": [
+        "propext"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219968171) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.020s wall, 1 worker, 205 records, busy 0.020s (99.4%)\ncon-leche: invalid: type mismatch in theorem Nat.modCore_eq_mod [at theorem Nat.modCore_eq_mod, fold position 204] (--verified) t=0.0s\n"
+      }
+    },
+    "前23482.jsonl": {
+      "sha256": "d7f03352bf8c4d341c46763d53215d78ab238313fcfc892db2826a2465ce421d",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 752 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 586 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.058s wall, 1 worker, 587 records, busy 0.057s (99.5%)\n"
+      }
+    }
+  }
+}

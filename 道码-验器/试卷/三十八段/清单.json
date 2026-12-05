@@ -1,0 +1,55 @@
+{
+  "extends": "试卷/三十七段/清单.json",
+  "cases": [
+    {
+      "name": "nodes38-exact",
+      "fixture": "试卷/三十八段/expr-16384.jsonl",
+      "sha256": "0b4d1d1e70c88d9f49aeee0a41f7627df18cd83f0e175c98a6ad5c45cf9e3c20",
+      "expected": "accepted",
+      "line": 37,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 16384
+    },
+    {
+      "name": "nodes38-over",
+      "fixture": "试卷/三十八段/expr-16385.jsonl",
+      "sha256": "032fecc61452bdc86f9f4397e2593801b95f28ff1abd2d05d6c2018740a29e4b",
+      "expected": "incomplete",
+      "line": 36,
+      "checked": 0,
+      "reason": "展开项超16384节点",
+      "input_nodes": 16384
+    },
+    {
+      "name": "nodes38-sum-exact",
+      "fixture": "试卷/三十八段/decl-16384.jsonl",
+      "sha256": "c4b6168adace4b916886f01211055632b2e12787591e2d3184350e8e39256012",
+      "expected": "invalid",
+      "line": 35,
+      "checked": 0,
+      "reason": "应用的函数型不是Pi",
+      "input_nodes": 16384
+    },
+    {
+      "name": "nodes38-sum-over",
+      "fixture": "试卷/三十八段/decl-16385.jsonl",
+      "sha256": "9a4777cacc7fac78fc00020223c43713d386f57484a5493e0143565532db3f34",
+      "expected": "incomplete",
+      "line": 37,
+      "checked": 0,
+      "reason": "声明与证明合计超过16384节点",
+      "input_nodes": 16384
+    },
+    {
+      "name": "nodes38-previous-over",
+      "fixture": "试卷/三十四段/expr-8193.jsonl",
+      "sha256": "7bb78d2b7e95a13a6823833e15232b8190324ad55b7b4cc71b806454de4e5814",
+      "expected": "accepted",
+      "line": 35,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 16384
+    }
+  ]
+}
