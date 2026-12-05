@@ -29,6 +29,7 @@ def main():
         (CLOSURE, 65536, 'incomplete', 986, 55),
         (CLOSURE, 131072, 'incomplete', 986, 55),
         (CLOSURE, 262144, 'accepted', 986, 56),
+        (CLOSURE, 2097152, 'accepted', 986, 56),
         (FIXTURES / 'major-7151-wrong.jsonl', 262144, 'invalid', 986, 55),
         (FIXTURES / 'major-body-8192.jsonl', 262144, 'accepted', 8192, 307),
     ]
@@ -65,7 +66,7 @@ def main():
             assert report['declaration_steps'] == budget and report['used_axioms'] == ['Quot.sound']
             records.append(dict(fixture=source.name, budget=budget, report=report,
                                 input_sha256=hashlib.sha256(source.read_bytes()).hexdigest()))
-    for raw in ('0', '65537', '262145', '1048577', '-1', 'many'):
+    for raw in ('0', '65537', '262145', '1048577', '2097153', '-1', 'many'):
         run = subprocess.run([*native, '--行流', '1', '--声明步数', raw],
                              input=b'END\n', capture_output=True, check=True, timeout=30)
         report = json.loads(run.stdout)

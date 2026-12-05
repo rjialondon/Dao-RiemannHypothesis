@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-", "choice42-", "level44-", "spine45-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-", "choice42-", "level44-", "spine45-", "depth46-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -89,6 +89,7 @@ def main():
                   'input-error', 16384, 5))
     tests.append(('convert-lines-16385', before_last + last + b'{"ie":16367,"natVal":"0"}\n',
                   'incomplete', 16385, 5))
+    depth_cases = {case['name']: case for case in cases if 'term_depth' in case}
     reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith(('nest28-', 'nest29-', 'arith31-', 'level44-', 'spine45-'))}
     reasons['nested-closure-10297-524288'] = '支持范围内声明均通过'
     policy_cases = {c['name']: c for c in cases if 'axiom_policy' in c}
@@ -105,6 +106,9 @@ def main():
         if name in node_cases:
             case = node_cases[name]
             passed &= report.get('input_nodes') == case.get('input_nodes') and report.get('reason') == case['reason']
+        if name in depth_cases:
+            case = depth_cases[name]
+            passed &= report.get('term_depth') == case['term_depth'] and report['reason'] == case['reason']
         if name in reasons:
             passed = passed and report.get('reason') == reasons[name]
         rows.append(dict(case=name, input_sha256=hashlib.sha256(data).hexdigest(),
@@ -115,6 +119,8 @@ def main():
         for name, data, status, line, checked in tests:
             path.write_bytes(data)
             flags = ['--公理许可', policy_cases[name]['axiom_policy']] if name in policy_cases else []
+            if name in depth_cases:
+                flags.extend(['--项深', str(depth_cases[name]['term_depth'])])
             if name in node_cases and 'input_nodes' in node_cases[name]:
                 flags.extend(['--输入节点', str(node_cases[name]['input_nodes'])])
             proc = subprocess.run([*launch, *flags, path], capture_output=True, timeout=45)

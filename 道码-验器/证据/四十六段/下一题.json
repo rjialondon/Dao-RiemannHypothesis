@@ -1,0 +1,396 @@
+{
+  "口径": "探针与16384生成节点只在临时区运行；正式验器的生成节点仍为4096或8192。计数是各次操作成功生成的展开节点数。",
+  "输入项": {
+    "名称": [
+      "List",
+      "get?Internal",
+      "_sparseCasesOn_1"
+    ],
+    "声明型": {
+      "编号": 68700,
+      "展开节点": 45,
+      "独立节点": 33,
+      "按种": {
+        "forallE": 9,
+        "app": 12,
+        "bvar": 5,
+        "const": 4,
+        "natVal": 1,
+        "sort": 2
+      }
+    },
+    "定义体": {
+      "编号": 68742,
+      "展开节点": 167,
+      "独立节点": 101,
+      "按种": {
+        "lam": 10,
+        "app": 54,
+        "bvar": 8,
+        "forallE": 9,
+        "const": 15,
+        "natVal": 3,
+        "sort": 2
+      }
+    }
+  },
+  "正式停点": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "生成项超过8192节点",
+    "line": 79014,
+    "checked": 2065,
+    "fragment": "term-depth-v46",
+    "term_depth": 96,
+    "generated_nodes": 8192,
+    "declaration_steps": 2097152,
+    "input_nodes": 16384,
+    "line_limit": 131072,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "首个报限操作": "在境代入",
+  "放宽后八次超过8192的已测操作": [
+    [
+      "在境代入",
+      9891
+    ],
+    [
+      "在境实例诸参",
+      10475
+    ],
+    [
+      "在境实例诸参",
+      10091
+    ],
+    [
+      "收构",
+      9707
+    ],
+    [
+      "收构",
+      10091
+    ],
+    [
+      "在境实例诸参",
+      9158
+    ],
+    [
+      "收构",
+      9156
+    ],
+    [
+      "收构",
+      9158
+    ]
+  ],
+  "原样前缀": {
+    "status": "accepted",
+    "code": 0,
+    "reason": "支持范围内声明均通过",
+    "line": 79014,
+    "checked": 2066,
+    "fragment": "term-depth-v46",
+    "term_depth": 96,
+    "generated_nodes": 16384,
+    "declaration_steps": 2097152,
+    "input_nodes": 16384,
+    "line_limit": 131072,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "错证前缀": {
+    "status": "invalid",
+    "code": 1,
+    "reason": "证明的推得型不等于声明型",
+    "line": 79014,
+    "checked": 2065,
+    "fragment": "term-depth-v46",
+    "term_depth": 96,
+    "generated_nodes": 16384,
+    "declaration_steps": 2097152,
+    "input_nodes": 16384,
+    "line_limit": 131072,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "临时全卷": {
+    "status": "input-error",
+    "code": 4,
+    "reason": "声明内部字段不合",
+    "line": 79271,
+    "checked": 2074,
+    "fragment": "term-depth-v46",
+    "term_depth": 96,
+    "generated_nodes": 16384,
+    "declaration_steps": 2097152,
+    "input_nodes": 16384,
+    "line_limit": 131072,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "随后停点": {
+    "最后声明组": [
+      79252,
+      "def",
+      "String.instInhabited"
+    ],
+    "首个未收记录": {
+      "opaque": {
+        "all": [
+          8600
+        ],
+        "isUnsafe": false,
+        "levelParams": [],
+        "name": 8600,
+        "type": 68905,
+        "value": 68919
+      }
+    },
+    "随后声明": [
+      79271,
+      "opaque",
+      "String.Internal.append"
+    ]
+  },
+  "随后停点原器": {
+    "oracles": {
+      "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+      "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+    },
+    "nanoda_base": {
+      "num_threads": 1,
+      "permitted_axioms": [],
+      "unpermitted_axiom_hard_error": true,
+      "unsafe_permit_all_axioms": false,
+      "nat_extension": true,
+      "string_extension": true,
+      "print_success_message": true,
+      "pp_to_stdout": true,
+      "print_axioms": true
+    },
+    "lean_args": [
+      "--verified",
+      "--jobs=1"
+    ],
+    "cases": {
+      "正文前": {
+        "sha256": "46b0893472f15462438baeab09f2bc01b1add388d84f18c21877c2ea2a426a1d",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 2074 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1686 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.2s\ncon-leche: stats: check (one worker): 0.244s wall, 1 worker, 1687 records, busy 0.243s (99.7%)\n"
+        }
+      },
+      "正文后": {
+        "sha256": "e64a00a1d7c5ecef63664800d2a52f5c7cbe91e59e38f3b16a11f78b68d507d4",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 2075 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1687 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.2s\ncon-leche: stats: check (one worker): 0.240s wall, 1 worker, 1688 records, busy 0.240s (99.7%)\n"
+        }
+      },
+      "正文错": {
+        "sha256": "210ec6983631eaf8a3a7a68d650aae0bb7f48c339b57ed37595f05fbc53b90ce",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220153083) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.2s\ncon-leche: stats: check (one worker): 0.237s wall, 1 worker, 1688 records, busy 0.237s (99.7%)\ncon-leche: invalid: type mismatch in opaque String.Internal.append [at opaque String.Internal.append, fold position 1687] (--verified) t=0.2s\n"
+        }
+      }
+    }
+  },
+  "字段小样派生": "在所列原文件的末条 opaque 声明上加入 all=[name]，其余字段不动。两个原器参数及签名沿用随后停点原器。",
+  "字段小样": {
+    "27-opaque-nonprop-原": {
+      "来源": "道码-验器/试卷/三段/导出/27-opaque-nonprop.jsonl",
+      "来源签": "e29a021186993a1bf45a7e9c2ea1a8712a8406f86169cf60aea0c44c27613fa8",
+      "正文签": "e29a021186993a1bf45a7e9c2ea1a8712a8406f86169cf60aea0c44c27613fa8",
+      "正式验器": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 6,
+        "checked": 1,
+        "fragment": "term-depth-v46"
+      },
+      "原器": {
+        "sha256": "e29a021186993a1bf45a7e9c2ea1a8712a8406f86169cf60aea0c44c27613fa8",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\n"
+        }
+      }
+    },
+    "27-opaque-nonprop-单成员": {
+      "来源": "道码-验器/试卷/三段/导出/27-opaque-nonprop.jsonl",
+      "来源签": "e29a021186993a1bf45a7e9c2ea1a8712a8406f86169cf60aea0c44c27613fa8",
+      "正文签": "55a87048ee86a4ea37fac1ecc9626a03590f6615585e7d038dc46b78284611cd",
+      "正式验器": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 6,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      },
+      "原器": {
+        "sha256": "55a87048ee86a4ea37fac1ecc9626a03590f6615585e7d038dc46b78284611cd",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.7%)\n"
+        }
+      }
+    },
+    "28-opaque-wrong-value-原": {
+      "来源": "道码-验器/试卷/三段/导出/28-opaque-wrong-value.jsonl",
+      "来源签": "b499afc1e9f94cef86ace1222e6aa718069dfd03769f4ff2b2792611b92b2e9e",
+      "正文签": "b499afc1e9f94cef86ace1222e6aa718069dfd03769f4ff2b2792611b92b2e9e",
+      "正式验器": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      },
+      "原器": {
+        "sha256": "b499afc1e9f94cef86ace1222e6aa718069dfd03769f4ff2b2792611b92b2e9e",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220153880) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.6%)\ncon-leche: invalid: type mismatch in opaque bad [at opaque bad, fold position 11] (--verified) t=0.0s\n"
+        }
+      }
+    },
+    "28-opaque-wrong-value-单成员": {
+      "来源": "道码-验器/试卷/三段/导出/28-opaque-wrong-value.jsonl",
+      "来源签": "b499afc1e9f94cef86ace1222e6aa718069dfd03769f4ff2b2792611b92b2e9e",
+      "正文签": "a2562c23785c3971d749437ba0e7d5af8d78d7c49b3e1e4e1ff0191c3abf8afc",
+      "正式验器": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 10,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      },
+      "原器": {
+        "sha256": "a2562c23785c3971d749437ba0e7d5af8d78d7c49b3e1e4e1ff0191c3abf8afc",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220153888) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.3%)\ncon-leche: invalid: type mismatch in opaque bad [at opaque bad, fold position 11] (--verified) t=0.0s\n"
+        }
+      }
+    }
+  },
+  "探针签": {
+    "量": {
+      "编译结果": "404490d7b4105632fa2222085528d36775655d2435097bedfc811664094343f2",
+      "小核.dao": "716f5285dd0cce5c4aafc9e53881e712880bf95fcb42b59c91d21fcf810ac5df",
+      "核验导出.dao": "3d2685438644bd324ab1b04ee61c428f4c3e4f4c45eda7acbf1d2b0ffae4bc75",
+      "导出.dao": "1d03842047869068a442938033091bf7e38f11861d8407d1d8238e7ffb620366"
+    },
+    "访": {
+      "编译结果": "4722d23eb3f3b9073ea984983ba117f7509e4b267858160a7b8188566bce1797",
+      "小核.dao": "0ce4f8688ed23f1790f346f23d255f022d0568ecfe16ff0d99a458bd4dfa63e7",
+      "核验导出.dao": "04eeed03587d6b1c58c9acd1cb522d9c641b8b4447a8ef6ed58997141a0d9a65",
+      "导出.dao": "cee03e3d1903ca3c74c7ade171521f760e1c12a37679275e6a34484af1f81db9"
+    },
+    "实量": {
+      "编译结果": "52e5e3919c0e754d2387f131a12452aa0e5515782164c457fbeac73e7cee8411",
+      "小核.dao": "13d963b349565b4b1e00b7aa0c48553e15addd98dcc5f9f25527d7fd4794343d",
+      "核验导出.dao": "3d2685438644bd324ab1b04ee61c428f4c3e4f4c45eda7acbf1d2b0ffae4bc75",
+      "导出.dao": "1d03842047869068a442938033091bf7e38f11861d8407d1d8238e7ffb620366"
+    }
+  }
+}

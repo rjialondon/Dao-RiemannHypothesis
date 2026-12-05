@@ -1,0 +1,422 @@
+{
+  "道码尺签": "74c5c8da004e1bff24c296921fc91564e4499211d9c24ea71fa1531edcacde93",
+  "编译签": "82b6fc78151920065bdd0dc91701be1e92adb694367b3b39ed8d8594a3830ebe",
+  "顺序": [
+    "查项",
+    "收构",
+    "移位",
+    "代入"
+  ],
+  "两链同出": [
+    [
+      "常64",
+      0,
+      ""
+    ],
+    [
+      "常64",
+      0,
+      ""
+    ],
+    [
+      "常64",
+      0,
+      ""
+    ],
+    [
+      "常64",
+      0,
+      ""
+    ],
+    [
+      "常65",
+      3,
+      "项深度超过64"
+    ],
+    [
+      "常65",
+      3,
+      "生成项深度超过64"
+    ],
+    [
+      "常65",
+      3,
+      "生成项深度超过64"
+    ],
+    [
+      "常65",
+      3,
+      "生成项深度超过64"
+    ],
+    [
+      "宽65",
+      0,
+      ""
+    ],
+    [
+      "宽65",
+      0,
+      ""
+    ],
+    [
+      "宽65",
+      0,
+      ""
+    ],
+    [
+      "宽65",
+      0,
+      ""
+    ],
+    [
+      "宽96",
+      0,
+      ""
+    ],
+    [
+      "宽96",
+      0,
+      ""
+    ],
+    [
+      "宽96",
+      0,
+      ""
+    ],
+    [
+      "宽96",
+      0,
+      ""
+    ],
+    [
+      "宽97",
+      3,
+      "项深度超过96"
+    ],
+    [
+      "宽97",
+      3,
+      "生成项深度超过96"
+    ],
+    [
+      "宽97",
+      3,
+      "生成项深度超过96"
+    ],
+    [
+      "宽97",
+      3,
+      "生成项深度超过96"
+    ],
+    [
+      "宽链96",
+      0,
+      ""
+    ],
+    [
+      "宽链97",
+      3,
+      "应用展开越界"
+    ],
+    [
+      "常链96",
+      3,
+      "应用展开越界"
+    ],
+    [
+      "同名声明",
+      3,
+      "生成项深度超过64"
+    ]
+  ],
+  "直接入口": {
+    "无旗": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 12,
+      "checked": 1,
+      "fragment": "term-depth-v46"
+    },
+    "常档": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 12,
+      "checked": 1,
+      "fragment": "term-depth-v46",
+      "term_depth": 64
+    },
+    "宽档": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 12,
+      "checked": 1,
+      "fragment": "term-depth-v46",
+      "term_depth": 96
+    },
+    "过界": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "用法：核验导出.dao 导出文件.jsonl",
+      "line": 0,
+      "checked": 0,
+      "fragment": "term-depth-v46"
+    },
+    "重旗": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "用法：核验导出.dao 导出文件.jsonl",
+      "line": 0,
+      "checked": 0,
+      "fragment": "term-depth-v46"
+    }
+  },
+  "步额回归": [
+    {
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "budget": null,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 986,
+        "checked": 55,
+        "fragment": "term-depth-v46"
+      },
+      "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "stdout_sha256": "3b8b13d15094fbd975e1bf19e02f3141435200d0f0c0dbcc6af61106cad06bf8"
+    },
+    {
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "budget": 65536,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 986,
+        "checked": 55,
+        "fragment": "term-depth-v46",
+        "declaration_steps": 65536
+      },
+      "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "stdout_sha256": "b078e5c64b4f502bc3a2fb57028537be6bb565f3855278c98882e85540d77dc6"
+    },
+    {
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "budget": 131072,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 986,
+        "checked": 55,
+        "fragment": "term-depth-v46",
+        "declaration_steps": 131072
+      },
+      "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "stdout_sha256": "d1dbb782d4d28717834df9de8e312fa5c2717d1a0bcf583afbd179b63b684a25"
+    },
+    {
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "budget": 262144,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 986,
+        "checked": 56,
+        "fragment": "term-depth-v46",
+        "declaration_steps": 262144
+      },
+      "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "stdout_sha256": "d8a2edfbb28a0d6fde9d8c6745ed26c73b218ec04f51302cc3b494e9f0a7137a"
+    },
+    {
+      "fixture": "试卷/二十三段/导出/closure-7151.jsonl",
+      "budget": 2097152,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 986,
+        "checked": 56,
+        "fragment": "term-depth-v46",
+        "declaration_steps": 2097152
+      },
+      "input_sha256": "a6060ea4b8a39da75a09ef92ca46c036adf7dca5044f986889abda96da191529",
+      "stdout_sha256": "d2d0aedc51ff48ab2e4a8298139a568dffe9856c2c611efad0c582f28a014f52"
+    },
+    {
+      "fixture": "试卷/二十四段/导出/major-7151-wrong.jsonl",
+      "budget": 262144,
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 986,
+        "checked": 55,
+        "fragment": "term-depth-v46",
+        "declaration_steps": 262144
+      },
+      "input_sha256": "09f7fd7f4bacad79518f268da5a173210774866f865500013f810042b6fd51c0",
+      "stdout_sha256": "9edb9aafd1f4beab3b72e7eebde4b1535b5595aae4cfd5a87d59dfafe1c15a9a"
+    },
+    {
+      "fixture": "试卷/二十四段/导出/major-body-8192.jsonl",
+      "budget": 262144,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 8192,
+        "checked": 307,
+        "fragment": "term-depth-v46",
+        "declaration_steps": 262144
+      },
+      "input_sha256": "7adeef6cbbb26f18b9c6e25ed87cc70d402fedec4c89255931c53bb5a8c80b8d",
+      "stdout_sha256": "92f51ea33759475bb37967972ff3cfbb980ede62ccf6b1cc02c87feb11860fb1"
+    },
+    {
+      "fixture": "next.jsonl",
+      "budget": 524288,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "移位资源用尽",
+        "line": 10110,
+        "checked": 277,
+        "fragment": "term-depth-v46",
+        "declaration_steps": 524288,
+        "input_nodes": 8192,
+        "permitted_axioms": [
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "Quot.sound"
+        ]
+      },
+      "input_sha256": "cb4061b19b9b3ba22a83cdff0ef5869f55796393275dbba19e3a31b8e73c89cc"
+    },
+    {
+      "fixture": "next.jsonl",
+      "budget": 1048576,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 10110,
+        "checked": 278,
+        "fragment": "term-depth-v46",
+        "declaration_steps": 1048576,
+        "input_nodes": 8192,
+        "permitted_axioms": [
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "Quot.sound"
+        ]
+      },
+      "input_sha256": "cb4061b19b9b3ba22a83cdff0ef5869f55796393275dbba19e3a31b8e73c89cc"
+    },
+    {
+      "fixture": "gcd-wrong.jsonl",
+      "budget": 1048576,
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10110,
+        "checked": 277,
+        "fragment": "term-depth-v46",
+        "declaration_steps": 1048576,
+        "input_nodes": 8192,
+        "permitted_axioms": [
+          "Quot.sound"
+        ],
+        "used_axioms": [
+          "Quot.sound"
+        ]
+      },
+      "input_sha256": "1c5003fb7d0610232917689485515e29ebe3c3a45e240e840382477e893d37a5"
+    },
+    {
+      "rejected_option": "0",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      }
+    },
+    {
+      "rejected_option": "65537",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      }
+    },
+    {
+      "rejected_option": "262145",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      }
+    },
+    {
+      "rejected_option": "1048577",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      }
+    },
+    {
+      "rejected_option": "2097153",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      }
+    },
+    {
+      "rejected_option": "-1",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      }
+    },
+    {
+      "rejected_option": "many",
+      "report": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "term-depth-v46"
+      }
+    }
+  ]
+}

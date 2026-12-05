@@ -32,8 +32,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('file', type=Path)
     parser.add_argument('--compiled', type=Path, help='本地同源编译的验器，默认用冻结香炉')
-    parser.add_argument('--声明步数', type=int, choices=(65536, 131072, 262144, 524288, 1048576),
+    parser.add_argument('--声明步数', type=int, choices=(65536, 131072, 262144, 524288, 1048576, 2097152),
                         help='每项声明的步数预算；省略时保留固定默认回单')
+    parser.add_argument('--项深', type=int, choices=(64, 96), help='导入及内核的项深限额，默认为 64')
     parser.add_argument('--输入节点', type=int, choices=(4096, 8192, 16384), help='一项声明及证明允许的展开节点数')
     parser.add_argument('--生成节点', type=int, choices=(4096, 8192), help='一次移位、代入或核内构造允许的节点数')
     parser.add_argument('--行限', type=int, choices=(16384, 32768, 65536, 131072), help='逐行最多接收多少条记录')
@@ -49,6 +50,8 @@ def main():
     stream_args = ['--行流', '1']
     if args.声明步数 is not None:
         stream_args.extend(['--声明步数', str(args.声明步数)])
+    if args.项深 is not None:
+        stream_args.extend(['--项深', str(args.项深)])
     if args.输入节点 is not None:
         stream_args.extend(['--输入节点', str(args.输入节点)])
     if args.生成节点 is not None:

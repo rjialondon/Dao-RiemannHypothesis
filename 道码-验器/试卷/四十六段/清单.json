@@ -1,0 +1,225 @@
+{
+  "extends": "试卷/四十五段/清单.json",
+  "cases": [
+    {
+      "name": "depth46-64-depth-64-good",
+      "fixture": "试卷/四十五段/深度对照/depth-64-good.jsonl",
+      "sha256": "fbde6d4bc6581f0a709adedf99b119e960098f9da1bcb69ac153bda02a4a5d11",
+      "line": 195,
+      "checked": 1,
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-64-good",
+      "fixture": "试卷/四十五段/深度对照/depth-64-good.jsonl",
+      "sha256": "fbde6d4bc6581f0a709adedf99b119e960098f9da1bcb69ac153bda02a4a5d11",
+      "line": 195,
+      "checked": 1,
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    },
+    {
+      "name": "depth46-64-depth-64-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-64-wrong.jsonl",
+      "sha256": "14e9de6a6ea43892d62078c6a9dc3a4f9a9160a8cf6de0ad9e24f3a91af5e85c",
+      "line": 195,
+      "checked": 0,
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-64-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-64-wrong.jsonl",
+      "sha256": "14e9de6a6ea43892d62078c6a9dc3a4f9a9160a8cf6de0ad9e24f3a91af5e85c",
+      "line": 195,
+      "checked": 0,
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    },
+    {
+      "name": "depth46-64-depth-65-good",
+      "fixture": "试卷/四十五段/深度对照/depth-65-good.jsonl",
+      "sha256": "e6348bcbcece6895c2cc6852bf42b8af2e494952c36776b188165a0a7c79bb5b",
+      "line": 196,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超64",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-65-good",
+      "fixture": "试卷/四十五段/深度对照/depth-65-good.jsonl",
+      "sha256": "e6348bcbcece6895c2cc6852bf42b8af2e494952c36776b188165a0a7c79bb5b",
+      "line": 198,
+      "checked": 1,
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    },
+    {
+      "name": "depth46-64-depth-65-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-65-wrong.jsonl",
+      "sha256": "78b657a76239228d595f501ad3f9edd09bee25c891abe945a2003ee518fde303",
+      "line": 196,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超64",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-65-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-65-wrong.jsonl",
+      "sha256": "78b657a76239228d595f501ad3f9edd09bee25c891abe945a2003ee518fde303",
+      "line": 198,
+      "checked": 0,
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    },
+    {
+      "name": "depth46-64-depth-93-good",
+      "fixture": "试卷/四十五段/深度对照/depth-93-good.jsonl",
+      "sha256": "0d13ee143d2a7762c43c332ea2087802e6be3ea9477fbd5d9e796ef86b67be8f",
+      "line": 198,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超64",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-93-good",
+      "fixture": "试卷/四十五段/深度对照/depth-93-good.jsonl",
+      "sha256": "0d13ee143d2a7762c43c332ea2087802e6be3ea9477fbd5d9e796ef86b67be8f",
+      "line": 282,
+      "checked": 1,
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    },
+    {
+      "name": "depth46-64-depth-93-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-93-wrong.jsonl",
+      "sha256": "f17fe32ae37b158089fc75bd0feefda0a8508d4a65bcbba3862105e0e5f36ca2",
+      "line": 197,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超64",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-93-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-93-wrong.jsonl",
+      "sha256": "f17fe32ae37b158089fc75bd0feefda0a8508d4a65bcbba3862105e0e5f36ca2",
+      "line": 282,
+      "checked": 0,
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    },
+    {
+      "name": "depth46-64-depth-96-good",
+      "fixture": "试卷/四十五段/深度对照/depth-96-good.jsonl",
+      "sha256": "c3cebb092f1173f90ae00fcab8ce25fc4d5dd1afae828d686d54a585ebd4745e",
+      "line": 198,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超64",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-96-good",
+      "fixture": "试卷/四十五段/深度对照/depth-96-good.jsonl",
+      "sha256": "c3cebb092f1173f90ae00fcab8ce25fc4d5dd1afae828d686d54a585ebd4745e",
+      "line": 291,
+      "checked": 1,
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    },
+    {
+      "name": "depth46-64-depth-96-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-96-wrong.jsonl",
+      "sha256": "12edac9a2bac46858ba7d050de738cb690d7aec6186ff1988257da8c2293284b",
+      "line": 197,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超64",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-96-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-96-wrong.jsonl",
+      "sha256": "12edac9a2bac46858ba7d050de738cb690d7aec6186ff1988257da8c2293284b",
+      "line": 291,
+      "checked": 0,
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    },
+    {
+      "name": "depth46-64-depth-97-good",
+      "fixture": "试卷/四十五段/深度对照/depth-97-good.jsonl",
+      "sha256": "2ead5e801d6abef02ce3d577f6ebcb5596e7fe945c6cc5099c60ef01540210be",
+      "line": 198,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超64",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-97-good",
+      "fixture": "试卷/四十五段/深度对照/depth-97-good.jsonl",
+      "sha256": "2ead5e801d6abef02ce3d577f6ebcb5596e7fe945c6cc5099c60ef01540210be",
+      "line": 292,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超96",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    },
+    {
+      "name": "depth46-64-depth-97-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-97-wrong.jsonl",
+      "sha256": "0bfd17bff3b460c927d1be634ccdeac04abb3cdc88e7caca3fee22e2e3d6521b",
+      "line": 197,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超64",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 64
+    },
+    {
+      "name": "depth46-96-depth-97-wrong",
+      "fixture": "试卷/四十五段/深度对照/depth-97-wrong.jsonl",
+      "sha256": "0bfd17bff3b460c927d1be634ccdeac04abb3cdc88e7caca3fee22e2e3d6521b",
+      "line": 292,
+      "checked": 0,
+      "expected": "incomplete",
+      "reason": "展开项深度超96",
+      "purpose": "连写绑定的独立深度对照",
+      "term_depth": 96
+    }
+  ]
+}
