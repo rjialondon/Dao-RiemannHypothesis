@@ -1,0 +1,110 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "d30f00ce17abe8e50bc5baaea71f1ab1a43b446e9d936fecf805bc36e2e3b875",
+    "源码/表示/导出.dao": "f4a27063b6f7c3289820000e3dcb563c221630641ac8e0c5329093a4301d15ed",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "49657188c9f2964e8d7135ce6b96c2623c89486ca8c6e89cbf9899f4ce096aa7",
+    "源码/核验/小核.dao": "268ce8cc49b2050c6fd6783fc4ab22a94cc698c46835b31c4795d2b2dcfdc1cf",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+  },
+  "engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "ef46fbd61cbefa94dc5afdde41caed4c632e691b602496f55813db3eb2cbd0fe"
+  },
+  "entry": "工具/核文件.py",
+  "runs": [
+    {
+      "engine": "香炉",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "empty-elim-v26"
+      },
+      "stdout_sha256": "4571974f4d932b8cccf0b8768619b2b8e6a03a94aa907a68a58707f5084c0a43"
+    },
+    {
+      "engine": "四方",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "empty-elim-v26"
+      },
+      "stdout_sha256": "4571974f4d932b8cccf0b8768619b2b8e6a03a94aa907a68a58707f5084c0a43"
+    },
+    {
+      "engine": "香炉",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "60baf9c8c5680ff5ac138d0322d20205ac452489ad904125dbda85cfccc18b3a"
+    },
+    {
+      "engine": "四方",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "60baf9c8c5680ff5ac138d0322d20205ac452489ad904125dbda85cfccc18b3a"
+    },
+    {
+      "engine": "香炉",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 9938,
+        "checked": 367,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "1f8779b3ddc4fed24e37d9e4d9304f1cd25c2d83dedaa49a0c68f64575a440d2"
+    },
+    {
+      "engine": "四方",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 9938,
+        "checked": 367,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "1f8779b3ddc4fed24e37d9e4d9304f1cd25c2d83dedaa49a0c68f64575a440d2"
+    }
+  ]
+}

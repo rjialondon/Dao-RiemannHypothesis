@@ -60,7 +60,7 @@ def main():
     names.update({"hadd-258", "hadd-265", "baseline-upstream-proj-from-prop"})
     names.update(c["name"] for c in cases if c["name"].startswith(("tree-", "rec-")))
     names.update({"nat-first", "expression-count-limit", "expression-depth-limit", "imax-symbolic-open", "eq-poly-aliases"})
-    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -101,16 +101,21 @@ def main():
             proc = subprocess.run([*launch, path], capture_output=True, timeout=45)
             check(name, data, proc, (status, line, checked))
     # 真实闭包用明示的同一档预算核对正本、错本及下一处未覆盖的规则。
-    profiles = {'convert-closure-8736': ('accepted', 6499, 200),
-                'convert-8736-wrong': ('invalid', 6499, 199),
-                'convert-closure-8805': ('unsupported', 6683, 205)}
-    for case in cases:
-        if case['name'] in profiles:
-            path = ROOT / case['fixture']
-            proc = subprocess.run([*launch, '--声明步数', '262144', path], capture_output=True, timeout=180)
-            check(case['name'] + '-262144', path.read_bytes(), proc, profiles[case['name']])
-            rows[-1]['declaration_steps'] = json.loads(proc.stdout).get('declaration_steps')
-            rows[-1]['passed'] = rows[-1]['passed'] and rows[-1]['declaration_steps'] == 262144
+    profiles = [
+        ('convert-closure-8736', 262144, 'accepted', 6499, 200),
+        ('convert-8736-wrong', 262144, 'invalid', 6499, 199),
+        ('convert-closure-8805', 262144, 'incomplete', 6683, 205),
+        ('convert-closure-8805', 524288, 'accepted', 6683, 206),
+        ('void-8805-wrong', 524288, 'invalid', 6683, 205),
+        ('void-closure-9938', 524288, 'unsupported', 9806, 355),
+    ]
+    by_name = {case['name']: case for case in cases}
+    for name, budget, status, line, checked in profiles:
+        path = ROOT / by_name[name]['fixture']
+        proc = subprocess.run([*launch, '--声明步数', str(budget), path], capture_output=True, timeout=180)
+        check(f'{name}-{budget}', path.read_bytes(), proc, (status, line, checked))
+        rows[-1]['declaration_steps'] = json.loads(proc.stdout).get('declaration_steps')
+        rows[-1]['passed'] = rows[-1]['passed'] and rows[-1]['declaration_steps'] == budget
     frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())
     for name, data, status, line, checked in [
         ('source-interrupted', frames, 'execution-error', end+1, 1),

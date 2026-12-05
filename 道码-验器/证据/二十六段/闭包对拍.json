@@ -1,0 +1,69 @@
+{
+  "engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "ef46fbd61cbefa94dc5afdde41caed4c632e691b602496f55813db3eb2cbd0fe"
+  },
+  "both_outputs_identical": true,
+  "cases": [
+    {
+      "fixture": "试卷/二十五段/导出/convert-closure-8805.jsonl",
+      "budget": 262144,
+      "sha256": "83b6f567b6000417c23c6beff961ca0d761a5c7371c0812286988559211a4e48",
+      "both_stdout_sha256": "ccb335bc02d19184ebf4f869f5f6cb22ce0c5dffde966ba0938d3c354fffb8d5",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 6683,
+        "checked": 205,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 262144
+      }
+    },
+    {
+      "fixture": "试卷/二十五段/导出/convert-closure-8805.jsonl",
+      "budget": 524288,
+      "sha256": "83b6f567b6000417c23c6beff961ca0d761a5c7371c0812286988559211a4e48",
+      "both_stdout_sha256": "4378da62307fbb94f3ecb504a469ecaabd55cb14957e49f57d0b35cac0a8b4a5",
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 6683,
+        "checked": 206,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 524288
+      }
+    },
+    {
+      "fixture": "试卷/二十六段/导出/void-8805-wrong.jsonl",
+      "budget": 524288,
+      "sha256": "58cd3ac742ce915a8096ec7f67c336a5e459b7d86c52c2856c9574bfa3baafc4",
+      "both_stdout_sha256": "a8e388e86d9f6a42e3d3afbacb5c6f8f74249fdbbdf25acacccec03d881ad7bf",
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 6683,
+        "checked": 205,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 524288
+      }
+    },
+    {
+      "fixture": "试卷/二十六段/导出/void-closure-9938.jsonl",
+      "budget": 524288,
+      "sha256": "1048c8c0dd49d2a546e909cfe2e4495d809036ee9bc55bd8af71f986b5e97336",
+      "both_stdout_sha256": "53ebd9da76a6ba884f5f8fe37cc1223a94de4f48c3b5ee59969f55fe5d90ce14",
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 9806,
+        "checked": 355,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 524288
+      }
+    }
+  ]
+}

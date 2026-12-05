@@ -1,0 +1,149 @@
+{
+  "declaration": "Lean.SourceInfo",
+  "constructor": "Lean.SourceInfo.synthetic",
+  "fixture_sha256": "1048c8c0dd49d2a546e909cfe2e4495d809036ee9bc55bd8af71f986b5e97336",
+  "diagnostic_source_sha256": "d13b0db864fd66dbcb457e48daa55dab0953e49a3e41afcb425779f12e9566ea",
+  "diagnostic_binary_sha256": "7e1b422ddfe9ba09a61e668f692448e85eedae97821864086a20f86c8de8d4a7",
+  "constructor_index": 1,
+  "reconstructed_minor": [
+    "pi",
+    [
+      "const",
+      "[\"String\",\"Pos\",\"Raw\"]",
+      []
+    ],
+    [
+      "pi",
+      [
+        "const",
+        "[\"String\",\"Pos\",\"Raw\"]",
+        []
+      ],
+      [
+        "pi",
+        [
+          "app",
+          [
+            "app",
+            [
+              "const",
+              "[\"optParam\"]",
+              [
+                1
+              ]
+            ],
+            [
+              "const",
+              "[\"Bool\"]",
+              []
+            ]
+          ],
+          [
+            "const",
+            "[\"Bool\",\"false\"]",
+            []
+          ]
+        ],
+        [
+          "app",
+          [
+            "var",
+            4
+          ],
+          [
+            "app",
+            [
+              "app",
+              [
+                "app",
+                [
+                  "const",
+                  "[\"Lean\",\"SourceInfo\",\"synthetic\"]",
+                  []
+                ],
+                [
+                  "var",
+                  2
+                ]
+              ],
+              [
+                "var",
+                1
+              ]
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "exported_minor": [
+    "pi",
+    [
+      "const",
+      "[\"String\",\"Pos\",\"Raw\"]",
+      []
+    ],
+    [
+      "pi",
+      [
+        "const",
+        "[\"String\",\"Pos\",\"Raw\"]",
+        []
+      ],
+      [
+        "pi",
+        [
+          "const",
+          "[\"Bool\"]",
+          []
+        ],
+        [
+          "app",
+          [
+            "var",
+            4
+          ],
+          [
+            "app",
+            [
+              "app",
+              [
+                "app",
+                [
+                  "const",
+                  "[\"Lean\",\"SourceInfo\",\"synthetic\"]",
+                  []
+                ],
+                [
+                  "var",
+                  2
+                ]
+              ],
+              [
+                "var",
+                1
+              ]
+            ],
+            [
+              "var",
+              0
+            ]
+          ]
+        ]
+      ]
+    ]
+  ],
+  "report": {
+    "status": "unsupported",
+    "code": 2,
+    "reason": "次前提与按构造子重建的类型尚未证同",
+    "line": 9806,
+    "checked": 355,
+    "fragment": "empty-elim-v26",
+    "declaration_steps": 524288
+  }
+}

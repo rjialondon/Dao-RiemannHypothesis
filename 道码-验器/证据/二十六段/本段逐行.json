@@ -1,0 +1,106 @@
+[
+  {
+    "case": "void-false-convert",
+    "input_sha256": "ad56e5713fa3fa8c37ddf01a0deeaf879bc689ba402f9c8ec525c9eae4c18fb3",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 36,
+      "checked": 3,
+      "fragment": "empty-elim-v26"
+    },
+    "stdout_sha256": "1ee5cfe1a27b7ed7b833153518e6f46222fa76839c10736d473f227765e0a0bb"
+  },
+  {
+    "case": "void-false-wrong-target",
+    "input_sha256": "6daf119ab2356103d7d509184b3a1d077a9ca60152881b71b4baf6f1dbc92292",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 34,
+      "checked": 2,
+      "fragment": "empty-elim-v26"
+    },
+    "stdout_sha256": "60edb78ab7b14c333b4981b3df7d5c0667b49a8e9f0c9157a1435e924aeef771"
+  },
+  {
+    "case": "void-false-wrong-major",
+    "input_sha256": "500c0c0b8796b190b234d6b155e6022796ea3d37722434794c68c26ff64d9303",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 37,
+      "checked": 2,
+      "fragment": "empty-elim-v26"
+    },
+    "stdout_sha256": "76e396a38de187b27960951b85f2b65489bd35162a19a12c760b1f6d67af22b7"
+  },
+  {
+    "case": "void-empty-convert",
+    "input_sha256": "0e83f3a2e353677f434ed996486a08d230a207b322e29c8ee7681175fd5b781a",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 36,
+      "checked": 3,
+      "fragment": "empty-elim-v26"
+    },
+    "stdout_sha256": "1ee5cfe1a27b7ed7b833153518e6f46222fa76839c10736d473f227765e0a0bb"
+  },
+  {
+    "case": "void-empty-wrong-target",
+    "input_sha256": "e2974e3ef959cbbfbce3f1f2f373a5975211a67a0f002e6571a00d41f13bc413",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 34,
+      "checked": 2,
+      "fragment": "empty-elim-v26"
+    },
+    "stdout_sha256": "60edb78ab7b14c333b4981b3df7d5c0667b49a8e9f0c9157a1435e924aeef771"
+  },
+  {
+    "case": "void-empty-wrong-major",
+    "input_sha256": "7f7c71a0c0ea517518f70aab8b0dd8e980c20aec2d27ab7e1034bd71cda24d83",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 37,
+      "checked": 2,
+      "fragment": "empty-elim-v26"
+    },
+    "stdout_sha256": "76e396a38de187b27960951b85f2b65489bd35162a19a12c760b1f6d67af22b7"
+  },
+  {
+    "case": "void-8805-wrong",
+    "input_sha256": "58cd3ac742ce915a8096ec7f67c336a5e459b7d86c52c2856c9574bfa3baafc4",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "应用展开步数用尽",
+      "line": 5287,
+      "checked": 171,
+      "fragment": "empty-elim-v26"
+    },
+    "stdout_sha256": "25f060ccfcbe3d27815f6e5c909995d7a21f0e4ee5ad62990bbbebbcf95bc1ee"
+  },
+  {
+    "case": "void-closure-9938",
+    "input_sha256": "1048c8c0dd49d2a546e909cfe2e4495d809036ee9bc55bd8af71f986b5e97336",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "应用展开步数用尽",
+      "line": 7019,
+      "checked": 265,
+      "fragment": "empty-elim-v26"
+    },
+    "stdout_sha256": "a792f5bbfd4b5a490c8b023665c1e9960b29805ef8b345fdbc179187161e3bf8"
+  }
+]

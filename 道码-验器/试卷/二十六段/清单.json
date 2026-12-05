@@ -1,0 +1,83 @@
+{
+  "extends": "试卷/二十五段/清单.json",
+  "cases": [
+    {
+      "name": "void-false-convert",
+      "fixture": "试卷/二十六段/导出/void-false-convert.jsonl",
+      "sha256": "ad56e5713fa3fa8c37ddf01a0deeaf879bc689ba402f9c8ec525c9eae4c18fb3",
+      "expected": "accepted",
+      "checked": 3,
+      "line": 36,
+      "purpose": "同一主项，两动机经 beta 化为同形"
+    },
+    {
+      "name": "void-false-wrong-target",
+      "fixture": "试卷/二十六段/导出/void-false-wrong-target.jsonl",
+      "sha256": "6daf119ab2356103d7d509184b3a1d077a9ca60152881b71b4baf6f1dbc92292",
+      "expected": "invalid",
+      "checked": 2,
+      "line": 34,
+      "purpose": "保留的消去项不能等于空族常量"
+    },
+    {
+      "name": "void-false-wrong-major",
+      "fixture": "试卷/二十六段/导出/void-false-wrong-major.jsonl",
+      "sha256": "500c0c0b8796b190b234d6b155e6022796ea3d37722434794c68c26ff64d9303",
+      "expected": "invalid",
+      "checked": 2,
+      "line": 37,
+      "purpose": "错型主项不能借空族消去"
+    },
+    {
+      "name": "void-empty-convert",
+      "fixture": "试卷/二十六段/导出/void-empty-convert.jsonl",
+      "sha256": "0e83f3a2e353677f434ed996486a08d230a207b322e29c8ee7681175fd5b781a",
+      "expected": "accepted",
+      "checked": 3,
+      "line": 36,
+      "purpose": "同一主项，两动机经 beta 化为同形"
+    },
+    {
+      "name": "void-empty-wrong-target",
+      "fixture": "试卷/二十六段/导出/void-empty-wrong-target.jsonl",
+      "sha256": "e2974e3ef959cbbfbce3f1f2f373a5975211a67a0f002e6571a00d41f13bc413",
+      "expected": "invalid",
+      "checked": 2,
+      "line": 34,
+      "purpose": "保留的消去项不能等于空族常量"
+    },
+    {
+      "name": "void-empty-wrong-major",
+      "fixture": "试卷/二十六段/导出/void-empty-wrong-major.jsonl",
+      "sha256": "7f7c71a0c0ea517518f70aab8b0dd8e980c20aec2d27ab7e1034bd71cda24d83",
+      "expected": "invalid",
+      "checked": 2,
+      "line": 37,
+      "purpose": "错型主项不能借空族消去"
+    },
+    {
+      "name": "void-8805-wrong",
+      "fixture": "试卷/二十六段/导出/void-8805-wrong.jsonl",
+      "sha256": "58cd3ac742ce915a8096ec7f67c336a5e459b7d86c52c2856c9574bfa3baafc4",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "第8805行缩题末条证明换为Sort 0",
+      "stream_status": "incomplete",
+      "stream_line": 5287,
+      "stream_checked": 171
+    },
+    {
+      "name": "void-closure-9938",
+      "fixture": "试卷/二十六段/导出/void-closure-9938.jsonl",
+      "sha256": "1048c8c0dd49d2a546e909cfe2e4495d809036ee9bc55bd8af71f986b5e97336",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "第9938行归纳声明及其全部传递依赖",
+      "stream_status": "incomplete",
+      "stream_line": 7019,
+      "stream_checked": 265
+    }
+  ]
+}

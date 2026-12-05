@@ -32,7 +32,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('file', type=Path)
     parser.add_argument('--compiled', type=Path, help='本地同源编译的验器，默认用冻结香炉')
-    parser.add_argument('--声明步数', type=int, choices=(65536, 131072, 262144),
+    parser.add_argument('--声明步数', type=int, choices=(65536, 131072, 262144, 524288),
                         help='每项声明的步数预算；省略时保留固定默认回单')
     args = parser.parse_args()
     if args.compiled:

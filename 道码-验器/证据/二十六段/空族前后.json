@@ -1,0 +1,166 @@
+{
+  "previous_commit": "c35936fb4e7d3e28b570ffbddf8a9b72c2772f41",
+  "previous_binary_sha256": "ad833eb13dbae394e6a443b3764f650051f2c65cde039d10b843496ba454ee88",
+  "current_engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "ef46fbd61cbefa94dc5afdde41caed4c632e691b602496f55813db3eb2cbd0fe"
+  },
+  "cases": [
+    {
+      "case": "void-empty-convert",
+      "sha256": "0e83f3a2e353677f434ed996486a08d230a207b322e29c8ee7681175fd5b781a",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 36,
+        "checked": 2,
+        "fragment": "proof-conversion-v25"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 36,
+        "checked": 3,
+        "fragment": "empty-elim-v26"
+      }
+    },
+    {
+      "case": "void-empty-wrong-major",
+      "sha256": "7f7c71a0c0ea517518f70aab8b0dd8e980c20aec2d27ab7e1034bd71cda24d83",
+      "previous": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 37,
+        "checked": 2,
+        "fragment": "proof-conversion-v25"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 37,
+        "checked": 2,
+        "fragment": "empty-elim-v26"
+      }
+    },
+    {
+      "case": "void-empty-wrong-target",
+      "sha256": "e2974e3ef959cbbfbce3f1f2f373a5975211a67a0f002e6571a00d41f13bc413",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 34,
+        "checked": 2,
+        "fragment": "proof-conversion-v25"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 34,
+        "checked": 2,
+        "fragment": "empty-elim-v26"
+      }
+    },
+    {
+      "case": "void-false-convert",
+      "sha256": "ad56e5713fa3fa8c37ddf01a0deeaf879bc689ba402f9c8ec525c9eae4c18fb3",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 36,
+        "checked": 2,
+        "fragment": "proof-conversion-v25"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 36,
+        "checked": 3,
+        "fragment": "empty-elim-v26"
+      }
+    },
+    {
+      "case": "void-false-wrong-major",
+      "sha256": "500c0c0b8796b190b234d6b155e6022796ea3d37722434794c68c26ff64d9303",
+      "previous": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 37,
+        "checked": 2,
+        "fragment": "proof-conversion-v25"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 37,
+        "checked": 2,
+        "fragment": "empty-elim-v26"
+      }
+    },
+    {
+      "case": "void-false-wrong-target",
+      "sha256": "6daf119ab2356103d7d509184b3a1d077a9ca60152881b71b4baf6f1dbc92292",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "主前提尚未化为本族构造子，未执行归约",
+        "line": 34,
+        "checked": 2,
+        "fragment": "proof-conversion-v25"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 34,
+        "checked": 2,
+        "fragment": "empty-elim-v26"
+      }
+    }
+  ],
+  "closure_at_524288": {
+    "previous_entry_change": "仅向原入口加入显式524288步选项",
+    "previous_sources": {
+      "源码/核验导出.dao": "04cd0c23e524e449653079e0856c91ae237a79191f3a7f393e8ec2db4f80a5e5",
+      "源码/表示/导出.dao": "f4a27063b6f7c3289820000e3dcb563c221630641ac8e0c5329093a4301d15ed",
+      "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+      "源码/核验/无字段递归器.dao": "49657188c9f2964e8d7135ce6b96c2623c89486ca8c6e89cbf9899f4ce096aa7",
+      "源码/核验/小核.dao": "d4bc54bd709679954078fcbd24c766ac15de7fee018433b7f81ae5f583f32d93",
+      "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+    },
+    "previous_binary_sha256": "f3c9acb40691ca1b1c2306f88378069ab4e556907eba7bbda50bb936e350f5ad",
+    "previous_report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "主前提尚未化为本族构造子，未执行归约",
+      "line": 6683,
+      "checked": 205,
+      "fragment": "proof-conversion-v25",
+      "declaration_steps": 524288
+    },
+    "current": {
+      "fixture": "试卷/二十五段/导出/convert-closure-8805.jsonl",
+      "budget": 524288,
+      "sha256": "83b6f567b6000417c23c6beff961ca0d761a5c7371c0812286988559211a4e48",
+      "both_stdout_sha256": "4378da62307fbb94f3ecb504a469ecaabd55cb14957e49f57d0b35cac0a8b4a5",
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 6683,
+        "checked": 206,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 524288
+      }
+    }
+  }
+}
