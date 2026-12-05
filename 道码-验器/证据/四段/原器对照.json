@@ -1,0 +1,133 @@
+{
+  "nanoda": {
+    "sha256": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "parallelism": 1,
+    "axiom_allowlist": []
+  },
+  "con_leche": {
+    "sha256": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73",
+    "args": [
+      "--verified",
+      "--jobs=1"
+    ]
+  },
+  "runs": [
+    {
+      "name": "numeric-and-string",
+      "nanoda": {
+        "exit_code": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con_leche": {
+        "exit_code": 0,
+        "stdout": "con-leche: accepted 6 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 17 records, busy 0.000s (90.3%)\n"
+      }
+    },
+    {
+      "name": "binder-hints",
+      "nanoda": {
+        "exit_code": 0,
+        "stdout": "Checked 1 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con_leche": {
+        "exit_code": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.7%)\n"
+      }
+    },
+    {
+      "name": "binder-hints-bad-proof",
+      "nanoda": {
+        "exit_code": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219103875) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con_leche": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.3%)\ncon-leche: invalid: type mismatch in theorem identity [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "binder-unknown",
+      "nanoda": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Error: unknown variant `instanceImplicit`, expected one of `default`, `implicit`, `strictImplicit`, `instImplicit` at line 1 column 79\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con_leche": {
+        "exit_code": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/四段/导出/binder-unknown.jsonl:8: unknown binderInfo (byte 59)\n"
+      }
+    },
+    {
+      "name": "numeric-unknown-prefix",
+      "nanoda": {
+        "exit_code": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219103893) panicked at src/parser.rs:485:9:\nassertion failed: (idx as usize) < self.dag.names.len()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con_leche": {
+        "exit_code": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/四段/导出/numeric-unknown-prefix.jsonl:2: undefined name index 7\n"
+      }
+    },
+    {
+      "name": "numeric-negative",
+      "nanoda": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Error: invalid value: integer `-1`, expected u32 at line 1 column 31\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con_leche": {
+        "exit_code": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/四段/导出/numeric-negative.jsonl:2: expected a decimal number (byte 27)\n"
+      }
+    },
+    {
+      "name": "numeric-duplicate",
+      "nanoda": {
+        "exit_code": 2,
+        "stdout": "",
+        "stderr": "Attempted to insert duplicate Name; not supported by this checker\n"
+      },
+      "con_leche": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (88.5%)\ncon-leche: invalid: duplicate declaration scope.42 [at theorem scope.42, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "numeric-u32-overflow",
+      "nanoda": {
+        "exit_code": 1,
+        "stdout": "",
+        "stderr": "Error: invalid value: integer `4294967296`, expected u32 at line 1 column 39\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con_leche": {
+        "exit_code": 0,
+        "stdout": "con-leche: accepted 0 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.7%)\n"
+      }
+    },
+    {
+      "name": "numeric-mixed-record",
+      "nanoda": {
+        "exit_code": 0,
+        "stdout": "Checked 0 declarations with no typechecker errors, 1 pretty printer errors: [\n    \"Unable to print axioms\",\n]\n",
+        "stderr": ""
+      },
+      "con_leche": {
+        "exit_code": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/四段/导出/numeric-mixed-record.jsonl:2: duplicate key (byte 38)\n"
+      }
+    }
+  ]
+}

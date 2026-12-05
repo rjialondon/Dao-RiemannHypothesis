@@ -6,6 +6,23 @@ ROOT = Path(__file__).resolve().parents[1]
 CODES = {'accepted':0,'invalid':1,'unsupported':2,'incomplete':3,'input-error':4,'policy-rejected':5,'execution-error':6}
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def load_cases(manifest):
+    data = json.loads(manifest.read_text())
+    cases = data['cases']
+    base = data.get('extends')
+    if base is None:
+        return cases, None
+    base_path = ROOT / base
+    inherited = json.loads(base_path.read_text())['cases']
+    by_name = {case['name']: case for case in inherited}
+    for case in cases:
+        previous = by_name.get(case['name'])
+        if previous and (case['fixture'], case['sha256']) != (previous['fixture'], previous['sha256']):
+            raise ValueError('继承题只能修订预期: ' + case['name'])
+        by_name[case['name']] = case
+    return list(by_name.values()), digest(base_path)
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--compiled',type=Path,help='已由同源DAO编成的四方鼎程序；省略即用仓内固定香炉')
@@ -15,9 +32,9 @@ def main():
     args=ap.parse_args()
     out=args.output.resolve() if args.output else Path(tempfile.mkdtemp(prefix='dao-riemann-first-'))
     if args.output:out.mkdir(parents=True,exist_ok=False)
-    current=next((ROOT/f'试卷/{stage}/清单.json' for stage in ('三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
+    current=next((ROOT/f'试卷/{stage}/清单.json' for stage in ('四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
     manifest=args.manifest.resolve(strict=True) if args.manifest else (current if current.exists() else ROOT/'试卷/首段/清单.json')
-    cases=json.loads(manifest.read_text())['cases']
+    cases, base_digest = load_cases(manifest)
     if args.case:
         selected=set(args.case);known={c['name'] for c in cases}
         if not selected <= known:ap.error('未知题名: '+str(selected-known))
@@ -29,6 +46,8 @@ def main():
         engine=Path(got.stdout.strip());cmd=[str(engine),str(ROOT/'源码/核验导出.dao')];backend='xianglu-frozen'
     sources={str(p.relative_to(ROOT)):digest(p) for p in sorted((ROOT/'源码').rglob('*.dao'))}
     receipt=dict(schema=2,source_binding='interpreted source files' if not args.compiled else 'observed source snapshot; binary binding requires the separate compilation receipt',created_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),backend=backend,system=platform.system(),machine=platform.machine(),engine_sha256=digest(engine),sources=sources,manifest_sha256=digest(manifest),timeout_seconds=90,cases=[])
+    if base_digest is not None:
+        receipt['base_manifest_sha256'] = base_digest
     for c in cases:
         fixture=ROOT/c['fixture']
         if digest(fixture)!=c['sha256']:raise RuntimeError('输入签不合: '+c['name'])

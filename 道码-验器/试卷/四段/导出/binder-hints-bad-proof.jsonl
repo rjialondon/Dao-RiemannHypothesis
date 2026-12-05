@@ -1,0 +1,12 @@
+{"meta":{"exporter":{"name":"manual-name-and-binder-fixture","version":"1.0.0"},"format":{"version":"3.1.0"},"lean":{"version":"not-generated-by-Lean","githash":"not-applicable"}}}
+{"in":1,"str":{"pre":0,"str":"identity"}}
+{"in":2,"str":{"pre":0,"str":"p"}}
+{"in":3,"str":{"pre":0,"str":"h"}}
+{"ie":0,"sort":0}
+{"ie":1,"bvar":0}
+{"ie":2,"bvar":1}
+{"ie":3,"forallE":{"name":3,"type":1,"body":2,"binderInfo":"strictImplicit"}}
+{"ie":4,"forallE":{"name":2,"type":0,"body":3,"binderInfo":"implicit"}}
+{"ie":5,"lam":{"name":3,"type":1,"body":2,"binderInfo":"instImplicit"}}
+{"ie":6,"lam":{"name":2,"type":0,"body":5,"binderInfo":"default"}}
+{"thm":{"name":1,"levelParams":[],"type":4,"value":6}}

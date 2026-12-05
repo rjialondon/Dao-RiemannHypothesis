@@ -1,0 +1,85 @@
+{
+  "extends": "试卷/三段/清单.json",
+  "cases": [
+    {
+      "name": "unknown-binder-info",
+      "fixture": "试卷/首段/边界/unknown-binder-info.jsonl",
+      "sha256": "1d88704bd9f59fedb739e0dfe93ecb857c11520f0647cd02aaeffa2c8e0fb636",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "旧题实际带合法 implicit，沿用原输入修订期望"
+    },
+    {
+      "name": "numeric-and-string",
+      "fixture": "试卷/四段/导出/numeric-and-string.jsonl",
+      "sha256": "cc2a0a76c52296d56dd604ce7209fcaea8b7f2f35121eff09433db3643402dbb",
+      "expected": "accepted",
+      "checked": 6,
+      "purpose": "数字、同形字符串、较大数字嵌套各可声明并引用"
+    },
+    {
+      "name": "binder-hints",
+      "fixture": "试卷/四段/导出/binder-hints.jsonl",
+      "sha256": "33d307950ac6efa371e6786355b1deb6cad23d881a758dce880d279cc05b051c",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "四种绑定提示均参与读入，换提示保持核验语义"
+    },
+    {
+      "name": "binder-hints-bad-proof",
+      "fixture": "试卷/四段/导出/binder-hints-bad-proof.jsonl",
+      "sha256": "71ac5d7217d0bce5dc56957e9b1ee699e7594cd42f51d57754f91fb40dd60912",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "合法提示不能掩盖错误的证明体"
+    },
+    {
+      "name": "binder-unknown",
+      "fixture": "试卷/四段/导出/binder-unknown.jsonl",
+      "sha256": "5ff9473526f743a6d2d3a04a9fd571502780e894e40e012fa8b07c6cf19bd8a9",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "拼错的绑定提示在读入拒绝"
+    },
+    {
+      "name": "numeric-unknown-prefix",
+      "fixture": "试卷/四段/导出/numeric-unknown-prefix.jsonl",
+      "sha256": "4e6b0a191c4e60cf5d7ccc3f910c60c4a9e2e9cd8f45b37e0ca9fa74b64eb966",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "数字名必须接已定义前缀"
+    },
+    {
+      "name": "numeric-u32-overflow",
+      "fixture": "试卷/四段/导出/numeric-u32-overflow.jsonl",
+      "sha256": "859f488d21714c5ebf2b01b53f8d2c4b871df0ac2dfef5f9fcc487d3c39143d6",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "数字尾超冻结nanoda的u32格式边界"
+    },
+    {
+      "name": "numeric-negative",
+      "fixture": "试卷/四段/导出/numeric-negative.jsonl",
+      "sha256": "168d7e1c31e23251ec65593188e483c086d18f9e557f33bfc19054a8027984f7",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "负数不是自然数字分量"
+    },
+    {
+      "name": "numeric-mixed-record",
+      "fixture": "试卷/四段/导出/numeric-mixed-record.jsonl",
+      "sha256": "f5e0b0f236db851d645583dbd0b20727601786bdf46002d80cd78257c5fe933e",
+      "expected": "input-error",
+      "checked": 0,
+      "purpose": "同一记录里的str和num应拒绝含混"
+    },
+    {
+      "name": "numeric-duplicate",
+      "fixture": "试卷/四段/导出/numeric-duplicate.jsonl",
+      "sha256": "9df4d89c7e9830261ea7af84bb273c093912fd138ea28451ba55f55a30a3a662",
+      "expected": "input-error",
+      "checked": null,
+      "purpose": "相同数字名不能借不同名称编号重复声明"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "case_count": 209,
+  "identical_case_results_and_output_checksums": true,
+  "manifest_sha256": "f24cb2ff9117e2fbdf3217559877fbb30c63999676c55ffa04528ce5b8e6fb0b",
+  "base_manifest_sha256": "aafdbf5383eb0140f0884aa83cd9f006428a3cadb5c012ab4460cf1eabf8ac2e",
+  "sources": {
+    "源码/核验/小核.dao": "c739b733438a37671990c4f37912a6d80282be4c74d89b7c425982bb7cb7d729",
+    "源码/核验导出.dao": "026c3da628b5974bd49b236e10dda77b4eb13758fe11b35d0ce47ca98d048190",
+    "源码/表示/导出.dao": "f9f0847901c19d070678c9b60d3f11c05fa31082fac20b32164e9e2a92e57f2d",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "xianglu_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "sifang": {
+    "binary_sha256": "45dafbc666bcdafda322cc99e79c867c404d91f4519e8593d74b4a0a1551280c",
+    "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+    "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+    "source_sha256": "026c3da628b5974bd49b236e10dda77b4eb13758fe11b35d0ce47ca98d048190",
+    "exit_code": 0,
+    "sources_unchanged": true
+  },
+  "xianglu_small_checks": {
+    "passed": true,
+    "expected_total": 226,
+    "matching": 226
+  },
+  "reentry": {
+    "passed": true,
+    "expected_codes": [
+      0,
+      1
+    ],
+    "stdout_sha256": "82c1315e6c757f33c4a77ca58b2a184f5a88614470c05ec77f3d28918db6b8ae",
+    "match_sifang": true
+  },
+  "new_or_reclassified_cases": [
+    {
+      "name": "unknown-binder-info",
+      "input_sha256": "1d88704bd9f59fedb739e0dfe93ecb857c11520f0647cd02aaeffa2c8e0fb636",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "592b866c2507d3b1230ace94560e3be5899c409f0f2c0501ab534b86325b0db6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-and-string",
+      "input_sha256": "cc2a0a76c52296d56dd604ce7209fcaea8b7f2f35121eff09433db3643402dbb",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 24,
+        "checked": 6,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "aa97a1bf29cade9325316bbca67160a187cd9fe45b0e561cb57423f0aa02e2f4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "binder-hints",
+      "input_sha256": "33d307950ac6efa371e6786355b1deb6cad23d881a758dce880d279cc05b051c",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "592b866c2507d3b1230ace94560e3be5899c409f0f2c0501ab534b86325b0db6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "binder-hints-bad-proof",
+      "input_sha256": "71ac5d7217d0bce5dc56957e9b1ee699e7594cd42f51d57754f91fb40dd60912",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 12,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "1d343df1de3e27071cfbe3b075707fe66ec2942ac16ec1f6fd8faff15c38f9a4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "binder-unknown",
+      "input_sha256": "5ff9473526f743a6d2d3a04a9fd571502780e894e40e012fa8b07c6cf19bd8a9",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "未知绑定提示",
+        "line": 8,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "5c9ace00ae0ed03dcb424dfb321a38cd167887987c244b3c13db644bd9ec7e55",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-unknown-prefix",
+      "input_sha256": "4e6b0a191c4e60cf5d7ccc3f910c60c4a9e2e9cd8f45b37e0ca9fa74b64eb966",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称前缀未定义",
+        "line": 2,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "8bfdef44a7fe71b1e46073f3761b702c43d6ce0d0c5db637d47addcae7fc0e23",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-u32-overflow",
+      "input_sha256": "859f488d21714c5ebf2b01b53f8d2c4b871df0ac2dfef5f9fcc487d3c39143d6",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "数字名尾须是u32十进自然数",
+        "line": 2,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "d54875e03b6a23492b01865a8526aeca5144c19472f9ffa308bb195fa536b60b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-negative",
+      "input_sha256": "168d7e1c31e23251ec65593188e483c086d18f9e557f33bfc19054a8027984f7",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "数字名尾须是u32十进自然数",
+        "line": 2,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "d54875e03b6a23492b01865a8526aeca5144c19472f9ffa308bb195fa536b60b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-mixed-record",
+      "input_sha256": "f5e0b0f236db851d645583dbd0b20727601786bdf46002d80cd78257c5fe933e",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称记录字段不合",
+        "line": 2,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "6d2102c5484806ec0a891a3d7df123af69759cfad01c6f3b1f099f105b17f5c8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-duplicate",
+      "input_sha256": "9df4d89c7e9830261ea7af84bb273c093912fd138ea28451ba55f55a30a3a662",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "concrete-level-const-env-v4"
+      },
+      "stdout_sha256": "dd7badd3291f996105ae41bdfa7f61356f38caf44ee45456451e7253a59b2b0d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

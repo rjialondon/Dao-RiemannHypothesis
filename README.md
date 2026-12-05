@@ -1,25 +1,25 @@
 # 道·黎曼猜想 · Dao-RiemannHypothesis
 
-**主目标：把证明本身道码化。** 从已固定的数学原文出发，逐段承接定义、命题、引理、依赖与推导见证，让道码表达并构造这份证明。
+**当前主线：把道码证明验器做清楚。** 道码负责读取导出、检查声明与推导；两件冻结原验器负责独立对照。先逐条核清支持范围和拒绝理由，再扩大到冻结的完整可读版导出。 [验器施工计划](docs/PORTING_PLAN.md)
 
-原版验器和已有道码验器保留为核验、对照工具。验器新增规则与证明迁移分开记账；五个目标和两条临界线推导的实际原项已能由道码构造，完整证明的依赖仍在迁入。本原四层绑定已有通用模型小验；不把它、原器全文通过或道码验器试题数计作五目标证明完成量。
+道码正文的阶段成果和交接点留在[正文关系网](道码-正文/关系网.md)。验器规则覆盖和数学证明迁移分别记账。
 
 ## 四处材料
 
 | 目录 | 放什么 | 当前状态 |
 |---|---|---|
 | [验器-原](验器-原/README.md) | nanoda / con-leche 原版验器的来源锁、五题基线、复跑工具、许可；本机原源码与成品也在此组内，继续只留本地 | 两原器已完成本机与云端完整正文核验 |
-| [道码-验器](道码-验器/README.md) | 原 `道码版/`：已有道码校验片段、试卷、回单和冻结香炉包 | 七形项、具体宇宙层、前序简单声明及归约；200 文件场景、226 小尺已有两链记录，尚非完整 Lean 内核 |
+| [道码-验器](道码-验器/README.md) | 核验源码、试卷、回单和冻结香炉包 | 七形项、具体宇宙层、前序简单声明及归约；第四段接入数字名和四种绑定提示 |
 | [证明正文](证明正文/README.md) | 固定版上游数学原文、完整导出、许可、来源和原器核验回单 | 原件保持原字节，目录不改名 |
 | [道码-正文](道码-正文/README.md) | 证明本身的道码表达、推导、依赖映射和迁移证据 | 五目标八图与整数界二十五图分别实跑，共覆盖32条原声明。完整数学核验待闭合。 |
 
-This project aims to port the mathematical proof itself into DaoCode. A DaoCode executable now constructs the five original top-level proof terms and the two critical-line reductions. Decoded source agreement has been checked, and the full mathematical environment remains incomplete. A four-binder construction has passed a separate generic-model check, not verification of the actual Riemann targets. The upstream proof export has passed both original checkers locally and in GitHub Actions; the full DaoCode proof-body port remains incomplete.
+The current focus is the DaoCode proof checker. The pinned nanoda and con-leche builds provide independent reference results. The DaoCode checker currently covers a restricted fragment; rule coverage and full-corpus verification are tracked separately.
 
-## 从正文开始
+## 正文与迁写记录
 
 参照为 `lsernau/grh-lean` 的固定可读版，提交 `72fead102f663d5c7a407964a13dc0cf9d977207`。上游数学源码 1,627 件已入仓；完整压缩导出在[正文 Release](https://github.com/rjialondon/Dao-RiemannHypothesis/releases/tag/proof-corpus-2026-12-04)。来源、许可与依赖锁见[正文说明](证明正文/README.md)。
 
-**正文主线使用四方鼎成品在本地编译。** 工具放 `道码-正文/本地工具/四方鼎成品/`，编译产物放 `道码-正文/本地产物/`；两夹整夹忽略，不进 GitHub。公开源码与核验记录按既定边界收录。
+**正文迁写时使用四方鼎成品在本地编译。** 工具放 `道码-正文/本地工具/四方鼎成品/`，编译产物放 `道码-正文/本地产物/`；两夹整夹忽略，不进 GitHub。公开源码与核验记录按既定边界收录。
 
 施工先读[正文施工纸](道码-正文/施工纸.md)：从 `Main.lean` 五目标及 `Statements.lean` 的原命题写主干与真实调用，缺谁回原稿补谁，已齐分支再向上接回。依赖未齐可暂不能编译，不预建空文件或空益块；完整依赖图边迁边长，不把先学会独立证明黎曼作为开工条件。逐段安排见[道码正文迁移计划](道码-正文/迁移计划.md)，项目主次见[路线图](docs/ROADMAP.md)。
 
