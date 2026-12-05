@@ -52,7 +52,10 @@ def main():
              'quot-prefix-121', 'quot-prefix-150', 'quot-flip-65', 'quot-dup',
              'quot-use-lift', 'quot-use-ind-bad', 'quot-use-overapply', 'quot-let-bad',
              'field-prefix-185', 'field-larger-sort', 'field-negative-occurrence', 'field-use-add-wrong',
-             'fields-many-use-good', 'fields-many-use-wrong', 'fields-indexed', 'fields-hidden-elim'}
+             'fields-many-use-good', 'fields-many-use-wrong', 'fields-indexed', 'fields-hidden-elim',
+             'hadd-original','hadd-swap','hadd-assoc','hadd-omit-v','hadd-omit-w',
+             'hadd-first-projection','imax-zero-free','imax-positive','imax-conditional',
+             'max-inst-reorder','free-erased-rhs','hadd-param-beta-bad'}
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:

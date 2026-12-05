@@ -1,0 +1,36 @@
+{
+  "entry": "试卷/十四段/层尺/赋值.dao",
+  "source_hashes": {
+    "源码/核验导出.dao": "e1ef59b2fa2cbf6f01900a08dcbf30d595a6f765823e97fecc5c6462a77afabf",
+    "源码/表示/导出.dao": "6f4cc52af88c8cbac8c6c5a54ac80efbb38a14a34b660afceb3800ce288736c2",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "04ef9e1c37fdf745bc87b39fe89a61279f9bf7baa8d9ca3acbe3d657564f817d",
+    "源码/核验/小核.dao": "b1ae30d2dd56f6da8529229c5daff65c9e0943d665d92c5164d8549b0d8e13dc",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "<entry>": "4a5aff3f67d4e94afbf8d51ba520ef7db5b2a0d60c18d126ba4bc4a909c97609"
+  },
+  "compiled_entry_sha256": "ef929f51043ff36ba51d354aff2006f1f9ddb564773d1efedce5e95a8ed7d252",
+  "xianglu_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "identical_stdout_sha256": "3832f715320c89c22dcb7deb9640ed16ee33f25181ec97c91dcbbc2ac30d5de3",
+  "checked_substitutions": 48,
+  "checked_ordered_pairs": 144,
+  "points": [
+    [
+      0,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "total_layers": 12
+}

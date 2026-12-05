@@ -1,0 +1,360 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": false,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "dao_engine": "四方鼎同源编译后逐行入口",
+  "cases": [
+    {
+      "name": "hadd-258",
+      "fixture": "试卷/十四段/投影前探/hadd-258.jsonl",
+      "sha256": "561dc28146a508d9c7cfc0a3883f5d481d360585aebe4582c3cc6bfa319e12fa",
+      "purpose": "真实 HAdd.hAdd 或 Add.add 定义",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 18 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 10 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 16 records, busy 0.001s (94.8%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 253,
+        "checked": 17,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "hadd-265",
+      "fixture": "试卷/十四段/投影前探/hadd-265.jsonl",
+      "sha256": "06c425f912f8462af8a430263a854076debae61b4c1c5712ffdc136be117c7c4",
+      "purpose": "真实 HAdd.hAdd 或 Add.add 定义",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 19 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 11 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 17 records, busy 0.001s (95.1%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 253,
+        "checked": 17,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "hadd-wrong-idx",
+      "fixture": "试卷/十四段/投影前探/hadd-wrong-idx.jsonl",
+      "sha256": "70b048eb19cd08bb85200d6d7f4bbe7fcaf5d7b075b82559f1e7c97e25223929",
+      "purpose": "分别更改投影的字段号、所属类型或投影对象",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219383675) panicked at src/tc.rs:539:18:\nRan out of constructor telescope getting field\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 16 records, busy 0.000s (92.4%)\ncon-leche: invalid: projection index out of range [at def HAdd.hAdd, fold position 15] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 253,
+        "checked": 17,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "hadd-wrong-typeName",
+      "fixture": "试卷/十四段/投影前探/hadd-wrong-typeName.jsonl",
+      "sha256": "de36f038090687a284fa1e315dd91c55f854c996553b92eac54afc11539f15db",
+      "purpose": "分别更改投影的字段号、所属类型或投影对象",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219383691) panicked at src/tc.rs:501:13:\nInvalid projection: HAdd != Add\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 16 records, busy 0.001s (93.9%)\ncon-leche: invalid: invalid projection: the node names another structure [at def HAdd.hAdd, fold position 15] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 253,
+        "checked": 17,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "hadd-wrong-struct",
+      "fixture": "试卷/十四段/投影前探/hadd-wrong-struct.jsonl",
+      "sha256": "c6d9b64af7ee7224eee6e1399d07211c3ace5bcdd33e4552220cae6254599fce",
+      "purpose": "分别更改投影的字段号、所属类型或投影对象",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219383708) panicked at src/tc.rs:496:110:\ncalled `Option::unwrap()` on a `None` value\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 16 records, busy 0.000s (94.6%)\ncon-leche: invalid: invalid projection: not a structure-like type, or no such field [at def HAdd.hAdd, fold position 15] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 253,
+        "checked": 17,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "proj-field0",
+      "fixture": "试卷/十四段/投影前探/proj-field0.jsonl",
+      "sha256": "ef505773f3dad6997dc5af404de8d648639b88fb2e63dd87b20bbfcb8dd212e3",
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.0%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 48,
+        "checked": 3,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "proj-field2",
+      "fixture": "试卷/十四段/投影前探/proj-field2.jsonl",
+      "sha256": "e39ba4de0f5fc2ef51d7049a198958773c52812ee6762fae16e339b6a15adb62",
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.9%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 47,
+        "checked": 3,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "proj-wrong-field2",
+      "fixture": "试卷/十四段/投影前探/proj-wrong-field2.jsonl",
+      "sha256": "9c9b9bc9ce8cf33b6dcfec858bba88efcc251dc48da440c71dd2a71f41ed600e",
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219383766) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.7%)\ncon-leche: invalid: type mismatch in definition testProjection [at def testProjection, fold position 12] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 47,
+        "checked": 3,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "proj-on-ctor",
+      "fixture": "试卷/十四段/投影前探/proj-on-ctor.jsonl",
+      "sha256": "b37eca1fda266bad3148db228ff367170b85155b291a0898c03fb9a9625a2363",
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (90.0%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 53,
+        "checked": 4,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "proj-wrong-on-ctor",
+      "fixture": "试卷/十四段/投影前探/proj-wrong-on-ctor.jsonl",
+      "sha256": "e2d1f52259e0a2595786d82b87886ee7014a67f16d895ee80d5f880a3f55aee9",
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219383804) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.4%)\ncon-leche: invalid: type mismatch in definition testProjection [at def testProjection, fold position 13] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 53,
+        "checked": 4,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "proj-multiple",
+      "fixture": "试卷/十四段/投影前探/proj-multiple.jsonl",
+      "sha256": "1d37be8dbf110498d224ea75db910f127a1f46a7fba72095ee809ca48f39d8c7",
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219383818) panicked at src/tc.rs:499:59:\ncalled `Option::unwrap()` on a `None` value\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.5%)\ncon-leche: invalid: invalid projection: not a structure-like type, or no such field [at def testProjection, fold position 12] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 57,
+        "checked": 4,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "proj-hidden",
+      "fixture": "试卷/十四段/投影前探/proj-hidden.jsonl",
+      "sha256": "e2e54db398c0cb426be10b32d80f4c58b2e4235e5314868a2ad7214d0fd39ebc",
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219383833) panicked at src/tc.rs:535:21:\ninfer_proj prop\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.3%)\ncon-leche: invalid: projection from a propositional structure must be a proposition [at def testProjection, fold position 12] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 34,
+        "checked": 3,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "proj-proof",
+      "fixture": "试卷/十四段/投影前探/proj-proof.jsonl",
+      "sha256": "748be6f4c6c0df360053d3ff50132a4c6c9acf68d5fd092e5cb23f17d6ffeee3",
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.2%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 45,
+        "checked": 3,
+        "fragment": "symbolic-max-v14"
+      }
+    },
+    {
+      "name": "proj-indexed",
+      "fixture": "试卷/十四段/投影前探/proj-indexed.jsonl",
+      "sha256": "29cf5aed8e365d21a6b09c9f70c26d41272ebb45b1ce64fcb11ebd99b4ab2c68",
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219383865) panicked at src/tc.rs:499:59:\ncalled `Option::unwrap()` on a `None` value\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.4%)\ncon-leche: not implemented yet: projection on an indexed structure-like type [at def testProjection, fold position 12] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "表达式种类尚未支持",
+        "line": 42,
+        "checked": 3,
+        "fragment": "symbolic-max-v14"
+      }
+    }
+  ]
+}

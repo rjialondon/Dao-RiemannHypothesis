@@ -1,0 +1,355 @@
+{
+  "extends": "试卷/十三段/清单.json",
+  "cases": [
+    {
+      "name": "max-symbolic-open",
+      "fixture": "试卷/六段/导出/max-symbolic-open.jsonl",
+      "sha256": "520380d9ae7108b1d5a7bac057c96a6c237250ac97dc3f2ca8a5c20d945aa417",
+      "expected": "accepted",
+      "checked": 1,
+      "purpose": "未使用的符号 max 记录可建表",
+      "line": 16
+    },
+    {
+      "name": "pi-mixed-levels",
+      "fixture": "试卷/六段/导出/pi-mixed-levels.jsonl",
+      "sha256": "fcc1abf0a93c8184f4771d90b6947bf9a97a314670346ac0ef194a816f9bef69",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "两层不同，Π 的实际层高于所给类型",
+      "line": 17
+    },
+    {
+      "name": "eq-poly-aliases",
+      "fixture": "试卷/十一段/导出/eq-poly-aliases.jsonl",
+      "sha256": "43126463829ccada789bf6d286b1db32b37fa6696bcac94954eee9b17f1322b7",
+      "expected": "unsupported",
+      "checked": 5,
+      "line": 67,
+      "purpose": "已经通过两个多态别名，下一个 Π 需要条件 imax"
+    },
+    {
+      "name": "field-prefix-197",
+      "fixture": "试卷/十三段/导出/field-prefix-197.jsonl",
+      "sha256": "1159abd28d4dc146c79e0427bfe314df56f88ae26ddcc56c1a6e004a883ec111",
+      "expected": "accepted",
+      "checked": 14,
+      "purpose": "显式最大层记录已建表，文件入口最后核 outParam",
+      "line": 185,
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "hadd-original",
+      "fixture": "试卷/十四段/导出/hadd-original.jsonl",
+      "sha256": "7a1b5068be36075165db535fffb757fb32560e350c5541491836fce78b044dc8",
+      "expected": "accepted",
+      "checked": 17,
+      "line": 246,
+      "purpose": "正文 HAdd 组，沿用十三段外家前探的输入"
+    },
+    {
+      "name": "hadd-swap",
+      "fixture": "试卷/十四段/导出/hadd-swap.jsonl",
+      "sha256": "6bce5a556aa4f67caa1ca1a4091202f9676d109d74db74be8354c5ed41871efc",
+      "expected": "accepted",
+      "checked": 17,
+      "line": 246,
+      "purpose": "正文 HAdd 组，沿用十三段外家前探的输入"
+    },
+    {
+      "name": "hadd-assoc",
+      "fixture": "试卷/十四段/导出/hadd-assoc.jsonl",
+      "sha256": "516758cce39c702c866048bb396e2b593b9a645e3de79a5660c8ab8c1ef42471",
+      "expected": "accepted",
+      "checked": 17,
+      "line": 246,
+      "purpose": "正文 HAdd 组，沿用十三段外家前探的输入"
+    },
+    {
+      "name": "hadd-omit-v",
+      "fixture": "试卷/十四段/导出/hadd-omit-v.jsonl",
+      "sha256": "54e81217eb63d0d4c43c460ef1717d2ee34914ad8fb6e74d2e0ac98232fd1aaf",
+      "expected": "invalid",
+      "checked": 14,
+      "line": 246,
+      "purpose": "正文 HAdd 组，沿用十三段外家前探的输入"
+    },
+    {
+      "name": "hadd-omit-w",
+      "fixture": "试卷/十四段/导出/hadd-omit-w.jsonl",
+      "sha256": "6c2d29918071a629535f2f2fb6da50b5ac4d233d314f16b89cc8ddcde3f95372",
+      "expected": "invalid",
+      "checked": 14,
+      "line": 246,
+      "purpose": "正文 HAdd 组，沿用十三段外家前探的输入"
+    },
+    {
+      "name": "hadd-first-projection",
+      "fixture": "试卷/十四段/导出/hadd-first-projection.jsonl",
+      "sha256": "ca5f2d8672d1b2b3e143921c20ff4b3c98db7074f75b19149fbfd60574acc72e",
+      "expected": "unsupported",
+      "checked": 17,
+      "line": 253,
+      "purpose": "下一条表达式为 HAdd 投影",
+      "reason": "表达式种类尚未支持"
+    },
+    {
+      "name": "max-symmetric",
+      "fixture": "试卷/十四段/导出/max-symmetric.jsonl",
+      "sha256": "df2c0b2b2e5f8183778ef87307a787cd03a2bb3b1869f0061a52ccbf07230dab",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 14,
+      "purpose": "交换两个独立参数"
+    },
+    {
+      "name": "max-assoc",
+      "fixture": "试卷/十四段/导出/max-assoc.jsonl",
+      "sha256": "ea570426d53aca6700e299059720ed6bc7091740b19bec49465f81a9acfd9ade",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 16,
+      "purpose": "更换括号并在声明处比较"
+    },
+    {
+      "name": "max-no-w",
+      "fixture": "试卷/十四段/导出/max-no-w.jsonl",
+      "sha256": "def961c457541b65134a127e85475ce5fa617ecb4a8e9459c1850f34e7f6c450",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 14,
+      "purpose": "声明侧遗失一个独立参数"
+    },
+    {
+      "name": "max-dist-succ",
+      "fixture": "试卷/十四段/导出/max-dist-succ.jsonl",
+      "sha256": "fe066468d764b45e17d1a5076d78f908761ee44a8c8086b43dc8ab781667eeea",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 17,
+      "purpose": "后继分配到两个参数"
+    },
+    {
+      "name": "max-succ-on-one",
+      "fixture": "试卷/十四段/导出/max-succ-on-one.jsonl",
+      "sha256": "6ce9c5cf216eba03996489255fc3576b3992761c8b99f8fc034c37135e551f26",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 16,
+      "purpose": "只升高一个分量"
+    },
+    {
+      "name": "max-same-key",
+      "fixture": "试卷/十四段/导出/max-same-key.jsonl",
+      "sha256": "17107b02ce880c9abaad012e5153ecb9a4015b072e9ae57478b238835789150c",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 14,
+      "purpose": "同形参取最高偏移"
+    },
+    {
+      "name": "max-constant-covered",
+      "fixture": "试卷/十四段/导出/max-constant-covered.jsonl",
+      "sha256": "6e67fcce5bcc6a652c59583026888e2676df95f6206995385bd9104010d0d509",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 17,
+      "purpose": "零赋值下界已经覆盖常数"
+    },
+    {
+      "name": "max-constant-needed",
+      "fixture": "试卷/十四段/导出/max-constant-needed.jsonl",
+      "sha256": "0ea880a6e3f0be87cad221432ae5f66fa02b2d5b672777a2046899c87b80d6a9",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 18,
+      "purpose": "恒定下界提高后可在零赋值处分开"
+    },
+    {
+      "name": "imax-zero",
+      "fixture": "试卷/十四段/导出/imax-zero.jsonl",
+      "sha256": "7471e2bbcb56886789a79f1a2c5021d86497153393bd3cf68e985880e1d9576d",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 14,
+      "purpose": "右为零时保留原表达式的层参作用域"
+    },
+    {
+      "name": "imax-zero-free",
+      "fixture": "试卷/十四段/导出/imax-zero-free.jsonl",
+      "sha256": "189fae95e1f0f03fc29094811657dd5cf75d403b475966d16f4c5b38f6ca4fec",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 14,
+      "purpose": "被零擦去但源表达式曾使用自由层 v"
+    },
+    {
+      "name": "imax-positive",
+      "fixture": "试卷/十四段/导出/imax-positive.jsonl",
+      "sha256": "17f5d79d808f13d7fd7055e0112eef37167b020c12c3e6611b464b46cea69dfc",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 17,
+      "purpose": "右项必为正，化为 max"
+    },
+    {
+      "name": "imax-dominated",
+      "fixture": "试卷/十四段/导出/imax-dominated.jsonl",
+      "sha256": "4ab17ff60bd6bd8a4f8112f1ff0bc5a73281d9763715b36e5a4ec80477553591",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 15,
+      "purpose": "右项在所有赋值下覆盖左项"
+    },
+    {
+      "name": "imax-conditional",
+      "fixture": "试卷/十四段/导出/imax-conditional.jsonl",
+      "sha256": "21845dec6c85b3602b238623107505a05a260670f65b8d601d9fa5f48fb31d0f",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 8,
+      "purpose": "独立右参数可能为零，不能直接展开为 max"
+    },
+    {
+      "name": "max-inst-collapse",
+      "fixture": "试卷/十四段/导出/max-inst-collapse.jsonl",
+      "sha256": "601f38d696b3528014c54684074a3c4a82d8b4a04d831428357865d1fc0495e6",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 18,
+      "purpose": "调用已核多态定义，检查实例化后的层与形参数量"
+    },
+    {
+      "name": "max-inst-reorder",
+      "fixture": "试卷/十四段/导出/max-inst-reorder.jsonl",
+      "sha256": "8eb1fa32f74e5f02b01f411cd71cbf3fac90da14a7357adabf1e2200a140d0e2",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 19,
+      "purpose": "调用已核多态定义，检查实例化后的层与形参数量"
+    },
+    {
+      "name": "max-inst-missing",
+      "fixture": "试卷/十四段/导出/max-inst-missing.jsonl",
+      "sha256": "7152b35c7fd75c1dcf82ef7618ccb9109526eff288f0dad3839cc959d6f4bb82",
+      "expected": "invalid",
+      "checked": 1,
+      "line": 18,
+      "purpose": "调用已核多态定义，检查实例化后的层与形参数量"
+    },
+    {
+      "name": "max-inst-wrong",
+      "fixture": "试卷/十四段/导出/max-inst-wrong.jsonl",
+      "sha256": "79f54b3c240a455e2a4934fa2377c1a9a2e4adf8a9fb01aa5e68cb85b4c2c63a",
+      "expected": "invalid",
+      "checked": 1,
+      "line": 19,
+      "purpose": "调用已核多态定义，检查实例化后的层与形参数量"
+    },
+    {
+      "name": "hadd-param-beta-good",
+      "fixture": "试卷/十四段/导出/hadd-param-beta-good.jsonl",
+      "sha256": "07096aee557ceb844ffd5a66e6400f8691d59baa27f9bf54955f88c8250edd49",
+      "expected": "accepted",
+      "checked": 17,
+      "line": 256,
+      "purpose": "仅变递归器共享参数域与对应分支的绑定"
+    },
+    {
+      "name": "hadd-param-beta-bad",
+      "fixture": "试卷/十四段/导出/hadd-param-beta-bad.jsonl",
+      "sha256": "f452b0986968e58a4ec13a13035eab8f3a46f4d63a54b953d6823edcc5858796",
+      "expected": "invalid",
+      "checked": 14,
+      "line": 253,
+      "purpose": "仅变递归器共享参数域与对应分支的绑定"
+    },
+    {
+      "name": "hadd-param-different",
+      "fixture": "试卷/十四段/导出/hadd-param-different.jsonl",
+      "sha256": "710b57b480c4076fd5bd5d8a71731787e8f21eccaddec32518e2fca8b5a52e4e",
+      "expected": "unsupported",
+      "checked": 14,
+      "line": 253,
+      "purpose": "仅变递归器共享参数域与对应分支的绑定"
+    },
+    {
+      "name": "free-erased-family",
+      "fixture": "试卷/十四段/导出/free-erased-family.jsonl",
+      "sha256": "4a2802daa08268eb37627ccbc029d26b50f351a2a0dac873d5de653ded1108fc",
+      "expected": "invalid",
+      "checked": 7,
+      "line": 156,
+      "purpose": "分别检验各声明入口保留的原始层参",
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "free-erased-ctor",
+      "fixture": "试卷/十四段/导出/free-erased-ctor.jsonl",
+      "sha256": "082a8c6afb672d9ae2d227f41accd29df0a6606ea3a0988ad6d2a9c56093f6bd",
+      "expected": "invalid",
+      "checked": 7,
+      "line": 156,
+      "purpose": "分别检验各声明入口保留的原始层参",
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "free-erased-rec",
+      "fixture": "试卷/十四段/导出/free-erased-rec.jsonl",
+      "sha256": "42c9fd73c3e23d2f4990f1d48508323d64fcae7f7ae96476041a23e9060fb3b1",
+      "expected": "invalid",
+      "checked": 7,
+      "line": 156,
+      "purpose": "分别检验各声明入口保留的原始层参",
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "free-erased-rhs",
+      "fixture": "试卷/十四段/导出/free-erased-rhs.jsonl",
+      "sha256": "949ed4e3da29ea149e77bb7f62d953ec29b58017b0b285eb58a3da8069ff72bf",
+      "expected": "invalid",
+      "checked": 7,
+      "line": 156,
+      "purpose": "分别检验各声明入口保留的原始层参",
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "free-erased-quot",
+      "fixture": "试卷/十四段/导出/free-erased-quot.jsonl",
+      "sha256": "8fc01ce55f92e205d6a3135340e208a545a0e3fac93c3f9254b4979d85794c04",
+      "expected": "invalid",
+      "checked": 3,
+      "line": 71,
+      "purpose": "分别检验各声明入口保留的原始层参",
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "free-erased-ordinary",
+      "fixture": "试卷/十四段/导出/free-erased-ordinary.jsonl",
+      "sha256": "1340a95aae40172bb5331cd9076046b5790586021c4c335e2649dea3a36c2452",
+      "expected": "invalid",
+      "checked": 13,
+      "line": 191,
+      "purpose": "分别检验各声明入口保留的原始层参",
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "const-erased-free",
+      "fixture": "试卷/十四段/导出/const-erased-free.jsonl",
+      "sha256": "7764cce2c4a0faf570227cc0c64abe7f2fa075f516b18642e80f95ff81a8f579",
+      "expected": "invalid",
+      "checked": 1,
+      "line": 15,
+      "purpose": "层实参规约后仍追查原始层参"
+    },
+    {
+      "name": "const-erased-bound",
+      "fixture": "试卷/十四段/导出/const-erased-bound.jsonl",
+      "sha256": "c5fa63447cae7a375a570280612e71f51ab3fcd981bf5ada526ad4452fb84e93",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 15,
+      "purpose": "层实参规约后仍追查原始层参"
+    }
+  ]
+}
