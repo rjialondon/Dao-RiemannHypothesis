@@ -1,0 +1,170 @@
+{
+  "oracles": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "cases": {
+    "eta37-constructor-wrong": {
+      "input_sha256": "ece94091d60b2fa86f4f17d79db496e877e78419c6a723702cc9c3305d0a6b71",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219947705) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.3%)\ncon-leche: invalid: type mismatch in definition readField [at def readField, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "eta37-constructor": {
+      "input_sha256": "37176c13e402d54589fbba7d6e6f99e62caa9712cd514ed6d6b6c522f2dc6dc4",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.9%)\n"
+      }
+    },
+    "eta37-function-head": {
+      "input_sha256": "28f86417c8ad06b0cef1de422a0efcbdf673f9230e8412a3d69094b65a00cfd0",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (88.3%)\n"
+      }
+    },
+    "eta37-function-wrong": {
+      "input_sha256": "eb85b44d6b5d362fa85505a17fe16ce7c37254f42f60a856219d629698b65fe6",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219947774) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.5%)\ncon-leche: invalid: type mismatch in definition readField [at def readField, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "eta37-left": {
+      "input_sha256": "4df189ec55bdb770ba9f91dd67e43bcdba5c1bb9b584574b47eb7ed5a2f61326",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    "eta37-right": {
+      "input_sha256": "da2261b80e98be0fadb9e0f826222003d5fbd337251e03123bd0edaf302eeceb",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.0%)\n"
+      }
+    },
+    "eta37-swapped": {
+      "input_sha256": "faadece3da17f775a6c03fe8ff9587bd8b41daddc3fd215b473545f553a400de",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219947827) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.2%)\ncon-leche: invalid: type mismatch in definition readField [at def readField, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "含新停点的正文前缀": {
+      "input_sha256": "f9c365e41e725668cb128dff83e5c0eb93b38fae987a70e989673203ff5d0504",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 747 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 581 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.037s wall, 1 worker, 582 records, busy 0.037s (99.5%)\n"
+      }
+    },
+    "gcd闭包": {
+      "input_sha256": "cb4061b19b9b3ba22a83cdff0ef5869f55796393275dbba19e3a31b8e73c89cc",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 278 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 228 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.016s wall, 1 worker, 230 records, busy 0.016s (99.5%)\n"
+      }
+    },
+    "gcd错末行": {
+      "input_sha256": "1c5003fb7d0610232917689485515e29ebe3c3a45e240e840382477e893d37a5",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219947932) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.015s wall, 1 worker, 230 records, busy 0.015s (99.4%)\ncon-leche: invalid: type mismatch in theorem _private.Init.Data.Nat.Gcd.0.Nat.gcd._unary.eq_def [at theorem _private.Init.Data.Nat.Gcd.0.Nat.gcd._unary.eq_def, fold position 229] (--verified) t=0.0s\n"
+      }
+    }
+  }
+}

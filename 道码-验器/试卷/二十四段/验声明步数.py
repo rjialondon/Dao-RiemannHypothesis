@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
 CLOSURE = ROOT / '试卷/二十三段/导出/closure-7151.jsonl'
@@ -41,7 +42,30 @@ def main():
         records.append(dict(fixture=str(source.relative_to(ROOT)), budget=budget, report=report,
                             input_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
                             stdout_sha256=hashlib.sha256(run.stdout).hexdigest()))
-    for raw in ('0', '65537', '262145', '-1', 'many'):
+    # 复用真实 gcd 定理依赖闭包。错证只改末行 value 引用，正反例用相同的许可。
+    gcd = ROOT / '试卷/三十六段/next.jsonl'
+    raw = gcd.read_bytes()
+    before, last = raw.rstrip(b'\n').rsplit(b'\n', 1)
+    theorem = json.loads(last)
+    assert theorem['thm']['value'] == 8272 and theorem['thm']['type'] == 8194
+    theorem['thm']['value'] = theorem['thm']['type']
+    wrong = before + b'\n' + json.dumps(theorem, sort_keys=True, separators=(',', ':')).encode() + b'\n'
+    with tempfile.TemporaryDirectory() as tmp:
+        changed = Path(tmp) / 'gcd-wrong.jsonl'
+        changed.write_bytes(wrong)
+        for source, budget, expected, count in [
+            (gcd, 524288, 'incomplete', 277),
+            (gcd, 1048576, 'accepted', 278),
+            (changed, 1048576, 'invalid', 277),
+        ]:
+            options = ['--声明步数', str(budget), '--输入节点', '8192', '--公理许可', 'Quot.sound']
+            run = subprocess.run([*command, *options, source], capture_output=True, check=True, timeout=180)
+            report = json.loads(run.stdout)
+            assert not run.stderr and (report['status'], report['line'], report['checked']) == (expected, 10110, count)
+            assert report['declaration_steps'] == budget and report['used_axioms'] == ['Quot.sound']
+            records.append(dict(fixture=source.name, budget=budget, report=report,
+                                input_sha256=hashlib.sha256(source.read_bytes()).hexdigest()))
+    for raw in ('0', '65537', '262145', '1048577', '-1', 'many'):
         run = subprocess.run([*native, '--行流', '1', '--声明步数', raw],
                              input=b'END\n', capture_output=True, check=True, timeout=30)
         report = json.loads(run.stdout)

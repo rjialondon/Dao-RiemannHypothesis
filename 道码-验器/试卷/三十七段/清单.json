@@ -1,0 +1,68 @@
+{
+  "extends": "试卷/三十六段/清单.json",
+  "cases": [
+    {
+      "name": "eta37-constructor-wrong",
+      "fixture": "试卷/三十七段/constructor-wrong.jsonl",
+      "sha256": "ece94091d60b2fa86f4f17d79db496e877e78419c6a723702cc9c3305d0a6b71",
+      "expected": "invalid",
+      "line": 58,
+      "checked": 3,
+      "reason": "证明的推得型不等于声明型"
+    },
+    {
+      "name": "eta37-constructor",
+      "fixture": "试卷/三十七段/constructor.jsonl",
+      "sha256": "37176c13e402d54589fbba7d6e6f99e62caa9712cd514ed6d6b6c522f2dc6dc4",
+      "expected": "accepted",
+      "line": 58,
+      "checked": 4,
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "eta37-function-head",
+      "fixture": "试卷/三十七段/function-head.jsonl",
+      "sha256": "28f86417c8ad06b0cef1de422a0efcbdf673f9230e8412a3d69094b65a00cfd0",
+      "expected": "accepted",
+      "line": 61,
+      "checked": 4,
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "eta37-function-wrong",
+      "fixture": "试卷/三十七段/function-wrong.jsonl",
+      "sha256": "eb85b44d6b5d362fa85505a17fe16ce7c37254f42f60a856219d629698b65fe6",
+      "expected": "invalid",
+      "line": 61,
+      "checked": 3,
+      "reason": "证明的推得型不等于声明型"
+    },
+    {
+      "name": "eta37-left",
+      "fixture": "试卷/三十七段/left.jsonl",
+      "sha256": "4df189ec55bdb770ba9f91dd67e43bcdba5c1bb9b584574b47eb7ed5a2f61326",
+      "expected": "accepted",
+      "line": 55,
+      "checked": 4,
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "eta37-right",
+      "fixture": "试卷/三十七段/right.jsonl",
+      "sha256": "da2261b80e98be0fadb9e0f826222003d5fbd337251e03123bd0edaf302eeceb",
+      "expected": "accepted",
+      "line": 55,
+      "checked": 4,
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "eta37-swapped",
+      "fixture": "试卷/三十七段/swapped.jsonl",
+      "sha256": "faadece3da17f775a6c03fe8ff9587bd8b41daddc3fd215b473545f553a400de",
+      "expected": "invalid",
+      "line": 55,
+      "checked": 3,
+      "reason": "证明的推得型不等于声明型"
+    }
+  ]
+}

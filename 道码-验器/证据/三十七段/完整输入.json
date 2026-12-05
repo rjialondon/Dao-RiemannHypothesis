@@ -1,0 +1,89 @@
+{
+  "正文": "readable-solution.ndjson",
+  "bytes": 4485867644,
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "四方": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "展开项超8192节点",
+    "line": 23049,
+    "checked": 746,
+    "fragment": "structure-iota-v37",
+    "declaration_steps": 1048576,
+    "input_nodes": 8192,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "香炉": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "展开项超8192节点",
+    "line": 23049,
+    "checked": 746,
+    "fragment": "structure-iota-v37",
+    "declaration_steps": 1048576,
+    "input_nodes": 8192,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "收至最后登记": {
+    "回单": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 22720,
+      "checked": 746,
+      "fragment": "structure-iota-v37",
+      "declaration_steps": 1048576,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "sha256": "595fb9be4c7b308b15f78b437740bcc5142c1cf26251f4588bf67f398b129c3e"
+  },
+  "停点": {
+    "line": 23049,
+    "record": {
+      "app": {
+        "arg": 18939,
+        "fn": 18731
+      },
+      "ie": 18940
+    },
+    "distinct_expr_ids": 415,
+    "expanded_nodes": 8501,
+    "depth": 27,
+    "previous": {
+      "line": 22720,
+      "kind": "thm",
+      "name": "false_and"
+    },
+    "consumer": {
+      "line": 23132,
+      "kind": "thm",
+      "name": "Nat.modCore_eq"
+    },
+    "prefix_sha256": "f9c365e41e725668cb128dff83e5c0eb93b38fae987a70e989673203ff5d0504"
+  }
+}

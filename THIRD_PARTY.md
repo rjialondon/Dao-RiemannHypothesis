@@ -108,3 +108,5 @@
 第三十五段的 Acc 变式和 Quot.sound 闭包源于冻结正文，沿用原许可。无索引双构造子树由本项目编写。函数形归纳假设和计算右式的重建对照固定版 nanoda 的 src/inductive.rs（is_valid_ind_app、handle_rec_args_minor、handle_rec_ctor_args_rec_rule）。[本段说明](道码-验器/说明/三十五段.md) · [正文来源与许可](证明正文/README.md)
 
 第三十六段的 Quot.sound 固定类型对照锁定版 con-leche 的 ConLeche/Kernel/Basis/Quot.lean（quotSoundA）；道码自行构造类型、核前序依赖与登记许可。funext、Nat.gcd 等式闭包及其变式来自冻结的证明导出，沿用原许可。[本段说明](道码-验器/说明/三十六段.md) · [con-leche 许可](道码-验器/试卷/二十八段/LICENSE) · [正文来源与许可](证明正文/README.md)
+
+第三十七段的结构归约对照固定版 nanoda 的 `src/tc.rs`（`iota_try_eta_struct`）、`src/env.rs`（`can_be_struct`）和 con-leche 的 `ConLeche/Kernel/Core.lean`（`majorToCtor`）。七份字段题在本项目构造，真实定理复用第三十六段收存的导出闭包。[规则与试卷](道码-验器/说明/三十七段.md)

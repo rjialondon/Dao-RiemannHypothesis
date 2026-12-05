@@ -1,0 +1,90 @@
+{
+  "题源": "试卷/三十六段/next.jsonl",
+  "原题签": "cb4061b19b9b3ba22a83cdff0ef5869f55796393275dbba19e3a31b8e73c89cc",
+  "原题": [
+    {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项计数的核验步数用尽",
+      "line": 10110,
+      "checked": 277,
+      "fragment": "structure-iota-v37",
+      "declaration_steps": 524288,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 10110,
+      "checked": 278,
+      "fragment": "structure-iota-v37",
+      "declaration_steps": 1048576,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  ],
+  "错证改动": "最后一行 thm.value 从 8272 改为其 type 8194",
+  "错题签": "1c5003fb7d0610232917689485515e29ebe3c3a45e240e840382477e893d37a5",
+  "错题": [
+    {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 10110,
+      "checked": 277,
+      "fragment": "structure-iota-v37",
+      "declaration_steps": 524288,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 10110,
+      "checked": 277,
+      "fragment": "structure-iota-v37",
+      "declaration_steps": 1048576,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  ],
+  "仅留中性对照": {
+    "临时成品签": "9d4eca517af40f0f98db1b30078dfa0f67bb30669493a540af4d1cab1e16dc3d",
+    "输入签": "4df189ec55bdb770ba9f91dd67e43bcdba5c1bb9b584574b47eb7ed5a2f61326",
+    "回单": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 55,
+      "checked": 3,
+      "fragment": "quot-sound-v36"
+    }
+  }
+}

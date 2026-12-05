@@ -1,0 +1,79 @@
+{
+  "eta37-constructor-wrong": {
+    "sha256": "ece94091d60b2fa86f4f17d79db496e877e78419c6a723702cc9c3305d0a6b71",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 58,
+      "checked": 3,
+      "fragment": "structure-iota-v37"
+    }
+  },
+  "eta37-constructor": {
+    "sha256": "37176c13e402d54589fbba7d6e6f99e62caa9712cd514ed6d6b6c522f2dc6dc4",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 58,
+      "checked": 4,
+      "fragment": "structure-iota-v37"
+    }
+  },
+  "eta37-function-head": {
+    "sha256": "28f86417c8ad06b0cef1de422a0efcbdf673f9230e8412a3d69094b65a00cfd0",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 61,
+      "checked": 4,
+      "fragment": "structure-iota-v37"
+    }
+  },
+  "eta37-function-wrong": {
+    "sha256": "eb85b44d6b5d362fa85505a17fe16ce7c37254f42f60a856219d629698b65fe6",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 61,
+      "checked": 3,
+      "fragment": "structure-iota-v37"
+    }
+  },
+  "eta37-left": {
+    "sha256": "4df189ec55bdb770ba9f91dd67e43bcdba5c1bb9b584574b47eb7ed5a2f61326",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 55,
+      "checked": 4,
+      "fragment": "structure-iota-v37"
+    }
+  },
+  "eta37-right": {
+    "sha256": "da2261b80e98be0fadb9e0f826222003d5fbd337251e03123bd0edaf302eeceb",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 55,
+      "checked": 4,
+      "fragment": "structure-iota-v37"
+    }
+  },
+  "eta37-swapped": {
+    "sha256": "faadece3da17f775a6c03fe8ff9587bd8b41daddc3fd215b473545f553a400de",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 55,
+      "checked": 3,
+      "fragment": "structure-iota-v37"
+    }
+  }
+}
