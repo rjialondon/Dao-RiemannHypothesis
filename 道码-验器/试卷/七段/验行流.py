@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-", "choice42-", "level44-", "spine45-", "depth46-", "opaque47-", "bounds48-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-", "choice42-", "level44-", "spine45-", "depth46-", "opaque47-", "bounds48-", "let49-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -265,7 +265,8 @@ def main():
     with tempfile.TemporaryDirectory() as tmp:
         path = Path(tmp) / '代入题'
         for label, data, limit, status, count in [
-            ('explicit-low', original, 4096, 'incomplete', 717),
+            ('explicit-low', original, 4096, 'accepted', 718),
+            ('wrong-low', wrong, 4096, 'invalid', 717),
             ('explicit-high', original, 8192, 'accepted', 718),
             ('wrong-proof', wrong, 8192, 'invalid', 717),
         ]:
@@ -278,8 +279,8 @@ def main():
             rows[-1]['passed'] &= (report.get('generated_nodes') == limit
                                    and report.get('input_nodes') == 16384
                                    and report.get('used_axioms') == ['propext', 'Quot.sound', 'Classical.choice'])
-            if status == 'incomplete':
-                rows[-1]['passed'] &= report['reason'] == '生成项超过4096节点'
+            if status == 'invalid':
+                rows[-1]['passed'] &= report['reason'] == '证明的推得型不等于声明型'
     frames = b''.join(str(len(row)).encode()+b'\n'+row+b'\n' for row in good.splitlines())
     for name, data, status, line, checked in [
         ('source-interrupted', frames, 'execution-error', end+1, 1),

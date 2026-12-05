@@ -1,0 +1,168 @@
+{
+  "定理": "inv_pos",
+  "道码": {
+    "实原旧": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项超过4096节点",
+      "line": 21508,
+      "checked": 717,
+      "fragment": "import-bounds-v48",
+      "generated_nodes": 4096,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "实原新": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 21508,
+      "checked": 718,
+      "fragment": "let-body-type-v49",
+      "generated_nodes": 4096,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "实错旧": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 21508,
+      "checked": 717,
+      "fragment": "import-bounds-v48",
+      "generated_nodes": 4096,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "实错新": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 21508,
+      "checked": 717,
+      "fragment": "let-body-type-v49",
+      "generated_nodes": 4096,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "原器": {
+    "oracles": {
+      "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+      "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+    },
+    "nanoda_base": {
+      "num_threads": 1,
+      "permitted_axioms": [],
+      "unpermitted_axiom_hard_error": true,
+      "unsafe_permit_all_axioms": false,
+      "nat_extension": true,
+      "string_extension": true,
+      "print_success_message": true,
+      "pp_to_stdout": true,
+      "print_axioms": true
+    },
+    "lean_args": [
+      "--verified",
+      "--jobs=1"
+    ],
+    "cases": {
+      "实原": {
+        "sha256": "ae1996e61d3ba0a8c33158398d02a5ed04c15369b76e94e86b53ab9c2bae41a8",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 718 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 546 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.060s wall, 1 worker, 548 records, busy 0.060s (99.5%)\n"
+        }
+      },
+      "实错": {
+        "sha256": "336ed10ca7e3027993e4175f07ed3d40e7e4cecca462729af72fc52ea365508c",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220244246) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.059s wall, 1 worker, 548 records, busy 0.059s (99.5%)\ncon-leche: invalid: type mismatch in theorem inv_pos [at theorem inv_pos, fold position 547] (--verified) t=0.0s\n"
+        }
+      }
+    }
+  },
+  "旧预期触发的回归差异": {
+    "case": "generated43-explicit-low",
+    "input_sha256": "ae1996e61d3ba0a8c33158398d02a5ed04c15369b76e94e86b53ab9c2bae41a8",
+    "stdout_sha256": "fc16451dc2f4ea581527769d0cda49e7961fa08dd2298cb1544c260a811e78f9",
+    "actual": [
+      "accepted",
+      21508,
+      718
+    ],
+    "expected": [
+      "incomplete",
+      21508,
+      717
+    ],
+    "passed": false
+  }
+}

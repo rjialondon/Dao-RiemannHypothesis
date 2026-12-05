@@ -1,0 +1,588 @@
+{
+  "原器": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "上一版": {
+    "engine": "362db305e8af040ac82e47b4a220d01c95c6aee823e37f2dc793adecf5061e97",
+    "cases": {
+      "let49-good-4096": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项超过4096节点",
+        "line": 23,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 4096,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-good-16384": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 1,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 16384,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-wrong-goal-4096": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项超过4096节点",
+        "line": 23,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 4096,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-wrong-goal-16384": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 23,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 16384,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-bad-body-4096": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项超过4096节点",
+        "line": 26,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 4096,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-bad-body-16384": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 26,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 16384,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-transparent-4096": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项超过4096节点",
+        "line": 27,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 4096,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-transparent-16384": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 1,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 16384,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-bad-value-4096": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "Let值的类型不合",
+        "line": 23,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 4096,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-bad-value-16384": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "Let值的类型不合",
+        "line": 23,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 16384,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-outer-good-4096": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项超过4096节点",
+        "line": 32,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 4096,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-outer-good-16384": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 32,
+        "checked": 1,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 16384,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-outer-swap-4096": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项超过4096节点",
+        "line": 31,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 4096,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      },
+      "let49-outer-swap-16384": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 31,
+        "checked": 0,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 16384,
+        "declaration_steps": 2097152,
+        "input_nodes": 16384
+      }
+    }
+  },
+  "低额度判定改变": {
+    "let49-good-4096": {
+      "旧": "incomplete",
+      "新": "accepted"
+    },
+    "let49-wrong-goal-4096": {
+      "旧": "incomplete",
+      "新": "invalid"
+    },
+    "let49-outer-good-4096": {
+      "旧": "incomplete",
+      "新": "accepted"
+    },
+    "let49-outer-swap-4096": {
+      "旧": "incomplete",
+      "新": "invalid"
+    }
+  },
+  "cases": {
+    "good": {
+      "原器": {
+        "sha256": "94fa40825ef7cc34edbdbc29da0116e157c2221eac2c700a22852ab576d9d22f",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.3%)\n"
+        }
+      },
+      "道码": {
+        "let49-good-4096": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 23,
+          "checked": 1,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 4096,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        },
+        "let49-good-16384": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 23,
+          "checked": 1,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        }
+      }
+    },
+    "wrong-goal": {
+      "原器": {
+        "sha256": "6a2549a33612c5cd334f4cda6a39cb5ae448c3c490e2d909627280e7c0f5e35e",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220216129) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.0%)\ncon-leche: invalid: type mismatch in definition letShared [at def letShared, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "let49-wrong-goal-4096": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 23,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 4096,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        },
+        "let49-wrong-goal-16384": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 23,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        }
+      }
+    },
+    "bad-body": {
+      "原器": {
+        "sha256": "11d573e0542e634ebab7d267fb2b3097e30a640c1fa988fbd7422b7185d3d5c4",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220216137) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.1%)\ncon-leche: invalid: loose bound variable in value of letShared [at def letShared, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "let49-bad-body-4096": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "生成项超过4096节点",
+          "line": 26,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 4096,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        },
+        "let49-bad-body-16384": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "变量未绑定",
+          "line": 26,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        }
+      }
+    },
+    "transparent": {
+      "原器": {
+        "sha256": "afa105eb41e2e3548ffb2c1fe385aa94c712a3221da5ee7d7451dc3cd99a4f1d",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.6%)\n"
+        }
+      },
+      "道码": {
+        "let49-transparent-4096": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "生成项超过4096节点",
+          "line": 27,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 4096,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        },
+        "let49-transparent-16384": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 27,
+          "checked": 1,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        }
+      }
+    },
+    "bad-value": {
+      "原器": {
+        "sha256": "9428d6942ae8d1daa8dcb43d65e95836f2bfb528713925b27869fbf656dafa24",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220216153) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (84.6%)\ncon-leche: invalid: let value type mismatch [at def letShared, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "let49-bad-value-4096": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "Let值的类型不合",
+          "line": 23,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 4096,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        },
+        "let49-bad-value-16384": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "Let值的类型不合",
+          "line": 23,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        }
+      }
+    },
+    "outer-good": {
+      "原器": {
+        "sha256": "0fb0d73667e4db1928ee9e44e55af3f489023d54c29f4abef1ef0e5eaabc97c7",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.6%)\n"
+        }
+      },
+      "道码": {
+        "let49-outer-good-4096": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 32,
+          "checked": 1,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 4096,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        },
+        "let49-outer-good-16384": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 32,
+          "checked": 1,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        }
+      }
+    },
+    "outer-swap": {
+      "原器": {
+        "sha256": "912be02ffbdffe9aa6dce572c4308ceccb7f6564544bf6905d13ad4b9451883c",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220216826) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\ncon-leche: invalid: type mismatch in definition outerLet [at def outerLet, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "let49-outer-swap-4096": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 31,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 4096,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        },
+        "let49-outer-swap-16384": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 31,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        }
+      }
+    },
+    "expr-65536": {
+      "原器": {
+        "sha256": "8d0d439cc9154250f105c4d97d278a2df84e06cdeb7862b9dd87aba5e89f2447",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.0%)\n"
+        }
+      },
+      "道码": {
+        "let49-expr-65536": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 41,
+          "checked": 1,
+          "fragment": "let-body-type-v49",
+          "input_nodes": 65536
+        }
+      }
+    },
+    "expr-65537": {
+      "原器": {
+        "sha256": "edf03dc2395698fae495bd969559300383ab4d599ec0b5165329d8a63fdc1b5a",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.3%)\n"
+        }
+      },
+      "道码": {
+        "let49-expr-65537": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项超65536节点",
+          "line": 40,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "input_nodes": 65536
+        }
+      }
+    },
+    "decl-65536": {
+      "原器": {
+        "sha256": "c4eb1b6a229721fba20f06928139b9efaf0eaac648f8ba2737262262f3810738",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220219890) panicked at src/tc.rs:307:18:\nensure_pi could not produce a pi\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.4%)\ncon-leche: invalid: function expected [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "let49-decl-65536": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "应用的函数型不是Pi",
+          "line": 39,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "input_nodes": 65536
+        }
+      }
+    },
+    "decl-65537": {
+      "原器": {
+        "sha256": "3a0a0f2e0fe288ba9ab90584ca7d9a3e12bd6afa091949a5a400a3eb772c35d7",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220219902) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.3%)\ncon-leche: invalid: let value type mismatch [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "let49-decl-65537": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "声明与证明合计超过65536节点",
+          "line": 41,
+          "checked": 0,
+          "fragment": "let-body-type-v49",
+          "input_nodes": 65536
+        }
+      }
+    }
+  }
+}

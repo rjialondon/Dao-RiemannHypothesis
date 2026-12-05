@@ -1,0 +1,213 @@
+{
+  "extends": "试卷/四十八段/清单.json",
+  "cases": [
+    {
+      "name": "let49-good-4096",
+      "fixture": "试卷/四十九段/good.jsonl",
+      "sha256": "94fa40825ef7cc34edbdbc29da0116e157c2221eac2c700a22852ab576d9d22f",
+      "expected": "accepted",
+      "line": 23,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 16384,
+      "generated_nodes": 4096,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-good-16384",
+      "fixture": "试卷/四十九段/good.jsonl",
+      "sha256": "94fa40825ef7cc34edbdbc29da0116e157c2221eac2c700a22852ab576d9d22f",
+      "expected": "accepted",
+      "line": 23,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 16384,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-wrong-goal-4096",
+      "fixture": "试卷/四十九段/wrong-goal.jsonl",
+      "sha256": "6a2549a33612c5cd334f4cda6a39cb5ae448c3c490e2d909627280e7c0f5e35e",
+      "expected": "invalid",
+      "line": 23,
+      "checked": 0,
+      "reason": "证明的推得型不等于声明型",
+      "input_nodes": 16384,
+      "generated_nodes": 4096,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-wrong-goal-16384",
+      "fixture": "试卷/四十九段/wrong-goal.jsonl",
+      "sha256": "6a2549a33612c5cd334f4cda6a39cb5ae448c3c490e2d909627280e7c0f5e35e",
+      "expected": "invalid",
+      "line": 23,
+      "checked": 0,
+      "reason": "证明的推得型不等于声明型",
+      "input_nodes": 16384,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-bad-body-4096",
+      "fixture": "试卷/四十九段/bad-body.jsonl",
+      "sha256": "11d573e0542e634ebab7d267fb2b3097e30a640c1fa988fbd7422b7185d3d5c4",
+      "expected": "incomplete",
+      "line": 26,
+      "checked": 0,
+      "reason": "生成项超过4096节点",
+      "input_nodes": 16384,
+      "generated_nodes": 4096,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-bad-body-16384",
+      "fixture": "试卷/四十九段/bad-body.jsonl",
+      "sha256": "11d573e0542e634ebab7d267fb2b3097e30a640c1fa988fbd7422b7185d3d5c4",
+      "expected": "invalid",
+      "line": 26,
+      "checked": 0,
+      "reason": "变量未绑定",
+      "input_nodes": 16384,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-transparent-4096",
+      "fixture": "试卷/四十九段/transparent.jsonl",
+      "sha256": "afa105eb41e2e3548ffb2c1fe385aa94c712a3221da5ee7d7451dc3cd99a4f1d",
+      "expected": "incomplete",
+      "line": 27,
+      "checked": 0,
+      "reason": "生成项超过4096节点",
+      "input_nodes": 16384,
+      "generated_nodes": 4096,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-transparent-16384",
+      "fixture": "试卷/四十九段/transparent.jsonl",
+      "sha256": "afa105eb41e2e3548ffb2c1fe385aa94c712a3221da5ee7d7451dc3cd99a4f1d",
+      "expected": "accepted",
+      "line": 27,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 16384,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-bad-value-4096",
+      "fixture": "试卷/四十九段/bad-value.jsonl",
+      "sha256": "9428d6942ae8d1daa8dcb43d65e95836f2bfb528713925b27869fbf656dafa24",
+      "expected": "invalid",
+      "line": 23,
+      "checked": 0,
+      "reason": "Let值的类型不合",
+      "input_nodes": 16384,
+      "generated_nodes": 4096,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-bad-value-16384",
+      "fixture": "试卷/四十九段/bad-value.jsonl",
+      "sha256": "9428d6942ae8d1daa8dcb43d65e95836f2bfb528713925b27869fbf656dafa24",
+      "expected": "invalid",
+      "line": 23,
+      "checked": 0,
+      "reason": "Let值的类型不合",
+      "input_nodes": 16384,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-outer-good-4096",
+      "fixture": "试卷/四十九段/outer-good.jsonl",
+      "sha256": "0fb0d73667e4db1928ee9e44e55af3f489023d54c29f4abef1ef0e5eaabc97c7",
+      "expected": "accepted",
+      "line": 32,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 16384,
+      "generated_nodes": 4096,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-outer-good-16384",
+      "fixture": "试卷/四十九段/outer-good.jsonl",
+      "sha256": "0fb0d73667e4db1928ee9e44e55af3f489023d54c29f4abef1ef0e5eaabc97c7",
+      "expected": "accepted",
+      "line": 32,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 16384,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-outer-swap-4096",
+      "fixture": "试卷/四十九段/outer-swap.jsonl",
+      "sha256": "912be02ffbdffe9aa6dce572c4308ceccb7f6564544bf6905d13ad4b9451883c",
+      "expected": "invalid",
+      "line": 31,
+      "checked": 0,
+      "reason": "证明的推得型不等于声明型",
+      "input_nodes": 16384,
+      "generated_nodes": 4096,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-outer-swap-16384",
+      "fixture": "试卷/四十九段/outer-swap.jsonl",
+      "sha256": "912be02ffbdffe9aa6dce572c4308ceccb7f6564544bf6905d13ad4b9451883c",
+      "expected": "invalid",
+      "line": 31,
+      "checked": 0,
+      "reason": "证明的推得型不等于声明型",
+      "input_nodes": 16384,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "let49-expr-65536",
+      "fixture": "试卷/四十九段/expr-65536.jsonl",
+      "sha256": "8d0d439cc9154250f105c4d97d278a2df84e06cdeb7862b9dd87aba5e89f2447",
+      "expected": "accepted",
+      "line": 41,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 65536
+    },
+    {
+      "name": "let49-expr-65537",
+      "fixture": "试卷/四十九段/expr-65537.jsonl",
+      "sha256": "edf03dc2395698fae495bd969559300383ab4d599ec0b5165329d8a63fdc1b5a",
+      "expected": "incomplete",
+      "line": 40,
+      "checked": 0,
+      "reason": "展开项超65536节点",
+      "input_nodes": 65536
+    },
+    {
+      "name": "let49-decl-65536",
+      "fixture": "试卷/四十九段/decl-65536.jsonl",
+      "sha256": "c4eb1b6a229721fba20f06928139b9efaf0eaac648f8ba2737262262f3810738",
+      "expected": "invalid",
+      "line": 39,
+      "checked": 0,
+      "reason": "应用的函数型不是Pi",
+      "input_nodes": 65536
+    },
+    {
+      "name": "let49-decl-65537",
+      "fixture": "试卷/四十九段/decl-65537.jsonl",
+      "sha256": "3a0a0f2e0fe288ba9ab90584ca7d9a3e12bd6afa091949a5a400a3eb772c35d7",
+      "expected": "incomplete",
+      "line": 41,
+      "checked": 0,
+      "reason": "声明与证明合计超过65536节点",
+      "input_nodes": 65536
+    }
+  ]
+}

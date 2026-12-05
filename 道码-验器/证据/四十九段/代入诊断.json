@@ -1,0 +1,158 @@
+{
+  "第一处": {
+    "入口": "推型有境内对局部定义体的第一次超额代入",
+    "截口": 0,
+    "起深": 0,
+    "原余步": 1995068,
+    "体": {
+      "树节点": 32905,
+      "表达式签": "315ca18b723513f7d69b92c1ca5fd3a15e8e96be9a9a3bcaec1c57d3405aa55e"
+    },
+    "值": {
+      "树节点": 397,
+      "表达式签": "1d4b6d9a7c26d2a97e64fb779a35c56c6394c0f47af5e1f8ba7f4bae7ada0e99"
+    },
+    "变量出现的绑定深度": {
+      "0": 1,
+      "12": 1
+    },
+    "代入后": {
+      "树节点": 33697,
+      "表达式签": "925f3e0237faf7c7d5aca22bde38ea9e3dd553da84346d8f842ffb6ae686762f"
+    },
+    "诊断原始行签": "493e29e8af199e56f1b8c5516c011fec3c3725d387f4afc523a77592ba9260d3"
+  },
+  "带测量的小核签": "f00b948ee10befbc9ac7ecb874f67f03e0312bb495af680afb722ff5cf672f85",
+  "道码测量与抽象推型": [
+    [
+      "代入量",
+      13,
+      33697
+    ],
+    [
+      "代入量",
+      14,
+      33634
+    ],
+    [
+      "代入量",
+      25,
+      29697
+    ],
+    [
+      "代入量",
+      26,
+      29358
+    ],
+    [
+      "代入量",
+      27,
+      35971
+    ],
+    [
+      "体推回",
+      27,
+      1,
+      "Let值的类型不合"
+    ],
+    [
+      "体推回",
+      26,
+      3,
+      "生成项超过16384节点"
+    ],
+    [
+      "体推回",
+      25,
+      3,
+      "生成项超过16384节点"
+    ],
+    [
+      "体推回",
+      14,
+      3,
+      "生成项超过16384节点"
+    ],
+    [
+      "体推回",
+      13,
+      3,
+      "生成项超过16384节点"
+    ],
+    {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项超过16384节点",
+      "line": 123059,
+      "checked": 2699,
+      "fragment": "let-body-type-v49",
+      "term_depth": 128,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152,
+      "input_nodes": 65536,
+      "line_limit": 131072,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  ],
+  "局部宽档实验": {
+    "小核签": "124dc6a77344d0b835048d065b43270ffd19192a86d1faab4403cc299933b834",
+    "入口签": "cc37a70c35cb7ff4a4841ebde10753c4d794915d021f89c93476776d61760376",
+    "原样前缀签": "506b27780591ae01cb4eed82530d28f1343f81740fa291cdfcb9b8ab605b919c",
+    "回单": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "代入资源用尽",
+      "line": 123059,
+      "checked": 2699,
+      "fragment": "local-generated-65536",
+      "term_depth": 128,
+      "generated_nodes": 65536,
+      "declaration_steps": 2097152,
+      "input_nodes": 65536,
+      "line_limit": 131072,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "错本签": "a9d6b456a3b1d1f2ac64bc74e8523939647f93dbde9be1194064d92162ad81bf",
+    "错本回单": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 123059,
+      "checked": 2699,
+      "fragment": "local-generated-65536",
+      "term_depth": 128,
+      "generated_nodes": 65536,
+      "declaration_steps": 2097152,
+      "input_nodes": 65536,
+      "line_limit": 131072,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  }
+}

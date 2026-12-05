@@ -2,7 +2,7 @@
 
 2026-12-05：当前主线转到道码核验器。按[验器施工计划](../docs/PORTING_PLAN.md)推进，正文的手抄成果与交接仍见[正文关系网](../道码-正文/关系网.md)。
 
-第 91626 行的列表辅助定义和第 105854 行的 `noZeroDivisors_tfae` 已通过，同声明错本已拒绝。冻结香炉与四方鼎编译版登记 2699 项，实停在第 123045 行。[第四十八段实测](说明/四十八段.md)
+完整导出在两链上均登记 2699 项，第 123059 行的原引理因生成项超额返回未完成。四方编译版接受到上一行为止的前缀，拒绝同一位置换错证明体的版本。[第四十九段实测](说明/四十九段.md)
 
 核验业务道码在 `源码/`；`试卷/` 各阶段留独立题和生成工具；`证据/` 按阶段保留，当次来源与输出摘要不覆盖旧卷。香炉发行包与许可在 `香炉成品/`，只适用于macOS arm64。四方鼎源码、成品及中间件不公开。
 
@@ -12,7 +12,7 @@
 sh 道码-验器/运行.sh 道码-验器/源码/核验导出.dao 验器-原/baseline/fixtures/identity-good.jsonl
 python3 道码-验器/工具/核文件.py /path/to/readable-solution.ndjson
 python3 道码-验器/工具/核文件.py --声明步数 262144 /path/to/readable-solution.ndjson
-python3 道码-验器/工具/核文件.py --项深 128 --声明步数 2097152 --行限 131072 --输入节点 32768 --生成节点 16384 --公理许可 propext,Quot.sound,Classical.choice /path/to/readable-solution.ndjson
+python3 道码-验器/工具/核文件.py --项深 128 --声明步数 2097152 --行限 131072 --输入节点 65536 --生成节点 16384 --公理许可 propext,Quot.sound,Classical.choice /path/to/readable-solution.ndjson
 python3 道码-验器/试卷/二十四段/验声明步数.py
 python3 道码-验器/试卷/七段/验行流.py
 python3 道码-验器/试卷/四十八段/验重参.py
