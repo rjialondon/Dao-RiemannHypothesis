@@ -45,7 +45,7 @@ def main():
     ]
     # 从同一继承清单取现役预期，保留早期原题的文件签。
     sys.path.insert(0, str(ROOT / '工具'))
-    from 验首段 import load_cases, 现役清单
+    from 验首段 import BUDGET_FLAGS, budget_args, load_cases, 现役清单
     cases, _ = load_cases(现役清单())
     names = {'eq-iota', 'eq-neutral', 'bool-iota-true-wrong', 'atomic-2', 'atomic-28',
              'atomic-29', 'bad-definition-before-group', 'readable-first-quot',
@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-", "choice42-", "level44-", "spine45-", "depth46-", "opaque47-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-", "eta37-", "nodes38-", "congr39-", "names41-", "choice42-", "level44-", "spine45-", "depth46-", "opaque47-", "bounds48-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -89,7 +89,7 @@ def main():
                   'input-error', 16384, 5))
     tests.append(('convert-lines-16385', before_last + last + b'{"ie":16367,"natVal":"0"}\n',
                   'incomplete', 16385, 5))
-    depth_cases = {case['name']: case for case in cases if 'term_depth' in case}
+    budget_cases = {c['name']: c for c in cases if BUDGET_FLAGS.keys() & c.keys()}
     reasons = {case['name']: case['reason'] for case in cases if case['name'].startswith(('nest28-', 'nest29-', 'arith31-', 'level44-', 'spine45-', 'opaque47-'))}
     reasons['nested-closure-10297-524288'] = '支持范围内声明均通过'
     policy_cases = {c['name']: c for c in cases if 'axiom_policy' in c}
@@ -106,9 +106,10 @@ def main():
         if name in node_cases:
             case = node_cases[name]
             passed &= report.get('input_nodes') == case.get('input_nodes') and report.get('reason') == case['reason']
-        if name in depth_cases:
-            case = depth_cases[name]
-            passed &= report.get('term_depth') == case['term_depth'] and report['reason'] == case['reason']
+        if name in budget_cases:
+            case = budget_cases[name]
+            passed &= all(report.get(k) == case[k] for k in BUDGET_FLAGS if k in case)
+            passed &= report['reason'] == case['reason']
         if name in reasons:
             passed = passed and report.get('reason') == reasons[name]
         rows.append(dict(case=name, input_sha256=hashlib.sha256(data).hexdigest(),
@@ -119,10 +120,8 @@ def main():
         for name, data, status, line, checked in tests:
             path.write_bytes(data)
             flags = ['--公理许可', policy_cases[name]['axiom_policy']] if name in policy_cases else []
-            if name in depth_cases:
-                flags.extend(['--项深', str(depth_cases[name]['term_depth'])])
-            if name in node_cases and 'input_nodes' in node_cases[name]:
-                flags.extend(['--输入节点', str(node_cases[name]['input_nodes'])])
+            if name in budget_cases:
+                flags.extend(budget_args(budget_cases[name]))
             proc = subprocess.run([*launch, *flags, path], capture_output=True, timeout=45)
             check(name, data, proc, (status, line, checked))
         # 显式扩容只改行数，刚好到限仍须读完最后一条，越限保留前序已核数。

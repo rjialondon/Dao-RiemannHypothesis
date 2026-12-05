@@ -1,0 +1,341 @@
+{
+  "原器": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": {
+    "depth-128-good": {
+      "原器": {
+        "sha256": "ca0166a1f585b77022899535a028a2c281953000e5888e15c09af0325468d19a",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.5%)\n"
+        }
+      },
+      "道码": {
+        "bounds48-depth-128-good": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 387,
+          "checked": 1,
+          "fragment": "import-bounds-v48",
+          "term_depth": 128
+        }
+      }
+    },
+    "depth-128-wrong": {
+      "原器": {
+        "sha256": "72f6ba05082e9047cab5967fbd8d1efff30f01b243312352b9a5d262ed18c354",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220185444) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.7%)\ncon-leche: invalid: type mismatch in theorem deep [at theorem deep, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "bounds48-depth-128-wrong": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 387,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "term_depth": 128
+        }
+      }
+    },
+    "depth-129-good": {
+      "原器": {
+        "sha256": "ca913942072afcab66b7bda1f5e24f0da5ba09a808ed23783846706173aa915f",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.6%)\n"
+        }
+      },
+      "道码": {
+        "bounds48-depth-129-good": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超128",
+          "line": 388,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "term_depth": 128
+        }
+      }
+    },
+    "depth-129-wrong": {
+      "原器": {
+        "sha256": "17f5d07c3987d58c471376edaf0f0d9c03b8b820a084b9833c885e447e72145b",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220185461) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.2%)\ncon-leche: invalid: type mismatch in theorem deep [at theorem deep, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "bounds48-depth-129-wrong": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项深度超128",
+          "line": 388,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "term_depth": 128
+        }
+      }
+    },
+    "expr-32768": {
+      "原器": {
+        "sha256": "e035df57accdf52b84439f006c9a05aa03805e785ba4ff38dff66c7bdd82b56a",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\n"
+        }
+      },
+      "道码": {
+        "bounds48-expr-32768": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 39,
+          "checked": 1,
+          "fragment": "import-bounds-v48",
+          "input_nodes": 32768
+        }
+      }
+    },
+    "expr-32769": {
+      "原器": {
+        "sha256": "b0020a84b5b4856f0a66ecbdd0a79accbe9ea09fae3b11d11d9dd973f4bd3800",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\n"
+        }
+      },
+      "道码": {
+        "bounds48-expr-32769": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "展开项超32768节点",
+          "line": 38,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "input_nodes": 32768
+        }
+      }
+    },
+    "decl-32768": {
+      "原器": {
+        "sha256": "7c289488d84881cfbf71f65bf584bc73cee64fe622a1ccbbfcd522367d35deae",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220185420) panicked at src/tc.rs:307:18:\nensure_pi could not produce a pi\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.6%)\ncon-leche: invalid: function expected [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "bounds48-decl-32768": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "应用的函数型不是Pi",
+          "line": 37,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "input_nodes": 32768
+        }
+      }
+    },
+    "decl-32769": {
+      "原器": {
+        "sha256": "ab5bb2a6fe5d4a8e56f72ca2bac9482f9f46a1ecaeda6d1132066d05cb5a47ba",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220185428) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\ncon-leche: invalid: let value type mismatch [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "bounds48-decl-32769": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "声明与证明合计超过32768节点",
+          "line": 39,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "input_nodes": 32768
+        }
+      }
+    },
+    "broad-id-good": {
+      "原器": {
+        "sha256": "6136d04fb30f8ea5c17932533fb7e2784e49d9fc36d4195fefcac34c4b11dcd7",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 1 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.4%)\n"
+        }
+      },
+      "道码": {
+        "bounds48-broad-id-good-lower": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "声明与证明合计超过16384节点",
+          "line": 20,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        },
+        "bounds48-broad-id-good-short": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "生成项计数的核验步数用尽",
+          "line": 20,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "generated_nodes": 16384,
+          "declaration_steps": 65536,
+          "input_nodes": 32768
+        },
+        "bounds48-broad-id-good-full": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 20,
+          "checked": 1,
+          "fragment": "import-bounds-v48",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 32768
+        }
+      }
+    },
+    "broad-id-wrong": {
+      "原器": {
+        "sha256": "59c1d7b14d401f74c9d073e7a608d46b0ec05534c0a57ad8b3fe117d52f03ec8",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220185795) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.6%)\ncon-leche: invalid: type mismatch in definition broadId [at def broadId, fold position 11] (--verified) t=0.0s\n"
+        }
+      },
+      "道码": {
+        "bounds48-broad-id-wrong-lower": {
+          "status": "incomplete",
+          "code": 3,
+          "reason": "声明与证明合计超过16384节点",
+          "line": 20,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 16384
+        },
+        "bounds48-broad-id-wrong-short": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 20,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "generated_nodes": 16384,
+          "declaration_steps": 65536,
+          "input_nodes": 32768
+        },
+        "bounds48-broad-id-wrong-full": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 20,
+          "checked": 0,
+          "fragment": "import-bounds-v48",
+          "generated_nodes": 16384,
+          "declaration_steps": 2097152,
+          "input_nodes": 32768
+        }
+      }
+    }
+  }
+}

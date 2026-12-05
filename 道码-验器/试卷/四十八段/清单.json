@@ -1,0 +1,157 @@
+{
+  "extends": "试卷/四十七段/清单.json",
+  "cases": [
+    {
+      "name": "bounds48-depth-128-good",
+      "fixture": "试卷/四十八段/depth-128-good.jsonl",
+      "sha256": "ca0166a1f585b77022899535a028a2c281953000e5888e15c09af0325468d19a",
+      "expected": "accepted",
+      "line": 387,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "term_depth": 128
+    },
+    {
+      "name": "bounds48-depth-128-wrong",
+      "fixture": "试卷/四十八段/depth-128-wrong.jsonl",
+      "sha256": "72f6ba05082e9047cab5967fbd8d1efff30f01b243312352b9a5d262ed18c354",
+      "expected": "invalid",
+      "line": 387,
+      "checked": 0,
+      "reason": "证明的推得型不等于声明型",
+      "term_depth": 128
+    },
+    {
+      "name": "bounds48-depth-129-good",
+      "fixture": "试卷/四十八段/depth-129-good.jsonl",
+      "sha256": "ca913942072afcab66b7bda1f5e24f0da5ba09a808ed23783846706173aa915f",
+      "expected": "incomplete",
+      "line": 388,
+      "checked": 0,
+      "reason": "展开项深度超128",
+      "term_depth": 128
+    },
+    {
+      "name": "bounds48-depth-129-wrong",
+      "fixture": "试卷/四十八段/depth-129-wrong.jsonl",
+      "sha256": "17f5d07c3987d58c471376edaf0f0d9c03b8b820a084b9833c885e447e72145b",
+      "expected": "incomplete",
+      "line": 388,
+      "checked": 0,
+      "reason": "展开项深度超128",
+      "term_depth": 128
+    },
+    {
+      "name": "bounds48-expr-32768",
+      "fixture": "试卷/四十八段/expr-32768.jsonl",
+      "sha256": "e035df57accdf52b84439f006c9a05aa03805e785ba4ff38dff66c7bdd82b56a",
+      "expected": "accepted",
+      "line": 39,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 32768
+    },
+    {
+      "name": "bounds48-expr-32769",
+      "fixture": "试卷/四十八段/expr-32769.jsonl",
+      "sha256": "b0020a84b5b4856f0a66ecbdd0a79accbe9ea09fae3b11d11d9dd973f4bd3800",
+      "expected": "incomplete",
+      "line": 38,
+      "checked": 0,
+      "reason": "展开项超32768节点",
+      "input_nodes": 32768
+    },
+    {
+      "name": "bounds48-decl-32768",
+      "fixture": "试卷/四十八段/decl-32768.jsonl",
+      "sha256": "7c289488d84881cfbf71f65bf584bc73cee64fe622a1ccbbfcd522367d35deae",
+      "expected": "invalid",
+      "line": 37,
+      "checked": 0,
+      "reason": "应用的函数型不是Pi",
+      "input_nodes": 32768
+    },
+    {
+      "name": "bounds48-decl-32769",
+      "fixture": "试卷/四十八段/decl-32769.jsonl",
+      "sha256": "ab5bb2a6fe5d4a8e56f72ca2bac9482f9f46a1ecaeda6d1132066d05cb5a47ba",
+      "expected": "incomplete",
+      "line": 39,
+      "checked": 0,
+      "reason": "声明与证明合计超过32768节点",
+      "input_nodes": 32768
+    },
+    {
+      "name": "bounds48-broad-id-good-lower",
+      "fixture": "试卷/四十八段/broad-id-good.jsonl",
+      "sha256": "6136d04fb30f8ea5c17932533fb7e2784e49d9fc36d4195fefcac34c4b11dcd7",
+      "expected": "incomplete",
+      "line": 20,
+      "checked": 0,
+      "reason": "声明与证明合计超过16384节点",
+      "input_nodes": 16384,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "bounds48-broad-id-good-short",
+      "fixture": "试卷/四十八段/broad-id-good.jsonl",
+      "sha256": "6136d04fb30f8ea5c17932533fb7e2784e49d9fc36d4195fefcac34c4b11dcd7",
+      "expected": "incomplete",
+      "line": 20,
+      "checked": 0,
+      "reason": "生成项计数的核验步数用尽",
+      "input_nodes": 32768,
+      "generated_nodes": 16384,
+      "declaration_steps": 65536
+    },
+    {
+      "name": "bounds48-broad-id-good-full",
+      "fixture": "试卷/四十八段/broad-id-good.jsonl",
+      "sha256": "6136d04fb30f8ea5c17932533fb7e2784e49d9fc36d4195fefcac34c4b11dcd7",
+      "expected": "accepted",
+      "line": 20,
+      "checked": 1,
+      "reason": "支持范围内声明均通过",
+      "input_nodes": 32768,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "bounds48-broad-id-wrong-lower",
+      "fixture": "试卷/四十八段/broad-id-wrong.jsonl",
+      "sha256": "59c1d7b14d401f74c9d073e7a608d46b0ec05534c0a57ad8b3fe117d52f03ec8",
+      "expected": "incomplete",
+      "line": 20,
+      "checked": 0,
+      "reason": "声明与证明合计超过16384节点",
+      "input_nodes": 16384,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    },
+    {
+      "name": "bounds48-broad-id-wrong-short",
+      "fixture": "试卷/四十八段/broad-id-wrong.jsonl",
+      "sha256": "59c1d7b14d401f74c9d073e7a608d46b0ec05534c0a57ad8b3fe117d52f03ec8",
+      "expected": "invalid",
+      "line": 20,
+      "checked": 0,
+      "reason": "证明的推得型不等于声明型",
+      "input_nodes": 32768,
+      "generated_nodes": 16384,
+      "declaration_steps": 65536
+    },
+    {
+      "name": "bounds48-broad-id-wrong-full",
+      "fixture": "试卷/四十八段/broad-id-wrong.jsonl",
+      "sha256": "59c1d7b14d401f74c9d073e7a608d46b0ec05534c0a57ad8b3fe117d52f03ec8",
+      "expected": "invalid",
+      "line": 20,
+      "checked": 0,
+      "reason": "证明的推得型不等于声明型",
+      "input_nodes": 32768,
+      "generated_nodes": 16384,
+      "declaration_steps": 2097152
+    }
+  ]
+}

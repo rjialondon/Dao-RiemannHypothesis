@@ -1,0 +1,413 @@
+{
+  "上版64再96": {
+    "传输签": "4eb56c91f211e4a5bf1ea6f3c363cfb4bbb26f3721c897f66574595555c7eed6",
+    "旧传输": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 12,
+      "checked": 1,
+      "fragment": "opaque-all-v47",
+      "term_depth": 96
+    },
+    "旧直接": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "用法：核验导出.dao 导出文件.jsonl",
+      "line": 0,
+      "checked": 0,
+      "fragment": "opaque-all-v47"
+    },
+    "新传输": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "用法：核验导出.dao 导出文件.jsonl",
+      "line": 0,
+      "checked": 0,
+      "fragment": "import-bounds-v48"
+    }
+  },
+  "传输脚本签": "c37d6168121224e0349afa541ee48536e1252485d982568672753c2adec9102f",
+  "本段修正前96再128": {
+    "status": "accepted",
+    "code": 0,
+    "reason": "支持范围内声明均通过",
+    "line": 12,
+    "checked": 1,
+    "fragment": "import-bounds-v48",
+    "term_depth": 128
+  },
+  "冻结香炉重复项深": {
+    "status": "input-error",
+    "code": 4,
+    "reason": "用法：核验导出.dao 导出文件.jsonl",
+    "line": 0,
+    "checked": 0,
+    "fragment": "import-bounds-v48"
+  },
+  "新传输逐项": [
+    {
+      "option": "项深",
+      "values": [
+        "96"
+      ],
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "import-bounds-v48",
+        "term_depth": 96
+      }
+    },
+    {
+      "option": "项深",
+      "values": [
+        "96",
+        "128"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "项深",
+      "values": [
+        "128",
+        "96"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "项深",
+      "values": [
+        "96",
+        "96"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "输入节点",
+      "values": [
+        "16384"
+      ],
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "import-bounds-v48",
+        "input_nodes": 16384
+      }
+    },
+    {
+      "option": "输入节点",
+      "values": [
+        "16384",
+        "32768"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "输入节点",
+      "values": [
+        "32768",
+        "16384"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "输入节点",
+      "values": [
+        "16384",
+        "16384"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "生成节点",
+      "values": [
+        "4096"
+      ],
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "import-bounds-v48",
+        "generated_nodes": 4096
+      }
+    },
+    {
+      "option": "生成节点",
+      "values": [
+        "4096",
+        "16384"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "生成节点",
+      "values": [
+        "16384",
+        "4096"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "生成节点",
+      "values": [
+        "4096",
+        "4096"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "声明步数",
+      "values": [
+        "65536"
+      ],
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "import-bounds-v48",
+        "declaration_steps": 65536
+      }
+    },
+    {
+      "option": "声明步数",
+      "values": [
+        "65536",
+        "2097152"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "声明步数",
+      "values": [
+        "2097152",
+        "65536"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "声明步数",
+      "values": [
+        "65536",
+        "65536"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "行限",
+      "values": [
+        "16384"
+      ],
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "import-bounds-v48",
+        "line_limit": 16384
+      }
+    },
+    {
+      "option": "行限",
+      "values": [
+        "16384",
+        "131072"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "行限",
+      "values": [
+        "131072",
+        "16384"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "行限",
+      "values": [
+        "16384",
+        "16384"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "公理许可",
+      "values": [
+        "propext"
+      ],
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "import-bounds-v48",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      }
+    },
+    {
+      "option": "公理许可",
+      "values": [
+        "propext",
+        "Classical.choice"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "公理许可",
+      "values": [
+        "Classical.choice",
+        "propext"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    },
+    {
+      "option": "公理许可",
+      "values": [
+        "propext",
+        "propext"
+      ],
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "用法：核验导出.dao 导出文件.jsonl",
+        "line": 0,
+        "checked": 0,
+        "fragment": "import-bounds-v48"
+      }
+    }
+  ]
+}
