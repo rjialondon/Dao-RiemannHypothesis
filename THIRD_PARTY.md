@@ -66,3 +66,5 @@
 第十三段参照冻结 nanoda 的 src/inductive.rs 中的 check_ctor、check_positivity1、large_elim_test_aux 及 src/tc.rs 的 reduce_rec。正文前缀来自已收存的可读导出，新增正反例及字段小尺在本项目构造。[规则范围](道码-验器/说明/十三段.md)
 
 第十四段的符号层比较参照冻结 nanoda 的 src/level.rs 中的 simplify、leq_core 和 subst_level，max 片段在道码中按零赋值下界与各参数偏移独立实现。HAdd 前缀取自已收存可读导出，投影正反例参考两原器的 infer_proj 与投影守则。[本段规则](道码-验器/说明/十四段.md)
+
+第十五段字段投影依同一冻结版本中 nanoda 的 infer_proj、reduce_proj 与 con-leche 的投影守则对照。第 299 和 337 行前缀逐字节取自仓内登记的可读导出，沿用其来源与许可。其余投影输入沿用十四段试题或对该题单字段改写。[规则和试题](道码-验器/说明/十五段.md)

@@ -1,0 +1,2508 @@
+{
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": false,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "manifest_sha256": "ab75a9959e9bf88ca5dde7ff46770865c658d18bd9866563fd381b87a5012e9f",
+  "dao_backend": "sifang-compiled",
+  "dao_engine_sha256": "ed0fc9750c6ea0764735c15ca554a0a0c708ec7aa9948f9f415a4c1ac3e29fd4",
+  "selected_status": "invalid",
+  "total_input_cases": 461,
+  "cases": [
+    {
+      "name": "02-frozen-identity-bad",
+      "fixture": "试卷/首段/导出/fixtures/02-frozen-identity-bad.jsonl",
+      "input_sha256": "bdc29fc60b14bcee37ad29404c91282769889ac3e7f95c8893549dd3655c30ab",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430642) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.4%)\ncon-leche: invalid: type mismatch in theorem identity [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "08-two-hypotheses-proposition",
+      "fixture": "试卷/首段/导出/fixtures/08-two-hypotheses-proposition.jsonl",
+      "input_sha256": "7d0201c7d33eec96d923528f1a36249d801321fc3efcff6ca155bc5ff2ebd5d0",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430712) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.3%)\ncon-leche: invalid: type mismatch in theorem «08-two-hypotheses-proposition» [at theorem «08-two-hypotheses-proposition», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "12-three-hypotheses-proposition",
+      "fixture": "试卷/首段/导出/fixtures/12-three-hypotheses-proposition.jsonl",
+      "input_sha256": "111d4bfbc0e6a6f61de7225b887d796843dde7332436719fb8b245f7619ed6ca",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430747) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (86.3%)\ncon-leche: invalid: type mismatch in theorem «12-three-hypotheses-proposition» [at theorem «12-three-hypotheses-proposition», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "15-mixed-propositions-wrong-target",
+      "fixture": "试卷/首段/导出/fixtures/15-mixed-propositions-wrong-target.jsonl",
+      "input_sha256": "c9aa318add8a42d05c172bfad2740e3f2a8b147b606b626335a61531fea6b228",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430771) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (85.6%)\ncon-leche: invalid: type mismatch in theorem «15-mixed-propositions-wrong-target» [at theorem «15-mixed-propositions-wrong-target», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "16-unbound-proof-variable",
+      "fixture": "试卷/首段/导出/fixtures/16-unbound-proof-variable.jsonl",
+      "input_sha256": "0ab1bdb0cc689b43432e7cd618111ae3c166e7bae80fe22cc5d0963880f36856",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430779) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (84.7%)\ncon-leche: invalid: loose bound variable in value of «16-unbound-proof-variable» [at theorem «16-unbound-proof-variable», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "17-wrong-binder-type",
+      "fixture": "试卷/首段/导出/fixtures/17-wrong-binder-type.jsonl",
+      "input_sha256": "3d62537d7e0a0150f7ec6e6ea19a1dda946c0ac752d843506159b55dd0b3328d",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430787) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (85.6%)\ncon-leche: invalid: type mismatch in theorem «17-wrong-binder-type» [at theorem «17-wrong-binder-type», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "18-second-declaration-invalid",
+      "fixture": "试卷/首段/导出/fixtures/18-second-declaration-invalid.jsonl",
+      "input_sha256": "1d955211b811bbc384347361dcef92fd85e73790a00efc9fa521135d3381bb84",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430795) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (88.3%)\ncon-leche: invalid: type mismatch in theorem «18-second-declaration-invalid_second» [at theorem «18-second-declaration-invalid_second», fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "20-unbound-statement-variable",
+      "fixture": "试卷/首段/导出/fixtures/20-unbound-statement-variable.jsonl",
+      "input_sha256": "79d7741245d7f934cf14a71bd4602b3fb5b7d8a7cd1d0022606d139f45b7686d",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430814) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.8%)\ncon-leche: invalid: loose bound variable in type of «20-unbound-statement-variable» [at theorem «20-unbound-statement-variable», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "21-theorem-non-proposition",
+      "fixture": "试卷/首段/导出/fixtures/21-theorem-non-proposition.jsonl",
+      "input_sha256": "0aaead206d9b9c8d4f3a7619f0be9944e8bc7b6a7f7be2518b33d46c81ada91c",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430822) panicked at src/tc.rs:90:45:\ncalled `Result::unwrap()` on an `Err` value: \"Theorem type for non_proposition must be `Prop` (sort 0); found type imax(1, 1)\"\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.7%)\ncon-leche: invalid: type of theorem non_proposition is not a proposition [at theorem non_proposition, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "baseline-upstream-proj-from-prop",
+      "fixture": "../验器-原/baseline/fixtures/upstream-proj-from-prop.jsonl",
+      "input_sha256": "5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022",
+      "dao_checked": 6,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430854) panicked at src/tc.rs:535:21:\ninfer_proj prop\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.4%)\ncon-leche: invalid: projection from a propositional structure must be a proposition [at def explosion_helper, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-04-app-not-function",
+      "fixture": "试卷/二段/导出/04-app-not-function.jsonl",
+      "input_sha256": "4fc9df919f3a7d3a930c2814dd62b532c867f20e74d567cc520500fe932f2de2",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430886) panicked at src/tc.rs:307:18:\nensure_pi could not produce a pi\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (83.9%)\ncon-leche: invalid: function expected [at theorem «04-app-not-function», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-05-app-wrong-argument",
+      "fixture": "试卷/二段/导出/05-app-wrong-argument.jsonl",
+      "input_sha256": "aaf545649e0982cd889b69e42584c8fc9a7e70af2e0e10e36095437e456cde78",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430894) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.3%)\ncon-leche: invalid: application type mismatch [at theorem «05-app-wrong-argument», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-07-beta-wrong-return",
+      "fixture": "试卷/二段/导出/07-beta-wrong-return.jsonl",
+      "input_sha256": "290330b654566083ecefb047ca56a9cb3ea8da9d63b34814d15bef992f55b34e",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430910) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.0%)\ncon-leche: invalid: type mismatch in theorem «07-beta-wrong-return» [at theorem «07-beta-wrong-return», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-09-dependent-wrong-argument",
+      "fixture": "试卷/二段/导出/09-dependent-wrong-argument.jsonl",
+      "input_sha256": "498bf8879025c2f0ad5732864ce6208ea04012200ca540fa40b241daf13bf150",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430926) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.4%)\ncon-leche: invalid: application type mismatch [at theorem «09-dependent-wrong-argument», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-13-bad-beta-type-argument",
+      "fixture": "试卷/二段/导出/13-bad-beta-type-argument.jsonl",
+      "input_sha256": "36cac79abec4fd4e98d8f7df6e0dcc5e8baeafc3199a19ddda4d5b90e8c6be0a",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430958) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.9%)\ncon-leche: invalid: application type mismatch [at theorem «13-bad-beta-type-argument», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-15-let-unused-bad-value",
+      "fixture": "试卷/二段/导出/15-let-unused-bad-value.jsonl",
+      "input_sha256": "cfc671c01af1f722865c0ed2529f64427016cc1b95a7b530d3d4b7e6305b9971",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430974) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.0%)\ncon-leche: invalid: let value type mismatch [at theorem «15-let-unused-bad-value», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-16-let-annotation-not-type",
+      "fixture": "试卷/二段/导出/16-let-annotation-not-type.jsonl",
+      "input_sha256": "00526c3678cc2316c8c07a5c6050524591e6e81f7df175bdf733c06a9489538b",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430982) panicked at src/tc.rs:315:18:\ninfer_sort_of could not infer a sort\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (85.2%)\ncon-leche: invalid: expected a sort [at theorem «16-let-annotation-not-type», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-17-let-unused-unbound-value",
+      "fixture": "试卷/二段/导出/17-let-unused-unbound-value.jsonl",
+      "input_sha256": "0be71b7ebca86b3d569287ff95c46408c7217ace9f65ed9bf7469a1b3bddc70c",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219430990) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.2%)\ncon-leche: invalid: loose bound variable in value of «17-let-unused-unbound-value» [at theorem «17-let-unused-unbound-value», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-27-level-mismatch",
+      "fixture": "试卷/二段/导出/27-level-mismatch.jsonl",
+      "input_sha256": "621b39bbd8cd6e0790b05991a52b7cefe0b4e01372a24aa05ded03ee36b9ea77",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431073) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.6%)\ncon-leche: invalid: type mismatch in theorem «27-level-mismatch» [at theorem «27-level-mismatch», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-28-level-imax-wrong-domain",
+      "fixture": "试卷/二段/导出/28-level-imax-wrong-domain.jsonl",
+      "input_sha256": "df5249b73d274413eee5c8e354e4ef338335a19fcafe435e3429730556681c55",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431081) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.2%)\ncon-leche: invalid: type mismatch in theorem «28-level-imax-wrong-domain» [at theorem «28-level-imax-wrong-domain», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "v2-29-second-declaration-bad",
+      "fixture": "试卷/二段/导出/29-second-declaration-bad.jsonl",
+      "input_sha256": "4353547beecdb1d7789896321a2ac2f8790c9d685cae320460a2bed1cba725b7",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431089) panicked at src/tc.rs:307:18:\nensure_pi could not produce a pi\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (86.5%)\ncon-leche: invalid: function expected [at theorem «29-second-declaration-bad_second», fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-15-used-unknown-constant",
+      "fixture": "试卷/三段/导出/15-used-unknown-constant.jsonl",
+      "input_sha256": "89094dd9d78e587a12c317230306cf7392473968d40e2dc450f612db16d42215",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431267) panicked at src/tc.rs:238:17:\ninfer_const: declaration use depends on missing which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.5%)\ncon-leche: invalid: unknown constant in value of use [at theorem use, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-16-self-value",
+      "fixture": "试卷/三段/导出/16-self-value.jsonl",
+      "input_sha256": "37dbea59e9e40defb84a5ee121a1d18470dd87329172ffbb995a071ebd971818",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431276) panicked at src/tc.rs:238:17:\ninfer_const: declaration self depends on self which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.6%)\ncon-leche: invalid: unknown constant in value of self [at def self, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-17-self-type",
+      "fixture": "试卷/三段/导出/17-self-type.jsonl",
+      "input_sha256": "7fb0187b4ceeadfa6a566f5d24e44b5855fe3e3b32af95d365e74587e3caa81d",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431285) panicked at src/tc.rs:238:17:\ninfer_const: declaration self depends on self which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.5%)\ncon-leche: invalid: unknown constant in type of self [at def self, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-18-forward-value",
+      "fixture": "试卷/三段/导出/18-forward-value.jsonl",
+      "input_sha256": "11d80b3bfe3f9d18738601436cfd51c4d224f22d7ee9fa482807587123454122",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431293) panicked at src/tc.rs:238:17:\ninfer_const: declaration use depends on later which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.3%)\ncon-leche: invalid: unknown constant in value of use [at theorem use, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-19-forward-type",
+      "fixture": "试卷/三段/导出/19-forward-type.jsonl",
+      "input_sha256": "d1196b63f90eefcfdbfa70c92cc6638de6f36d9db714933fc0806f8d99c42824",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431301) panicked at src/tc.rs:238:17:\ninfer_const: declaration use depends on Goal which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.0%)\ncon-leche: invalid: unknown constant in type of use [at theorem use, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-20-two-declaration-cycle",
+      "fixture": "试卷/三段/导出/20-two-declaration-cycle.jsonl",
+      "input_sha256": "cdc8a178948d05d52e6e3062069a7ab8287e178fe0f81c35846984780bec36f5",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431309) panicked at src/tc.rs:238:17:\ninfer_const: declaration left depends on right which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.4%)\ncon-leche: invalid: unknown constant in value of left [at def left, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-24-definition-wrong-value",
+      "fixture": "试卷/三段/导出/24-definition-wrong-value.jsonl",
+      "input_sha256": "ebe3bd768ac49f8a7dddc77da47416c25165311dbfcf74fdb418d12942072059",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431317) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.7%)\ncon-leche: invalid: type mismatch in definition bad [at def bad, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-26-opaque-type-no-unfold",
+      "fixture": "试卷/三段/导出/26-opaque-type-no-unfold.jsonl",
+      "input_sha256": "7aea385bf4041239b3d18beb2167b0a2001866c51bd5be55ff88d4af00019a39",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431333) panicked at src/tc.rs:315:18:\ninfer_sort_of could not infer a sort\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (87.9%)\ncon-leche: invalid: expected a sort [at theorem use, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-28-opaque-wrong-value",
+      "fixture": "试卷/三段/导出/28-opaque-wrong-value.jsonl",
+      "input_sha256": "b499afc1e9f94cef86ace1222e6aa718069dfd03769f4ff2b2792611b92b2e9e",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431349) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.2%)\ncon-leche: invalid: type mismatch in opaque bad [at opaque bad, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-32-theorem-nonprop",
+      "fixture": "试卷/三段/导出/32-theorem-nonprop.jsonl",
+      "input_sha256": "592a3b6a02abaf6c8fb3929e3d8488a414f22ec14a66ee1294bb0697fce5ce3a",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431386) panicked at src/tc.rs:90:45:\ncalled `Result::unwrap()` on an `Err` value: \"Theorem type for notProp must be `Prop` (sort 0); found type 2\"\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.0%)\ncon-leche: invalid: type of theorem notProp is not a proposition [at theorem notProp, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-33-loose-variable-type",
+      "fixture": "试卷/三段/导出/33-loose-variable-type.jsonl",
+      "input_sha256": "31274ef4726bb804440d0342ce80a1cbfc15eef64d24d1aa6e9d6bb0cb9d6079",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431395) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.5%)\ncon-leche: invalid: loose bound variable in type of open [at def open, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-34-loose-variable-value",
+      "fixture": "试卷/三段/导出/34-loose-variable-value.jsonl",
+      "input_sha256": "d4454f130bd002e15236bbea55c899a9583f642ac0802b4ba26985b2b10aba90",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431403) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.5%)\ncon-leche: invalid: loose bound variable in value of open [at def open, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-35-unused-let-unknown-constant",
+      "fixture": "试卷/三段/导出/35-unused-let-unknown-constant.jsonl",
+      "input_sha256": "e0115ddbe223771eb7f7d2ce1615e6a46901feba5d585da1655d32d1c7078a7f",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431413) panicked at src/tc.rs:238:17:\ninfer_const: declaration use depends on missing which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.9%)\ncon-leche: invalid: unknown constant in value of use [at theorem use, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-36-discarded-argument-unknown-constant",
+      "fixture": "试卷/三段/导出/36-discarded-argument-unknown-constant.jsonl",
+      "input_sha256": "4222f677321b467e0a0c898a8b1adf80273d2ea0cd0fdf56b794d07fbcb93ffb",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431422) panicked at src/tc.rs:238:17:\ninfer_const: declaration use depends on missing which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (85.0%)\ncon-leche: invalid: unknown constant in value of use [at theorem use, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-37-bad-definition-not-trusted",
+      "fixture": "试卷/三段/导出/37-bad-definition-not-trusted.jsonl",
+      "input_sha256": "b088e96aeb1bcef76654207779ae78cb9dde7f049212b2b734eae9bc4760cd12",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431430) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (84.8%)\ncon-leche: invalid: type mismatch in definition bad [at def bad, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-40-used-constant-extra-universe",
+      "fixture": "试卷/三段/导出/40-used-constant-extra-universe.jsonl",
+      "input_sha256": "98b4c22ffc2bd080937e591d35cf941c54190f4df9e15aec42136d2d0b52cf0e",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431454) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 0\n right: 1\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (85.0%)\ncon-leche: invalid: incorrect number of universe levels for id [at theorem use, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "input3-06-used-nonzero-arity",
+      "fixture": "试卷/三段/边界/fixtures/input3-06-used-nonzero-arity.jsonl",
+      "input_sha256": "361b10d4e9c599d6d23f9a5fcbd133e83c79e9cdbacbd94fd96e3509ed390d3f",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431470) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 0\n right: 1\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (84.6%)\ncon-leche: invalid: incorrect number of universe levels for identity [at def copy, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "input3-27-unknown-discarded-app",
+      "fixture": "试卷/三段/边界/fixtures/input3-27-unknown-discarded-app.jsonl",
+      "input_sha256": "a71556a9b019cdc09b1e6334da7921db14a09452007a2f6ce968d50b1d5c4a82",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431521) panicked at src/tc.rs:238:17:\ninfer_const: declaration identity depends on unknown which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.6%)\ncon-leche: invalid: unknown constant in value of identity [at def identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "input3-28-unknown-unused-let",
+      "fixture": "试卷/三段/边界/fixtures/input3-28-unknown-unused-let.jsonl",
+      "input_sha256": "471140ae258b383ee0d2623ddd5eba58890785dd1cc4cafa1416d4639bc11d2c",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431529) panicked at src/tc.rs:238:17:\ninfer_const: declaration identity depends on unknown which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.4%)\ncon-leche: invalid: unknown constant in value of identity [at def identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "input3-29-invalid-unused-declaration",
+      "fixture": "试卷/三段/边界/fixtures/input3-29-invalid-unused-declaration.jsonl",
+      "input_sha256": "9bbd784a0441c1bb0eeaa7a6797471e1a71351d3b9872af87d5f2217e9614e8b",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431537) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.4%)\ncon-leche: invalid: type mismatch in definition identity [at def identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "binder-hints-bad-proof",
+      "fixture": "试卷/四段/导出/binder-hints-bad-proof.jsonl",
+      "input_sha256": "71ac5d7217d0bce5dc56957e9b1ee699e7594cd42f51d57754f91fb40dd60912",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431577) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.9%)\ncon-leche: invalid: type mismatch in theorem identity [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "vacuous-inst-missing",
+      "fixture": "试卷/五段/导出/vacuous-inst-missing.jsonl",
+      "input_sha256": "a7e45020a617945b03518cf715321e2276948f13d3c1811469bed966cb8803ad",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431594) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 2\n right: 1\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (86.7%)\ncon-leche: invalid: incorrect number of universe levels for identity [at theorem first, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "vacuous-inst-extra",
+      "fixture": "试卷/五段/导出/vacuous-inst-extra.jsonl",
+      "input_sha256": "ae0b22487592d3a35136c0d84ab71ff0601db7a97afdff59154bb5a15243bd37",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431602) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 2\n right: 3\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.4%)\ncon-leche: invalid: incorrect number of universe levels for identity [at theorem first, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "param-duplicate",
+      "fixture": "试卷/五段/导出/param-duplicate.jsonl",
+      "input_sha256": "5831245b1bd0ed0f13e5be14555741f1efeb8324ae289f37635584293e4b6b74",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431610) panicked at src/tc.rs:203:9:\nassertion failed: self.ctx.no_dupes_all_params(info.uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.6%)\ncon-leche: invalid: duplicate universe parameters in identity [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "param-bad-proof",
+      "fixture": "试卷/五段/导出/param-bad-proof.jsonl",
+      "input_sha256": "1bfd14e6789de7bcf6449f6f292bf39948323a122e6c7f98a6dab0acea5b9d01",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431618) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.1%)\ncon-leche: invalid: loose bound variable in value of identity [at theorem identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "param-symbolic-sort",
+      "fixture": "试卷/五段/导出/param-symbolic-sort.jsonl",
+      "input_sha256": "05b8a4c275c204f7081856dd945c068650ecc9db557afb3b8423371e0bca453b",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431634) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.3%)\ncon-leche: invalid: type mismatch in definition identity [at def identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "sort-self",
+      "fixture": "试卷/六段/导出/sort-self.jsonl",
+      "input_sha256": "a5d38661a9149e1780eaa3d7b66d0decb4ea06ad5c537737dae900ec28c0a48d",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431660) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.3%)\ncon-leche: invalid: type mismatch in definition identity [at def identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "free-sort",
+      "fixture": "试卷/六段/导出/free-sort.jsonl",
+      "input_sha256": "c7c0d885d8a7125da3583a9c325f02dde6f178c8adcff4fce3610ca2d7192c20",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431668) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.7%)\ncon-leche: invalid: undeclared universe parameter in type of identity [at def identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "different-affine",
+      "fixture": "试卷/六段/导出/different-affine.jsonl",
+      "input_sha256": "9b36a5d03dc8035ed6169e38907c9360695d93f516cb2e90633acd2969253bd9",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431676) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.5%)\ncon-leche: invalid: type mismatch in definition identity [at def identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "inst-wrong-concrete",
+      "fixture": "试卷/六段/导出/inst-wrong-concrete.jsonl",
+      "input_sha256": "a3b91af4c7b0d314094d02a44ecf0ad2eac8fcdeef216f1289c3bb8cb17b069b",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431692) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.0%)\ncon-leche: invalid: type mismatch in definition first [at def first, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "inst-delta-wrong",
+      "fixture": "试卷/六段/导出/inst-delta-wrong.jsonl",
+      "input_sha256": "3da29b7ae281b46963dedd54e66663384a8572c5ce88c5fe524b2d66eec9d3c5",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431708) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (90.6%)\ncon-leche: invalid: type mismatch in definition second [at def second, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "free-const-level",
+      "fixture": "试卷/六段/导出/free-const-level.jsonl",
+      "input_sha256": "6e18438600bcbddf003345e350b69645212bcb84d5e1892f03b8a349ec1200aa",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431716) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (88.1%)\ncon-leche: invalid: undeclared universe parameter in type of second [at def second, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "simultaneous-swap-wrong",
+      "fixture": "试卷/六段/导出/simultaneous-swap-wrong.jsonl",
+      "input_sha256": "01b081109217daae42c640e41050a50df7a36ccd82299cf84d69f1e79d2e9c24",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431732) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.6%)\ncon-leche: invalid: type mismatch in definition first [at def first, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "free-actual-only",
+      "fixture": "试卷/六段/导出/free-actual-only.jsonl",
+      "input_sha256": "63d8a2a696d33dc87f8c7f811871c050d6b7e3f06e1db78d1730da04b6ba67e5",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431740) panicked at src/tc.rs:232:21:\nassertion failed: self.ctx.all_uparams_defined(c_uparam, this_declar_info.uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (87.9%)\ncon-leche: invalid: undeclared universe parameter in value of first [at def first, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "pi-mixed-levels",
+      "fixture": "试卷/六段/导出/pi-mixed-levels.jsonl",
+      "input_sha256": "fcc1abf0a93c8184f4771d90b6947bf9a97a314670346ac0ef194a816f9bef69",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431756) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.7%)\ncon-leche: invalid: type mismatch in definition identity [at def identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "unused-let-unbound",
+      "fixture": "试卷/六段/导出/unused-let-unbound.jsonl",
+      "input_sha256": "806e11b92ae0b937341a8095d067de0fb33674478a4c7a85c48f3d01bf5c689f",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431780) panicked at src/tc.rs:584:13:\nassertion failed: self.ctx.all_uparams_defined(l, declar_info.uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.2%)\ncon-leche: invalid: undeclared universe parameter in value of identity [at def identity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "family-binder-count",
+      "fixture": "试卷/七段/导出/family-binder-count.jsonl",
+      "input_sha256": "919c250aa2876a446ff9016559ab943c166f5bd5ca849e79e4d1f9a0ade60a0b",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431788) panicked at src/inductive.rs:1301:21:\nassertion failed: old.aux_data_ck(new)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (88.8%)\n"
+      }
+    },
+    {
+      "name": "family-non-sort",
+      "fixture": "试卷/七段/导出/family-non-sort.jsonl",
+      "input_sha256": "7f0d17da34ccc64ebff8f82ece77a14475f363bfd2f0c1b858a9e86be8e86ae5",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431796) panicked at src/tc.rs:307:18:\nensure_pi could not produce a pi\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (39.7%)\ncon-leche: invalid: unknown constant in type of Eq [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "family-free-param",
+      "fixture": "试卷/七段/导出/family-free-param.jsonl",
+      "input_sha256": "a1a6132e5161f508133d7b82706a18656f976eddecea6169c7d32929b6f0c504",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431804) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (27.0%)\ncon-leche: invalid: constructor Eq.refl declares universe parameters [u_1], but its type Eq declares [] [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "family-wrong-domain",
+      "fixture": "试卷/七段/导出/family-wrong-domain.jsonl",
+      "input_sha256": "6bd2fdb62ed307b46ecf4feb844d482db8262d31f707b9e454b47e80ed86d4d0",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431812) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (42.6%)\ncon-leche: invalid: loose bound variable in type of Eq [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "ctor-owner",
+      "fixture": "试卷/八段/导出/ctor-owner.jsonl",
+      "input_sha256": "f80fd11aa960504c2682d4a9d13a8f3768f6dcda0eed60c5c1405bdb27ceeaf8",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid inductive block at line 60: constructor 9 must belong to an inductive in the same block\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:60: constructor Eq.refl declares induct Eq.refl; it is a constructor of Eq (--verified)\n"
+      }
+    },
+    {
+      "name": "ctor-ordinal",
+      "fixture": "试卷/八段/导出/ctor-ordinal.jsonl",
+      "input_sha256": "efedbd876019628236488b948de5b1bd4b3ee9f42860a04286470c76f1854476",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431826) panicked at src/inductive.rs:1317:25:\nassertion failed: old.aux_data_ck(new)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:60: constructor Eq.refl declares cidx 1; it is constructor 0 of Eq (--verified)\n"
+      }
+    },
+    {
+      "name": "ctor-field-count",
+      "fixture": "试卷/八段/导出/ctor-field-count.jsonl",
+      "input_sha256": "2c9416f2d0d13170675befb14c6461ae058bc04d97eaa8e472d78b202d4c51e6",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431833) panicked at src/inductive.rs:1317:25:\nassertion failed: old.aux_data_ck(new)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:60: constructor Eq.refl declares 1 fields at 2 parameters; its type has 2 binders (--verified)\n"
+      }
+    },
+    {
+      "name": "ctor-num-params",
+      "fixture": "试卷/八段/导出/ctor-num-params.jsonl",
+      "input_sha256": "20e9735734192d2ae83fe7cf5d691708f0b9f2cd0b82503b822203f2a5702e22",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431840) panicked at src/inductive.rs:1317:25:\nassertion failed: old.aux_data_ck(new)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (17.8%)\ncon-leche: invalid: number of parameters mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "ctor-levels",
+      "fixture": "试卷/八段/导出/ctor-levels.jsonl",
+      "input_sha256": "c60a50e8897983a34f3116f3682bd140fbdbe7de2cc8d01b074fad14b448f46a",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431848) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 0\n right: 1\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (26.1%)\ncon-leche: invalid: constructor Eq.refl declares universe parameters [], but its type Eq declares [u_1] [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "ctor-wrong-head",
+      "fixture": "试卷/八段/导出/ctor-wrong-head.jsonl",
+      "input_sha256": "788ee5a454da163c4859319107ecf77b3d8cf2b9f654bfb9a8173b00ee55c361",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Attempted to insert duplicate Expr; not supported by this checker\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (56.3%)\ncon-leche: invalid: unknown constant in type of Eq.refl [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "ctor-wrong-level",
+      "fixture": "试卷/八段/导出/ctor-wrong-level.jsonl",
+      "input_sha256": "da6b8f2e9e280c963106e9bbe622e13a3eff9d568746c3b6af02df6464f7ab7e",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431863) panicked at src/inductive.rs:933:9:\nassertion failed: self.is_valid_ind_app(st, parent_ind_name, ctor_type_cursor)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (48.1%)\ncon-leche: invalid: application type mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "ctor-param-order",
+      "fixture": "试卷/八段/导出/ctor-param-order.jsonl",
+      "input_sha256": "e2e3e9f15fdfe425705f67d2e46a6ad2211383c5aeff047a5a2e08872aa016c2",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431871) panicked at src/inductive.rs:933:9:\nassertion failed: self.is_valid_ind_app(st, parent_ind_name, ctor_type_cursor)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (65.6%)\ncon-leche: invalid: application type mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "ctor-index-type",
+      "fixture": "试卷/八段/导出/ctor-index-type.jsonl",
+      "input_sha256": "d2833b78bdedf797c4893d0c2726a8034d912680f96cccbfbd0fc964b7296627",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431879) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (50.1%)\ncon-leche: invalid: application type mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "ctor-param-domain",
+      "fixture": "试卷/八段/导出/ctor-param-domain.jsonl",
+      "input_sha256": "695a21fe54b56359e70f2224a185ecf134f74cd86168b74fd984a7e2ec511f47",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431887) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (50.5%)\ncon-leche: invalid: application type mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "ctor-short-result",
+      "fixture": "试卷/八段/导出/ctor-short-result.jsonl",
+      "input_sha256": "08ca988ef6679f759c857b196555a165a53db3f4c433d406066f00f9ff26bcc1",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431895) panicked at src/inductive.rs:933:9:\nassertion failed: self.is_valid_ind_app(st, parent_ind_name, ctor_type_cursor)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (54.6%)\ncon-leche: invalid: expected a sort [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "rec-count-numParams",
+      "fixture": "试卷/九段/导出/rec-count-numParams.jsonl",
+      "input_sha256": "2f95f8b8dd8b196b1dc548cfae07f71b8ffd1b421c8979959874444231d7b775",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431926) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec declares 3 parameters; the block declares 0 (--verified)\n"
+      }
+    },
+    {
+      "name": "rec-count-numIndices",
+      "fixture": "试卷/九段/导出/rec-count-numIndices.jsonl",
+      "input_sha256": "6c5d268680d53e48685535858195c3cc6e9b3e772d9cdd31004fd5b476a3513b",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431933) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec declares 3 indices; Bool has 0 at 0 parameters (--verified)\n"
+      }
+    },
+    {
+      "name": "rec-count-numMinors",
+      "fixture": "试卷/九段/导出/rec-count-numMinors.jsonl",
+      "input_sha256": "ba576465b676271abd7b55203925ac63443c792ee7685b1aa1347114d41f33cd",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431941) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec declares 3 minor premises; the block has 2 constructors (--verified)\n"
+      }
+    },
+    {
+      "name": "rec-count-numMotives",
+      "fixture": "试卷/九段/导出/rec-count-numMotives.jsonl",
+      "input_sha256": "3227ab779013e10fcda2f0a70f54b17f767099d96ba368f62b6b556333c4ade7",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431950) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec declares 3 motives; the block has 1 inductive types (--verified)\n"
+      }
+    },
+    {
+      "name": "rec-owner",
+      "fixture": "试卷/九段/导出/rec-owner.jsonl",
+      "input_sha256": "c5ac6998418a853b1437f43b4e277abad8e1f548fc4d29a6aed30616372ad21b",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid inductive block at line 35: recursor 4 must list exactly the block's types without duplicates\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:35: recursor Bool.rec lists [Bool.false] in its all field; the block's types are [Bool] (--verified)\n"
+      }
+    },
+    {
+      "name": "rec-missing-rule",
+      "fixture": "试卷/九段/导出/rec-missing-rule.jsonl",
+      "input_sha256": "c726da75e96e7974101640c41531e455ba776e1f84162706482727b79a8dd4a1",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431965) panicked at src/inductive.rs:1361:21:\nassertion `left == right` failed\n  left: 1\n right: 2\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.4%)\ncon-leche: invalid: the recursor Bool.rec carries 0 more or fewer rules than the generated one (1 unmatched) [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "rec-rule-name",
+      "fixture": "试卷/九段/导出/rec-rule-name.jsonl",
+      "input_sha256": "c0b5538f5a5c8f7006d5c069dd5cf725380f8b07b355d9d8b536e2822fff5fec",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431974) panicked at src/inductive.rs:1340:9:\nassertion `left == right` failed\n  left: Ptr { raw: 2, ph: PhantomData<&nanoda_lib::name::Name<'_>> }\n right: Ptr { raw: 3, ph: PhantomData<&nanoda_lib::name::Name<'_>> }\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (88.4%)\ncon-leche: invalid: the recursor Bool.rec's rule for Bool.false is not the generated one's (constructor Bool.true, 0 fields) [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "rec-rule-field",
+      "fixture": "试卷/九段/导出/rec-rule-field.jsonl",
+      "input_sha256": "a73f5d66408465800f0e3a6a47c22ca190abe0fa258c2da29b8075f1070bf367",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431982) panicked at src/inductive.rs:1341:9:\nassertion `left == right` failed\n  left: 1\n right: 0\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.4%)\ncon-leche: invalid: the recursor Bool.rec's rule for Bool.true is not the generated one's (constructor Bool.true, 0 fields) [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "rec-wrong-projection",
+      "fixture": "试卷/九段/导出/rec-wrong-projection.jsonl",
+      "input_sha256": "3f8055862ec38e43b055c4ea3e46d02ba7ca8ff60c71f05085225fbeb8e3ea95",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431990) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.5%)\ncon-leche: invalid: the recursor Bool.rec's rule for Bool.true has a right-hand side whose type is not the generated one's [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "rec-k-pending",
+      "fixture": "试卷/九段/导出/rec-k-pending.jsonl",
+      "input_sha256": "fe9a33a40c3343f052bd8982c35d023c2ef100bf5b956ae64f8d84a2951326d5",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219431998) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.5%)\ncon-leche: invalid: recursor Bool.rec declares k := true; the generated recursor of this block is not K-like [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "eq-without-k",
+      "fixture": "试卷/十段/导出/eq-without-k.jsonl",
+      "input_sha256": "97508e8abf11bf13096d1f61965c32bfbadb2c7e24431fce95a57cf327314dd2",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432023) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (78.0%)\ncon-leche: invalid: recursor Eq.rec declares k := false; the generated recursor of this block is K-like [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-zero-0",
+      "fixture": "试卷/十段/导出/wrong-k-zero-0.jsonl",
+      "input_sha256": "157885ebe6e8297c5cfdf4e40eccceab9df7d3776cd04102f639a23ab5114a08",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432042) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.4%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-zero-1",
+      "fixture": "试卷/十段/导出/wrong-k-zero-1.jsonl",
+      "input_sha256": "43a9d8420040198d51fc3d91c71e6b873cb9724c3bb511242c051ecca69104fb",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432064) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (85.7%)\ncon-leche: invalid: recursor Stone.rec declares k := false; the generated recursor of this block is K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-elim-zero-2",
+      "fixture": "试卷/十段/导出/wrong-elim-zero-2.jsonl",
+      "input_sha256": "87b18fe7526118d029790db2f1888f242ca920289ce79ba1c6c5548f70e81071",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432081) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 1\n right: 0\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (85.1%)\ncon-leche: invalid: generated recursor: large eliminator on a block whose sort may be Prop (official: elim_only_at_universe_zero) [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-zero-2",
+      "fixture": "试卷/十段/导出/wrong-k-zero-2.jsonl",
+      "input_sha256": "518e817e8aed19a2d1153b8e0bf48e4c4e592e6a6b899c8f091e6916e9f69809",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432089) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (85.3%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-one-0",
+      "fixture": "试卷/十段/导出/wrong-k-one-0.jsonl",
+      "input_sha256": "934e281a9a7e4fb7972c7b9f78156ef562e90fb69cbe0d9673dd21083bc22631",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432105) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (85.9%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-one-1",
+      "fixture": "试卷/十段/导出/wrong-k-one-1.jsonl",
+      "input_sha256": "8f9b698c1013cb1906cbac87226a8c7849cc95b916fc3aecb162ecd38dba8a14",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432121) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.9%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-one-2",
+      "fixture": "试卷/十段/导出/wrong-k-one-2.jsonl",
+      "input_sha256": "64f9fa2313d95fbe065c3b54f8a433224533dfb6b417ef6fe39d3ab628e864b8",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432139) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.3%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-u-0",
+      "fixture": "试卷/十段/导出/wrong-k-u-0.jsonl",
+      "input_sha256": "6305209e462736c27d902711d93c19233d9e4a23e3d2b5939ae71686ed33355e",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432157) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.8%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-u-1",
+      "fixture": "试卷/十段/导出/wrong-k-u-1.jsonl",
+      "input_sha256": "143792d8e829db8528a00b6b5ec405eee6920a4a11c497b64ce30460b38846f9",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432173) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.3%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-elim-u-2",
+      "fixture": "试卷/十段/导出/wrong-elim-u-2.jsonl",
+      "input_sha256": "278192ebab31fe7db1db4f50035b6af99d9b3d4ff9a29f3254299eca0e91046e",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432189) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 2\n right: 1\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (86.8%)\ncon-leche: invalid: generated recursor: large eliminator on a block whose sort may be Prop (official: elim_only_at_universe_zero) [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-u-2",
+      "fixture": "试卷/十段/导出/wrong-k-u-2.jsonl",
+      "input_sha256": "39cef3f61fbdad893d75cce1f258265c7a9ea6bbad1337ebbb8bc1ef07900c7d",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432197) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.0%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-uplus1-0",
+      "fixture": "试卷/十段/导出/wrong-k-uplus1-0.jsonl",
+      "input_sha256": "db20a1331bdf140ef80e40827d2eef4de6693cc77c587ede49aab556fb1d81bf",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432213) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.2%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-uplus1-1",
+      "fixture": "试卷/十段/导出/wrong-k-uplus1-1.jsonl",
+      "input_sha256": "bdbf22340c3503d0750e597ea9688bfacc41c067371a9943e7a93d689dfcd516",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432229) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.1%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "wrong-k-uplus1-2",
+      "fixture": "试卷/十段/导出/wrong-k-uplus1-2.jsonl",
+      "input_sha256": "1c94fa26520d2963edce6abb52dc64cd2aafc860247a7abf634b339587a57767",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432245) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.6%)\ncon-leche: invalid: recursor Stone.rec declares k := true; the generated recursor of this block is not K-like [at inductive Stone, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "bool-iota-false-wrong",
+      "fixture": "试卷/十一段/导出/bool-iota-false-wrong.jsonl",
+      "input_sha256": "bd264f77bb4e68935b45c058d6004edf9ca4610a7e834daa0ccfb462df4cd4fb",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432278) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.8%)\ncon-leche: invalid: type mismatch in definition selected [at def selected, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "bool-iota-true-wrong",
+      "fixture": "试卷/十一段/导出/bool-iota-true-wrong.jsonl",
+      "input_sha256": "dfcdb58f5779364f5da27b498dc546afe1f9d19488fc920b04b937832afe83c2",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432294) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (86.9%)\ncon-leche: invalid: type mismatch in definition selected [at def selected, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "group-name",
+      "fixture": "试卷/十一段/导出/group-name.jsonl",
+      "input_sha256": "918e767497789c66ab8d521972f63a266bbc051ff515aa863ee0e819da37a959",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432310) panicked at src/inductive.rs:173:13:\nfor inductive type Eq,\nexpected recursors [Eq.rec],\nwhile export file contained recursors [u_1]\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (74.8%)\ncon-leche: invalid: target rec: the block's recursor names are not the generated ones (one T.rec per member) [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "group-use-bad-arity",
+      "fixture": "试卷/十一段/导出/group-use-bad-arity.jsonl",
+      "input_sha256": "558d1c0e2bfea37dba4fd13d3e8a9c284e01fb50ea72300bcb94d1c2611aaca8",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432318) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 1\n right: 0\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.8%)\ncon-leche: invalid: incorrect number of universe levels for Eq [at def badArity, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "bad-definition-before-group",
+      "fixture": "试卷/十一段/导出/bad-definition-before-group.jsonl",
+      "input_sha256": "1bd20306a6a263fdca0c81de3b32dac013cef11fb1eb1d106a07fee2dc75d045",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219432325) panicked at src/parser.rs:923:21:\nassertion failed: self.declars.insert(name, inductive).is_none()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.8%)\ncon-leche: invalid: type mismatch in definition badEarlier [at def badEarlier, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "atomic-2",
+      "fixture": "试卷/十一段/导出/atomic-2.jsonl",
+      "input_sha256": "0d925b5ad443ec83faa84ece729bf7d759f93de6411d5364ad7ca57090315c3a",
+      "dao_checked": 2,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432341) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.6%)\ncon-leche: invalid: the recursor Bool.rec's rule for Bool.true has a right-hand side whose type is not the generated one's [at inductive Bool, fold position 10] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-flip-65",
+      "fixture": "试卷/十二段/导出/quot-flip-65.jsonl",
+      "input_sha256": "85e84c27e97bba69f663ec24c30caf9830e9d963dbee6954c76722029ad25ddc",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (81.6%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-flip-73",
+      "fixture": "试卷/十二段/导出/quot-flip-73.jsonl",
+      "input_sha256": "076e52095fe87beb659f845507456ea5ba2c345f1ba6ca36feddf0034535d31c",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 6 records, busy 0.000s (86.1%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.mk, fold position 5] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-flip-100",
+      "fixture": "试卷/十二段/导出/quot-flip-100.jsonl",
+      "input_sha256": "56ab872d48fe9b04c29b9ebcd7093198a32d6302d3093b3214cbced984988441",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 7 records, busy 0.000s (88.2%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.lift, fold position 6] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-flip-121",
+      "fixture": "试卷/十二段/导出/quot-flip-121.jsonl",
+      "input_sha256": "856e9be560ef7f31391517ad7b9788bd25e3d4264e8be7d410b9895b131eda9c",
+      "dao_checked": 6,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 8 records, busy 0.000s (87.1%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.ind, fold position 7] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-type-65",
+      "fixture": "试卷/十二段/导出/quot-type-65.jsonl",
+      "input_sha256": "ced552a7ae20c7345a4c0f9ae95a1e62c6e1af49a72e1656f55b87cde020b52c",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432446) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (83.0%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-type-73",
+      "fixture": "试卷/十二段/导出/quot-type-73.jsonl",
+      "input_sha256": "6c64a94785ac8af69a0f6a5cf03a673f0581f084c748947acbfd28870436e9bb",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432454) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 6 records, busy 0.000s (87.3%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.mk, fold position 5] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-type-100",
+      "fixture": "试卷/十二段/导出/quot-type-100.jsonl",
+      "input_sha256": "19248b17474674cb058db66e29023aabc08c6c1028227a2d8d450e924c67a60b",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432462) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 7 records, busy 0.000s (85.8%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.lift, fold position 6] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-type-121",
+      "fixture": "试卷/十二段/导出/quot-type-121.jsonl",
+      "input_sha256": "8481c15eb752fbe406e7b902a3f90ea30f1e71cb88ba84bd3f19aebe441b3a46",
+      "dao_checked": 6,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432470) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 8 records, busy 0.000s (88.2%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.ind, fold position 7] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-one-level",
+      "fixture": "试卷/十二段/导出/quot-one-level.jsonl",
+      "input_sha256": "e6338f4b3f21f6d2ef8d87f1e2876765972195c157003e6f767d45417122ab83",
+      "dao_checked": 5,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432478) panicked at src/quot.rs:136:5:\nassertion `left == right` failed: invalid quotient universe parameter count for Quot.lift\n  left: 1\n right: 2\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 7 records, busy 0.000s (85.8%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.lift, fold position 6] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-65-without-60",
+      "fixture": "试卷/十二段/导出/quot-65-without-60.jsonl",
+      "input_sha256": "279600e059400164f0cee0d66241fc1f64eb3c35a0f97414b6913a838159e560",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432486) panicked at src/quot.rs:118:17:\ncannot add Quot; improperly formed `Eq` type := Quot \nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.9%)\n"
+      }
+    },
+    {
+      "name": "quot-73-without-65",
+      "fixture": "试卷/十二段/导出/quot-73-without-65.jsonl",
+      "input_sha256": "b57fa18c860e22d3626985f99b0530fa2dcb3ae200e243084549cabcd92cc327",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432494) panicked at src/quot.rs:153:9:\nexpected earlier quotient primitive Quot when checking Quot.mk\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.0%)\n"
+      }
+    },
+    {
+      "name": "quot-100-without-73",
+      "fixture": "试卷/十二段/导出/quot-100-without-73.jsonl",
+      "input_sha256": "679c1192a131f9bc832b5a51e09b42f1f7a86fba005df50646d22edaef3a977f",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432502) panicked at src/quot.rs:153:9:\nexpected earlier quotient primitive Quot.mk when checking Quot.lift\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (87.3%)\n"
+      }
+    },
+    {
+      "name": "quot-121-without-73",
+      "fixture": "试卷/十二段/导出/quot-121-without-73.jsonl",
+      "input_sha256": "6d99cb65d4bfdd049ce518985dee658e7804cbe840860f98d4d6636134b2c484",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432510) panicked at src/quot.rs:153:9:\nexpected earlier quotient primitive Quot.mk when checking Quot.lift\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.4%)\n"
+      }
+    },
+    {
+      "name": "quot-let-bad",
+      "fixture": "试卷/十二段/导出/quot-let-bad.jsonl",
+      "input_sha256": "10a227b2c0adc3f6683905109a3cbe6bb25122d363b76f001ade1d53a3eb6d5f",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432534) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (87.6%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-beta-bad",
+      "fixture": "试卷/十二段/导出/quot-beta-bad.jsonl",
+      "input_sha256": "17a6bc591aa300aabbc1fedd7a20e21e6180468e0924405beefb5596ffac24f3",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432550) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (87.9%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-use-wrong-representative",
+      "fixture": "试卷/十二段/导出/quot-use-wrong-representative.jsonl",
+      "input_sha256": "4a810f4c9af368056b7e00bfb87d1972c3ca2bb6062a4c9ee6befd07968d125a",
+      "dao_checked": 8,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432567) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (86.4%)\ncon-leche: invalid: type mismatch in definition proof [at def proof, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-use-bad-coherence",
+      "fixture": "试卷/十二段/导出/quot-use-bad-coherence.jsonl",
+      "input_sha256": "1a662fd733dfcd4a23e6574021c62e34cf53aca9b3498884a5f46d8c5886c136",
+      "dao_checked": 8,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432577) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (88.7%)\ncon-leche: invalid: application type mismatch [at def proof, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "quot-use-ind-bad",
+      "fixture": "试卷/十二段/导出/quot-use-ind-bad.jsonl",
+      "input_sha256": "6372610765bd369debf4199f50e9d1511522688e443f3170d280b55d92b11337",
+      "dao_checked": 8,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432601) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (84.2%)\ncon-leche: invalid: application type mismatch [at def proof, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "field-count-only",
+      "fixture": "试卷/十三段/导出/field-count-only.jsonl",
+      "input_sha256": "0367ea23cadd7f486f394a14c2acde4356a04e2a1d36252c522245fe17cc1012",
+      "dao_checked": 7,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432637) panicked at src/inductive.rs:1317:25:\nassertion failed: old.aux_data_ck(new)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:150: constructor Zero.mk declares 0 fields at 1 parameters; its type has 2 binders (--verified)\n"
+      }
+    },
+    {
+      "name": "field-larger-sort",
+      "fixture": "试卷/十三段/导出/field-larger-sort.jsonl",
+      "input_sha256": "869c01aab2c84a299eedfd97f7c49300dcd77da83c32554992c5f9190def37aa",
+      "dao_checked": 7,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432644) panicked at src/inductive.rs:923:17:\nConstructor argument was too large for the corresponding inductive type\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.3%)\ncon-leche: invalid: direct sum: field universe too large [at inductive Zero, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "field-negative-occurrence",
+      "fixture": "试卷/十三段/导出/field-negative-occurrence.jsonl",
+      "input_sha256": "b4244b52bf8b3e4d5d9133c8cdc60fe38b320b5755f428735327ed04992d606b",
+      "dao_checked": 7,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432654) panicked at src/inductive.rs:783:25:\nnon-positive occurrence\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.6%)\ncon-leche: invalid: nested positivity: non positive occurrence of the datatypes being declared [at inductive Zero, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "field-use-zero-wrong",
+      "fixture": "试卷/十三段/导出/field-use-zero-wrong.jsonl",
+      "input_sha256": "51612104f7db292a67a489e8139eaa1219d4b3ac450a8f578ae24c770ed39dd0",
+      "dao_checked": 11,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432678) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.4%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "field-use-add-wrong",
+      "fixture": "试卷/十三段/导出/field-use-add-wrong.jsonl",
+      "input_sha256": "f1176e14188077101c2107bceab752399e0ef56e2e7c2441516be7753820260c",
+      "dao_checked": 14,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432694) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (92.9%)\ncon-leche: invalid: type mismatch in definition witness [at def witness, fold position 14] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "fields-many-k",
+      "fixture": "试卷/十三段/导出/fields-many-k.jsonl",
+      "input_sha256": "ad9488078a6a546ff8a1dc47c5d00082ed30eb93df62e1c0bc47c90c1477dc26",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432710) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.7%)\ncon-leche: invalid: recursor Chest.rec declares k := true; the generated recursor of this block is not K-like [at inductive Chest, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "fields-proof-k",
+      "fixture": "试卷/十三段/导出/fields-proof-k.jsonl",
+      "input_sha256": "18c290d7fa865344c272492f2263a83ae095326aad4212fb14c1718863fe0fa9",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432726) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.4%)\ncon-leche: invalid: recursor Chest.rec declares k := true; the generated recursor of this block is not K-like [at inductive Chest, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "fields-indexed-k",
+      "fixture": "试卷/十三段/导出/fields-indexed-k.jsonl",
+      "input_sha256": "899d0b5c2cb33f9332ecc3cf17284a9c8f0dcf6417540788fc693b35a6ed31bd",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432742) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\ncon-leche: invalid: recursor Chest.rec declares k := true; the generated recursor of this block is not K-like [at inductive Chest, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "fields-hidden-k",
+      "fixture": "试卷/十三段/导出/fields-hidden-k.jsonl",
+      "input_sha256": "2284949d9e54773cb7a75316a41cef4eb6cccb045f26366263c4e60e63eddb64",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432759) panicked at src/inductive.rs:1355:21:\nassertion failed: old_r.aux_data_ck(new_r)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (87.9%)\ncon-leche: invalid: recursor Chest.rec declares k := true; the generated recursor of this block is not K-like [at inductive Chest, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "fields-hidden-elim",
+      "fixture": "试卷/十三段/导出/fields-hidden-elim.jsonl",
+      "input_sha256": "de0b3f277d82a5d22112a3f55fb99cb11179225c6696f081df911f4a9ceda71b",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432767) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 1\n right: 0\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.5%)\ncon-leche: invalid: direct sum: large eliminator with a non-propositional field outside the indices [at inductive Chest, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "fields-many-use-wrong",
+      "fixture": "试卷/十三段/导出/fields-many-use-wrong.jsonl",
+      "input_sha256": "84a8d53e06313349500bdafded1cd7c3b67b4a74a07d8a05dc1a53457439edad",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432783) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.0%)\ncon-leche: invalid: type mismatch in definition proof [at def proof, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "hadd-omit-v",
+      "fixture": "试卷/十四段/导出/hadd-omit-v.jsonl",
+      "input_sha256": "54e81217eb63d0d4c43c460ef1717d2ee34914ad8fb6e74d2e0ac98232fd1aaf",
+      "dao_checked": 14,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432815) panicked at src/inductive.rs:923:17:\nConstructor argument was too large for the corresponding inductive type\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (91.6%)\ncon-leche: invalid: direct sum: field universe too large [at inductive HAdd, fold position 14] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "hadd-omit-w",
+      "fixture": "试卷/十四段/导出/hadd-omit-w.jsonl",
+      "input_sha256": "6c2d29918071a629535f2f2fb6da50b5ac4d233d314f16b89cc8ddcde3f95372",
+      "dao_checked": 14,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432824) panicked at src/inductive.rs:923:17:\nConstructor argument was too large for the corresponding inductive type\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (92.4%)\ncon-leche: invalid: direct sum: field universe too large [at inductive HAdd, fold position 14] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "max-no-w",
+      "fixture": "试卷/十四段/导出/max-no-w.jsonl",
+      "input_sha256": "def961c457541b65134a127e85475ce5fa617ecb4a8e9459c1850f34e7f6c450",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432856) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.3%)\ncon-leche: invalid: type mismatch in definition test [at def test, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "max-succ-on-one",
+      "fixture": "试卷/十四段/导出/max-succ-on-one.jsonl",
+      "input_sha256": "6ce9c5cf216eba03996489255fc3576b3992761c8b99f8fc034c37135e551f26",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432872) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.3%)\ncon-leche: invalid: type mismatch in definition test [at def test, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "max-constant-needed",
+      "fixture": "试卷/十四段/导出/max-constant-needed.jsonl",
+      "input_sha256": "0ea880a6e3f0be87cad221432ae5f66fa02b2d5b672777a2046899c87b80d6a9",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432896) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.3%)\ncon-leche: invalid: type mismatch in definition test [at def test, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "imax-zero-free",
+      "fixture": "试卷/十四段/导出/imax-zero-free.jsonl",
+      "input_sha256": "189fae95e1f0f03fc29094811657dd5cf75d403b475966d16f4c5b38f6ca4fec",
+      "dao_checked": 0,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432912) panicked at src/tc.rs:584:13:\nassertion failed: self.ctx.all_uparams_defined(l, declar_info.uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (88.9%)\ncon-leche: invalid: undeclared universe parameter in value of test [at def test, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "max-inst-missing",
+      "fixture": "试卷/十四段/导出/max-inst-missing.jsonl",
+      "input_sha256": "7152b35c7fd75c1dcf82ef7618ccb9109526eff288f0dad3839cc959d6f4bb82",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432952) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 2\n right: 1\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (85.8%)\ncon-leche: invalid: incorrect number of universe levels for universe [at def copy, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "max-inst-wrong",
+      "fixture": "试卷/十四段/导出/max-inst-wrong.jsonl",
+      "input_sha256": "79f54b3c240a455e2a4934fa2377c1a9a2e4adf8a9fb01aa5e68cb85b4c2c63a",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432960) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.3%)\ncon-leche: invalid: type mismatch in definition copy [at def copy, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "hadd-param-beta-bad",
+      "fixture": "试卷/十四段/导出/hadd-param-beta-bad.jsonl",
+      "input_sha256": "f452b0986968e58a4ec13a13035eab8f3a46f4d63a54b953d6823edcc5858796",
+      "dao_checked": 14,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432976) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (89.8%)\ncon-leche: invalid: application type mismatch [at inductive HAdd, fold position 14] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "free-erased-family",
+      "fixture": "试卷/十四段/导出/free-erased-family.jsonl",
+      "input_sha256": "4a2802daa08268eb37627ccbc029d26b50f351a2a0dac873d5de653ded1108fc",
+      "dao_checked": 7,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432984) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.4%)\ncon-leche: invalid: undeclared universe parameter in type of Zero [at inductive Zero, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "free-erased-ctor",
+      "fixture": "试卷/十四段/导出/free-erased-ctor.jsonl",
+      "input_sha256": "082a8c6afb672d9ae2d227f41accd29df0a6606ea3a0988ad6d2a9c56093f6bd",
+      "dao_checked": 7,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219432992) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.9%)\ncon-leche: invalid: undeclared universe parameter in type of Zero.mk [at inductive Zero, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "free-erased-rec",
+      "fixture": "试卷/十四段/导出/free-erased-rec.jsonl",
+      "input_sha256": "42c9fd73c3e23d2f4990f1d48508323d64fcae7f7ae96476041a23e9060fb3b1",
+      "dao_checked": 7,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433000) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.3%)\ncon-leche: invalid: undeclared universe parameter in type of Zero.rec [at inductive Zero, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "free-erased-rhs",
+      "fixture": "试卷/十四段/导出/free-erased-rhs.jsonl",
+      "input_sha256": "949ed4e3da29ea149e77bb7f62d953ec29b58017b0b285eb58a3da8069ff72bf",
+      "dao_checked": 7,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 10 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.9%)\ncon-leche: invalid: the recursor Zero.rec's rule for Zero.mk has an undeclared universe parameter [at inductive Zero, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "free-erased-quot",
+      "fixture": "试卷/十四段/导出/free-erased-quot.jsonl",
+      "input_sha256": "8fc01ce55f92e205d6a3135340e208a545a0e3fac93c3f9254b4979d85794c04",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433016) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (84.4%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "free-erased-ordinary",
+      "fixture": "试卷/十四段/导出/free-erased-ordinary.jsonl",
+      "input_sha256": "1340a95aae40172bb5331cd9076046b5790586021c4c335e2649dea3a36c2452",
+      "dao_checked": 13,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433024) panicked at src/tc.rs:584:13:\nassertion failed: self.ctx.all_uparams_defined(l, declar_info.uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (89.3%)\ncon-leche: invalid: undeclared universe parameter in value of outParam [at def outParam, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "const-erased-free",
+      "fixture": "试卷/十四段/导出/const-erased-free.jsonl",
+      "input_sha256": "7764cce2c4a0faf570227cc0c64abe7f2fa075f516b18642e80f95ff81a8f579",
+      "dao_checked": 1,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433034) panicked at src/tc.rs:232:21:\nassertion failed: self.ctx.all_uparams_defined(c_uparam, this_declar_info.uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (88.7%)\ncon-leche: invalid: undeclared universe parameter in value of proof [at def proof, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "hadd-wrong-idx",
+      "fixture": "试卷/十四段/投影前探/hadd-wrong-idx.jsonl",
+      "input_sha256": "70b048eb19cd08bb85200d6d7f4bbe7fcaf5d7b075b82559f1e7c97e25223929",
+      "dao_checked": 17,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433067) panicked at src/tc.rs:539:18:\nRan out of constructor telescope getting field\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 16 records, busy 0.000s (92.0%)\ncon-leche: invalid: projection index out of range [at def HAdd.hAdd, fold position 15] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "hadd-wrong-typeName",
+      "fixture": "试卷/十四段/投影前探/hadd-wrong-typeName.jsonl",
+      "input_sha256": "de36f038090687a284fa1e315dd91c55f854c996553b92eac54afc11539f15db",
+      "dao_checked": 17,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433075) panicked at src/tc.rs:501:13:\nInvalid projection: HAdd != Add\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 16 records, busy 0.000s (89.3%)\ncon-leche: invalid: invalid projection: the node names another structure [at def HAdd.hAdd, fold position 15] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "hadd-wrong-struct",
+      "fixture": "试卷/十四段/投影前探/hadd-wrong-struct.jsonl",
+      "input_sha256": "c6d9b64af7ee7224eee6e1399d07211c3ace5bcdd33e4552220cae6254599fce",
+      "dao_checked": 17,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433083) panicked at src/tc.rs:496:110:\ncalled `Option::unwrap()` on a `None` value\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 16 records, busy 0.000s (90.2%)\ncon-leche: invalid: invalid projection: not a structure-like type, or no such field [at def HAdd.hAdd, fold position 15] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "proj-wrong-field2",
+      "fixture": "试卷/十四段/投影前探/proj-wrong-field2.jsonl",
+      "input_sha256": "9c9b9bc9ce8cf33b6dcfec858bba88efcc251dc48da440c71dd2a71f41ed600e",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433108) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.3%)\ncon-leche: invalid: type mismatch in definition testProjection [at def testProjection, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "proj-wrong-on-ctor",
+      "fixture": "试卷/十四段/投影前探/proj-wrong-on-ctor.jsonl",
+      "input_sha256": "e2d1f52259e0a2595786d82b87886ee7014a67f16d895ee80d5f880a3f55aee9",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433126) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.6%)\ncon-leche: invalid: type mismatch in definition testProjection [at def testProjection, fold position 13] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "proj-multiple",
+      "fixture": "试卷/十四段/投影前探/proj-multiple.jsonl",
+      "input_sha256": "1d37be8dbf110498d224ea75db910f127a1f46a7fba72095ee809ca48f39d8c7",
+      "dao_checked": 4,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433134) panicked at src/tc.rs:499:59:\ncalled `Option::unwrap()` on a `None` value\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.2%)\ncon-leche: invalid: invalid projection: not a structure-like type, or no such field [at def testProjection, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "name": "proj-hidden",
+      "fixture": "试卷/十四段/投影前探/proj-hidden.jsonl",
+      "input_sha256": "e2e54db398c0cb426be10b32d80f4c58b2e4235e5314868a2ad7214d0fd39ebc",
+      "dao_checked": 3,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219433142) panicked at src/tc.rs:535:21:\ninfer_proj prop\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.4%)\ncon-leche: invalid: projection from a propositional structure must be a proposition [at def testProjection, fold position 12] (--verified) t=0.0s\n"
+      }
+    }
+  ]
+}

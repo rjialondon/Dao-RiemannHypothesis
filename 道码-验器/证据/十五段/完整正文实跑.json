@@ -1,0 +1,50 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "sources": {
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/小核.dao": "0c1ab0f9fb60cb599d6b2df2359d2a7579d7253bf45227f0b22505a7fd322bde",
+    "源码/核验/无字段递归器.dao": "04ef9e1c37fdf745bc87b39fe89a61279f9bf7baa8d9ca3acbe3d657564f817d",
+    "源码/核验导出.dao": "3f478634d8bed01826cbca49622121d60edc8fd3e2bd1e7a64b327769a1a76b3",
+    "源码/表示/导出.dao": "3567406fbd0c0d4a0aef20f6f31ec10ae3597cd67c6e88684f6606f69dd743f0",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "measurement": "香炉与四方鼎各一次。喂入量含缓冲预读，判定进度取 report.line。",
+  "runs": [
+    {
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 6.377,
+      "checker_peak_rss_bytes": 34635776,
+      "feeder_bytes_read": 249076,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "正递归或嵌套字段的递归假设尚待核验",
+        "line": 337,
+        "checked": 20,
+        "fragment": "structure-proj-v15"
+      },
+      "stdout_sha256": "6e27f05facb11759e5bf679e138d6c685072be1bf978c165f0d81af62babf2ff"
+    },
+    {
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.077,
+      "checker_peak_rss_bytes": 14860288,
+      "feeder_bytes_read": 124851,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "正递归或嵌套字段的递归假设尚待核验",
+        "line": 337,
+        "checked": 20,
+        "fragment": "structure-proj-v15"
+      },
+      "stdout_sha256": "6e27f05facb11759e5bf679e138d6c685072be1bf978c165f0d81af62babf2ff"
+    }
+  ]
+}

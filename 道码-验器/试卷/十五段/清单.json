@@ -1,0 +1,212 @@
+{
+  "extends": "试卷/十四段/清单.json",
+  "cases": [
+    {
+      "name": "hadd-first-projection",
+      "fixture": "试卷/十四段/导出/hadd-first-projection.jsonl",
+      "sha256": "ca5f2d8672d1b2b3e143921c20ff4b3c98db7074f75b19149fbfd60574acc72e",
+      "expected": "accepted",
+      "checked": 17,
+      "line": 253,
+      "purpose": "完整前缀收下开放项，尚无使用该投影的新声明"
+    },
+    {
+      "name": "baseline-upstream-proj-from-prop",
+      "fixture": "../验器-原/baseline/fixtures/upstream-proj-from-prop.jsonl",
+      "sha256": "5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022",
+      "expected": "invalid",
+      "checked": 6,
+      "line": 60,
+      "purpose": "上游 Wrap 反例在数据字段门拒绝"
+    },
+    {
+      "name": "hadd-258",
+      "fixture": "试卷/十四段/投影前探/hadd-258.jsonl",
+      "sha256": "561dc28146a508d9c7cfc0a3883f5d481d360585aebe4582c3cc6bfa319e12fa",
+      "expected": "accepted",
+      "checked": 18,
+      "line": 258,
+      "purpose": "真实 HAdd.hAdd 或 Add.add 定义"
+    },
+    {
+      "name": "hadd-265",
+      "fixture": "试卷/十四段/投影前探/hadd-265.jsonl",
+      "sha256": "06c425f912f8462af8a430263a854076debae61b4c1c5712ffdc136be117c7c4",
+      "expected": "accepted",
+      "checked": 19,
+      "line": 265,
+      "purpose": "真实 HAdd.hAdd 或 Add.add 定义"
+    },
+    {
+      "name": "hadd-wrong-idx",
+      "fixture": "试卷/十四段/投影前探/hadd-wrong-idx.jsonl",
+      "sha256": "70b048eb19cd08bb85200d6d7f4bbe7fcaf5d7b075b82559f1e7c97e25223929",
+      "expected": "invalid",
+      "checked": 17,
+      "line": 258,
+      "purpose": "分别更改投影的字段号、所属类型或投影对象"
+    },
+    {
+      "name": "hadd-wrong-typeName",
+      "fixture": "试卷/十四段/投影前探/hadd-wrong-typeName.jsonl",
+      "sha256": "de36f038090687a284fa1e315dd91c55f854c996553b92eac54afc11539f15db",
+      "expected": "invalid",
+      "checked": 17,
+      "line": 258,
+      "purpose": "分别更改投影的字段号、所属类型或投影对象"
+    },
+    {
+      "name": "hadd-wrong-struct",
+      "fixture": "试卷/十四段/投影前探/hadd-wrong-struct.jsonl",
+      "sha256": "c6d9b64af7ee7224eee6e1399d07211c3ace5bcdd33e4552220cae6254599fce",
+      "expected": "invalid",
+      "checked": 17,
+      "line": 258,
+      "purpose": "分别更改投影的字段号、所属类型或投影对象"
+    },
+    {
+      "name": "proj-field0",
+      "fixture": "试卷/十四段/投影前探/proj-field0.jsonl",
+      "sha256": "ef505773f3dad6997dc5af404de8d648639b88fb2e63dd87b20bbfcb8dd212e3",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 51,
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界"
+    },
+    {
+      "name": "proj-field2",
+      "fixture": "试卷/十四段/投影前探/proj-field2.jsonl",
+      "sha256": "e39ba4de0f5fc2ef51d7049a198958773c52812ee6762fae16e339b6a15adb62",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 52,
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界"
+    },
+    {
+      "name": "proj-wrong-field2",
+      "fixture": "试卷/十四段/投影前探/proj-wrong-field2.jsonl",
+      "sha256": "9c9b9bc9ce8cf33b6dcfec858bba88efcc251dc48da440c71dd2a71f41ed600e",
+      "expected": "invalid",
+      "checked": 3,
+      "line": 52,
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界"
+    },
+    {
+      "name": "proj-on-ctor",
+      "fixture": "试卷/十四段/投影前探/proj-on-ctor.jsonl",
+      "sha256": "b37eca1fda266bad3148db228ff367170b85155b291a0898c03fb9a9625a2363",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 55,
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界"
+    },
+    {
+      "name": "proj-wrong-on-ctor",
+      "fixture": "试卷/十四段/投影前探/proj-wrong-on-ctor.jsonl",
+      "sha256": "e2d1f52259e0a2595786d82b87886ee7014a67f16d895ee80d5f880a3f55aee9",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 55,
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界"
+    },
+    {
+      "name": "proj-multiple",
+      "fixture": "试卷/十四段/投影前探/proj-multiple.jsonl",
+      "sha256": "1d37be8dbf110498d224ea75db910f127a1f46a7fba72095ee809ca48f39d8c7",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 60,
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界"
+    },
+    {
+      "name": "proj-hidden",
+      "fixture": "试卷/十四段/投影前探/proj-hidden.jsonl",
+      "sha256": "e2e54db398c0cb426be10b32d80f4c58b2e4235e5314868a2ad7214d0fd39ebc",
+      "expected": "invalid",
+      "checked": 3,
+      "line": 37,
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界"
+    },
+    {
+      "name": "proj-proof",
+      "fixture": "试卷/十四段/投影前探/proj-proof.jsonl",
+      "sha256": "748be6f4c6c0df360053d3ff50132a4c6c9acf68d5fd092e5cb23f17d6ffeee3",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 49,
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界"
+    },
+    {
+      "name": "proj-indexed",
+      "fixture": "试卷/十四段/投影前探/proj-indexed.jsonl",
+      "sha256": "29cf5aed8e365d21a6b09c9f70c26d41272ebb45b1ce64fcb11ebd99b4ab2c68",
+      "expected": "unsupported",
+      "checked": 3,
+      "line": 46,
+      "purpose": "投影依赖前字段、在构造子上计算、构造子数量或 Prop 消去边界"
+    },
+    {
+      "name": "readable-prefix-299",
+      "fixture": "试卷/十五段/导出/readable-prefix-299.jsonl",
+      "sha256": "d21c51a35caf700a2b86b7f4cb384766a6368d9f169c50ff162f775f71aca88f",
+      "expected": "accepted",
+      "checked": 20,
+      "line": 299,
+      "purpose": "真实 instHAdd 定义"
+    },
+    {
+      "name": "readable-prefix-337",
+      "fixture": "试卷/十五段/导出/readable-prefix-337.jsonl",
+      "sha256": "7919a8037fd2d7c9fa6f8062783a7fd30bd9962a7520252ff30270d02e489cab",
+      "expected": "unsupported",
+      "checked": 20,
+      "line": 337,
+      "purpose": "真实 Nat 递归构造子尚待核递归假设"
+    },
+    {
+      "name": "proj-schema-missing",
+      "fixture": "试卷/十五段/导出/proj-schema-missing.jsonl",
+      "sha256": "c5ff5241f56ac796b952f9e4faa7b76fc66ffb003cacfe3638072f7879cf1b40",
+      "expected": "input-error",
+      "checked": 3,
+      "line": 48,
+      "purpose": "投影输入字段或引用不合"
+    },
+    {
+      "name": "proj-schema-extra",
+      "fixture": "试卷/十五段/导出/proj-schema-extra.jsonl",
+      "sha256": "d7cdb0ded8d042f05bb2266556c2a0c2554c5199bfabedfd9f60bf73e23ceded",
+      "expected": "input-error",
+      "checked": 3,
+      "line": 48,
+      "purpose": "投影输入字段或引用不合"
+    },
+    {
+      "name": "proj-schema-unknown-subject",
+      "fixture": "试卷/十五段/导出/proj-schema-unknown-subject.jsonl",
+      "sha256": "efb149d98d041e758fb697f413679967ebd014d229f5ca19a4cc2ad52a6ce635",
+      "expected": "input-error",
+      "checked": 3,
+      "line": 48,
+      "purpose": "投影输入字段或引用不合"
+    },
+    {
+      "name": "proj-schema-anonymous",
+      "fixture": "试卷/十五段/导出/proj-schema-anonymous.jsonl",
+      "sha256": "a4ddb2461d7e72018f1522a95483f3dffdee736a88625b789bdbcb209df7419d",
+      "expected": "input-error",
+      "checked": 3,
+      "line": 48,
+      "purpose": "投影输入字段或引用不合"
+    },
+    {
+      "name": "proj-schema-negative",
+      "fixture": "试卷/十五段/导出/proj-schema-negative.jsonl",
+      "sha256": "42a73234bdb9f608a1d3dff867e75a0f1904ee5562d6abdf09d5fe219166c28d",
+      "expected": "input-error",
+      "checked": 3,
+      "line": 48,
+      "purpose": "投影输入字段或引用不合"
+    }
+  ]
+}

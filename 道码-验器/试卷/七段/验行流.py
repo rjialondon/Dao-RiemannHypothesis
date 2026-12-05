@@ -56,6 +56,8 @@ def main():
              'hadd-original','hadd-swap','hadd-assoc','hadd-omit-v','hadd-omit-w',
              'hadd-first-projection','imax-zero-free','imax-positive','imax-conditional',
              'max-inst-reorder','free-erased-rhs','hadd-param-beta-bad'}
+    names.update(c["name"] for c in cases if c["name"].startswith(("proj-", "readable-prefix-", "hadd-wrong-")))
+    names.update({"hadd-258", "hadd-265", "baseline-upstream-proj-from-prop"})
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
