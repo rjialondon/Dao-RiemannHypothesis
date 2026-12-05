@@ -1,0 +1,236 @@
+{
+  "extends": "试卷/三十五段/清单.json",
+  "cases": [
+    {
+      "name": "qs36-single",
+      "fixture": "试卷/三十五段/quot-sound.jsonl",
+      "sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+      "expected": "accepted",
+      "line": 94,
+      "checked": 6,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "qs36-single-with-both",
+      "fixture": "试卷/三十五段/quot-sound.jsonl",
+      "sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+      "expected": "accepted",
+      "line": 94,
+      "checked": 6,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "propext,Quot.sound",
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "qs36-funext",
+      "fixture": "试卷/三十六段/funext.jsonl",
+      "sha256": "ee6847d5620f11e1b50fbe141cc8edadc90a045cf6344ad1f49f0eb0c7c1e390",
+      "expected": "accepted",
+      "line": 317,
+      "checked": 11,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "qs36-funext-wrong",
+      "fixture": "试卷/三十六段/funext-wrong.jsonl",
+      "sha256": "756f96657e7b642913a342e7964a38741e16baf910a2c13c6f374cb852aea51d",
+      "expected": "invalid",
+      "line": 317,
+      "checked": 10,
+      "reason": "证明的推得型不等于声明型",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "qs36-both",
+      "fixture": "试卷/三十六段/both-funext.jsonl",
+      "sha256": "af0a3c42fc8e761a87565ba13a5f62b2c7eaac8bf9dbc20214b0439156a74205",
+      "expected": "accepted",
+      "line": 370,
+      "checked": 15,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "propext,Quot.sound",
+      "used_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "qs36-reverse-both",
+      "fixture": "试卷/三十六段/reverse-both.jsonl",
+      "sha256": "53bc672ffa1b38d46cc6efc876b9d5b8cb4be2d9361e738363cd37042582ba59",
+      "expected": "accepted",
+      "line": 370,
+      "checked": 15,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "propext,Quot.sound",
+      "used_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "name": "qs36-only-propext",
+      "fixture": "试卷/三十六段/both-funext.jsonl",
+      "sha256": "af0a3c42fc8e761a87565ba13a5f62b2c7eaac8bf9dbc20214b0439156a74205",
+      "expected": "policy-rejected",
+      "line": 290,
+      "checked": 13,
+      "reason": "本次公理许可仅含 propext",
+      "axiom_policy": "propext",
+      "used_axioms": [
+        "propext"
+      ]
+    },
+    {
+      "name": "qs36-only-quot",
+      "fixture": "试卷/三十六段/reverse-both.jsonl",
+      "sha256": "53bc672ffa1b38d46cc6efc876b9d5b8cb4be2d9361e738363cd37042582ba59",
+      "expected": "policy-rejected",
+      "line": 369,
+      "checked": 13,
+      "reason": "本次公理许可仅含 Quot.sound",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "qs36-renamed",
+      "fixture": "试卷/三十六段/renamed-level.jsonl",
+      "sha256": "3c3867baf8c6ba6ed5860f032cf99e851dfcdf84926d610af493b023eb1c6571",
+      "expected": "accepted",
+      "line": 94,
+      "checked": 6,
+      "reason": "支持范围内声明均通过",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "qs36-wrong-sort",
+      "fixture": "试卷/三十六段/wrong-sort.jsonl",
+      "sha256": "f5adc6be6da9b2e894b4bb549f4197dd9cf186553c67017a17289faccf10388c",
+      "expected": "policy-rejected",
+      "line": 94,
+      "checked": 5,
+      "reason": "Quot.sound 的类型不合许可签形",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": []
+    },
+    {
+      "name": "qs36-repeated-representative",
+      "fixture": "试卷/三十六段/repeated-representative.jsonl",
+      "sha256": "b150ef21d5d324bd00928922ec3e08f3a0a3d88afd9f18bf4e3ddfd98b79bd20",
+      "expected": "policy-rejected",
+      "line": 94,
+      "checked": 5,
+      "reason": "Quot.sound 的类型不合许可签形",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": []
+    },
+    {
+      "name": "qs36-unsafe",
+      "fixture": "试卷/三十六段/unsafe.jsonl",
+      "sha256": "b9a05861e21a69f528acf6693d3f8150a722cbad958f0b81b562124ce52ac7f2",
+      "expected": "policy-rejected",
+      "line": 94,
+      "checked": 5,
+      "reason": "公理许可限安全声明",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": []
+    },
+    {
+      "name": "qs36-no-level",
+      "fixture": "试卷/三十六段/no-level.jsonl",
+      "sha256": "369d730fe8378089b620383f1d9f16b6a90b34255fdb3a2f40c31e6ce88fcbe3",
+      "expected": "policy-rejected",
+      "line": 94,
+      "checked": 5,
+      "reason": "Quot.sound 须声明一个层参数",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": []
+    },
+    {
+      "name": "qs36-wrong-level",
+      "fixture": "试卷/三十六段/wrong-level.jsonl",
+      "sha256": "8996931095899c4b856054e0d66129bcbb0f0902ff92fa81e5694c31b085f87e",
+      "expected": "policy-rejected",
+      "line": 94,
+      "checked": 5,
+      "reason": "公理类型出现未声明层参数",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": []
+    },
+    {
+      "name": "qs36-dotted-name",
+      "fixture": "试卷/三十六段/dotted-name.jsonl",
+      "sha256": "ba9aa0b282c938688f2c7af78e7d5ab02c0c20cff0daa709af8120ef0e285e4b",
+      "expected": "policy-rejected",
+      "line": 94,
+      "checked": 5,
+      "reason": "本次公理许可仅含 Quot.sound",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": []
+    },
+    {
+      "name": "qs36-definition",
+      "fixture": "试卷/三十六段/definition.jsonl",
+      "sha256": "8b51e37a9a79b68f445b8d72de78b2af2942b047a06c4de35245496d494da346",
+      "expected": "policy-rejected",
+      "line": 94,
+      "checked": 5,
+      "reason": "普通声明不可占用基础保留名",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": []
+    },
+    {
+      "name": "qs36-missing",
+      "fixture": "试卷/三十六段/no-mk.jsonl",
+      "sha256": "ff52abf7d3e47aaf5da8f9414f32ac5dc2fd53ad5f8a3e73824b561a418cf46d",
+      "expected": "policy-rejected",
+      "line": 93,
+      "checked": 4,
+      "reason": "Quot.sound 所需的 Eq、Quot、Quot.mk 未齐",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": []
+    },
+    {
+      "name": "qs36-duplicate",
+      "fixture": "试卷/三十六段/duplicate.jsonl",
+      "sha256": "b6aa26ca39c2f106193a9e278cbc5a1a4b5c6806570ae05998a76e7d233db07f",
+      "expected": "input-error",
+      "line": 95,
+      "checked": 6,
+      "reason": "公理全名重复",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    {
+      "name": "qs36-future",
+      "fixture": "试卷/三十六段/future-type.jsonl",
+      "sha256": "228ce5b5ebc6f71cff7963e7d978da3d088b8f1380ec6814d216bd6ac1c57dfd",
+      "expected": "input-error",
+      "line": 94,
+      "checked": 5,
+      "reason": "公理型引用未定义",
+      "axiom_policy": "Quot.sound",
+      "used_axioms": []
+    }
+  ]
+}

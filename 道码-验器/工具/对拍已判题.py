@@ -68,7 +68,7 @@ def main():
             fixture = (ROOT / case["fixture"]).resolve(strict=True)
             if digest(fixture) != case["sha256"]:
                 parser.error("输入签不合：" + case["name"])
-            allow = [case["axiom_policy"]] if "axiom_policy" in case else []
+            allow = case["axiom_policy"].split(",") if "axiom_policy" in case else []
             cfg.write_text(json.dumps(dict(rust_policy, permitted_axioms=allow, export_file_path=str(fixture))))
             sets[status].append(dict(name=case["name"], fixture=case["fixture"],
                                      input_sha256=case["sha256"], dao_checked=row["result"]["checked"], permitted_axioms=allow,

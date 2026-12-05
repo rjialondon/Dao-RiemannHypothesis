@@ -63,7 +63,7 @@ def main():
     names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-", "nest28-", "nest29-")))
     names.update(c["name"] for c in cases if c["name"].startswith("arith31-") and c["name"] != "arith31-char-closure")
     names.update(c["name"] for c in cases if c["name"].startswith("str32-"))
-    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("axiom33-", "nodes34-", "func35-", "qs36-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -100,7 +100,7 @@ def main():
         passed = actual == list(expected) and result.returncode == 0 and not result.stderr
         if name in policy_cases:
             case = policy_cases[name]
-            passed = (passed and report.get('permitted_axioms') == [case['axiom_policy']]
+            passed = (passed and report.get('permitted_axioms') == case['axiom_policy'].split(',')
                       and report.get('used_axioms') == case['used_axioms'] and report['reason'] == case['reason'])
         if name in node_cases:
             case = node_cases[name]

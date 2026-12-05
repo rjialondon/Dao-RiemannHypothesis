@@ -1,0 +1,398 @@
+{
+  "oracles": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "cases": {
+    "qs36-single": {
+      "input_sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.0%)\n"
+      }
+    },
+    "qs36-single-with-both": {
+      "input_sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.9%)\n"
+      }
+    },
+    "qs36-funext": {
+      "input_sha256": "ee6847d5620f11e1b50fbe141cc8edadc90a045cf6344ad1f49f0eb0c7c1e390",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 11 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 9 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (94.3%)\n"
+      }
+    },
+    "qs36-funext-wrong": {
+      "input_sha256": "756f96657e7b642913a342e7964a38741e16baf910a2c13c6f374cb852aea51d",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219931206) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (93.5%)\ncon-leche: invalid: type mismatch in theorem funext [at theorem funext, fold position 14] (--verified) t=0.0s\n"
+      }
+    },
+    "qs36-both": {
+      "input_sha256": "af0a3c42fc8e761a87565ba13a5f62b2c7eaac8bf9dbc20214b0439156a74205",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 15 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 11 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 17 records, busy 0.001s (95.1%)\n"
+      }
+    },
+    "qs36-reverse-both": {
+      "input_sha256": "53bc672ffa1b38d46cc6efc876b9d5b8cb4be2d9361e738363cd37042582ba59",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 15 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 11 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 17 records, busy 0.001s (95.0%)\n"
+      }
+    },
+    "qs36-only-propext": {
+      "input_sha256": "af0a3c42fc8e761a87565ba13a5f62b2c7eaac8bf9dbc20214b0439156a74205",
+      "permitted_axioms_nanoda": [
+        "propext"
+      ],
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: export file declares unpermitted axiom \"Quot.sound\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 11 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 17 records, busy 0.001s (95.0%)\n"
+      }
+    },
+    "qs36-only-quot": {
+      "input_sha256": "53bc672ffa1b38d46cc6efc876b9d5b8cb4be2d9361e738363cd37042582ba59",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: export file declares unpermitted axiom \"propext\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 11 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 17 records, busy 0.000s (90.3%)\n"
+      }
+    },
+    "qs36-renamed": {
+      "input_sha256": "3c3867baf8c6ba6ed5860f032cf99e851dfcdf84926d610af493b023eb1c6571",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{quotLevel} {α : Sort quotLevel} {r : α → α → Prop} {a b : α} :\n  r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.0%)\n"
+      }
+    },
+    "qs36-wrong-sort": {
+      "input_sha256": "f5adc6be6da9b2e894b4bb549f4197dd9cf186553c67017a17289faccf10388c",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} : Prop\n\nChecked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 9 records, busy 0.000s (90.4%)\ncon-leche: not implemented yet: quotient soundness axiom mismatch [at axiom Quot.sound, fold position 8] (--verified) t=0.0s\n"
+      }
+    },
+    "qs36-repeated-representative": {
+      "input_sha256": "b150ef21d5d324bd00928922ec3e08f3a0a3d88afd9f18bf4e3ddfd98b79bd20",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r a)\n\nChecked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 9 records, busy 0.000s (85.4%)\ncon-leche: not implemented yet: quotient soundness axiom mismatch [at axiom Quot.sound, fold position 8] (--verified) t=0.0s\n"
+      }
+    },
+    "qs36-unsafe": {
+      "input_sha256": "b9a05861e21a69f528acf6693d3f8150a722cbad958f0b81b562124ce52ac7f2",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "unsafe axioms not supported\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: declined: unsafe axiom (--verified)\n"
+      }
+    },
+    "qs36-no-level": {
+      "input_sha256": "369d730fe8378089b620383f1d9f16b6a90b34255fdb3a2f40c31e6ce88fcbe3",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219931281) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 9 records, busy 0.000s (86.7%)\ncon-leche: not implemented yet: quotient soundness axiom mismatch [at axiom Quot.sound, fold position 8] (--verified) t=0.0s\n"
+      }
+    },
+    "qs36-wrong-level": {
+      "input_sha256": "8996931095899c4b856054e0d66129bcbb0f0902ff92fa81e5694c31b085f87e",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219931289) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 9 records, busy 0.000s (83.2%)\ncon-leche: not implemented yet: quotient soundness axiom mismatch [at axiom Quot.sound, fold position 8] (--verified) t=0.0s\n"
+      }
+    },
+    "qs36-dotted-name": {
+      "input_sha256": "ba9aa0b282c938688f2c7af78e7d5ab02c0c20cff0daa709af8120ef0e285e4b",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom «Quot.sound».{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.9%)\ncon-leche: not implemented yet: non-standard axiom («Quot.sound»); con-leche does not support such axioms at the moment [at axiom «Quot.sound», fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    "qs36-definition": {
+      "input_sha256": "8b51e37a9a79b68f445b8d72de78b2af2942b047a06c4de35245496d494da346",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219931305) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 9 records, busy 0.000s (89.2%)\ncon-leche: invalid: type mismatch in definition Quot.sound [at def Quot.sound, fold position 8] (--verified) t=0.0s\n"
+      }
+    },
+    "qs36-missing": {
+      "input_sha256": "ff52abf7d3e47aaf5da8f9414f32ac5dc2fd53ad5f8a3e73824b561a418cf46d",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219931313) panicked at src/tc.rs:238:17:\ninfer_const: declaration Quot.sound depends on Quot.mk which was not found in the environment\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.4%)\n"
+      }
+    },
+    "qs36-duplicate": {
+      "input_sha256": "b6aa26ca39c2f106193a9e278cbc5a1a4b5c6806570ae05998a76e7d233db07f",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219931320) panicked at src/parser.rs:847:21:\nassertion failed: self.declars.insert(name, axiom).is_none()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.6%)\ncon-leche: invalid: duplicate declaration Quot.sound [at axiom Quot.sound, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    "qs36-future": {
+      "input_sha256": "228ce5b5ebc6f71cff7963e7d978da3d088b8f1380ec6814d216bd6ac1c57dfd",
+      "permitted_axioms_nanoda": [
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219931327) panicked at src/parser.rs:591:9:\nassertion failed: (idx as usize) < self.dag.exprs.len()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: 道码-验器/试卷/三十六段/future-type.jsonl:94: undefined expr index 68\n"
+      }
+    },
+    "原样20977": {
+      "input_sha256": "f8cdceab37c1f79e0b93f410422e5180479531722e978f719292b8594f0ed43a",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 712 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 546 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.057s wall, 1 worker, 547 records, busy 0.057s (99.6%)\n"
+      }
+    },
+    "原样21074": {
+      "input_sha256": "655abf71cc6d4a1b32c0b82fdb4224deca7e3028674dbea6e71e8b74e374f98e",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 713 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 547 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.057s wall, 1 worker, 548 records, busy 0.056s (99.5%)\n"
+      }
+    },
+    "下题": {
+      "input_sha256": "cb4061b19b9b3ba22a83cdff0ef5869f55796393275dbba19e3a31b8e73c89cc",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 278 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 228 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.027s wall, 1 worker, 230 records, busy 0.027s (99.4%)\n"
+      }
+    },
+    "下题错末行": {
+      "input_sha256": "1c5003fb7d0610232917689485515e29ebe3c3a45e240e840382477e893d37a5",
+      "permitted_axioms_nanoda": [
+        "propext",
+        "Quot.sound"
+      ],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219931358) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.023s wall, 1 worker, 230 records, busy 0.023s (99.4%)\ncon-leche: invalid: type mismatch in theorem _private.Init.Data.Nat.Gcd.0.Nat.gcd._unary.eq_def [at theorem _private.Init.Data.Nat.Gcd.0.Nat.gcd._unary.eq_def, fold position 229] (--verified) t=0.0s\n"
+      }
+    }
+  }
+}

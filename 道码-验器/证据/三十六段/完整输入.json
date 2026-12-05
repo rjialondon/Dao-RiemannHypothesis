@@ -1,0 +1,67 @@
+{
+  "正文": "readable-solution.ndjson",
+  "bytes": 4485867644,
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "四方": {
+    "status": "unsupported",
+    "code": 2,
+    "reason": "主前提尚未化为本族构造子，未执行归约",
+    "line": 21074,
+    "checked": 712,
+    "fragment": "quot-sound-v36",
+    "declaration_steps": 524288,
+    "input_nodes": 8192,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "香炉": {
+    "status": "unsupported",
+    "code": 2,
+    "reason": "主前提尚未化为本族构造子，未执行归约",
+    "line": 21074,
+    "checked": 712,
+    "fragment": "quot-sound-v36",
+    "declaration_steps": 524288,
+    "input_nodes": 8192,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "前缀": {
+    "sha256": "f8cdceab37c1f79e0b93f410422e5180479531722e978f719292b8594f0ed43a",
+    "四方": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 20977,
+      "checked": 712,
+      "fragment": "quot-sound-v36",
+      "declaration_steps": 524288,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "最后登记": "_private.Init.Data.Nat.Gcd.0.PSigma.casesOn._arg_pusher",
+  "未决": "_private.Init.Data.Nat.Gcd.0.Nat.gcd._unary.eq_def"
+}

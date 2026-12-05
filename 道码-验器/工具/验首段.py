@@ -24,7 +24,7 @@ def load_cases(manifest):
     return list(by_name.values()), digest(base_path)
 
 def 现役清单():
-    return next((ROOT/f'试卷/{stage}/清单.json' for stage in ('三十五段','三十四段','三十三段','三十二段','三十一段','二十九段','二十八段','二十七段','二十六段','二十五段','二十四段','二十三段','二十二段','二十一段','二十段','十九段','十八段','十七段','十六段','十五段','十四段','十三段','十二段','十一段','十段','九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
+    return next((ROOT/f'试卷/{stage}/清单.json' for stage in ('三十六段','三十五段','三十四段','三十三段','三十二段','三十一段','二十九段','二十八段','二十七段','二十六段','二十五段','二十四段','二十三段','二十二段','二十一段','二十段','十九段','十八段','十七段','十六段','十五段','十四段','十三段','十二段','十一段','十段','九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
@@ -75,7 +75,7 @@ def main():
         if valid and 'input_nodes' in c:
             valid = report['input_nodes'] == c['input_nodes']
         if valid and 'axiom_policy' in c:
-            valid = report['permitted_axioms'] == [c['axiom_policy']] and report['used_axioms'] == c['used_axioms']
+            valid = report['permitted_axioms'] == c['axiom_policy'].split(',') and report['used_axioms'] == c['used_axioms']
         passed=not timed_out and code==0 and not stderr and valid and report['status']==c['expected'] and report['code']==CODES[c['expected']]
         if passed and c['checked'] is not None:passed=report['checked']==c['checked']
         if passed and 'line' in c:passed=report['line']==c['line']

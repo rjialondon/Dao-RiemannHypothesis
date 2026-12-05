@@ -2,7 +2,7 @@
 
 2026-12-05：当前主线转到道码核验器。按[验器施工计划](../docs/PORTING_PLAN.md)推进，正文的手抄成果与交接仍见[正文关系网](../道码-正文/关系网.md)。
 
-道码已支持构造子中的函数形递归字段，验过 Acc、WellFounded.fix 与 Nat.strongRecOn。以 8192 输入节点、32768 行、每声明 524288 步并许可 propext 运行完整正文，已登记 706 项，至第 20042 行遇到 Quot.sound。[第三十五段实测](说明/三十五段.md)
+商类型公理 Quot.sound 可显式许可，验器按声明的层参数和前序环境核对完整类型。真实定理 funext 在独立闭包中仅需许可 Quot.sound。完整导出选用 propext 与 Quot.sound 后登记 712 项，停在第 21074 行。[第三十六段](说明/三十六段.md)
 
 核验业务道码在 `源码/`；`试卷/` 各阶段留独立题和生成工具；`证据/` 按阶段保留，当次来源与输出摘要不覆盖旧卷。香炉发行包与许可在 `香炉成品/`，只适用于macOS arm64。四方鼎源码、成品及中间件不公开。
 
@@ -12,7 +12,7 @@
 sh 道码-验器/运行.sh 道码-验器/源码/核验导出.dao 验器-原/baseline/fixtures/identity-good.jsonl
 python3 道码-验器/工具/核文件.py /path/to/readable-solution.ndjson
 python3 道码-验器/工具/核文件.py --声明步数 262144 /path/to/readable-solution.ndjson
-python3 道码-验器/工具/核文件.py --声明步数 524288 --行限 32768 --输入节点 8192 --公理许可 propext /path/to/readable-solution.ndjson
+python3 道码-验器/工具/核文件.py --声明步数 524288 --行限 32768 --输入节点 8192 --公理许可 propext,Quot.sound /path/to/readable-solution.ndjson
 python3 道码-验器/试卷/二十四段/验声明步数.py
 python3 道码-验器/试卷/七段/验行流.py
 python3 道码-验器/工具/验首段.py

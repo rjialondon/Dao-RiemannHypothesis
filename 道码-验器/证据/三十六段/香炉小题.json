@@ -1,0 +1,312 @@
+{
+  "qs36-single": {
+    "sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 94,
+      "checked": 6,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "qs36-single-with-both": {
+    "sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 94,
+      "checked": 6,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "qs36-funext": {
+    "sha256": "ee6847d5620f11e1b50fbe141cc8edadc90a045cf6344ad1f49f0eb0c7c1e390",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 317,
+      "checked": 11,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "qs36-funext-wrong": {
+    "sha256": "756f96657e7b642913a342e7964a38741e16baf910a2c13c6f374cb852aea51d",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 317,
+      "checked": 10,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "qs36-both": {
+    "sha256": "af0a3c42fc8e761a87565ba13a5f62b2c7eaac8bf9dbc20214b0439156a74205",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 370,
+      "checked": 15,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "qs36-reverse-both": {
+    "sha256": "53bc672ffa1b38d46cc6efc876b9d5b8cb4be2d9361e738363cd37042582ba59",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 370,
+      "checked": 15,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "qs36-only-propext": {
+    "sha256": "af0a3c42fc8e761a87565ba13a5f62b2c7eaac8bf9dbc20214b0439156a74205",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "本次公理许可仅含 propext",
+      "line": 290,
+      "checked": 13,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "propext"
+      ],
+      "used_axioms": [
+        "propext"
+      ]
+    }
+  },
+  "qs36-only-quot": {
+    "sha256": "53bc672ffa1b38d46cc6efc876b9d5b8cb4be2d9361e738363cd37042582ba59",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "本次公理许可仅含 Quot.sound",
+      "line": 369,
+      "checked": 13,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "qs36-renamed": {
+    "sha256": "3c3867baf8c6ba6ed5860f032cf99e851dfcdf84926d610af493b023eb1c6571",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 94,
+      "checked": 6,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "qs36-wrong-sort": {
+    "sha256": "f5adc6be6da9b2e894b4bb549f4197dd9cf186553c67017a17289faccf10388c",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "Quot.sound 的类型不合许可签形",
+      "line": 94,
+      "checked": 5,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  },
+  "qs36-repeated-representative": {
+    "sha256": "b150ef21d5d324bd00928922ec3e08f3a0a3d88afd9f18bf4e3ddfd98b79bd20",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "Quot.sound 的类型不合许可签形",
+      "line": 94,
+      "checked": 5,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  },
+  "qs36-unsafe": {
+    "sha256": "b9a05861e21a69f528acf6693d3f8150a722cbad958f0b81b562124ce52ac7f2",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "公理许可限安全声明",
+      "line": 94,
+      "checked": 5,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  },
+  "qs36-no-level": {
+    "sha256": "369d730fe8378089b620383f1d9f16b6a90b34255fdb3a2f40c31e6ce88fcbe3",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "Quot.sound 须声明一个层参数",
+      "line": 94,
+      "checked": 5,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  },
+  "qs36-wrong-level": {
+    "sha256": "8996931095899c4b856054e0d66129bcbb0f0902ff92fa81e5694c31b085f87e",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "公理类型出现未声明层参数",
+      "line": 94,
+      "checked": 5,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  },
+  "qs36-dotted-name": {
+    "sha256": "ba9aa0b282c938688f2c7af78e7d5ab02c0c20cff0daa709af8120ef0e285e4b",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "本次公理许可仅含 Quot.sound",
+      "line": 94,
+      "checked": 5,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  },
+  "qs36-definition": {
+    "sha256": "8b51e37a9a79b68f445b8d72de78b2af2942b047a06c4de35245496d494da346",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "普通声明不可占用基础保留名",
+      "line": 94,
+      "checked": 5,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  },
+  "qs36-missing": {
+    "sha256": "ff52abf7d3e47aaf5da8f9414f32ac5dc2fd53ad5f8a3e73824b561a418cf46d",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "Quot.sound 所需的 Eq、Quot、Quot.mk 未齐",
+      "line": 93,
+      "checked": 4,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  },
+  "qs36-duplicate": {
+    "sha256": "b6aa26ca39c2f106193a9e278cbc5a1a4b5c6806570ae05998a76e7d233db07f",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "公理全名重复",
+      "line": 95,
+      "checked": 6,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "qs36-future": {
+    "sha256": "228ce5b5ebc6f71cff7963e7d978da3d088b8f1380ec6814d216bd6ac1c57dfd",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "公理型引用未定义",
+      "line": 94,
+      "checked": 5,
+      "fragment": "quot-sound-v36",
+      "permitted_axioms": [
+        "Quot.sound"
+      ],
+      "used_axioms": []
+    }
+  }
+}

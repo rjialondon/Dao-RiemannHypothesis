@@ -1,0 +1,155 @@
+{
+  "来源行": 21074,
+  "独立原题": {
+    "sha256": "cb4061b19b9b3ba22a83cdff0ef5869f55796393275dbba19e3a31b8e73c89cc",
+    "四方": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "主前提尚未化为本族构造子，未执行归约",
+      "line": 10110,
+      "checked": 277,
+      "fragment": "quot-sound-v36",
+      "declaration_steps": 524288,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "错证": {
+    "变化": "末行 thm.value 由 8272 换成同一行 thm.type 8194，其他记录逐字保留",
+    "sha256": "1c5003fb7d0610232917689485515e29ebe3c3a45e240e840382477e893d37a5",
+    "四方": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 10110,
+      "checked": 277,
+      "fragment": "quot-sound-v36",
+      "declaration_steps": 524288,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "临时诊断": {
+    "源码指纹": "55f99d3fb24019f3971578ceb1f2b121ed574fda450a250874f06af167dca801",
+    "递归器": [
+      "PSigma",
+      "rec"
+    ],
+    "主前提首": "var",
+    "构造子数": 1,
+    "规则数据项数": 5
+  },
+  "临时试验": {
+    "源码指纹": "a1403baabc4306820c3a7e48befbb9c8ddd963d85ba8ae83b9c317a2b0e32752",
+    "修改": "允许子数为 1 且弱头主首为 var 时返回原中性项；保留原有独消处理的先后次序。",
+    "原题": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "移位资源用尽",
+      "line": 10110,
+      "checked": 277,
+      "fragment": "quot-sound-v36",
+      "declaration_steps": 524288,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    },
+    "错证": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 10110,
+      "checked": 277,
+      "fragment": "quot-sound-v36",
+      "declaration_steps": 524288,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "Quot.sound"
+      ]
+    }
+  },
+  "临时步数试验": {
+    "入口指纹": "7660e784efec9977383d26617ce68cc40cae27b8d784c6708e73fd18fc00fc9f",
+    "小核指纹": "a1403baabc4306820c3a7e48befbb9c8ddd963d85ba8ae83b9c317a2b0e32752",
+    "独立题": {
+      "1048576": {
+        "原题": {
+          "status": "accepted",
+          "code": 0,
+          "reason": "支持范围内声明均通过",
+          "line": 10110,
+          "checked": 278,
+          "fragment": "quot-sound-v36",
+          "declaration_steps": 1048576,
+          "input_nodes": 8192,
+          "permitted_axioms": [
+            "Quot.sound"
+          ],
+          "used_axioms": [
+            "Quot.sound"
+          ]
+        },
+        "错题": {
+          "status": "invalid",
+          "code": 1,
+          "reason": "证明的推得型不等于声明型",
+          "line": 10110,
+          "checked": 277,
+          "fragment": "quot-sound-v36",
+          "declaration_steps": 1048576,
+          "input_nodes": 8192,
+          "permitted_axioms": [
+            "Quot.sound"
+          ],
+          "used_axioms": [
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    "完整输入": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "展开项超8192节点",
+      "line": 23049,
+      "checked": 746,
+      "fragment": "quot-sound-v36",
+      "declaration_steps": 1048576,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  }
+}
