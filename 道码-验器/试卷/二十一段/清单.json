@@ -1,0 +1,146 @@
+{
+  "extends": "试卷/二十段/清单.json",
+  "cases": [
+    {
+      "name": "eq-neutral",
+      "fixture": "试卷/十一段/导出/eq-neutral.jsonl",
+      "sha256": "b46164e6afac02ce56848893e55c51b8fab434ffcb302046f2b29b40b7dce25b",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 84,
+      "purpose": "用有参数、有索引的 Eq.rec 产生类型，并交付该类型的恒等证明"
+    },
+    {
+      "name": "cost-closure-4075",
+      "fixture": "试卷/二十段/导出/closure-4075.jsonl",
+      "sha256": "ebfe7e157d2e8b2621d0c0fe3ffac453c96803dabf1138a2df9d7580103983f5",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 257,
+      "purpose": "正文 eq_of_heq 及其传递依赖。",
+      "stream_status": "accepted",
+      "stream_line": 257,
+      "stream_checked": 9
+    },
+    {
+      "name": "k-heq-same",
+      "fixture": "试卷/二十一段/导出/k-heq-same.jsonl",
+      "sha256": "a6b4e764939014c43a2326a7934a624d64d1f30591c9cf721fbdc769ba5da693",
+      "expected": "accepted",
+      "checked": 7,
+      "line": 154,
+      "purpose": "HEq 的类型索引和值索引均相同。"
+    },
+    {
+      "name": "k-heq-proof-irrelevant",
+      "fixture": "试卷/二十一段/导出/k-heq-proof-irrelevant.jsonl",
+      "sha256": "ab3c3546b69f178e65911343cf2ecaad87b7fdcbc9a25cf2bf6e12e56c81bbbb",
+      "expected": "accepted",
+      "checked": 7,
+      "line": 154,
+      "purpose": "HEq 的两个值是同一命题的不同证明，须用证明无关性。"
+    },
+    {
+      "name": "k-heq-different-type",
+      "fixture": "试卷/二十一段/导出/k-heq-different-type.jsonl",
+      "sha256": "068e7a892af068ae7cd10d26b276f38c3bcb15b9d3c3fd241154876cca7e5d4d",
+      "expected": "invalid",
+      "checked": 6,
+      "line": 154,
+      "purpose": "HEq 的值属于不同的命题；异质等式假设不足以作定义归约。"
+    },
+    {
+      "name": "k-same",
+      "fixture": "试卷/二十一段/导出/k-same.jsonl",
+      "sha256": "9c17d8b489b0fc058a4423e9ca012514e218fd0a9339c28ae276d1efc8cbebdc",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 87,
+      "purpose": "两个端点同为 P，主证明是绑定变量。"
+    },
+    {
+      "name": "k-beta",
+      "fixture": "试卷/二十一段/导出/k-beta.jsonl",
+      "sha256": "809cd2494f45b14befef8088846cfa560d4615956d2fbf7ebcc832f4174305c7",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 90,
+      "purpose": "右端点化简后等于 P。"
+    },
+    {
+      "name": "k-different",
+      "fixture": "试卷/二十一段/导出/k-different.jsonl",
+      "sha256": "691dead190ad290048147f9617c82cfb69664a364d762f10a07243cc3638082c",
+      "expected": "invalid",
+      "checked": 3,
+      "line": 87,
+      "purpose": "只有 P = Q 的假设；把运输后的类型强当成 P。"
+    },
+    {
+      "name": "k-wrong-major",
+      "fixture": "试卷/二十一段/导出/k-wrong-major.jsonl",
+      "sha256": "e97c74a2d501195e12bea1a6d29d1714f29e9abfa5029c507a2df3d2488d8c94",
+      "expected": "invalid",
+      "checked": 3,
+      "line": 87,
+      "purpose": "递归器要 P = Q，传入的却是 P = P。"
+    },
+    {
+      "name": "k-wrong-value",
+      "fixture": "试卷/二十一段/导出/k-wrong-value.jsonl",
+      "sha256": "b79e4886e25d332b8aac461e61a4cbb66b6adc957cfe4b2b7b7221c8ed372bdf",
+      "expected": "invalid",
+      "checked": 3,
+      "line": 87,
+      "purpose": "端点相等允许归约，交付值仍须住在所得类型。"
+    },
+    {
+      "name": "k-let",
+      "fixture": "试卷/二十一段/导出/k-let.jsonl",
+      "sha256": "d7d89e29b0443b7722c1921471bfd9a2cf73563c9e43cf00778b73d3e59acbd1",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 90,
+      "purpose": "主证明含 let，归约后仍是绑定变量。"
+    },
+    {
+      "name": "k-opaque",
+      "fixture": "试卷/二十一段/导出/k-opaque.jsonl",
+      "sha256": "34d96eeca154fd6f5db466f93d6f48118fe96f098fbb2666cb664149d30e6328",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 98,
+      "purpose": "主证明取自不透明常量的应用，由它的声明型判定。"
+    },
+    {
+      "name": "k-body-4075-wrong",
+      "fixture": "试卷/二十一段/导出/k-body-4075-wrong.jsonl",
+      "sha256": "7d8ce8b8c27ae561e9399c6ef29a86949f3c5f1562a09f6615ec1d3beacc4599",
+      "expected": "invalid",
+      "checked": 8,
+      "line": 257,
+      "purpose": "正文 eq_of_heq 的 257 行依赖小样仅将末证明值换成 Sort 0。"
+    },
+    {
+      "name": "k-closure-5239",
+      "fixture": "试卷/二十一段/导出/closure-5239.jsonl",
+      "sha256": "46e479772c6e6a0ee6228e7f2276f94dbf24a77f7d9f91f0ba25ede0e4fbf457",
+      "expected": "accepted",
+      "checked": 9,
+      "line": 170,
+      "purpose": "第 5239 行完整声明及传递依赖，索引重排。"
+    },
+    {
+      "name": "k-body-5239",
+      "fixture": "试卷/二十一段/导出/k-body-5239.jsonl",
+      "sha256": "13b0edd844819da8d31e6b5f9c2efc3867a9c19faf123616269471dba2723c35",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "正文逐字节前 5239 行。",
+      "stream_status": "incomplete",
+      "stream_line": 5221,
+      "stream_checked": 235
+    }
+  ]
+}

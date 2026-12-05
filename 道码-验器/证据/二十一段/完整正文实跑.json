@@ -1,0 +1,56 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "1fe55f8a1201801985c9f5bd42c325a8bd2a47e5eb2b79338094701af096e186",
+    "源码/表示/导出.dao": "84f4d8e88502a5489c908de58d8e5017157308eea9bce79cc8e3045d82453386",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "49657188c9f2964e8d7135ce6b96c2623c89486ca8c6e89cbf9899f4ce096aa7",
+    "源码/核验/小核.dao": "ad068404edae4af628063883521392f13b1221a385c88e886f99e867982a68cb",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+  },
+  "entry": "工具/核文件.py",
+  "runs": [
+    {
+      "backend": "四方",
+      "engine_sha256": "8391818bfd0d6b2e04e201c7b38bee51a8bde1b8de3abde029500818b5438bcf",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "逐行表达式节点超4096",
+        "line": 5221,
+        "checked": 235,
+        "fragment": "typed-singleton-v21"
+      },
+      "stdout_sha256": "b5313f276e01d952a184d4f97b6bd75ea8d371e8fe0f48f87c5e1548a89d13c4"
+    },
+    {
+      "backend": "香炉",
+      "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "逐行表达式节点超4096",
+        "line": 5221,
+        "checked": 235,
+        "fragment": "typed-singleton-v21"
+      },
+      "stdout_sha256": "b5313f276e01d952a184d4f97b6bd75ea8d371e8fe0f48f87c5e1548a89d13c4"
+    }
+  ],
+  "prefix_4075": {
+    "input_sha256": "3eeb54de41349f0ec5189b27391a8977f1551f4c4d768509584dcf07f8cb75cd",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 4075,
+      "checked": 208,
+      "fragment": "typed-singleton-v21"
+    },
+    "xianglu_and_sifang_stdout_sha256": "79156e59215af5ee38ec3746c9d1c9addfc3c478e65654095acead418d15008d"
+  }
+}
