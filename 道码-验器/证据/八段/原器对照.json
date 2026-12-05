@@ -1,0 +1,275 @@
+{
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": false,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "cases": [
+    {
+      "case": "ctor-owner",
+      "fixture_sha256": "f80fd11aa960504c2682d4a9d13a8f3768f6dcda0eed60c5c1405bdb27ceeaf8",
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid inductive block at line 60: constructor 9 must belong to an inductive in the same block\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:60: constructor Eq.refl declares induct Eq.refl; it is a constructor of Eq (--verified)\n"
+      }
+    },
+    {
+      "case": "ctor-ordinal",
+      "fixture_sha256": "efedbd876019628236488b948de5b1bd4b3ee9f42860a04286470c76f1854476",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219206964) panicked at src/inductive.rs:1317:25:\nassertion failed: old.aux_data_ck(new)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:60: constructor Eq.refl declares cidx 1; it is constructor 0 of Eq (--verified)\n"
+      }
+    },
+    {
+      "case": "ctor-field-count",
+      "fixture_sha256": "2c9416f2d0d13170675befb14c6461ae058bc04d97eaa8e472d78b202d4c51e6",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219206971) panicked at src/inductive.rs:1317:25:\nassertion failed: old.aux_data_ck(new)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:60: constructor Eq.refl declares 1 fields at 2 parameters; its type has 2 binders (--verified)\n"
+      }
+    },
+    {
+      "case": "ctor-num-params",
+      "fixture_sha256": "20e9735734192d2ae83fe7cf5d691708f0b9f2cd0b82503b822203f2a5702e22",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219206984) panicked at src/inductive.rs:1317:25:\nassertion failed: old.aux_data_ck(new)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (20.4%)\ncon-leche: invalid: number of parameters mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "ctor-levels",
+      "fixture_sha256": "c60a50e8897983a34f3116f3682bd140fbdbe7de2cc8d01b074fad14b448f46a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219206992) panicked at src/expr.rs:455:9:\nassertion `left == right` failed\n  left: 0\n right: 1\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (28.3%)\ncon-leche: invalid: constructor Eq.refl declares universe parameters [], but its type Eq declares [u_1] [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "ctor-type-ref",
+      "fixture_sha256": "65da7327e20399191ef2e0e86a3bb61591cefc6a9f0831d627b511999818dd6a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219206999) panicked at src/parser.rs:591:9:\nassertion failed: (idx as usize) < self.dag.exprs.len()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: <fixture>:60: undefined expr index 99\n"
+      }
+    },
+    {
+      "case": "ctor-name-list",
+      "fixture_sha256": "2ac6dbaf46d8901a51f3335c77eeb44be2533c0892e4b6c3163389a77ed8f811",
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: invalid inductive block at line 60: inductive 1 must list exactly its constructors in this block without duplicates\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:60: No such constructor Eq.rec (--verified)\n"
+      }
+    },
+    {
+      "case": "ctor-wrong-head",
+      "fixture_sha256": "788ee5a454da163c4859319107ecf77b3d8cf2b9f654bfb9a8173b00ee55c361",
+      "nanoda": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "Attempted to insert duplicate Expr; not supported by this checker\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (57.0%)\ncon-leche: invalid: unknown constant in type of Eq.refl [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "ctor-wrong-level",
+      "fixture_sha256": "da6b8f2e9e280c963106e9bbe622e13a3eff9d568746c3b6af02df6464f7ab7e",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219207019) panicked at src/inductive.rs:933:9:\nassertion failed: self.is_valid_ind_app(st, parent_ind_name, ctor_type_cursor)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (55.2%)\ncon-leche: invalid: application type mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "ctor-param-order",
+      "fixture_sha256": "e2e3e9f15fdfe425705f67d2e46a6ad2211383c5aeff047a5a2e08872aa016c2",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219207027) panicked at src/inductive.rs:933:9:\nassertion failed: self.is_valid_ind_app(st, parent_ind_name, ctor_type_cursor)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (62.8%)\ncon-leche: invalid: application type mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "ctor-index-type",
+      "fixture_sha256": "d2833b78bdedf797c4893d0c2726a8034d912680f96cccbfbd0fc964b7296627",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219207035) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (61.0%)\ncon-leche: invalid: application type mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "ctor-param-domain",
+      "fixture_sha256": "695a21fe54b56359e70f2224a185ecf134f74cd86168b74fd984a7e2ec511f47",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219207043) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (56.4%)\ncon-leche: invalid: application type mismatch [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "ctor-short-result",
+      "fixture_sha256": "08ca988ef6679f759c857b196555a165a53db3f4c433d406066f00f9ff26bcc1",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219207051) panicked at src/inductive.rs:933:9:\nassertion failed: self.is_valid_ind_app(st, parent_ind_name, ctor_type_cursor)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (56.5%)\ncon-leche: invalid: expected a sort [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "renamed-family",
+      "fixture_sha256": "83a4d22ae00785e5817d7efb618e14f3cc54ac0109d08bec45c9f2abf0cf9d13",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.0%)\n"
+      }
+    },
+    {
+      "case": "ctor-beta-index",
+      "fixture_sha256": "de128e699daf488ca115379a65d50b87c31f79a6b9c43cc41c171881c44ec0ee",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 1 records, busy 0.000s (87.0%)\ncon-leche: invalid: the recursor Eq.rec's minor premise for Eq.refl does not state the constructor's fields, indices and parameters as the constructor's type does [at inductive Eq, fold position 0] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "readable-first-Eq",
+      "fixture_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.0%)\n"
+      }
+    },
+    {
+      "case": "bool-first",
+      "fixture_sha256": "d26568869d87510e7b12ec478a547c834bed3f687e22ec5da5f6fadd7085ecbe",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.1%)\n"
+      }
+    },
+    {
+      "case": "nat-first",
+      "fixture_sha256": "f30c6b6b2c62d9c2b3298a029ab313e08c7aa5d072b2f6aad88c7aed6bb30c8c",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.5%)\n"
+      }
+    }
+  ]
+}

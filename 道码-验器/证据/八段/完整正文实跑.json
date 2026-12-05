@@ -1,0 +1,48 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "sources": {
+    "源码/核验/小核.dao": "99bfef0dd9c185aa14fbf3233a2ec9dcb19f3149d07f0023c5b5b90643d04c2b",
+    "源码/核验导出.dao": "6bfdd5c1b63962bbef0495daadc8cee56d6bf4bb00a73e36c733d34ac50aab34",
+    "源码/表示/导出.dao": "30d9900542d44ed3cc594e3cc65eaea40cd632c95877bc88a221a2b6c502a669",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "measurement": "单次实测。进程峰值取 macOS 子进程 ru_maxrss，喂入文件位置含缓冲预读。",
+  "runs": [
+    {
+      "engine": "香炉",
+      "exit": 0,
+      "seconds": 2.509,
+      "checker_peak_rss_bytes": 22724608,
+      "feeder_bytes_read": 249076,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族族头与无字段构造子已核；递归器尚待核验",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c0581607af9aebfbcdcb227066d0b63a71a9e6aea3d350e9afdd53ed945975fb"
+    },
+    {
+      "engine": "四方",
+      "exit": 0,
+      "seconds": 0.014,
+      "checker_peak_rss_bytes": 4390912,
+      "feeder_bytes_read": 124851,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族族头与无字段构造子已核；递归器尚待核验",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c0581607af9aebfbcdcb227066d0b63a71a9e6aea3d350e9afdd53ed945975fb"
+    }
+  ]
+}

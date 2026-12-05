@@ -1,0 +1,3903 @@
+{
+  "files": 259,
+  "sources": {
+    "源码/核验/小核.dao": "99bfef0dd9c185aa14fbf3233a2ec9dcb19f3149d07f0023c5b5b90643d04c2b",
+    "源码/核验导出.dao": "6bfdd5c1b63962bbef0495daadc8cee56d6bf4bb00a73e36c733d34ac50aab34",
+    "源码/表示/导出.dao": "30d9900542d44ed3cc594e3cc65eaea40cd632c95877bc88a221a2b6c502a669",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "manifest_sha256": "7c520d8d7f9bb43a193d6572bc6ddacad60ab3cc8056864bc7ba5b9d95d6df1c",
+  "xianglu_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "sifang_sha256": "f3d8c5c8c351890ce937f9df0a0cc051f376f0e465a104aac84af232ff5e4c18",
+  "compiler_sha256": "7f3d9482fba4669e1d8a2e46131dee44ea7271ddb5268de521f1f39fbd94b42c",
+  "clang_sha256": "68bb87f784f09da01b7aea0f70952fb23f606242cdc4f6ff3cc26c372af0706f",
+  "identical_outputs": true,
+  "xianglu_small_checks": 226,
+  "both_reentry_passed": true,
+  "both_stream_cases": [
+    {
+      "case": "good",
+      "input_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "large-good",
+      "input_sha256": "8d5ba5e8759b4ee7825421ec802435764c0de4bffd73f6555885829a025852ba",
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "last-no-lf",
+      "input_sha256": "87af1bcfe962d941641edcf09d88ffccb4406cc756729ad2a49abdd74b042250",
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "crlf",
+      "input_sha256": "3a041d491f7fd350cfecc37343c04db743a8ba9c0cea7e48fbb37d89e4cab9d3",
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "blank-after-good",
+      "input_sha256": "0c487a5f9616ecc844f328dd6ba249d9794c7a3089bbeb5da77dce4ec0603867",
+      "stdout_sha256": "9f831b3069bb79e6a1388681972e7ca15a1068662893e6ac484026d66314f403",
+      "actual": [
+        "input-error",
+        13,
+        1
+      ],
+      "expected": [
+        "input-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "literal-end-after-good",
+      "input_sha256": "1c979b2ab99bae7bb241c8053614e136f0522e1743ffb1abdf0e5a0d46d00d1c",
+      "stdout_sha256": "3fac3a2ad5a3ce78068c5dd9d68e070d506a61d039576f11cb97373e7d622d7e",
+      "actual": [
+        "input-error",
+        13,
+        1
+      ],
+      "expected": [
+        "input-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "pending-rule-after-good",
+      "input_sha256": "27f43a4c7a34603ca5624901344ad94b997d2d2787c5baf7f3d66116e0528205",
+      "stdout_sha256": "ed89b922c408f5e755256451b0ee3b71c8a693af175ba3be4dcefbb64f35b5aa",
+      "actual": [
+        "unsupported",
+        13,
+        1
+      ],
+      "expected": [
+        "unsupported",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "ref-to-earlier",
+      "input_sha256": "827068314ed187fe48c1e9b626ef6a35cd69401b0e6fc2793bc0850baef2189b",
+      "stdout_sha256": "c81317e49ff9d23609cd6b92fc46a3f8843c41e400b1bab8889663464f72cf86",
+      "actual": [
+        "accepted",
+        23,
+        3
+      ],
+      "expected": [
+        "accepted",
+        23,
+        3
+      ],
+      "passed": true
+    },
+    {
+      "case": "limit-exact",
+      "input_sha256": "a943cd4e8a6cb2a252da825a62aefc353b51ef2aa52cb660bfe362ea6a423391",
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "actual": [
+        "accepted",
+        12,
+        1
+      ],
+      "expected": [
+        "accepted",
+        12,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "limit-over",
+      "input_sha256": "539a31359c4d3ec0e10511f0035de89fafc19b7f278c5a2447da741c18d90e3f",
+      "stdout_sha256": "7744b137ebf07becfb4c34d0963924cdb0c4c0689374a12d7f960f6effe9796a",
+      "actual": [
+        "incomplete",
+        1,
+        0
+      ],
+      "expected": [
+        "incomplete",
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "nul",
+      "input_sha256": "a81a71bb3764e164e60f5ce1ee6cf9debbb219526cf6e2e4320039e5972a41f2",
+      "stdout_sha256": "a438486019c1a3465d1dab700e582c3aae1c510882df4201a21b29d0863e2779",
+      "actual": [
+        "input-error",
+        13,
+        1
+      ],
+      "expected": [
+        "input-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "bad-utf8",
+      "input_sha256": "a23333a1f647c223709ce1c650c08e6defca1eac6f3dd11f7fd3e29c5f40d970",
+      "stdout_sha256": "fe11128f5176b6df42c569b4bef7668d3c5b48b2d18d3fb47974f902538b60f4",
+      "actual": [
+        "input-error",
+        1,
+        0
+      ],
+      "expected": [
+        "input-error",
+        1,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "empty",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "dd180fbf68d06cc15775fbf6da9773323c115444dba0cf061776c09f35850c55",
+      "actual": [
+        "input-error",
+        0,
+        0
+      ],
+      "expected": [
+        "input-error",
+        0,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "Eq",
+      "input_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "stdout_sha256": "c0581607af9aebfbcdcb227066d0b63a71a9e6aea3d350e9afdd53ed945975fb",
+      "actual": [
+        "unsupported",
+        60,
+        0
+      ],
+      "expected": [
+        "unsupported",
+        60,
+        0
+      ],
+      "passed": true
+    },
+    {
+      "case": "source-interrupted",
+      "input_sha256": "a90dd0a0a763d148c8a20d7e9945c5be601e8116ccef002c052cdb130de7d41a",
+      "stdout_sha256": "90f35160e902f743158c864a5ebdefe86a9ce31c0b96dae1d9c5055fddb5c045",
+      "actual": [
+        "execution-error",
+        13,
+        1
+      ],
+      "expected": [
+        "execution-error",
+        13,
+        1
+      ],
+      "passed": true
+    },
+    {
+      "case": "short-frame",
+      "input_sha256": "383cf3c991fbf2a03bdcb57d094557a62061484a80e05c42a242e96ed8ef53a7",
+      "stdout_sha256": "68198e0118e88fc370b7faeab448767a99cab7dadd93b5fb773b5c02c71d5fa3",
+      "actual": [
+        "execution-error",
+        1,
+        0
+      ],
+      "expected": [
+        "execution-error",
+        1,
+        0
+      ],
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "01-frozen-identity-good",
+      "input_sha256": "c4ef1705d16b6ec2e8a54fa33c066bb090b8d346d017077338af4234ae95ac69",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "02-frozen-identity-bad",
+      "input_sha256": "bdc29fc60b14bcee37ad29404c91282769889ac3e7f95c8893549dd3655c30ab",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c210110cd6b171908a7c2be2472f409def18146b4d24825307f1ead46cec3e81",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "03-中文改名恒等",
+      "input_sha256": "4992ab5cd9d95d51a206f03790e13e018d0617d3aa39fcd46b1d79c5cd3799b9",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "04-whitespace-key-order",
+      "input_sha256": "a32e66f8d671cf668b9015124ca91abda723558d8a999a0d7efce956a5debe05",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "05-shadowed-binder-names",
+      "input_sha256": "46b01b5e0d0c9f301b16bd13a365de2c5aafbbb0d0a47defa56edd74e4e97477",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 11,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "d3e8be2b3d79376437a328e02abe27b6f8af520e44224838d453a05326d50afc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "06-two-hypotheses-outer",
+      "input_sha256": "7a814239968591e79b8d9a37a6f1fff218aa89259ba9bcd9e21e07590dd73946",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "66737338708cd2b67ccbadf7d1f6f32ed056c926a74a86ce7b9567c27ec93d85",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "07-two-hypotheses-inner",
+      "input_sha256": "2b347e88df6e78df0d2bd0641b92f7eb576b45a5244489f0b1542076525b150d",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "66737338708cd2b67ccbadf7d1f6f32ed056c926a74a86ce7b9567c27ec93d85",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "08-two-hypotheses-proposition",
+      "input_sha256": "7d0201c7d33eec96d923528f1a36249d801321fc3efcff6ca155bc5ff2ebd5d0",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 16,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "716208775ead9dfa3d79a8a622c426ba92c57312a400a50aa0900184b8945d5d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "09-three-hypotheses-outer",
+      "input_sha256": "c77cb28fd4d781f379e2a21b7a91bb996d08d0bb7be98774d6ba400938d448a2",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7aa395973fde50199773925d206f690117188d7fa89c2dfe160571806f1b283e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "10-three-hypotheses-middle",
+      "input_sha256": "fb3c696a513af4f9694891d07c3c216b715bf447bd853b343b7a7ced3c7529e8",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7aa395973fde50199773925d206f690117188d7fa89c2dfe160571806f1b283e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "11-three-hypotheses-inner",
+      "input_sha256": "464f038230a8d6fbd13416e97918c954058f1224388fd0cc7e727b2c127570cd",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7aa395973fde50199773925d206f690117188d7fa89c2dfe160571806f1b283e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "12-three-hypotheses-proposition",
+      "input_sha256": "111d4bfbc0e6a6f61de7225b887d796843dde7332436719fb8b245f7619ed6ca",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 20,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "f4397f5a06d1932862e3cabb98515490b3eb19041cc7c78639f53dcdccd09b4f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "13-mixed-propositions-return-p",
+      "input_sha256": "16d5e8d29fdd8eea9c4f0f9be0a8bd4100541446e5dbe52264234a18a74e8cf4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3956a27e245f2bd105bf324927163c37560e4ed30c7b551f444c8c433d4b8a29",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "14-mixed-propositions-return-q",
+      "input_sha256": "e8d728b5b9c128b8a4464026e07d47b9f97703f485fff3a7e34ec772d1a114c2",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "749a463f5927857a9033f7b2fcd62f10cb05284319c93813993fcf67c39463cc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "15-mixed-propositions-wrong-target",
+      "input_sha256": "c9aa318add8a42d05c172bfad2740e3f2a8b147b606b626335a61531fea6b228",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "8bfd1b3b2a3c63d75af62b9ad9da5270e2d7ed6f64c6ad1ced1a0207d5084b9c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "16-unbound-proof-variable",
+      "input_sha256": "0ab1bdb0cc689b43432e7cd618111ae3c166e7bae80fe22cc5d0963880f36856",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "21fd2cbc80153837029f53d7aeb3b7e7520dba96b0bedddb4578d6b8da7a63f4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "17-wrong-binder-type",
+      "input_sha256": "3d62537d7e0a0150f7ec6e6ea19a1dda946c0ac752d843506159b55dd0b3328d",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c210110cd6b171908a7c2be2472f409def18146b4d24825307f1ead46cec3e81",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "18-second-declaration-invalid",
+      "input_sha256": "1d955211b811bbc384347361dcef92fd85e73790a00efc9fa521135d3381bb84",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "5354abe1eb17431467649f87c800d99a0fb6d75b080b0e17675cf235a437e631",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "19-two-declarations-valid",
+      "input_sha256": "7e6ae8cf61cc7bd313a64edaad6389dd6eed77ea66ec781c6a3c4eec876b4dfc",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "960506b2255252ca9bbaa5b2656e606cd9f477f05d13aaae8886e6b776f2ac1f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "20-unbound-statement-variable",
+      "input_sha256": "79d7741245d7f934cf14a71bd4602b3fb5b7d8a7cd1d0022606d139f45b7686d",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 9,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "1e8c16c401340357a7da919fa04fac7c33ad66cb6216a8666bbddfface3cfd4b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "21-theorem-non-proposition",
+      "input_sha256": "0aaead206d9b9c8d4f3a7619f0be9944e8bc7b6a7f7be2518b33d46c81ada91c",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "定理声明必须是命题（Sort0）",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "40e6c6ac7b54436e0058efe27c6b53a2efcb8d61f73112008d295271e14958b6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "bool-expression-id",
+      "input_sha256": "31b781025cd122bfef2af3760a955d0383e0810c2ef4e79b0d993e08ef8707ce",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3bdb540bea9943fcccb0143038ec3fa44b75eb3a13f296db6b16376e159c4545",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "fraction-expression-id",
+      "input_sha256": "61ae2326e2ff92eeaa7dd1391ef943daa226989489728110f696bd8449b85944",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3bdb540bea9943fcccb0143038ec3fa44b75eb3a13f296db6b16376e159c4545",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "negative-expression-id",
+      "input_sha256": "94347f902142e83d0286dcaccd41f8d04ef4897af71c876df8ff765724410bbb",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3bdb540bea9943fcccb0143038ec3fa44b75eb3a13f296db6b16376e159c4545",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "huge-expression-id",
+      "input_sha256": "3e61bb13a4cd435ccb53935976dc57509916209f50cb07599272835c73dcde00",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "自然数字面超首段限额",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "5d41baeabf1b1b4f047a2d191a932d34c067c5b26d50b252483e8f6f6f5f8a70",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "missing-name-prefix",
+      "input_sha256": "3d671fc96f34ee5233ec9175c337288128a90345ea58077d1e40088f007eceff",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称前缀未定义",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "efcffab60aac3c6b89893cfe341a280bd84538cb83dbbc7d51ea7ad6fb8886e4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "self-name-prefix",
+      "input_sha256": "3bd78c85213f6addde7400f2bf8294a098bb9fa9bd2d14a06aeba4ac685dc4b8",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称前缀未定义",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "efcffab60aac3c6b89893cfe341a280bd84538cb83dbbc7d51ea7ad6fb8886e4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "extra-name-field",
+      "input_sha256": "4409903a5873146dbc1f0c82dbd07b73af06528d8e73f1060bfd611ad1c84e2c",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称记录字段不合",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "49b443228aa58c0182036891fde2a75eb7c20f14f197ba32d33909d3873cf756",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-expression-body",
+      "input_sha256": "6e76815bd0cc92df8a3d9f4f73638eeb68935d9750d4169475e2b2fecef5ff52",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "绑定体引用未定义",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c8ef759cbab6153c12532dbdc8900836a708f8adac88b895876ba186c22df14c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "self-expression-body",
+      "input_sha256": "3c76a242b5b7db0b83553a929f1b20e27c67f93c4f1f8fd25f792e590e5fa859",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "绑定体引用未定义",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c8ef759cbab6153c12532dbdc8900836a708f8adac88b895876ba186c22df14c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "nonzero-sort-level",
+      "input_sha256": "eaaaa74ad4cf67c383b2231dfbc2cf7d66b524ec180f60ee8e8d10824375dc01",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7e1504777ddb839bd3ff4cc058c97f96789ef103dcac8e44f75b30a44a951823",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unknown-binder-info",
+      "input_sha256": "1d88704bd9f59fedb739e0dfe93ecb857c11520f0647cd02aaeffa2c8e0fb636",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong-binder-field-kind",
+      "input_sha256": "af346bc868da7d321c8f8fe86a5caa9a512c70219b5789a464b61c75543f9d33",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "绑定节点字段不合",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "436c4392e1f56e13f7e9f55c0f14b662951a5ddd6768f8bd854dd8a719b67060",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "missing-theorem-type",
+      "input_sha256": "bb6bae51c6489edf56a664c23e06bdd966045999612cd63e28494e8e8353986b",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "12b7f949842c3e21d845c492034263296a4152dcac81169d0677d0eb638c8a06",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unknown-theorem-expression",
+      "input_sha256": "e9bc6b4c4345736bf80360225a649a588df7342f14203d2d04352686f859d356",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明型引用未定义",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b00b9443b1ad038d05cba3dfe9aec558c6c9844b1775048990f3f8b8d7f34bd1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "theorem-level-parameters",
+      "input_sha256": "0dada10bc82e3232c0d86d4726fd312bb952a53f8113f8829f31adfe3aff9805",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层形参缺前序参数记录",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "6b436b2c85a60d9d9096e6c09ee4d0c3d27944289dfa2295806fdcbb8e6cacee",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "anonymous-theorem-name",
+      "input_sha256": "590c360f4cb9942bbcf90a617899a952fe52922d6532b47dd1ad944c01bd06a1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明不可使用匿名根名",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "f9502b86d2567a629528721e4c5c6b99f769d52c24a87b2b517074d8129097c0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unsupported-app",
+      "input_sha256": "4a2d208b98ca87e94184bf024d2778306a4a0448db6ee845349fe1fa4a55e8a9",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7e1504777ddb839bd3ff4cc058c97f96789ef103dcac8e44f75b30a44a951823",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-expression-id",
+      "input_sha256": "773bedfc3bebd346ebbaa2fd910d3a95c537f99c272fd02a287a082e13cff7ed",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "表达式号重复",
+        "line": 7,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "9fcfde61b076c789a974ff91417b3e923034d41b4bbb7c6aa6f3450ad54da4dc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-name-id",
+      "input_sha256": "126a2743c0332f19b242c68efd7df9951e4fca9397c8e8ebc3fe099dce947413",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称号重复或改写根名",
+        "line": 3,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b289f9225684d2c0c414a2069dbb5aeac519ea8cfc9e0310bb8e6c2c047032d1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-theorem-name",
+      "input_sha256": "a5a4ee6a8377cb97735c699fe6c8c4137eceaa4a7ab5766ef3dad52bb83f63b1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ded8ac10e9587110bc5bf4c1643ec3129b6ae91b6290109fcb17b67de09eb019",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-canonical-name",
+      "input_sha256": "2536b9c9366224de11599eef2a1bec1c2401af20cae47e9d932ff8ae64297671",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "78a8ee1263eee374e377afb93c969dc1e0229902198f585bd2b65f9414009677",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "repeated-meta",
+      "input_sha256": "d9dadf47e7b79fa84859dd905e69d502abcb53d80c76d87a5c396d01bf41e4dc",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "meta只能出现于首行",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b32886739bc98f85bd4b2e8d7bc48242dda2737db2d96a7d0f5464c66a559245",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unknown-format",
+      "input_sha256": "0c577bd4babad292f272508d16674346eff0aff681573d6a2c7baa0476221470",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "仅接 Export 3.1.0",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ce68741a30fb9720f2755b46149c873bb6bd34736031430867001a8429d0cade",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "missing-meta",
+      "input_sha256": "6cfb1e3832f7b52524c94820d909a9ae79439fe05e7a70be8af6a64bff9d66f3",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "首行必须为唯一meta对象",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "13f1b65d7a08a2d1330b126843da873f2d52ab49a51874f3188a6a621ce8719a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "no-theorem",
+      "input_sha256": "63fc52f9e1a67dcb627841f3422f1af3bf1284cf3ece86a89a4bfb60b50903ab",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "没有声明，不能报接受",
+        "line": 11,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "681f4b28a3816cfb055bb43b7ddff211bd4c45222aced5c073ae3ede13b5d7e1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "empty",
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "没有声明，不能报接受",
+        "line": 0,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "dd180fbf68d06cc15775fbf6da9773323c115444dba0cf061776c09f35850c55",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "duplicate-json-key",
+      "input_sha256": "138ed46b7d00e797c1a61a62c819cbb15712522bae188478a91b1aeb73cb5cfb",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "对象出现重复键",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "e04048c24b9e3b793739e19ccb6eb5859b0bec01f86e0ba644d609d53faafa3b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "trailing-json-garbage",
+      "input_sha256": "ca92c603d29d310a333c1ac238d034aac084f2d67e61cc2e54643696e3a8edb2",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "完整 JSON 值后仍有尾随内容",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7cb21881b6c570736152654534eaca1702ad85db3e6992783d8d06b4dfa89769",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "middle-blank",
+      "input_sha256": "b71339c66a23712c1f5e97067014bb0c8995ef1a97351b9568400f8378698775",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "没有声明，不能报接受",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "97bce52a817498b5003b128c978bd62ccbf2b8543f40a4cdf9db014e5fc76d8e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "truncated-json",
+      "input_sha256": "700e2b26299a4c7992636c562fbf51885f2d9858ee4852769c92d44a94a0d119",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "此处需要 JSON 值",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "411334206ffdea17533a177a278db30805ace31653e5d7eb20cb3ce08f2bd2bc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unsupported-level-record",
+      "input_sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ba46668ecee63acc42a2574de4ac0bf02a005b5207a48e7bdf0491d5c81ba2fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unpermitted-axiom",
+      "input_sha256": "8adfb9be0196214792e5c7e7844ef55cdefd4b8c75e6370cf82a26c92c8f3bcc",
+      "result": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "a9775b8fc45fd1d9eabcc7cb23abc15ab24b00501a81272ccfd1f294effd9a09",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "file-size-limit",
+      "input_sha256": "27cb03b898e978f2493818e414119edabc05246a6697a65ea42b21b682dc07d4",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "全文超262144字节限额；此检查在全文读取后",
+        "line": 0,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "45acf4c2cb068b4c5429e7421b33c3317dd48a9d46a29b739fd0dbf65c4a0cca",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "line-size-limit",
+      "input_sha256": "cf0b57c6667ebba95631b5fc0c652a3af30c71170999cfef8f4b33453d62312a",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "JSON 原文超过 65536 字节",
+        "line": 1,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7744b137ebf07becfb4c34d0963924cdb0c4c0689374a12d7f960f6effe9796a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "expression-count-limit",
+      "input_sha256": "307c1fcf0eb337330a16565e28f33189fd6c0dad71fc1db656de01bf65042f3d",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "表达式节点超256",
+        "line": 261,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "1b724a8b8c555800cacf7676466c327208206b04ed83f177df6fe9db0139e759",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "expression-depth-limit",
+      "input_sha256": "796bd5d9cad6f5dd2aa649ace3381809ee367e11df3a6cedc7259fcf5227ffcf",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项深度超32",
+        "line": 37,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "e97b85648b3ca173f51a7dc0490756431c581f3a9e71b673adddb99064f62c64",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "expansion-size-limit",
+      "input_sha256": "72c9abbbbd2f03cf8e7cf9a104af3c709fd6b5b533c9574cbae98ba4f7babaa6",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "展开项超4096节点",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "0217caa1d2deeb083a1584a317e7e2b14abd4e4aad7ee41cab1309d75d69de3f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "baseline-identity-unpermitted-axiom",
+      "input_sha256": "8bcdfe56717f90522515eaccf3cc4848dd756cb2b8f5c387b99c8e62913900ad",
+      "result": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "f35b6a630b89ad26d44dec3e85954d9dd36d0ab7135faa780d04fb6e237d8f38",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "baseline-upstream-punit-prefix",
+      "input_sha256": "10ed96f728dd11158424015460a1bd39220863cadeb5a883d2645ab30372c342",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族族头与无字段构造子已核；递归器尚待核验",
+        "line": 26,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "4e1e7fe03f3499226f4f749baa15a1878b88b0e01840adb4b497c1ebf3e6047e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "baseline-upstream-proj-from-prop",
+      "input_sha256": "5fc8f25b717c2dd56880064e43d87489b1bea202f5b5ef96d0d06a6ba7ce2022",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族族头与无字段构造子已核；递归器尚待核验",
+        "line": 26,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "4e1e7fe03f3499226f4f749baa15a1878b88b0e01840adb4b497c1ebf3e6047e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-01-app-local-identity",
+      "input_sha256": "d042c2f0e80d244db3520cd25aeee5bb84223b635321d70c729618ac82aaba16",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "9e392c39c3a7dfd25ffac14b248043b91e677e118a2dec07f6cf8f807e98eaec",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-02-app-whole-identity",
+      "input_sha256": "36826f0da81729c968051fe5a8c259f711d9594ae16f967c9c1cfc5063bec624",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "9e392c39c3a7dfd25ffac14b248043b91e677e118a2dec07f6cf8f807e98eaec",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-03-app-two-arguments",
+      "input_sha256": "91bc44e755876c3100ebfc057d1aa6f3040e5380835deb9b55c4762970c5cfd6",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "66737338708cd2b67ccbadf7d1f6f32ed056c926a74a86ce7b9567c27ec93d85",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-04-app-not-function",
+      "input_sha256": "4fc9df919f3a7d3a930c2814dd62b532c867f20e74d567cc520500fe932f2de2",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用的函数型不是Pi",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b91b99742aedaa5321039cce1ff90d7698f5e4fa62b990180550b0a1a7077d8d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-05-app-wrong-argument",
+      "input_sha256": "aaf545649e0982cd889b69e42584c8fc9a7e70af2e0e10e36095437e456cde78",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "8018987faa7358a67c0401013edb11eb72916e2438d18628a3f8530dd1b5a6ef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-06-beta-avoid-capture",
+      "input_sha256": "7af7f3a1bc70433af97e1b9590b3babe9d649243ca7bddc7e577bcbe51928272",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 25,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "680e9fa78b4019ec79d2127affc83a113d8691a9c77da8a7264c093f763045cd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-07-beta-wrong-return",
+      "input_sha256": "290330b654566083ecefb047ca56a9cb3ea8da9d63b34814d15bef992f55b34e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 25,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "cae97f965d3ea6d4b07bb12fc2781c787514a7feb64c6582ea803a38cb0bce94",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-08-dependent-application",
+      "input_sha256": "f2e40853e41003c83d5f45580b4b0c1a9af59a06d88d740e3d27557c233aceeb",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 32,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "4145f1ea3ccd4a730a6c7a2690146c2ddf822a0016368713181a87ac1713fe8f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-09-dependent-wrong-argument",
+      "input_sha256": "498bf8879025c2f0ad5732864ce6208ea04012200ca540fa40b241daf13bf150",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 36,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "8bfce57e54e4100936a6e89283fd34c4368837456b873ccd35f4b53acb8ff21d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-10-function-type-beta",
+      "input_sha256": "befe9877f0ac44a2ed6736c7e418dac77aec3c79e398a5084bd008b8f92470e7",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 22,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ceef619b3ef1127d11445955feb64fc11d4257267cd14a01b702ac972d433c93",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-11-theorem-type-beta",
+      "input_sha256": "ab25164905079b6f669296a73ff8ee557d69721484d5a21445242078809a510b",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "9e392c39c3a7dfd25ffac14b248043b91e677e118a2dec07f6cf8f807e98eaec",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-12-theorem-type-nested-beta",
+      "input_sha256": "cc923e1421473d00b3f4e943d3375051074f74bf66168310bae8858288d4672f",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3956a27e245f2bd105bf324927163c37560e4ed30c7b551f444c8c433d4b8a29",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-13-bad-beta-type-argument",
+      "input_sha256": "36cac79abec4fd4e98d8f7df6e0dcc5e8baeafc3199a19ddda4d5b90e8c6be0a",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "8747f2199cd118450c62ab51ebcc27ad1902ecec406f288580df653d715d196f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-14-let-proof",
+      "input_sha256": "d52570bbaa211ef4d0618b86d28916831f24a25b3f81768b40df6cd8332c8da9",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "eb66d3175a40e567671fcd72cf74550e9331586ba8ed129bd700afff50062986",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-15-let-unused-bad-value",
+      "input_sha256": "cfc671c01af1f722865c0ed2529f64427016cc1b95a7b530d3d4b7e6305b9971",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "Let值的类型不合",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c75cbe32434040cfe1d6318d474975056e4fc689b38a652175f3ebad0c8c0e5d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-16-let-annotation-not-type",
+      "input_sha256": "00526c3678cc2316c8c07a5c6050524591e6e81f7df175bdf733c06a9489538b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "绑定域不是类型",
+        "line": 16,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "55e23f71e8a9c80d79ccc94bc4ae7dbaa93890b1530ef11ed10ee8c4916dcafb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-17-let-unused-unbound-value",
+      "input_sha256": "0be71b7ebca86b3d569287ff95c46408c7217ace9f65ed9bf7469a1b3bddc70c",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ee51eb5f82f305f53784edd83630b343c85d531a1c77e8c7a242c244c1d431e9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-18-let-type-alias",
+      "input_sha256": "2c3c2a43e91bd78c82f633d73c9cb559b088a3bc5e4b10e7020ffc55ecf6a803",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 16,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "66737338708cd2b67ccbadf7d1f6f32ed056c926a74a86ce7b9567c27ec93d85",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-19-theorem-type-let",
+      "input_sha256": "76fde99ca04e38a9ea9cfb05bee16741ca77d9f1c557f3245de30a63db690db4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "eb66d3175a40e567671fcd72cf74550e9331586ba8ed129bd700afff50062986",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-20-let-function-application",
+      "input_sha256": "c0c05283653188fc86cb7fd177c240e9e6955ecd98fb00ea7fefa0911c089361",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "749a463f5927857a9033f7b2fcd62f10cb05284319c93813993fcf67c39463cc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-21-let-avoid-capture",
+      "input_sha256": "c69ebf6813ba57f6f70461329908673e4df4c189fa9926b64734730a3a949d25",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "763e502c3c32dfd590d68094a9e8d378f670af310e7fdc45a9bf58f0a2be6862",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-22-let-nondep-true-unused",
+      "input_sha256": "b8db6a1a9b61cea70908e87a671263578ba4905e5700171500bc1a74b6183111",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "eb66d3175a40e567671fcd72cf74550e9331586ba8ed129bd700afff50062986",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-23-let-nested-alias-function",
+      "input_sha256": "178ac0d3d887ddaa8a267ff087233c719f5e39119fe0c70176868981c3474e86",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "8f28f9c95bb9ac83c078d0164337b3fa16f531006dd38b987751386388ce88b2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-24-level-max-equality",
+      "input_sha256": "1993ad56d585a693574a535ca51257a466b7508e7a927621329dbd67771fe8c0",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "e35c37bf13ad38939109254b4f244af055654d7802a8422ce2c8176b4986322d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-25-level-imax-zero",
+      "input_sha256": "b569f52fd82ea722b725b74da5d9789844e48514a89b4f52c351a1b3f009f6c5",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "9e392c39c3a7dfd25ffac14b248043b91e677e118a2dec07f6cf8f807e98eaec",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-26-level-imax-positive",
+      "input_sha256": "e9b025a60c015ea78d3ed83378bfe72c497e3d51ccbc826445fef013a117c0b4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 28,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b361d3b06c18bfaf6c93eeadc6c67725b749ce59080ad7ba5dc08287130f7dd8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-27-level-mismatch",
+      "input_sha256": "621b39bbd8cd6e0790b05991a52b7cefe0b4e01372a24aa05ded03ee36b9ea77",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 27,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c75d61b11f6776e72b1d65fe1305bf4282117461b807e38ca233aa7b4300b0c8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-28-level-imax-wrong-domain",
+      "input_sha256": "df5249b73d274413eee5c8e354e4ef338335a19fcafe435e3429730556681c55",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b025b9ba8df46d8f63ab656c2ce219f36594bbe8dafe5b9159bc2ced7acba804",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-29-second-declaration-bad",
+      "input_sha256": "4353547beecdb1d7789896321a2ac2f8790c9d685cae320460a2bed1cba725b7",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用的函数型不是Pi",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "39350f467fad1166b1f687a41b199dc15b4dd8a0c1b9a5b45060171b20adc431",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-30-two-declarations-good",
+      "input_sha256": "5ad2a34dcd964f3f3d8ef2d2b2daa7cc448ee572cfebb62fc1a019028d20c925",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "960506b2255252ca9bbaa5b2656e606cd9f477f05d13aaae8886e6b776f2ac1f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-31-proof-irrelevance",
+      "input_sha256": "bd29c859e9c2dab41523137fe3d79f177eae1505c03a62a860102e023d82e2cd",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "e35c37bf13ad38939109254b4f244af055654d7802a8422ce2c8176b4986322d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-32-function-eta",
+      "input_sha256": "e49a90bffcb4f18844e05aefacea22d3c9dc9ab4a6f4f06c5c9377f89d994f49",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 30,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ed0e9a5d3b54875aa0632726649142ce3188197ee29f13da264e1643ddafb86b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-33-app-forward-reference",
+      "input_sha256": "06be4efaf31b7b8f55595a76666d78248aac2ff4e3d5bbebf2892f1744e28ede",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "15f3ef954d5d79cb5255652f7d39913bcc839b2ee65543fae8dba06217a58d08",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-34-let-forward-reference",
+      "input_sha256": "409498f79e3a0e2c2ff5f8d84dd959f098c64574a2fc7c5945017cece97968fa",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 11,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "d98c19f638e79c9744177ab7e74b6baedbf548bd66bece0131db1615b0d55789",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-35-let-alias-direct-lambda-application",
+      "input_sha256": "b9d3ecee0dd3dac5ccbf8f28ee24bc534fea4b08b4c7311fe0d4bd6642f58b14",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b1af3c2c6c1da8bfac9768116bf7d4d847d827a85cc723579854cfb3fcef559f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-succ-unused",
+      "input_sha256": "6fbc47d78438e08e5d42edd342413626b803a7be3e3dbfc4dc43ddf54cd3ebd0",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ba46668ecee63acc42a2574de4ac0bf02a005b5207a48e7bdf0491d5c81ba2fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-duplicate-zero",
+      "input_sha256": "c3cfe498956edc8bc1c8e64e1450926a4008772932b477058e57a81a02965983",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层号重复或改写隐含零层",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "bfa4368576095c5146cbc960845cc841a527e4695e0449267ba08e7d0e21b5ec",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-duplicate-id",
+      "input_sha256": "a2ba2c63cc9d8533597f6ba538f1e84319c602cd7dc2c0a56c8cfca3681af859",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层号重复或改写隐含零层",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "30a2053125a9dcf3c2160a5756775206e4bd524106eec630ee49943ac21d70a5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-self",
+      "input_sha256": "fec21f929e3b3a937ae2732f9621dfa57332c2a59528c064ff016c9edce07eb7",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7e1504777ddb839bd3ff4cc058c97f96789ef103dcac8e44f75b30a44a951823",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-missing",
+      "input_sha256": "0e4ef5a4041589ed6314d685f0124da1985b588d6233f9443865630466e10041",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7e1504777ddb839bd3ff4cc058c97f96789ef103dcac8e44f75b30a44a951823",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-bool-id",
+      "input_sha256": "147079c48c21a149395c001b6c46737c760a1a1e11b9fb853a539c7fb459988e",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3bdb540bea9943fcccb0143038ec3fa44b75eb3a13f296db6b16376e159c4545",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-float-ref",
+      "input_sha256": "68f5b23c83d12cb033774ceee7aa5858eb02f9f2dff714a0473301c2c67acb28",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3bdb540bea9943fcccb0143038ec3fa44b75eb3a13f296db6b16376e159c4545",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-bool-ref",
+      "input_sha256": "66455303251e02e6a2419e9d763eaa2ff41a8b054cc6f82fa58987dda7d31ba1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3bdb540bea9943fcccb0143038ec3fa44b75eb3a13f296db6b16376e159c4545",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-max-short",
+      "input_sha256": "2b1476a535463d814e6ac23acadb3d7a7962f92ef0c324a96fc4a54512742853",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b71b730d186b3e4aa4859d2f92eb2bffe0de3c0fac519f987e1510a39573c3f3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-imax-long",
+      "input_sha256": "e840b8f1c83004b935c937dcf1f1ebc82993d5b43d42419f78def90dbee983d3",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax必须恰有两个层号",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b71b730d186b3e4aa4859d2f92eb2bffe0de3c0fac519f987e1510a39573c3f3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-max-not-array",
+      "input_sha256": "5d833e14de3a86843190c2edfe39f968b4d68a975cc49f3d1df5759409563153",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "max/imax需要两项层号列",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "1408b17ef958b52302a36c6254b28cd8a633c28c731378108dd76bd4a44fa865",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-two-tags",
+      "input_sha256": "f211e438329d2a81b371a26971ac3b917f205d37313e6816179ed93438311fdb",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层记录须恰有il和一种层构造",
+        "line": 5,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "319999abb92f73926edeafd549681d18c4c424f7d8ca6d8063365a48ad366af9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-parameter",
+      "input_sha256": "26f901a3e98f5732167ffcd74dc2cb02b5cde71f87d6389a2a925f14eeb52a1b",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 13,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ba46668ecee63acc42a2574de4ac0bf02a005b5207a48e7bdf0491d5c81ba2fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-33",
+      "input_sha256": "9ccded41260a899aa9c840c410e9fe3fca8f9411a7c5efe7f24298492786dbb4",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "具体宇宙层超32",
+        "line": 37,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3ed9cd2dbd964c12c0b70be4641119fbcd5e8b8c84b50c95bbf776e4f8292382",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-level-record-257",
+      "input_sha256": "924468de2855d5572a2f4dff88216583680c322e78303613448051f3e466c526",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "层记录超256",
+        "line": 261,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "466b61603ccfd7d86ac43dc93ee52a7ebdc9e4ac8a3d4d9312f5201beacb076b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-app-missing-arg",
+      "input_sha256": "32ba0f9291f10246ad29b3d881256a960486d87a877996ecb2e7e77caafa4ecb",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "8ddaeb281fbdf83927117b4627322cda1d94ac91159bfcb4b7036c0a99ed01e2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-app-extra-field",
+      "input_sha256": "358dc2459e27eabed709e3148327b9b8ed3bd9dc1e935d7d43ed97f07f651299",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "8ddaeb281fbdf83927117b4627322cda1d94ac91159bfcb4b7036c0a99ed01e2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-app-bool-fn",
+      "input_sha256": "743dc0b8e856087aee01f55d998e6ead8fd82af579678062094e369899ad93f8",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "app字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "8ddaeb281fbdf83927117b4627322cda1d94ac91159bfcb4b7036c0a99ed01e2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-app-self-fn",
+      "input_sha256": "7d842c2aa3d5c8c29ae97d1461c23353d7667f28931707115301eb6c96865641",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "15f3ef954d5d79cb5255652f7d39913bcc839b2ee65543fae8dba06217a58d08",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-missing-nondep",
+      "input_sha256": "4488d2a5de91b0046e986bf6d3a36af4f06b9be692847b695d8f71c7663b8475",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "99f118e87a8ea44d1f5c49e75b0bf9327ae155da6bd60f6e1e0d5b0a7ad72885",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-nondep-number",
+      "input_sha256": "e1cf237ef61ede55a17b0230486298bfd3a52063faf23bff9bdc9f5cbd576237",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "99f118e87a8ea44d1f5c49e75b0bf9327ae155da6bd60f6e1e0d5b0a7ad72885",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-unknown-name",
+      "input_sha256": "b31a960c629dffb0619abec9b2596e803c4741e2456afe273546c499b86b23a9",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "15f3ef954d5d79cb5255652f7d39913bcc839b2ee65543fae8dba06217a58d08",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-self-body",
+      "input_sha256": "78db0e8b5cca5a700edee0d33091f58e6eb913717533dfe1cc022eab2fadba50",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "15f3ef954d5d79cb5255652f7d39913bcc839b2ee65543fae8dba06217a58d08",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-let-extra-field",
+      "input_sha256": "38440ffdc6580b9e4329774854858da937eed19f0c9d2fd4574c5dcd0266b3ba",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "letE字段不合",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "99f118e87a8ea44d1f5c49e75b0bf9327ae155da6bd60f6e1e0d5b0a7ad72885",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-mixed-il-ie",
+      "input_sha256": "3b4456bdf84dc22416b9164961b62b60aa11adf8f78d3dea5fe8476661eb7c57",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "5cddb2606e8c6f7f49a4e3c54417d2649823be4fbd827ab625e9d9d802bc478d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-mixed-il-app",
+      "input_sha256": "15ab284fe9f82ffa1620197ef3a827af4359c47b7d5bae42c2a24761558d6e35",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "层记录混入别家的载荷",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "47791383b829fbbf7cb350f078293e067ac2890beb2502f023fdb5c77d373fbf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-mixed-ie-succ",
+      "input_sha256": "b62dcc93638244cdbc61e3e975a230048d80fd159b6feb6544095182922a10bf",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "表达式记录混入别家的载荷",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "1a031fa8b9e387302a9ef8dc167449c849ba741a65666439317e7232dde3cb45",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-mixed-ie-in",
+      "input_sha256": "87d86d6925b6541d76dbb84cb344eebc418d50e7ef186bfca12e74a21033a91f",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "5cddb2606e8c6f7f49a4e3c54417d2649823be4fbd827ab625e9d9d802bc478d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "v2-missing-il-succ",
+      "input_sha256": "0cf242d811ab6f0ec78994593cfe968d89e3c7e825444eab2143c14f50c2a382",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "5cddb2606e8c6f7f49a4e3c54417d2649823be4fbd827ab625e9d9d802bc478d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-01-definition-proof-reference",
+      "input_sha256": "f5dad800777e610ce780598f6dd9e673ee11698b1d3c8fdade32c34dceac6a99",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "52110e90458b8f9aa7506dc95b81328983ec4758d3f59c61fb552d891e56b57c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-02-definition-type-alias",
+      "input_sha256": "338a6dc0e13a27f0e24aba21dd28943b491b95cb337f5d5b339342c8afdf200e",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "287b9f24196c87c13d5e7048edc68bb3e93163991bd1de59b35b442487e618fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-03-proposition-alias",
+      "input_sha256": "129892f7bf5100cd367b7ed5c14054b4820b5f3d7edd8aff322959cf440ae542",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "52110e90458b8f9aa7506dc95b81328983ec4758d3f59c61fb552d891e56b57c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-04-theorem-reference",
+      "input_sha256": "4e6ecf68ee7f3f4b99a28c28abd3ecccfe0d40b5c7b123c0e24e9a71f18aa6cb",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "52110e90458b8f9aa7506dc95b81328983ec4758d3f59c61fb552d891e56b57c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-05-theorem-application",
+      "input_sha256": "05e60278a734e2d4e2fbe6480686a8480bc1785ff227c72e6c398cee3cbd7c79",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "5e567bd92d5bff80e99e8af69841a6523938f7f7040ff029ec938c65b27b9ea0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-06-definition-function-application",
+      "input_sha256": "ce7bacf94136cc17c5f131ef0be45964ed61565fe63b2fd183a6f7230959d755",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "5e567bd92d5bff80e99e8af69841a6523938f7f7040ff029ec938c65b27b9ea0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-07-type-alias-chain",
+      "input_sha256": "92d451c4600135fce5b85bc1371fbdcba18431336ce78dd1bcef4f7ba1acd366",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 38,
+        "checked": 9,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "a9fa7f4a304f5f08ad713d6789b35e4431fc4e2ba56124500db9aa3819461294",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-08-theorem-chain",
+      "input_sha256": "11c047277f999f2899966b4ad580d03e401c449dba1f3e3605cb2684516a4ded",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 33,
+        "checked": 8,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "510ccbb5277324f448dc1d6156776f9f7cc28bfa594ee56b019f33abd725648a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-09-prefix-names",
+      "input_sha256": "2bf45ced7084326aacf800d1f52b1514f62e626105cee8c9ac9a09789f3d9dcb",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 3,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "f33d76dadc8ee199a82b5fcc27824ee7cb016fd63574e8ddb5c54569939a89cd",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-10-dot-name-not-path",
+      "input_sha256": "c101c9f877370e77a7b1ec8bdd99fdfeb09c62e427acc25fcb2ee33062921778",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 3,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "da5be825dff6ba5904a0030e967b2e9d72ded22e1af30ebc8e9515d9a5216922",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-11-unicode-constant-name",
+      "input_sha256": "6af51c4978f9a234959501c6cc2c10e5bcdefd1ef9d93ec266f589c315582e18",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "287b9f24196c87c13d5e7048edc68bb3e93163991bd1de59b35b442487e618fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-12-empty-name-component",
+      "input_sha256": "c64eddbf74a7f17fb71050eb159d90f8d7dd33e0180d0f2d2de265b5ad3b61ac",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "52110e90458b8f9aa7506dc95b81328983ec4758d3f59c61fb552d891e56b57c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-13-unused-unknown-constant",
+      "input_sha256": "eeb01d4351973d30c57079ba2bbf8957872aa0883916bb088e0ce254308cbe93",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "eb66d3175a40e567671fcd72cf74550e9331586ba8ed129bd700afff50062986",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-14-const-node-before-definition",
+      "input_sha256": "6017dcf5055eae4d424cf6a2498cf8bac3fb4019b95e12ffde22f035dee4d8f5",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "52110e90458b8f9aa7506dc95b81328983ec4758d3f59c61fb552d891e56b57c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-15-used-unknown-constant",
+      "input_sha256": "89094dd9d78e587a12c317230306cf7392473968d40e2dc450f612db16d42215",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "6166e3a432fc0dc1aaac06ec1d8dccd985fd0423c2ab2ec5b5037ca7966cde30",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-16-self-value",
+      "input_sha256": "37dbea59e9e40defb84a5ee121a1d18470dd87329172ffbb995a071ebd971818",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 11,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "d228050f28c8df71f5b6e5679c873ca91859cdb24157a5453d179349da697ca5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-17-self-type",
+      "input_sha256": "7fb0187b4ceeadfa6a566f5d24e44b5855fe3e3b32af95d365e74587e3caa81d",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ecd550d65b2be702dffe86b286b1318650c5a9873318dbc8be5cdb2d693acb75",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-18-forward-value",
+      "input_sha256": "11d80b3bfe3f9d18738601436cfd51c4d224f22d7ee9fa482807587123454122",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "6166e3a432fc0dc1aaac06ec1d8dccd985fd0423c2ab2ec5b5037ca7966cde30",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-19-forward-type",
+      "input_sha256": "d1196b63f90eefcfdbfa70c92cc6638de6f36d9db714933fc0806f8d99c42824",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 11,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "d228050f28c8df71f5b6e5679c873ca91859cdb24157a5453d179349da697ca5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-20-two-declaration-cycle",
+      "input_sha256": "cdc8a178948d05d52e6e3062069a7ab8287e178fe0f81c35846984780bec36f5",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "6166e3a432fc0dc1aaac06ec1d8dccd985fd0423c2ab2ec5b5037ca7966cde30",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-21-duplicate-definition",
+      "input_sha256": "c81711147858cab27baae515d29ee27ae9e7978ac34d2b3c5e64a0281ef59064",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ded8ac10e9587110bc5bf4c1643ec3129b6ae91b6290109fcb17b67de09eb019",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-22-duplicate-cross-kind",
+      "input_sha256": "2a710e26f2f3f5fc26cfc13130bd2d5eb17eb2addf8c109c82719235f807fc3f",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ded8ac10e9587110bc5bf4c1643ec3129b6ae91b6290109fcb17b67de09eb019",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-23-equivalent-name-different-id",
+      "input_sha256": "8d9f1c185137d88f42d1cd32fea3f9f48213b6e0ac7c47bf22f3a4f1242d54b1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "78a8ee1263eee374e377afb93c969dc1e0229902198f585bd2b65f9414009677",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-24-definition-wrong-value",
+      "input_sha256": "ebe3bd768ac49f8a7dddc77da47416c25165311dbfcf74fdb418d12942072059",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "40f94992c03feec814b0c80658608236c8e5683934f7c9263ea52df764c8b058",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-25-opaque-witness-reference",
+      "input_sha256": "711d59cb2c6ed94a67acc52311cd0da46864fb4cc95a229a35803cebdfd148a5",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "52110e90458b8f9aa7506dc95b81328983ec4758d3f59c61fb552d891e56b57c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-26-opaque-type-no-unfold",
+      "input_sha256": "7aea385bf4041239b3d18beb2167b0a2001866c51bd5be55ff88d4af00019a39",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "绑定域不是类型",
+        "line": 17,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b2760517284e6c85a21ff08b62a2920b2bc4f5ddcf5292600884e84adebac9ed",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-27-opaque-nonprop",
+      "input_sha256": "e29a021186993a1bf45a7e9c2ea1a8712a8406f86169cf60aea0c44c27613fa8",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 6,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b2b297f68c459a61e548efd9506e7fdfd058bbaf056eaf5e122d2c49eff3c30f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-28-opaque-wrong-value",
+      "input_sha256": "b499afc1e9f94cef86ace1222e6aa718069dfd03769f4ff2b2792611b92b2e9e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "40f94992c03feec814b0c80658608236c8e5683934f7c9263ea52df764c8b058",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-29-definition-opaque-hint",
+      "input_sha256": "44b8520fe8c4cb6cf381b1e4f3c460f81ef49f99a5bec547503c190447dbd59d",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "287b9f24196c87c13d5e7048edc68bb3e93163991bd1de59b35b442487e618fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-30-definition-abbrev-hint",
+      "input_sha256": "ec6558729c969a979e5e252c8f2f4ca61101160421a66eadfd8e2fe8670b20f4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "287b9f24196c87c13d5e7048edc68bb3e93163991bd1de59b35b442487e618fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-31-definition-regular-hint",
+      "input_sha256": "14d440621c032569f280819dddd86c68599cd0e071820eac722e8affc8765ed5",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "287b9f24196c87c13d5e7048edc68bb3e93163991bd1de59b35b442487e618fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-32-theorem-nonprop",
+      "input_sha256": "592a3b6a02abaf6c8fb3929e3d8488a414f22ec14a66ee1294bb0697fce5ce3a",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "定理声明必须是命题（Sort0）",
+        "line": 6,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3d1218ecb1040e6ee32c8dde9708287c504d478b0087b073944e29d2268c81b2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-33-loose-variable-type",
+      "input_sha256": "31274ef4726bb804440d0342ce80a1cbfc15eef64d24d1aa6e9d6bb0cb9d6079",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 9,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "1e8c16c401340357a7da919fa04fac7c33ad66cb6216a8666bbddfface3cfd4b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-34-loose-variable-value",
+      "input_sha256": "d4454f130bd002e15236bbea55c899a9583f642ac0802b4ba26985b2b10aba90",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "21fd2cbc80153837029f53d7aeb3b7e7520dba96b0bedddb4578d6b8da7a63f4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-35-unused-let-unknown-constant",
+      "input_sha256": "e0115ddbe223771eb7f7d2ce1615e6a46901feba5d585da1655d32d1c7078a7f",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 16,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "98adcf0478221c77d3f2b59c0a81ca925b2a48256530617b8d5cca8a43c71393",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-36-discarded-argument-unknown-constant",
+      "input_sha256": "4222f677321b467e0a0c898a8b1adf80273d2ea0cd0fdf56b794d07fbcb93ffb",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "6eff057d967f4a1eacdd41185c6b1a22a3c898b4a05ee692a3055761dcf8b359",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-37-bad-definition-not-trusted",
+      "input_sha256": "b088e96aeb1bcef76654207779ae78cb9dde7f049212b2b734eae9bc4760cd12",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 10,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "40f94992c03feec814b0c80658608236c8e5683934f7c9263ea52df764c8b058",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-38-theorem-proof-irrelevance",
+      "input_sha256": "a984f13c3b5f893536d03c79ecce1ed72fc82f78e53beebe666afbdc6b1133a4",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 27,
+        "checked": 3,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "db5863e28a6d987537c5de1019708a8925a5fcdce3954bd28de85304e4c0f4ef",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-39-prefix-declaration-independent",
+      "input_sha256": "db8f6988880c1cc0ca94ef9e16864370e08b480162fc60628711cb62363f9412",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 3,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "aa3022c89d8174fd4bebe7340253a18d18b7f3ec872be47f05a8bfa5955192d7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-40-used-constant-extra-universe",
+      "input_sha256": "98b4c22ffc2bd080937e591d35cf941c54190f4df9e15aec42136d2d0b52cf0e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "882b9054543fb36cde320301196f4b315d5de0936c7bd40f6f30f040b33d7209",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-41-unused-constant-extra-universe",
+      "input_sha256": "69a98895078b1ac9dcfefef9845e68f6689c005d8d7085e6c7e1a85839d76ae0",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "52110e90458b8f9aa7506dc95b81328983ec4758d3f59c61fb552d891e56b57c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-42-unsafe-definition",
+      "input_sha256": "7b96f62c7205075954975b65655c811cec1da1c6c077c486a4014323fa05e2ea",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe定义尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "91fdffd134f6603e6352a62ffa85b34b27e32dcf13b6b8764fe6f6e40e60d4aa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-43-partial-definition",
+      "input_sha256": "b46214072a667df969ba8ccf9203ed2d78905a480f117b86cd5cae2acc0cc9e6",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "partial定义尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3a748c6dbad2f538e294dd16dcd2925fd91d434feac7cdc33b3d4955e3e11f09",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "const-44-unsafe-opaque",
+      "input_sha256": "cb4f044734712406ebfe53232abf1ab3cd12dc004eaaaabd96fcfa7ab85de59b",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe不透明声明尚未支持",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "15c8e3efb8daa4e324b4556e4c12bd9b0a53d3ef1e3de0c0eccba2e2dd69827d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-01-const-no-us",
+      "input_sha256": "637f9a91ff6b9a5332ee00e4f82e638eadfbbdb3b59f8a1286f6e551ea6561b0",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "常量节点字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "08901e7c2fb60a7b3bef45f195034180ee4a52058f86e2388da985c499f521d9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-02-const-name-bool",
+      "input_sha256": "67b2a4570a9ceee1170bcba22d4aa4438cec9a7166ac531fa03c6f33626d58b0",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "常量节点字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "08901e7c2fb60a7b3bef45f195034180ee4a52058f86e2388da985c499f521d9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-03-const-us-not-array",
+      "input_sha256": "bae54c1691ef007b1ae6b816419a9a1ecc663f90b1e338742044b2fca01d87e0",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "常量节点字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "08901e7c2fb60a7b3bef45f195034180ee4a52058f86e2388da985c499f521d9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-04-const-us-bool-item",
+      "input_sha256": "21ca6a0eba583e6b4820fc717346a377fd2fa11bf7fa5559897af22eeaa25c8f",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "需要十进自然数字面",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "5d55f1de9f4fd919c1f5e8c2807533adaea8926fbde323716733b78bcff04bb4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-05-const-us-missing-level",
+      "input_sha256": "95609d9cf329d690eaa8d805e825438ae5e104718285f2c8d8d5cce0484e0a0f",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "14733b80e9853f10833c5e12e58c56947c2694e067e6e96526569330473e6b70",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-06-used-nonzero-arity",
+      "input_sha256": "361b10d4e9c599d6d23f9a5fcbd133e83c79e9cdbacbd94fd96e3509ed390d3f",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 17,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7f559729418f55ca405544fea8b72afac1d6fb105109eff4e791a4e455806de0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-07-unused-nonzero-arity",
+      "input_sha256": "bd9bf0f7da38144195a50e01dafcb1d1ce4a7967dc93c635dd39ee26b1f722cd",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "9e392c39c3a7dfd25ffac14b248043b91e677e118a2dec07f6cf8f807e98eaec",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-08-definition-no-hints",
+      "input_sha256": "4a729889dabcacca995350e48ae4dc856950acf3898bb159b2c56c257cd3948d",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义缺少展开提示",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "58abcb15f3fd5b05631135c443d5061af515f56bbe4572e6fe49c520ac714f2a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-09-hint-u32-max",
+      "input_sha256": "244b20f70d563e9c1a1fbef8e3fd5929791a34643543ae8caa244074b9ca5d81",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 14,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "eb66d3175a40e567671fcd72cf74550e9331586ba8ed129bd700afff50062986",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-10-hint-u32-overflow",
+      "input_sha256": "4c0d95dacd8e406dc5505254773cb9f757dc1e619908799b508a808ad02bc6f5",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7b3a419209304a08c3437c10568fc4ff14d0c0b765abc6fdadf5503bfbbb87db",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-11-hint-negative",
+      "input_sha256": "cb923d77f78237768129b0b5dfcf6f7992c09a71bcdcd72d0a13681b5eb791ba",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7b3a419209304a08c3437c10568fc4ff14d0c0b765abc6fdadf5503bfbbb87db",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-12-hint-fraction",
+      "input_sha256": "ba4b2cec604bb746d024fe3fe56169943be1a8d404fdd99fcf110189432e2f02",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7b3a419209304a08c3437c10568fc4ff14d0c0b765abc6fdadf5503bfbbb87db",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-13-hint-extra-key",
+      "input_sha256": "932f6babb61aa7b20dcfaccd5c41b98841b9b72ba0bb423eaf86b947cbc84e99",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7b3a419209304a08c3437c10568fc4ff14d0c0b765abc6fdadf5503bfbbb87db",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-14-hint-unknown-string",
+      "input_sha256": "574172056e7705d50baf37dd10736b7a962cc8d1e15f38f928b92b22706b3f7c",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义展开提示字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7b3a419209304a08c3437c10568fc4ff14d0c0b765abc6fdadf5503bfbbb87db",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-15-safety-unknown",
+      "input_sha256": "58a168bf6dff8c00f66a36df7a7c1d496627465e062c8fb0ccc33fc7858e06d2",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "定义安全形不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "6d95cfdff1e3dda4c2167fcad08d3b2a906c8df6aa4ad232d28eb5a59c2d283e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-16-opaque-unsafe-integer",
+      "input_sha256": "9b9a16e1f95eab0bc8e53276f7fd49768393d3938e547a8342e02ea56b2dbfc7",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "bf3395d75fbc50a1c992db5f3bc8245e2d60dce8ec50ff0c751989fb3e4a043d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-17-opaque-unsafe-true",
+      "input_sha256": "0d22f13b7fa519bb55d725ece01372c531315a034948998f34a4cdccda81dc93",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe不透明声明尚未支持",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "a0485d41b747218b289f6781d8dad421a7d2019b3f78696326770861cc006d80",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-18-def-unsafe",
+      "input_sha256": "021c62d4bc6f2d6f53f6037dc507eb95d609533ee4d79e18648c51eb41d313b6",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "unsafe定义尚未支持",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "e307bb340f44b674f398445f6832c48abccaf2db6d2eaec81fdbeaba5a232f51",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-19-mixed-ie-def",
+      "input_sha256": "f44eccacc15723450f17e4dcb009c23ead136a82e9bf0552fd3f0e6c04f862a1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "abc23974bd0b5b75aaa8d8f8439343af1ed22a31f3c473b0fdfd44f533bb3240",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-20-missing-ie-const",
+      "input_sha256": "dd9065b5a995cd58ce0d16ab99a4189cc2bc96e6926f5ca7c70255064edea8c1",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "abc23974bd0b5b75aaa8d8f8439343af1ed22a31f3c473b0fdfd44f533bb3240",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-21-mixed-in-def",
+      "input_sha256": "6a7353796380d4c240ef26f719fae2c338ac14bdced4294a86a67d2db4535338",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "记录家混配或已知载荷缺少编号",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "abc23974bd0b5b75aaa8d8f8439343af1ed22a31f3c473b0fdfd44f533bb3240",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-22-opaque-extra-hints",
+      "input_sha256": "a082910b0d2c04ae919f9f8a5f6fc211a692e96835f58906a984490c0f3cae4d",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明内部字段不合",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "bf3395d75fbc50a1c992db5f3bc8245e2d60dce8ec50ff0c751989fb3e4a043d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-23-name-alias-duplicate",
+      "input_sha256": "d5cb987350d304107de193218ab5bf2413de6d860e553d7bef909de8be4c0364",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 16,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "a7de4020cb5f3b59d3cf9771ba0df9641131bbc63bb17406651f6df409d5dbf3",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-24-name-quote-path-distinct",
+      "input_sha256": "de2e35a7ef0f4ed3adea19ec78086357e93733aa3bb216c9ebda0b67763d1a15",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "39cd44466fc28ad76366d7393e1e6d587ca671e846c8717bedba02d190cc36f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-25-name-control-slash-distinct",
+      "input_sha256": "629e97b74501eddc02941d78831cf6764678208f6a5512d032b4042a5cd716ad",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "287b9f24196c87c13d5e7048edc68bb3e93163991bd1de59b35b442487e618fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-26-mixed-declaration-batch",
+      "input_sha256": "8bd4229c0703f2f3ccecccc1280b075089c9a57280ce49f7c628250826277ec3",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 3,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "da5be825dff6ba5904a0030e967b2e9d72ded22e1af30ebc8e9515d9a5216922",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-27-unknown-discarded-app",
+      "input_sha256": "a71556a9b019cdc09b1e6334da7921db14a09452007a2f6ce968d50b1d5c4a82",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 18,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "1e804c82194d9f3e12faca7d074d4fbb123cdf047cc23d89929727ce6dc1419e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-28-unknown-unused-let",
+      "input_sha256": "471140ae258b383ee0d2623ddd5eba58890785dd1cc4cafa1416d4639bc11d2c",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "6eff057d967f4a1eacdd41185c6b1a22a3c898b4a05ee692a3055761dcf8b359",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-29-invalid-unused-declaration",
+      "input_sha256": "9bbd784a0441c1bb0eeaa7a6797471e1a71351d3b9872af87d5f2217e9614e8b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b025b9ba8df46d8f63ab656c2ce219f36594bbe8dafe5b9159bc2ced7acba804",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-30-def-opaque-hint-type-alias",
+      "input_sha256": "20da06653ad4413ebf42a380ec6682d6fb1e1c82d69b0ef46bc19717ec422085",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 18,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "39cd44466fc28ad76366d7393e1e6d587ca671e846c8717bedba02d190cc36f0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "input3-31-long-name-control-distinct",
+      "input_sha256": "35ad73774c57a7a0d34451f32d3a02115cdd16f476c9ed3b1ed1549a265a51cf",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 17,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "287b9f24196c87c13d5e7048edc68bb3e93163991bd1de59b35b442487e618fa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-and-string",
+      "input_sha256": "cc2a0a76c52296d56dd604ce7209fcaea8b7f2f35121eff09433db3643402dbb",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 24,
+        "checked": 6,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "6b3ee5f6e81ced2b4beaf93b2e7618eb4fb926f77e86781f91f5f3e1af7b3530",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "binder-hints",
+      "input_sha256": "33d307950ac6efa371e6786355b1deb6cad23d881a758dce880d279cc05b051c",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 12,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "02a7a94d0a18034aef95c0121b7973159fd7570d22790f177c62948075934148",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "binder-hints-bad-proof",
+      "input_sha256": "71ac5d7217d0bce5dc56957e9b1ee699e7594cd42f51d57754f91fb40dd60912",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 12,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c210110cd6b171908a7c2be2472f409def18146b4d24825307f1ead46cec3e81",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "binder-unknown",
+      "input_sha256": "5ff9473526f743a6d2d3a04a9fd571502780e894e40e012fa8b07c6cf19bd8a9",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "未知绑定提示",
+        "line": 8,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "aaea30e2deb94bb46f70357fdccfdf5120f2bebc3a872d8e2516e8a89d723678",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-unknown-prefix",
+      "input_sha256": "4e6b0a191c4e60cf5d7ccc3f910c60c4a9e2e9cd8f45b37e0ca9fa74b64eb966",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称前缀未定义",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "efcffab60aac3c6b89893cfe341a280bd84538cb83dbbc7d51ea7ad6fb8886e4",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-u32-overflow",
+      "input_sha256": "859f488d21714c5ebf2b01b53f8d2c4b871df0ac2dfef5f9fcc487d3c39143d6",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "数字名尾须是u32十进自然数",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "0ddfcfb044c723e78ca3aa7a57ea2928f507e0252b0b0d3b7c0d1457b4c9348b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-negative",
+      "input_sha256": "168d7e1c31e23251ec65593188e483c086d18f9e557f33bfc19054a8027984f7",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "数字名尾须是u32十进自然数",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "0ddfcfb044c723e78ca3aa7a57ea2928f507e0252b0b0d3b7c0d1457b4c9348b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-mixed-record",
+      "input_sha256": "f5e0b0f236db851d645583dbd0b20727601786bdf46002d80cd78257c5fe933e",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "名称记录字段不合",
+        "line": 2,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "49b443228aa58c0182036891fde2a75eb7c20f14f197ba32d33909d3873cf756",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "numeric-duplicate",
+      "input_sha256": "9df4d89c7e9830261ea7af84bb273c093912fd138ea28451ba55f55a30a3a662",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "声明全名重复",
+        "line": 13,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ded8ac10e9587110bc5bf4c1643ec3129b6ae91b6290109fcb17b67de09eb019",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "vacuous-inst-twice",
+      "input_sha256": "230ee1cecf05c3b69ecfda47264a045ecb6f6204def5cfa8d7563bc41cc0a3e6",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 3,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c81317e49ff9d23609cd6b92fc46a3f8843c41e400b1bab8889663464f72cf86",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "vacuous-inst-missing",
+      "input_sha256": "a7e45020a617945b03518cf715321e2276948f13d3c1811469bed966cb8803ad",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "2cc63a9d982b1119825d6413bcc084fdd60540442fdbd6af74e0237ccee28545",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "vacuous-inst-extra",
+      "input_sha256": "ae0b22487592d3a35136c0d84ab71ff0601db7a97afdff59154bb5a15243bd37",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "2cc63a9d982b1119825d6413bcc084fdd60540442fdbd6af74e0237ccee28545",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-duplicate",
+      "input_sha256": "5831245b1bd0ed0f13e5be14555741f1efeb8324ae289f37635584293e4b6b74",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "声明含重复层形参",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "db4ae4f2909cc9419523865a970e284fc2d202ac37eec5a2f2bf1c36393e337e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-unknown-name",
+      "input_sha256": "4c198b65d390285e7c57b861608f3907d583638bd04da95a24b2bd3a9a9341c5",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 9,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "41c665f1d0af8cf3601cfed0a09998854ee9d72a1292e3c4556f026d2e2d8753",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-bad-proof",
+      "input_sha256": "1bfd14e6789de7bcf6449f6f292bf39948323a122e6c7f98a6dab0acea5b9d01",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 19,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c820f759f559ce3e4ef6c7cf36ff0ca6c0cd91ebf1ce65b180026114604312cf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-symbolic-instance",
+      "input_sha256": "13ceb9fd0e5565d0f20b24bef82f1bb92261b8490e61ce01734682d0af380f62",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 21,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7b3c2b32dadb4f03b1181e250318050fd8a788e3003952d71a3e3f4111fcacfe",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-symbolic-sort",
+      "input_sha256": "05b8a4c275c204f7081856dd945c068650ecc9db557afb3b8423371e0bca453b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 14,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "949cbf501cf7af6880fa6ad8ef52446d45cef2dfb8c45ed72dfa0d1ec636f351",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "param-symbolic-succ",
+      "input_sha256": "38cc596396257f7cd4ec38a6984bcf19d653a578d394dde01a1c660662c65094",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 15,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "9e392c39c3a7dfd25ffac14b248043b91e677e118a2dec07f6cf8f807e98eaec",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "readable-first-Eq",
+      "input_sha256": "3c0957ccebb5e038d6ed20d34512878cf0f33b547c84afff188909e54bb39c84",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族族头与无字段构造子已核；递归器尚待核验",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c0581607af9aebfbcdcb227066d0b63a71a9e6aea3d350e9afdd53ed945975fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "sort-self",
+      "input_sha256": "a5d38661a9149e1780eaa3d7b66d0decb4ea06ad5c537737dae900ec28c0a48d",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b025b9ba8df46d8f63ab656c2ce219f36594bbe8dafe5b9159bc2ced7acba804",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "free-sort",
+      "input_sha256": "c7c0d885d8a7125da3583a9c325f02dde6f178c8adcff4fce3610ca2d7192c20",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "f7e5364d6c006c57a8484de824891123c1725fbc6d6a630044f6b49994356326",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "different-affine",
+      "input_sha256": "9b36a5d03dc8035ed6169e38907c9360695d93f516cb2e90633acd2969253bd9",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b7225fe520e25c86541ca874c50f166a857cf91feba3859568229020c2ef1c33",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "inst-two-concrete",
+      "input_sha256": "f7ff50ccf72078206354c92a2f26a6d2ac4299ed8483576b301d5b825991266f",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 3,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c81317e49ff9d23609cd6b92fc46a3f8843c41e400b1bab8889663464f72cf86",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "inst-wrong-concrete",
+      "input_sha256": "a3b91af4c7b0d314094d02a44ecf0ad2eac8fcdeef216f1289c3bb8cb17b069b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "d4916abe3ca8a99ead56cc378fb56dde1f969b628342932597f344e2f235c397",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "inst-delta-nested",
+      "input_sha256": "827068314ed187fe48c1e9b626ef6a35cd69401b0e6fc2793bc0850baef2189b",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 23,
+        "checked": 3,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c81317e49ff9d23609cd6b92fc46a3f8843c41e400b1bab8889663464f72cf86",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "inst-delta-wrong",
+      "input_sha256": "3da29b7ae281b46963dedd54e66663384a8572c5ce88c5fe524b2d66eec9d3c5",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 23,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "0322cc8c6eb3da20fe627e9fba2b3b98eeb9ae309931a98ed54f86cd6476807d",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "free-const-level",
+      "input_sha256": "6e18438600bcbddf003345e350b69645212bcb84d5e1892f03b8a349ec1200aa",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 22,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ed5f352edfafe2c112fa12aadc74e6fd8e8a96af91a6f2f0d94fb2ed069ab115",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "simultaneous-swap",
+      "input_sha256": "146db9e0d2ec9510214eaa2cfeebdcd4dbb0479fec18018cac20bd040655e011",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 19,
+        "checked": 2,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "5e567bd92d5bff80e99e8af69841a6523938f7f7040ff029ec938c65b27b9ea0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "simultaneous-swap-wrong",
+      "input_sha256": "01b081109217daae42c640e41050a50df7a36ccd82299cf84d69f1e79d2e9c24",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 19,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "1b1cb75dcc18147dc68a97d7a64eb44741c7f01b21a15c03c658ddc02bcf7eb8",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "free-actual-only",
+      "input_sha256": "63d8a2a696d33dc87f8c7f811871c050d6b7e3f06e1db78d1730da04b6ba67e5",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ba8daca0f1c8ee4b725ec400f3fcd12f45ad371e5c56ba8f146d96f0883b3101",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "max-symbolic-open",
+      "input_sha256": "520380d9ae7108b1d5a7bac057c96a6c237250ac97dc3f2ca8a5c20d945aa417",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "04749cb8f6e97ec365f44a50309bf23c126f62e41c5feab614338d39c3a687c1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "pi-mixed-levels",
+      "input_sha256": "fcc1abf0a93c8184f4771d90b6947bf9a97a314670346ac0ef194a816f9bef69",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "Π需要尚未支持的符号imax",
+        "line": 17,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3441877c905060dca2ca7c251e97ace4aa140d5a6c039554b86d4e02d1c44740",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "pi-prop-symbolic-domain",
+      "input_sha256": "8cfb9b3fdd9b8a922236a1f1c71d05df34b14160da5e53a4124a380c7014b7d7",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 21,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "8f28f9c95bb9ac83c078d0164337b3fa16f531006dd38b987751386388ce88b2",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "symbolic-offset-limit",
+      "input_sha256": "33e0e160195e01df737626b133fcba5684fec4b9504f60ed17c008d373e4a40f",
+      "result": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "输入层后继数超32",
+        "line": 46,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "d3fd6eaf089b970f1636c426605d0c310887325cd4a3e58bad0bbe86c804e817",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unused-let-bound",
+      "input_sha256": "425bfd3c9ef19dcfc1a67f44cafd41d6d9de96c4285ca91344cc4160082fd167",
+      "result": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 20,
+        "checked": 1,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "7aa395973fde50199773925d206f690117188d7fa89c2dfe160571806f1b283e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "unused-let-unbound",
+      "input_sha256": "806e11b92ae0b937341a8095d067de0fb33674478a4c7a85c48f3d01bf5c689f",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 20,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "1118e6b4f293a74fc0fee383b9b666b8bda8293f685ad347e79f6c2639a72c08",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "imax-symbolic-open",
+      "input_sha256": "ffef9586bbb18d0cb05970884826d0ec11263ede086c38c23034792fbbc93c78",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "显式符号max/imax尚未支持",
+        "line": 15,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "04749cb8f6e97ec365f44a50309bf23c126f62e41c5feab614338d39c3a687c1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-binder-count",
+      "input_sha256": "919c250aa2876a446ff9016559ab943c166f5bd5ca849e79e4d1f9a0ade60a0b",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "族型绑定数与参数及索引数不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "db31154b5a54110b34952d98066426ba2dff9c2e9c3208dadfe6780cb3e225ff",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-non-sort",
+      "input_sha256": "7f0d17da34ccc64ebff8f82ece77a14475f363bfd2f0c1b858a9e86be8e86ae5",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量尚未在前序环境声明",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "d72a81139274ee256cb028f1e0eb720e88d862b3adf7334b96dc4d006760f866",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-free-param",
+      "input_sha256": "a1a6132e5161f508133d7b82706a18656f976eddecea6169c7d32929b6f0c504",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "本声明未绑定这个宇宙层参数",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "4946e0551ac3dd6854e590206dc3681c09dc76d066c8bc87a3db2e7329b2f2ae",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-unknown-type",
+      "input_sha256": "827db7f3d33e73334a1f0675716fd5e1db138d5f7cd490a0c8d5ecb8de7bf196",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "77f1d4eee04959b81d5c18effd02018d00d9e7511ee44ac10aac58d570c56348",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "family-wrong-domain",
+      "input_sha256": "6bd2fdb62ed307b46ecf4feb844d482db8262d31f707b9e454b47e80ed86d4d0",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "变量未绑定",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "6300e7ce4840c468499de2df6b08dc8e057200d47e183d9aa319e3c0f778f346",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-owner",
+      "input_sha256": "f80fd11aa960504c2682d4a9d13a8f3768f6dcda0eed60c5c1405bdb27ceeaf8",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子所属族不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "34c927fbd43aa4d212d81405ee74ae5f6e908620e59e206d2615386f25e4075a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-ordinal",
+      "input_sha256": "efedbd876019628236488b948de5b1bd4b3ee9f42860a04286470c76f1854476",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子序号不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "98c100528ac07336dcf2dccc899b633c1c7a754a213c612ebae3b5911a3c133f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-field-count",
+      "input_sha256": "2c9416f2d0d13170675befb14c6461ae058bc04d97eaa8e472d78b202d4c51e6",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子字段数与绑定不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "4a0840d9191d43026dc009d883e6af4fcf08c9abc04115fe062462f6b5f2849b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-num-params",
+      "input_sha256": "20e9735734192d2ae83fe7cf5d691708f0b9f2cd0b82503b822203f2a5702e22",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子与族的参数数不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c3417808339a9489242b9ecf1cd0323a45c80718555a18e675aca5d5de7b81a9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-levels",
+      "input_sha256": "c60a50e8897983a34f3116f3682bd140fbdbe7de2cc8d01b074fad14b448f46a",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子与族的层形参不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "e7d7db65cc1fcddb45179dfe68d1d7340403aa094f68f90c1ca5d6f70b842bc0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-type-ref",
+      "input_sha256": "65da7327e20399191ef2e0e86a3bb61591cefc6a9f0831d627b511999818dd6a",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "引用号未定义；不得前指或自环",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "77f1d4eee04959b81d5c18effd02018d00d9e7511ee44ac10aac58d570c56348",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-name-list",
+      "input_sha256": "2ac6dbaf46d8901a51f3335c77eeb44be2533c0892e4b6c3163389a77ed8f811",
+      "result": {
+        "status": "input-error",
+        "code": 4,
+        "reason": "构造子记录不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "b83f847e04217c890bd701969e8a37ab215f87d4ae4325899cd42a33e9272b00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-wrong-head",
+      "input_sha256": "788ee5a454da163c4859319107ecf77b3d8cf2b9f654bfb9a8173b00ee55c361",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子结论须以本族及其声明层实参为首",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "a04d1caffcae4ccbf693a6145f6f0647757559c47e72abb27cca7ebbfaaa2306",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-wrong-level",
+      "input_sha256": "da6b8f2e9e280c963106e9bbe622e13a3eff9d568746c3b6af02df6464f7ab7e",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子结论须以本族及其声明层实参为首",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "a04d1caffcae4ccbf693a6145f6f0647757559c47e72abb27cca7ebbfaaa2306",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-param-order",
+      "input_sha256": "e2e3e9f15fdfe425705f67d2e46a6ad2211383c5aeff047a5a2e08872aa016c2",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子结论未按原序传回族参数",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "dbd719cb43473dd958f5660da90f0aa28f105ac28dcdcac50193e70fee496070",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-index-type",
+      "input_sha256": "d2833b78bdedf797c4893d0c2726a8034d912680f96cccbfbd0fc964b7296627",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "a2290c9a9910eebaf8bbb4735ba08a3f6c1f3452fb94361eab564aa7d60ea6e6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-param-domain",
+      "input_sha256": "695a21fe54b56359e70f2224a185ecf134f74cd86168b74fd984a7e2ec511f47",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子参数域与族参数域不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "df29c43957a361faec2d77819462aef71b9b2b43a5e48ecb08acbe2df1c38253",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-short-result",
+      "input_sha256": "08ca988ef6679f759c857b196555a165a53db3f4c433d406066f00f9ff26bcc1",
+      "result": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子结论的参数或索引数不合",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "ae17042c68309b7292c3b70ad6b398d35a0236d72c2a2f9037e4acc36145f100",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "renamed-family",
+      "input_sha256": "83a4d22ae00785e5817d7efb618e14f3cc54ac0109d08bec45c9f2abf0cf9d13",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族族头与无字段构造子已核；递归器尚待核验",
+        "line": 60,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "c0581607af9aebfbcdcb227066d0b63a71a9e6aea3d350e9afdd53ed945975fb",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ctor-beta-index",
+      "input_sha256": "de128e699daf488ca115379a65d50b87c31f79a6b9c43cc41c171881c44ec0ee",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族族头与无字段构造子已核；递归器尚待核验",
+        "line": 65,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "e4ef0fb939161778cbfe53bc9c63def3a3395834319c7724cb5bade63102dacc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "bool-first",
+      "input_sha256": "d26568869d87510e7b12ec478a547c834bed3f687e22ec5da5f6fadd7085ecbe",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "单族族头与无字段构造子已核；递归器尚待核验",
+        "line": 35,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "10599551a932a14966bee91d5b5eb0e42eaedff10455eb4cde7bf1222a4dd37e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "nat-first",
+      "input_sha256": "f30c6b6b2c62d9c2b3298a029ab313e08c7aa5d072b2f6aad88c7aed6bb30c8c",
+      "result": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "构造子字段的层界与严格正性尚待核验",
+        "line": 51,
+        "checked": 0,
+        "fragment": "fieldless-ctor-stream-v8"
+      },
+      "stdout_sha256": "3972f6a04fbb0d01882453e738ab76abbd364c461f1b284c4d3f323aae0ffe44",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}
