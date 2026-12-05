@@ -1,0 +1,33 @@
+{
+  "fixture": "试卷/十九段/导出/closure-3255.jsonl",
+  "input_sha256": "9b1b99ae32bbda5b302e4b105bc3707794bd0affab1258307fcfd7627ffd72ec",
+  "official": {
+    "budget": 65536,
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项计数的核验步数用尽",
+      "line": 553,
+      "checked": 29,
+      "fragment": "conditional-universe-v19"
+    },
+    "binary_sha256": "8a6238e5e62816e402b69c96cb59e6392f21e83572bdff79919ada52f0e73074"
+  },
+  "experiment": {
+    "budget": 131072,
+    "scope": "核声明在域首次调用推型有境的共享步数，独立临时副本",
+    "source_change": "核验/小核.dao",
+    "source_sha256_before": "73af1415b3704620b53b61e479875c917092479c018c99163d4842a1383bb06c",
+    "source_sha256_after": "b541d96f77856ad4dd84a4ac7b590e6ca79d2fe94af7cda2cf459ca8bd0810c9",
+    "binary_sha256": "4096b4f9c8682b2e283358314170b0b03f0befb1309ceb6d4cfb56584f8155a4",
+    "exit": 0,
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 553,
+      "checked": 30,
+      "fragment": "conditional-universe-v19"
+    }
+  }
+}

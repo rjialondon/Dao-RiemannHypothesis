@@ -1,0 +1,46 @@
+{
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "file": "readable-solution.ndjson",
+  "entry": "工具/核文件.py",
+  "sources": {
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "源码/核验/小核.dao": "73af1415b3704620b53b61e479875c917092479c018c99163d4842a1383bb06c",
+    "源码/核验/无字段递归器.dao": "2e36971b0d108efd302ecf17e8c17cb9879578b29ca342cc69602e0c1ae08524",
+    "源码/核验导出.dao": "ec47c82734b4bbb78744474dc432e14f5591fbbbaf6060c33c0c7ff3b9cc5750",
+    "源码/表示/导出.dao": "4c487ad6b63bead390182e3d5528892b6d3eaaaa02cd31e0ce48b8dba94f8707",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b"
+  },
+  "runs": [
+    {
+      "backend": "四方",
+      "engine_sha256": "8a6238e5e62816e402b69c96cb59e6392f21e83572bdff79919ada52f0e73074",
+      "exit": 0,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 3255,
+        "checked": 188,
+        "fragment": "conditional-universe-v19"
+      },
+      "stdout_sha256": "b44ede751b2153832786038cbdc8568934c1198a4a701041380dcf915f0f8d08"
+    },
+    {
+      "backend": "香炉",
+      "engine_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+      "exit": 0,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "生成项计数的核验步数用尽",
+        "line": 3255,
+        "checked": 188,
+        "fragment": "conditional-universe-v19"
+      },
+      "stdout_sha256": "b44ede751b2153832786038cbdc8568934c1198a4a701041380dcf915f0f8d08"
+    }
+  ]
+}

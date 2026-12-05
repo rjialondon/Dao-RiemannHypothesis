@@ -1,0 +1,821 @@
+[
+  {
+    "case": "cond-self",
+    "input_sha256": "24e413075061a9c4fb3b62a4dbaf495d05d74471cda62f01208eace6894aefc7",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 11,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "9602718fb4fb456d38d423505ae20e16833c3c574ee68171fad4d5f741e2e728"
+  },
+  {
+    "case": "cond-rhs-zero",
+    "input_sha256": "907fbf41c2291edbed8bc3f7e8a2d2b1604c8685e6f04181b3da4183f1a0b25d",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 9,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "d0fa50a248dd75d6d968238d1af43750f6de447359ef3df3f6671af149943014"
+  },
+  {
+    "case": "cond-rhs-positive",
+    "input_sha256": "05dfd8ecc3689ff91d7879ddaa1817f6349fe56c6a4cb56239a9fd24e0a64098",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 13,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "b5b8fca92cc912893184742302c35e9bc3396e3177c2740137b93730d787453c"
+  },
+  {
+    "case": "cond-false-max",
+    "input_sha256": "8399e8ad14fb77324b978836f1e4acfef4e1f866ae061015d994e33bdd4ea7c5",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 12,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "49d650db63ab62d6e8112d6cb073466f2b7af5185b1d2f639436edae8e6d2088"
+  },
+  {
+    "case": "cond-false-swap",
+    "input_sha256": "d9c316730256a3a96e337a095a1bebed8df4c644c7deb638e8f7b87b68b01157",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 12,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "49d650db63ab62d6e8112d6cb073466f2b7af5185b1d2f639436edae8e6d2088"
+  },
+  {
+    "case": "cond-distribute-right",
+    "input_sha256": "5bae63d15674058b76cb80f4201f7125132922476e17e7e402ff58acfed3a549",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 17,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "2915154b72a05c8f31de6e61763adc12fa042cf321145cebd51570222752a492"
+  },
+  {
+    "case": "cond-nested-right",
+    "input_sha256": "3e27dc9ad7c162f1d47a39c15e186abd7c0df49c0c75703fe3108e872276b307",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 16,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "0a0bd49f985e7b244383292169c777478bb927ec88ca211bb7642352917ec6b4"
+  },
+  {
+    "case": "cond-distribute-left",
+    "input_sha256": "86c5d791cfb4175e39c336d085789340e6d32c1fa471654dc6d8f0650bff7514",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 17,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "2915154b72a05c8f31de6e61763adc12fa042cf321145cebd51570222752a492"
+  },
+  {
+    "case": "cond-missing-term",
+    "input_sha256": "28da322a816a23a1dffcf2bab34136e2ad88b08f9ada72aa00aee4ab30f50a0a",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 15,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "f5ec759e05733795fa9121091201f041250fbe829fb02e3f6ccd113f759a5cff"
+  },
+  {
+    "case": "cond-offset",
+    "input_sha256": "813b059009cbfd774e95404191c5a0ff2334b6a650ab09fce46e5c2dbf11fc1e",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 17,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "5e71bf4b91a01a0c1f339796fb59eb634e01ee9cdee4bdccad4f21cf6810f8f0"
+  },
+  {
+    "case": "cond-offset-distribute",
+    "input_sha256": "dc8614d0010c11154d0076ea0424714294af4b5c0182ede081ca81f995e319bb",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 20,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "59088cb4204ec8965dec66784ce382949c641cac4d687bc314f403f07809b704"
+  },
+  {
+    "case": "cond-gated-floor",
+    "input_sha256": "9a2e041bbd9b5172dd18999e88162cf2cf07be39d0eca5604f52e7d5ec3ad40a",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 20,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "3e41a47634de64f43ee46ee6293192fbf3cf0dc1807fbd25d2ffb75013eb5786"
+  },
+  {
+    "case": "cond-positive-unbounded",
+    "input_sha256": "4e99423e40fa497e80375c43326213437af1e43c04bea6a8a5395f82ae40b331",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 32,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "61647b9a0b4929d27ab50ac23492d3e6f75ac9a3a21575a4ad335bdddce0a904"
+  },
+  {
+    "case": "cond-level-max-absorb",
+    "input_sha256": "37324111430909855c6721d33a5a7ecb1baf858ed60752a7fa0e394817913f3f",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 13,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "b5b8fca92cc912893184742302c35e9bc3396e3177c2740137b93730d787453c"
+  },
+  {
+    "case": "cond-greater-than-one",
+    "input_sha256": "9bb994253856cce4fc3a85c0956d9a012384a0f8e25e0e57124cea2738ee305f",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 14,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "e668f3d0737f1afe1c20395274d23f2f244a2e22471a0f7b36465087754a96c0"
+  },
+  {
+    "case": "cond-depth-through-positive",
+    "input_sha256": "0928005cae8eb10c4d34fef889c0f342be76ea38be39dd3321fe8bee8d8097ef",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 16,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "0a0bd49f985e7b244383292169c777478bb927ec88ca211bb7642352917ec6b4"
+  },
+  {
+    "case": "cond-same-after-zero",
+    "input_sha256": "fb87fd243450e103de52de37e6c37c2e9f69c83876118f86874da438bedcb7d6",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 12,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "f52fd26d3e2f671d80f7e2ac17860950817e1fbff5b253769389871a032ef1e0"
+  },
+  {
+    "case": "cond-opaque-equal",
+    "input_sha256": "cf097932c213ae6798a683513d039ef6aff5977f4952c27998384669b237b0d6",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 28,
+      "checked": 2,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "4e385bf1697f6452a44ab9e68e97c30a8d9abf08b7c66f3a4d6ef7948843083b"
+  },
+  {
+    "case": "cond-opaque-unequal",
+    "input_sha256": "86f6c306cb5ce33a769e3734f9b3d7391d917ab47c0762debf5ce7022ec9b2f6",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 23,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "f3e4bb0793cd97aa404258e6baba006882a3a197db14005c3d6a0c1799cfeb3e"
+  },
+  {
+    "case": "cond-inst-zero",
+    "input_sha256": "cb810d5b55b5ffb62529f114149dbcb0b727b4beb3018a43cbaa5296ac5cde97",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 24,
+      "checked": 2,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "f1de3f5111fb7bebac5e993c57eb2c5da976dc0d99f60cb868b40e2b51f87e4e"
+  },
+  {
+    "case": "cond-inst-positive",
+    "input_sha256": "15cd84bda147defe0729771b8a3be2e1e28a599e933c5aa4e35ce055b72184ae",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 25,
+      "checked": 2,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "90cbbf66b46d80e5960ad9886c0988876fa1616ab4507bdc2c7c41f939c9800f"
+  },
+  {
+    "case": "cond-inst-positive-wrong",
+    "input_sha256": "221e04bda6d960e5e1e3d69015b7d60a297514a0231384744a891e43ad06683f",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 24,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "1c313f23eabc208e652efd37bb3af2173f99f22a20284874cb75a090febb48b8"
+  },
+  {
+    "case": "cond-inst-nested",
+    "input_sha256": "d8e9a9f79e19cf7531ea5ff5e4413704d6ea51f6b8e69be8f19667cefe352ee2",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 19,
+      "checked": 2,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "12846d772879027b9612b81898572ddd49f9d03e75334ac78c169af85fe064c8"
+  },
+  {
+    "case": "cond-inst-simultaneous",
+    "input_sha256": "37390396fa982d9a9191be1ee0d1f5f49c13ba97147966626ff5497286703990",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 17,
+      "checked": 2,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "6e3e70bfdd12dbfb058ce7e8f7dfdda7d05d3d84f375da299af80e8bd5847456"
+  },
+  {
+    "case": "cond-erased-free",
+    "input_sha256": "ef64330de4656280c131e79b754d46464085be77263a1e242c29ad2cab9b8d91",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "本声明未绑定这个宇宙层参数",
+      "line": 9,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "cee8a83b8e19412a91f677d0240eed69f880671d49b16b6b6397317687177fe2"
+  },
+  {
+    "case": "cond-arrow-positive",
+    "input_sha256": "b23a5adcd75a3b0f3a30c8d5d24e85fe0dab0b597c86516942a606201d23d000",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 21,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "1600a0315fdb8aa59bcccdfddc894f30c943242288533715b74c6c24c90a518b"
+  },
+  {
+    "case": "cond-arrow-prop",
+    "input_sha256": "f93bc27df6efe28172400d727a9d59b9a59c4cc2d7919da43c41035dbcb0b0e9",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 21,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "1600a0315fdb8aa59bcccdfddc894f30c943242288533715b74c6c24c90a518b"
+  },
+  {
+    "case": "cond-arrow-symbolic",
+    "input_sha256": "094594a680c8a6a0a1eb7389d69e01ec52dc3169fa529b745002a05bc9fcdaa2",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 21,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "1600a0315fdb8aa59bcccdfddc894f30c943242288533715b74c6c24c90a518b"
+  },
+  {
+    "case": "cond-arrow-wrong-positive",
+    "input_sha256": "3375e5a0f89de68193d7841e542261d785ea4cedcb6987bd68a1b2824e750cad",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 19,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "2ad62d8c2951b726e1a38f0dcf9231d85f3a5957cc58afe7b6cc3e956178c3c7"
+  },
+  {
+    "case": "cond-arrow-wrong-prop",
+    "input_sha256": "c01f728c2d835c498a1319caeed2cc9e48313cc753d4ecd4d742ff6c4c5b6026",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 19,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "2ad62d8c2951b726e1a38f0dcf9231d85f3a5957cc58afe7b6cc3e956178c3c7"
+  },
+  {
+    "case": "imax-conditional",
+    "input_sha256": "21845dec6c85b3602b238623107505a05a260670f65b8d601d9fa5f48fb31d0f",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 14,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "e668f3d0737f1afe1c20395274d23f2f244a2e22471a0f7b36465087754a96c0"
+  },
+  {
+    "case": "cond-splits-8",
+    "input_sha256": "b638f3ae818ed64d36a67ffcfe37e49a9970203d55d1168b3066991a15fd200f",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 38,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "73acdc6f661e5d57cc8b4c5c3c31446842c2b92ca18929499a336e48837109aa"
+  },
+  {
+    "case": "cond-splits-9",
+    "input_sha256": "217bc2f2e0ecdf2f0f7b25b6cca3b8868b425ee9746b64fb3a805d614bb976a1",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "条件层比较资源用尽",
+      "line": 41,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "57fe12bd9601f8251c99e76ae8f204e84aa269721dfaca7dae6f2839957248e7"
+  },
+  {
+    "case": "cond-weight-31",
+    "input_sha256": "ea24da095629a200bc8ceb343da3bb56699cdca4c27646e4b5be8e16447470fb",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 101,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "c5d6f4d1d16affc33ee75f7e6102ed9f4c8c6ea739ae76f081f7f3d10c7862f3"
+  },
+  {
+    "case": "cond-weight-32",
+    "input_sha256": "63d2db8c7e73276bf28475658b83e479c3edc4bb5198fa198e0c6191bca9d3bc",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "条件层表达式超63节点",
+      "line": 99,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "cf2db6e4e51a10ca70f85b882d877ba8e52d66bd494df35c31c87c689fd47b65"
+  },
+  {
+    "case": "cond-succ-32",
+    "input_sha256": "da5933f6d6512d83c063d24cb07d32d8e54cd4ebdd44ee9466dfb91f2abf743c",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 43,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "b9fe69e91da6f2eb30d387287aea9c01682f5defb179049777ff66575dbc926a"
+  },
+  {
+    "case": "cond-succ-33",
+    "input_sha256": "5a785e28205c770153b546b66e664d25202d0bd41323211db3811c48b5269f69",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "输入层后继数超32",
+      "line": 39,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "87748a0cbb69d271795fc46b07f2d103f56041842737ba5b003cb32d4aa70b63"
+  },
+  {
+    "case": "cond-neutral-var-equal",
+    "input_sha256": "711671dc328c88241058e1cc8d258e0948d62b1b0ba16617ad9da8656666fc60",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 81,
+      "checked": 5,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "47658631c6e8aff8f974f202a3893eff7a6a8858cbb99db5934cff7a6f266c22"
+  },
+  {
+    "case": "cond-neutral-var-wrong",
+    "input_sha256": "9f5216e1356fe245ef6ddf039651f94dac3b55dc69e13d2474b86eae9211ef65",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 81,
+      "checked": 4,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "f4d16e6c55ad02f5d6cf1441958dce0ed47fc022be824a04a61590bdceac3531"
+  },
+  {
+    "case": "cond-neutral-app-equal",
+    "input_sha256": "90dfadeb3cd388610a1f761b40c02cd9c551158b8f79b4a72742b0925f3e6678",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 84,
+      "checked": 5,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "7f9807b960457cf45fb42ef903b360fc8abce867bb88f93a057cc5397c7baad5"
+  },
+  {
+    "case": "cond-neutral-app-wrong",
+    "input_sha256": "004385e2b9e031e0aa978bdb4376d0320dcbf64a7197030b7d8c82e874762f08",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 84,
+      "checked": 4,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "852e7402e344cce2cbce8de025210c813a71067cef4fb2df42a8c89ef0bc1e66"
+  },
+  {
+    "case": "index-atomic-125",
+    "input_sha256": "6632cd2b5249b3db97baa5069244e8867a184a58d04058759a1ab61a87771fe0",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 291,
+      "checked": 129,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "500bb4ba4df35f268ad3844bb23bb4d7eea1065947d12836b1268e99e8c9b43f"
+  },
+  {
+    "case": "index-body-1009",
+    "input_sha256": "4144ba997364bb72adffc87ecbe73e004d584a9ad889c2a8e6a8f690a6958a3c",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 1009,
+      "checked": 75,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "09394905cfbc55b1f00c8ddf5677484c0fbfdd85f62bd55e3250159f55eb9573"
+  },
+  {
+    "case": "nat-stream-table-1025",
+    "input_sha256": "847bd93a3eb3cb3cc90298e26954035d2503ce3e8959429d1c7e247b740cf442",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 1040,
+      "checked": 4,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "1e952161af3d1d6be71746abbcf788d3aeee42e98df3ce91edd85025969e5a34"
+  },
+  {
+    "case": "cond-table-4096",
+    "input_sha256": "8ecf6be3f5dd39a733875dfaf698c127c79f8be5633045beac2048fc1f3126a5",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 4111,
+      "checked": 4,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "daaf263f6c8ccfc3fb88daa7e76df5648650ae08c75acb93a716f5a45bd6c17a"
+  },
+  {
+    "case": "cond-table-4097",
+    "input_sha256": "49b0f87758af0cf28c4347957b6a0ae94ba3ab8235258087115bc251b3f88ce1",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "逐行表达式节点超4096",
+      "line": 4112,
+      "checked": 4,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "aa31d2128a422ef5214003b79fa494dff682b6afe9d558cbceedd533ac61d6f4"
+  },
+  {
+    "case": "cond-env-252",
+    "input_sha256": "71c4580efa76acd7c4dc3680b8770711827c90ab784309b0a62796a1b9a98e18",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 545,
+      "checked": 256,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "1aded5e9da9f84bca1136745f543602dc0da2e45d216839ade323bc8cd6c7f16"
+  },
+  {
+    "case": "cond-env-253",
+    "input_sha256": "3ecc4313623a201f7e83b969a6771414024141be88ca23d828cf7d1ebb4daa62",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "逐行声明数超256",
+      "line": 547,
+      "checked": 253,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "ef6cbdf01d1b0a9f7cc2b83dcdcc1198566bf93b64f7637e1c5d45b1d779b6db"
+  },
+  {
+    "case": "cond-theorem-valid",
+    "input_sha256": "dae8bbe5bf21c94bcb526e7f493952dcc9f14b8f65cf06e7b71cad697a255d15",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 12,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "f52fd26d3e2f671d80f7e2ac17860950817e1fbff5b253769389871a032ef1e0"
+  },
+  {
+    "case": "cond-theorem-empty",
+    "input_sha256": "1cb06f921450139d54a974f4af8b1c7e47ec852a3e78d1b8d2e5453afa4321fb",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "声明all列为空",
+      "line": 12,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "945ca04c902dee3dc8a120fac14fed98034d94d0636e61a5b273d9bd1a45ff0f"
+  },
+  {
+    "case": "cond-theorem-wrong-name",
+    "input_sha256": "1313bd1336bca645a5fa2978f642c89e2c7004c2f5470a1206a289049cfe56ed",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "声明all单成员与本名不合",
+      "line": 12,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "f8421b360f100cea84c7d017f42afe24b7686a735ec1eaeee333f22cca3e5acc"
+  },
+  {
+    "case": "cond-theorem-multiple",
+    "input_sha256": "4086662aa3c4b49d37b314e736fd8f812ff9fbac551d9cc0fb12b7a1c6ce5ac1",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "多成员声明all列尚待核验",
+      "line": 12,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "2b7e8bc20d5861045af112fe16b7360033a7fc0a6143f6af77ff00a14e0c7952"
+  },
+  {
+    "case": "cond-theorem-wrong-kind",
+    "input_sha256": "a2497319dc18d4b020ce73bff28976a966ce4ebfa08e7161325b9dd499b5c2cc",
+    "report": {
+      "status": "input-error",
+      "code": 4,
+      "reason": "声明内部字段不合",
+      "line": 12,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "ba3b74387a80ae614188f8422d961abfb8570b496c1745beb64f793b64216e78"
+  },
+  {
+    "case": "cond-theorem-bad-proof",
+    "input_sha256": "2970ec3acdfff1869edc5c9226104e1cb3175cb05f85ac3c176ef5b6bb46d6a7",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 12,
+      "checked": 0,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "49d650db63ab62d6e8112d6cb073466f2b7af5185b1d2f639436edae8e6d2088"
+  },
+  {
+    "case": "cond-body-2040",
+    "input_sha256": "ca402dfc2078bfdbbfac3be222f79c1da10bf63a1375735614a7b18378c14713",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 2040,
+      "checked": 129,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "63527801f81ce55d102263476147b8c78b9aa49bd841f138a86c56c982a7d75d"
+  },
+  {
+    "case": "cond-body-2732",
+    "input_sha256": "b351e72e7c6f46b15d3acac156dea792e4e826284aef3f07eb992f7452fe98d5",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 2732,
+      "checked": 165,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "e695b54935877381350a8f2f7936d709c2720e6251280cca4b1b0b40966b9490"
+  },
+  {
+    "case": "cond-body-3255",
+    "input_sha256": "2e5c46605a3e627a922c6aacfa6223f7cb3f2c3612767dc923bca211531aca35",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项计数的核验步数用尽",
+      "line": 3255,
+      "checked": 188,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "b44ede751b2153832786038cbdc8568934c1198a4a701041380dcf915f0f8d08"
+  },
+  {
+    "case": "imax-symbolic-open",
+    "input_sha256": "ffef9586bbb18d0cb05970884826d0ec11263ede086c38c23034792fbbc93c78",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 16,
+      "checked": 1,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "0a0bd49f985e7b244383292169c777478bb927ec88ca211bb7642352917ec6b4"
+  },
+  {
+    "case": "eq-poly-aliases",
+    "input_sha256": "43126463829ccada789bf6d286b1db32b37fa6696bcac94954eee9b17f1322b7",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 67,
+      "checked": 6,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "855b57e576f043c0bd7fa91b97bd8c8597b6f093bcb525673ce504ae871974d9"
+  },
+  {
+    "case": "cond-closure-1009",
+    "input_sha256": "07276d13f3f466eec01dbbd5aef8eda3232ee30e5db9ee0655b045624ead20f5",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 189,
+      "checked": 12,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "236a85efcbf153a0abf91d2b62f0e1370772a2650e882d33683db2c9370bf593"
+  },
+  {
+    "case": "cond-closure-2732",
+    "input_sha256": "8cd9d9ac7c4a16dcc979ae34254740de4edfa9260ca893edab2640de35c4459a",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 213,
+      "checked": 15,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "c8b17597b41db5f9926e1b7f7acfa08ca9dbbf7e47292f3e0fa9dcabee376d92"
+  },
+  {
+    "case": "cond-closure-2732-wrong",
+    "input_sha256": "e65be55703bea67b29de607f2791a40f08edf2a71247a541b4f85124d2c64da3",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 213,
+      "checked": 14,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "89e255ddbf3255922c3d090c1171e35205e9657aa6528cca113b881eb2668f75"
+  },
+  {
+    "case": "cond-closure-3255",
+    "input_sha256": "9b1b99ae32bbda5b302e4b105bc3707794bd0affab1258307fcfd7627ffd72ec",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "生成项计数的核验步数用尽",
+      "line": 553,
+      "checked": 29,
+      "fragment": "conditional-universe-v19"
+    },
+    "stdout_sha256": "f3b3298341dd5d868758f15484e0712cabb58d6bfa6ec145c3a9a6c13fe17b79"
+  }
+]

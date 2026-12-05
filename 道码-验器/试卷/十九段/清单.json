@@ -1,0 +1,605 @@
+{
+  "extends": "试卷/十八段/清单.json",
+  "cases": [
+    {
+      "name": "cond-self",
+      "fixture": "试卷/十九段/导出/cond-self.jsonl",
+      "sha256": "24e413075061a9c4fb3b62a4dbaf495d05d74471cda62f01208eace6894aefc7",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 11,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-rhs-zero",
+      "fixture": "试卷/十九段/导出/cond-rhs-zero.jsonl",
+      "sha256": "907fbf41c2291edbed8bc3f7e8a2d2b1604c8685e6f04181b3da4183f1a0b25d",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 9,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-rhs-positive",
+      "fixture": "试卷/十九段/导出/cond-rhs-positive.jsonl",
+      "sha256": "05dfd8ecc3689ff91d7879ddaa1817f6349fe56c6a4cb56239a9fd24e0a64098",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 13,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-false-max",
+      "fixture": "试卷/十九段/导出/cond-false-max.jsonl",
+      "sha256": "8399e8ad14fb77324b978836f1e4acfef4e1f866ae061015d994e33bdd4ea7c5",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 12,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-false-swap",
+      "fixture": "试卷/十九段/导出/cond-false-swap.jsonl",
+      "sha256": "d9c316730256a3a96e337a095a1bebed8df4c644c7deb638e8f7b87b68b01157",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 12,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-distribute-right",
+      "fixture": "试卷/十九段/导出/cond-distribute-right.jsonl",
+      "sha256": "5bae63d15674058b76cb80f4201f7125132922476e17e7e402ff58acfed3a549",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 17,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-nested-right",
+      "fixture": "试卷/十九段/导出/cond-nested-right.jsonl",
+      "sha256": "3e27dc9ad7c162f1d47a39c15e186abd7c0df49c0c75703fe3108e872276b307",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 16,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-distribute-left",
+      "fixture": "试卷/十九段/导出/cond-distribute-left.jsonl",
+      "sha256": "86c5d791cfb4175e39c336d085789340e6d32c1fa471654dc6d8f0650bff7514",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 17,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-missing-term",
+      "fixture": "试卷/十九段/导出/cond-missing-term.jsonl",
+      "sha256": "28da322a816a23a1dffcf2bab34136e2ad88b08f9ada72aa00aee4ab30f50a0a",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 15,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-offset",
+      "fixture": "试卷/十九段/导出/cond-offset.jsonl",
+      "sha256": "813b059009cbfd774e95404191c5a0ff2334b6a650ab09fce46e5c2dbf11fc1e",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 17,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-offset-distribute",
+      "fixture": "试卷/十九段/导出/cond-offset-distribute.jsonl",
+      "sha256": "dc8614d0010c11154d0076ea0424714294af4b5c0182ede081ca81f995e319bb",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 20,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-gated-floor",
+      "fixture": "试卷/十九段/导出/cond-gated-floor.jsonl",
+      "sha256": "9a2e041bbd9b5172dd18999e88162cf2cf07be39d0eca5604f52e7d5ec3ad40a",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 20,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-positive-unbounded",
+      "fixture": "试卷/十九段/导出/cond-positive-unbounded.jsonl",
+      "sha256": "4e99423e40fa497e80375c43326213437af1e43c04bea6a8a5395f82ae40b331",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 32,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-level-max-absorb",
+      "fixture": "试卷/十九段/导出/cond-level-max-absorb.jsonl",
+      "sha256": "37324111430909855c6721d33a5a7ecb1baf858ed60752a7fa0e394817913f3f",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 13,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-greater-than-one",
+      "fixture": "试卷/十九段/导出/cond-greater-than-one.jsonl",
+      "sha256": "9bb994253856cce4fc3a85c0956d9a012384a0f8e25e0e57124cea2738ee305f",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 14,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-depth-through-positive",
+      "fixture": "试卷/十九段/导出/cond-depth-through-positive.jsonl",
+      "sha256": "0928005cae8eb10c4d34fef889c0f342be76ea38be39dd3321fe8bee8d8097ef",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 16,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-same-after-zero",
+      "fixture": "试卷/十九段/导出/cond-same-after-zero.jsonl",
+      "sha256": "fb87fd243450e103de52de37e6c37c2e9f69c83876118f86874da438bedcb7d6",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 12,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-opaque-equal",
+      "fixture": "试卷/十九段/导出/cond-opaque-equal.jsonl",
+      "sha256": "cf097932c213ae6798a683513d039ef6aff5977f4952c27998384669b237b0d6",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 28,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-opaque-unequal",
+      "fixture": "试卷/十九段/导出/cond-opaque-unequal.jsonl",
+      "sha256": "86f6c306cb5ce33a769e3734f9b3d7391d917ab47c0762debf5ce7022ec9b2f6",
+      "expected": "invalid",
+      "checked": 1,
+      "line": 23,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-inst-zero",
+      "fixture": "试卷/十九段/导出/cond-inst-zero.jsonl",
+      "sha256": "cb810d5b55b5ffb62529f114149dbcb0b727b4beb3018a43cbaa5296ac5cde97",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 24,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-inst-positive",
+      "fixture": "试卷/十九段/导出/cond-inst-positive.jsonl",
+      "sha256": "15cd84bda147defe0729771b8a3be2e1e28a599e933c5aa4e35ce055b72184ae",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 25,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-inst-positive-wrong",
+      "fixture": "试卷/十九段/导出/cond-inst-positive-wrong.jsonl",
+      "sha256": "221e04bda6d960e5e1e3d69015b7d60a297514a0231384744a891e43ad06683f",
+      "expected": "invalid",
+      "checked": 1,
+      "line": 24,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-inst-nested",
+      "fixture": "试卷/十九段/导出/cond-inst-nested.jsonl",
+      "sha256": "d8e9a9f79e19cf7531ea5ff5e4413704d6ea51f6b8e69be8f19667cefe352ee2",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 19,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-inst-simultaneous",
+      "fixture": "试卷/十九段/导出/cond-inst-simultaneous.jsonl",
+      "sha256": "37390396fa982d9a9191be1ee0d1f5f49c13ba97147966626ff5497286703990",
+      "expected": "accepted",
+      "checked": 2,
+      "line": 17,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-erased-free",
+      "fixture": "试卷/十九段/导出/cond-erased-free.jsonl",
+      "sha256": "ef64330de4656280c131e79b754d46464085be77263a1e242c29ad2cab9b8d91",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 9,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-arrow-positive",
+      "fixture": "试卷/十八段/条件层前探/positive.jsonl",
+      "sha256": "b23a5adcd75a3b0f3a30c8d5d24e85fe0dab0b597c86516942a606201d23d000",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 21,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-arrow-prop",
+      "fixture": "试卷/十八段/条件层前探/prop.jsonl",
+      "sha256": "f93bc27df6efe28172400d727a9d59b9a59c4cc2d7919da43c41035dbcb0b0e9",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 21,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-arrow-symbolic",
+      "fixture": "试卷/十八段/条件层前探/symbolic.jsonl",
+      "sha256": "094594a680c8a6a0a1eb7389d69e01ec52dc3169fa529b745002a05bc9fcdaa2",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 21,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-arrow-wrong-positive",
+      "fixture": "试卷/十八段/条件层前探/wrong-positive.jsonl",
+      "sha256": "3375e5a0f89de68193d7841e542261d785ea4cedcb6987bd68a1b2824e750cad",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 19,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-arrow-wrong-prop",
+      "fixture": "试卷/十八段/条件层前探/wrong-prop.jsonl",
+      "sha256": "c01f728c2d835c498a1319caeed2cc9e48313cc753d4ecd4d742ff6c4c5b6026",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 19,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "imax-conditional",
+      "fixture": "试卷/十四段/导出/imax-conditional.jsonl",
+      "sha256": "21845dec6c85b3602b238623107505a05a260670f65b8d601d9fa5f48fb31d0f",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 14,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-splits-8",
+      "fixture": "试卷/十九段/导出/cond-splits-8.jsonl",
+      "sha256": "b638f3ae818ed64d36a67ffcfe37e49a9970203d55d1168b3066991a15fd200f",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 38,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-splits-9",
+      "fixture": "试卷/十九段/导出/cond-splits-9.jsonl",
+      "sha256": "217bc2f2e0ecdf2f0f7b25b6cca3b8868b425ee9746b64fb3a805d614bb976a1",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 41,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-weight-31",
+      "fixture": "试卷/十九段/导出/cond-weight-31.jsonl",
+      "sha256": "ea24da095629a200bc8ceb343da3bb56699cdca4c27646e4b5be8e16447470fb",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 101,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-weight-32",
+      "fixture": "试卷/十九段/导出/cond-weight-32.jsonl",
+      "sha256": "63d2db8c7e73276bf28475658b83e479c3edc4bb5198fa198e0c6191bca9d3bc",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 99,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-succ-32",
+      "fixture": "试卷/十九段/导出/cond-succ-32.jsonl",
+      "sha256": "da5933f6d6512d83c063d24cb07d32d8e54cd4ebdd44ee9466dfb91f2abf743c",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 43,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-succ-33",
+      "fixture": "试卷/十九段/导出/cond-succ-33.jsonl",
+      "sha256": "5a785e28205c770153b546b66e664d25202d0bd41323211db3811c48b5269f69",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 39,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-neutral-var-equal",
+      "fixture": "试卷/十九段/导出/cond-neutral-var-equal.jsonl",
+      "sha256": "711671dc328c88241058e1cc8d258e0948d62b1b0ba16617ad9da8656666fc60",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 81,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-neutral-var-wrong",
+      "fixture": "试卷/十九段/导出/cond-neutral-var-wrong.jsonl",
+      "sha256": "9f5216e1356fe245ef6ddf039651f94dac3b55dc69e13d2474b86eae9211ef65",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 81,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-neutral-app-equal",
+      "fixture": "试卷/十九段/导出/cond-neutral-app-equal.jsonl",
+      "sha256": "90dfadeb3cd388610a1f761b40c02cd9c551158b8f79b4a72742b0925f3e6678",
+      "expected": "accepted",
+      "checked": 5,
+      "line": 84,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "cond-neutral-app-wrong",
+      "fixture": "试卷/十九段/导出/cond-neutral-app-wrong.jsonl",
+      "sha256": "004385e2b9e031e0aa978bdb4376d0320dcbf64a7197030b7d8c82e874762f08",
+      "expected": "invalid",
+      "checked": 4,
+      "line": 84,
+      "purpose": "条件层在零与任意正赋值的语义"
+    },
+    {
+      "name": "index-atomic-125",
+      "fixture": "试卷/十八段/导出/atomic-125.jsonl",
+      "sha256": "6632cd2b5249b3db97baa5069244e8867a184a58d04058759a1ab61a87771fe0",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 170,
+      "purpose": "逐行入口以四成员归纳组跨越128项容量边界",
+      "stream_status": "accepted",
+      "stream_line": 291,
+      "stream_checked": 129
+    },
+    {
+      "name": "index-body-1009",
+      "fixture": "试卷/十八段/导出/body-1009.jsonl",
+      "sha256": "4144ba997364bb72adffc87ecbe73e004d584a9ad889c2a8e6a8f690a6958a3c",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "正文逐字节前缀；分别复跑越过旧资源限和遇到符号 imax 的位置",
+      "stream_status": "accepted",
+      "stream_line": 1009,
+      "stream_checked": 75
+    },
+    {
+      "name": "nat-stream-table-1025",
+      "fixture": "试卷/十七段/导出/nat-stream-table-1025.jsonl",
+      "sha256": "847bd93a3eb3cb3cc90298e26954035d2503ce3e8959429d1c7e247b740cf442",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "逐行表达式表的两侧，批量文件先遇到行数上限",
+      "stream_status": "accepted",
+      "stream_line": 1040,
+      "stream_checked": 4
+    },
+    {
+      "name": "cond-table-4096",
+      "fixture": "试卷/十九段/导出/cond-table-4096.jsonl",
+      "sha256": "8ecf6be3f5dd39a733875dfaf698c127c79f8be5633045beac2048fc1f3126a5",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "条件层在零与任意正赋值的语义",
+      "stream_status": "accepted",
+      "stream_line": 4111,
+      "stream_checked": 4
+    },
+    {
+      "name": "cond-table-4097",
+      "fixture": "试卷/十九段/导出/cond-table-4097.jsonl",
+      "sha256": "49b0f87758af0cf28c4347957b6a0ae94ba3ab8235258087115bc251b3f88ce1",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "条件层在零与任意正赋值的语义",
+      "stream_status": "incomplete",
+      "stream_line": 4112,
+      "stream_checked": 4
+    },
+    {
+      "name": "cond-env-252",
+      "fixture": "试卷/十九段/导出/cond-env-252.jsonl",
+      "sha256": "71c4580efa76acd7c4dc3680b8770711827c90ab784309b0a62796a1b9a98e18",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "条件层在零与任意正赋值的语义",
+      "stream_status": "accepted",
+      "stream_line": 545,
+      "stream_checked": 256
+    },
+    {
+      "name": "cond-env-253",
+      "fixture": "试卷/十九段/导出/cond-env-253.jsonl",
+      "sha256": "3ecc4313623a201f7e83b969a6771414024141be88ca23d828cf7d1ebb4daa62",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "条件层在零与任意正赋值的语义",
+      "stream_status": "incomplete",
+      "stream_line": 547,
+      "stream_checked": 253
+    },
+    {
+      "name": "cond-theorem-valid",
+      "fixture": "试卷/十九段/导出/cond-theorem-valid.jsonl",
+      "sha256": "dae8bbe5bf21c94bcb526e7f493952dcc9f14b8f65cf06e7b71cad697a255d15",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 12,
+      "purpose": "定理的all组信息、证明本体分别核对"
+    },
+    {
+      "name": "cond-theorem-empty",
+      "fixture": "试卷/十九段/导出/cond-theorem-empty.jsonl",
+      "sha256": "1cb06f921450139d54a974f4af8b1c7e47ec852a3e78d1b8d2e5453afa4321fb",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 12,
+      "purpose": "定理的all组信息、证明本体分别核对"
+    },
+    {
+      "name": "cond-theorem-wrong-name",
+      "fixture": "试卷/十九段/导出/cond-theorem-wrong-name.jsonl",
+      "sha256": "1313bd1336bca645a5fa2978f642c89e2c7004c2f5470a1206a289049cfe56ed",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 12,
+      "purpose": "定理的all组信息、证明本体分别核对"
+    },
+    {
+      "name": "cond-theorem-multiple",
+      "fixture": "试卷/十九段/导出/cond-theorem-multiple.jsonl",
+      "sha256": "4086662aa3c4b49d37b314e736fd8f812ff9fbac551d9cc0fb12b7a1c6ce5ac1",
+      "expected": "unsupported",
+      "checked": 0,
+      "line": 12,
+      "purpose": "定理的all组信息、证明本体分别核对"
+    },
+    {
+      "name": "cond-theorem-wrong-kind",
+      "fixture": "试卷/十九段/导出/cond-theorem-wrong-kind.jsonl",
+      "sha256": "a2497319dc18d4b020ce73bff28976a966ce4ebfa08e7161325b9dd499b5c2cc",
+      "expected": "input-error",
+      "checked": 0,
+      "line": 12,
+      "purpose": "定理的all组信息、证明本体分别核对"
+    },
+    {
+      "name": "cond-theorem-bad-proof",
+      "fixture": "试卷/十九段/导出/cond-theorem-bad-proof.jsonl",
+      "sha256": "2970ec3acdfff1869edc5c9226104e1cb3175cb05f85ac3c176ef5b6bb46d6a7",
+      "expected": "invalid",
+      "checked": 0,
+      "line": 12,
+      "purpose": "定理的all组信息、证明本体分别核对"
+    },
+    {
+      "name": "cond-body-2040",
+      "fixture": "试卷/十九段/导出/body-2040.jsonl",
+      "sha256": "ca402dfc2078bfdbbfac3be222f79c1da10bf63a1375735614a7b18378c14713",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "冻结可读正文的逐字节前缀",
+      "stream_status": "accepted",
+      "stream_line": 2040,
+      "stream_checked": 129
+    },
+    {
+      "name": "cond-body-2732",
+      "fixture": "试卷/十九段/导出/body-2732.jsonl",
+      "sha256": "b351e72e7c6f46b15d3acac156dea792e4e826284aef3f07eb992f7452fe98d5",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "冻结可读正文的逐字节前缀",
+      "stream_status": "accepted",
+      "stream_line": 2732,
+      "stream_checked": 165
+    },
+    {
+      "name": "cond-body-3255",
+      "fixture": "试卷/十九段/导出/body-3255.jsonl",
+      "sha256": "2e5c46605a3e627a922c6aacfa6223f7cb3f2c3612767dc923bca211531aca35",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "冻结可读正文的逐字节前缀",
+      "stream_status": "incomplete",
+      "stream_line": 3255,
+      "stream_checked": 188
+    },
+    {
+      "name": "imax-symbolic-open",
+      "fixture": "试卷/六段/导出/imax-symbolic-open.jsonl",
+      "sha256": "ffef9586bbb18d0cb05970884826d0ec11263ede086c38c23034792fbbc93c78",
+      "expected": "accepted",
+      "checked": 1,
+      "line": 16,
+      "purpose": "既有符号层试题解除未覆盖；一般层参数仍保持原作用域"
+    },
+    {
+      "name": "eq-poly-aliases",
+      "fixture": "试卷/十一段/导出/eq-poly-aliases.jsonl",
+      "sha256": "43126463829ccada789bf6d286b1db32b37fa6696bcac94954eee9b17f1322b7",
+      "expected": "accepted",
+      "checked": 6,
+      "line": 67,
+      "purpose": "既有符号层试题解除未覆盖；一般层参数仍保持原作用域"
+    },
+    {
+      "name": "cond-closure-1009",
+      "fixture": "试卷/十九段/导出/closure-1009.jsonl",
+      "sha256": "07276d13f3f466eec01dbbd5aef8eda3232ee30e5db9ee0655b045624ead20f5",
+      "expected": "accepted",
+      "checked": 12,
+      "line": 189,
+      "purpose": "从冻结正文取传递依赖并重编引用号；2732-wrong 仅将最后证明的投影字段从1改为0"
+    },
+    {
+      "name": "cond-closure-2732",
+      "fixture": "试卷/十九段/导出/closure-2732.jsonl",
+      "sha256": "8cd9d9ac7c4a16dcc979ae34254740de4edfa9260ca893edab2640de35c4459a",
+      "expected": "accepted",
+      "checked": 15,
+      "line": 213,
+      "purpose": "从冻结正文取传递依赖并重编引用号；2732-wrong 仅将最后证明的投影字段从1改为0"
+    },
+    {
+      "name": "cond-closure-2732-wrong",
+      "fixture": "试卷/十九段/导出/closure-2732-wrong.jsonl",
+      "sha256": "e65be55703bea67b29de607f2791a40f08edf2a71247a541b4f85124d2c64da3",
+      "expected": "invalid",
+      "checked": 14,
+      "line": 213,
+      "purpose": "从冻结正文取传递依赖并重编引用号；2732-wrong 仅将最后证明的投影字段从1改为0"
+    },
+    {
+      "name": "cond-closure-3255",
+      "fixture": "试卷/十九段/导出/closure-3255.jsonl",
+      "sha256": "9b1b99ae32bbda5b302e4b105bc3707794bd0affab1258307fcfd7627ffd72ec",
+      "expected": "incomplete",
+      "checked": 0,
+      "line": 0,
+      "purpose": "从冻结正文取传递依赖并重编引用号；2732-wrong 仅将最后证明的投影字段从1改为0",
+      "stream_status": "incomplete",
+      "stream_line": 553,
+      "stream_checked": 29
+    }
+  ]
+}

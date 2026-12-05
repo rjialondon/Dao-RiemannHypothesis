@@ -24,7 +24,7 @@ def load_cases(manifest):
     return list(by_name.values()), digest(base_path)
 
 def 现役清单():
-    return next((ROOT/f'试卷/{stage}/清单.json' for stage in ('十八段','十七段','十六段','十五段','十四段','十三段','十二段','十一段','十段','九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
+    return next((ROOT/f'试卷/{stage}/清单.json' for stage in ('十九段','十八段','十七段','十六段','十五段','十四段','十三段','十二段','十一段','十段','九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
