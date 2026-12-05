@@ -1,0 +1,69 @@
+{
+  "engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "7389752b9de72101e5bd3b31a3ae4637e114a95f5eb47a59da8cf9194c2364b6"
+  },
+  "both_outputs_identical": true,
+  "cases": [
+    {
+      "fixture": "试卷/二十六段/导出/void-closure-9938.jsonl",
+      "sha256": "1048c8c0dd49d2a546e909cfe2e4495d809036ee9bc55bd8af71f986b5e97336",
+      "budget": 524288,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 9806,
+        "checked": 360,
+        "fragment": "binder-domain-v27",
+        "declaration_steps": 524288
+      },
+      "both_stdout_sha256": "e4723506e4c9ff76d84b9df39f4eb4a90c8a00c7cee9937e12d23cb212a4eda6"
+    },
+    {
+      "fixture": "试卷/二十七段/导出/annot-9938-bad-default.jsonl",
+      "sha256": "dbedb67eb3e5fd397519dd9513150b22b29e1fbb924de8214464fc5aaf6e7480",
+      "budget": 524288,
+      "report": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 9813,
+        "checked": 355,
+        "fragment": "binder-domain-v27",
+        "declaration_steps": 524288
+      },
+      "both_stdout_sha256": "18b18ae685000eab351d5b03491f65d41ba48a4c151a7a5b8953767ee9196d64"
+    },
+    {
+      "fixture": "试卷/二十七段/导出/annot-9938-wrong-type.jsonl",
+      "sha256": "d0ebc071048609d14b2dc85df724fb5b5ce4c8c7f233999136a8fdfe1130dcf3",
+      "budget": 524288,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 9812,
+        "checked": 355,
+        "fragment": "binder-domain-v27",
+        "declaration_steps": 524288
+      },
+      "both_stdout_sha256": "96f833320452f37ec8ae5db37052f8797c041f7d36d798cfd7faae512f549d3d"
+    },
+    {
+      "fixture": "试卷/二十七段/导出/nested-closure-10297.jsonl",
+      "sha256": "bf5bd62a131eb01ef853068ad74b73538c4950b41efa373162863b5426e53df6",
+      "budget": 524288,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 10165,
+        "checked": 370,
+        "fragment": "binder-domain-v27",
+        "declaration_steps": 524288
+      },
+      "both_stdout_sha256": "5861615d0a1bd0c8d3daaa957698993a1d56ea8280000fb7cadb34e2a6880f06"
+    }
+  ]
+}

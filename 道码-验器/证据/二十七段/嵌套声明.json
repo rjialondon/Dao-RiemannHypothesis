@@ -1,0 +1,138 @@
+{
+  "source": "试卷/二十七段/导出/nested-closure-10297.jsonl",
+  "sha256": "bf5bd62a131eb01ef853068ad74b73538c4950b41efa373162863b5426e53df6",
+  "family": "Lean.Syntax",
+  "numNested": 2,
+  "constructors": [
+    {
+      "name": "Lean.Syntax.missing",
+      "fields": []
+    },
+    {
+      "name": "Lean.Syntax.node",
+      "fields": [
+        "Lean.SourceInfo",
+        "Lean.SyntaxNodeKind",
+        [
+          "Array",
+          "Lean.Syntax"
+        ]
+      ]
+    },
+    {
+      "name": "Lean.Syntax.atom",
+      "fields": [
+        "Lean.SourceInfo",
+        "String"
+      ]
+    },
+    {
+      "name": "Lean.Syntax.ident",
+      "fields": [
+        "Lean.SourceInfo",
+        "Substring.Raw",
+        "Lean.Name",
+        [
+          "List",
+          "Lean.Syntax.Preresolved"
+        ]
+      ]
+    }
+  ],
+  "recursors": [
+    {
+      "name": "Lean.Syntax.rec_2",
+      "numParams": 0,
+      "motives": [
+        "Lean.Syntax",
+        [
+          "Array",
+          "Lean.Syntax"
+        ],
+        [
+          "List",
+          "Lean.Syntax"
+        ]
+      ],
+      "numMinors": 7,
+      "numIndices": 0,
+      "major": [
+        "List",
+        "Lean.Syntax"
+      ],
+      "rules": [
+        {
+          "ctor": "List.nil",
+          "nfields": 0
+        },
+        {
+          "ctor": "List.cons",
+          "nfields": 2
+        }
+      ]
+    },
+    {
+      "name": "Lean.Syntax.rec",
+      "numParams": 0,
+      "motives": [
+        "Lean.Syntax",
+        [
+          "Array",
+          "Lean.Syntax"
+        ],
+        [
+          "List",
+          "Lean.Syntax"
+        ]
+      ],
+      "numMinors": 7,
+      "numIndices": 0,
+      "major": "Lean.Syntax",
+      "rules": [
+        {
+          "ctor": "Lean.Syntax.missing",
+          "nfields": 0
+        },
+        {
+          "ctor": "Lean.Syntax.node",
+          "nfields": 3
+        },
+        {
+          "ctor": "Lean.Syntax.atom",
+          "nfields": 2
+        },
+        {
+          "ctor": "Lean.Syntax.ident",
+          "nfields": 4
+        }
+      ]
+    },
+    {
+      "name": "Lean.Syntax.rec_1",
+      "numParams": 0,
+      "motives": [
+        "Lean.Syntax",
+        [
+          "Array",
+          "Lean.Syntax"
+        ],
+        [
+          "List",
+          "Lean.Syntax"
+        ]
+      ],
+      "numMinors": 7,
+      "numIndices": 0,
+      "major": [
+        "Array",
+        "Lean.Syntax"
+      ],
+      "rules": [
+        {
+          "ctor": "Array.mk",
+          "nfields": 1
+        }
+      ]
+    }
+  ]
+}

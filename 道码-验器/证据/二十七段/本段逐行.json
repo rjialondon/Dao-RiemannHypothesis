@@ -1,0 +1,262 @@
+[
+  {
+    "case": "annot-9938-bad-default",
+    "input_sha256": "dbedb67eb3e5fd397519dd9513150b22b29e1fbb924de8214464fc5aaf6e7480",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "应用展开步数用尽",
+      "line": 7019,
+      "checked": 265,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "825185021063352b9e26bc4a6ae51b3cbb40d5149d18363d65a3b63c644791a2"
+  },
+  {
+    "case": "annot-9938-wrong-type",
+    "input_sha256": "d0ebc071048609d14b2dc85df724fb5b5ce4c8c7f233999136a8fdfe1130dcf3",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "应用展开步数用尽",
+      "line": 7019,
+      "checked": 265,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "825185021063352b9e26bc4a6ae51b3cbb40d5149d18363d65a3b63c644791a2"
+  },
+  {
+    "case": "annot-ctor-alias",
+    "input_sha256": "e7adc2931270a53d4006ba30470e2224bd15908f453e466c4faf6722371553eb",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 58,
+      "checked": 5,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "e3af2871aba6a0bba2b91d0458256d2902a1da0ba59ede9bfa4f9071b0a144fc"
+  },
+  {
+    "case": "annot-ctor-bad-default",
+    "input_sha256": "2454532ddfe5af5602a26724fd4007966352f00e5fec1d2daadafb48aec69d23",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 60,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "f2b246c2e1c68311d5ab0a960d53d99470fae6103c93fb6cf4da9bf8e6dd3e53"
+  },
+  {
+    "case": "annot-ctor-lookalike",
+    "input_sha256": "60bf0517aa32f062cff830a12f63658a91f5ab1bfa637e071c667ada30971d8a",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "构造字段的域不是类型",
+      "line": 62,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "d27922a5a1aa24f98c4ddefa4a8f346eb3a88999989db01aac6d66cdb86de550"
+  },
+  {
+    "case": "annot-ctor-opt",
+    "input_sha256": "4be6f76b8ef7786184ee575355b125b3247cddcfaad4bbb916a2d63a1bc77626",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 61,
+      "checked": 5,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "1cd501ac84a9ad97384dd1dcd164d7c1b90ff813ea5b3b21b07bacabfed9eb3e"
+  },
+  {
+    "case": "annot-dep-ctor",
+    "input_sha256": "e034b687a01e945b1fc4ae036af9c4966a2c0896432111e45eccebb88ec6ffd2",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 60,
+      "checked": 5,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "d57bc004f96fd01cd040c9c1270bfa6885c7bf7c469048b8f0801de2c5d6e1c6"
+  },
+  {
+    "case": "annot-dep-minor",
+    "input_sha256": "7cc508fc903fcee919d381a58723b0f5903a5656c57ff13408ef621e82857f38",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 63,
+      "checked": 5,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "574e50fbd1086fdb947ecccf5f3226deb881c1bf9c4ae6682323169c12c33335"
+  },
+  {
+    "case": "annot-dep-rhs",
+    "input_sha256": "70f1fd70e48b0035a40d829aaf5e8c5124baaee9df471eff4387b4d49a69c0d3",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 63,
+      "checked": 5,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "574e50fbd1086fdb947ecccf5f3226deb881c1bf9c4ae6682323169c12c33335"
+  },
+  {
+    "case": "annot-erased-bad-minor",
+    "input_sha256": "d02617cf458fc1fed6835bda9fcc5e52bfc37d4422c5c746f88292504cd5aed6",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 61,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "8303feffbde733d9a675aaa2f8e14e672f1aa8341ac4ef26ff979a2699332de0"
+  },
+  {
+    "case": "annot-erased-bad-rhs",
+    "input_sha256": "86f5be20a02da5c2f71168bab8671fcf26f27252b2e0281cb69457744f734612",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 61,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "8303feffbde733d9a675aaa2f8e14e672f1aa8341ac4ef26ff979a2699332de0"
+  },
+  {
+    "case": "annot-minor-alias",
+    "input_sha256": "f8b822d592f13a218af8ce61fe7133b92af86709e6cf698024275e29658be590",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 61,
+      "checked": 5,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "1cd501ac84a9ad97384dd1dcd164d7c1b90ff813ea5b3b21b07bacabfed9eb3e"
+  },
+  {
+    "case": "annot-minor-bad-closed",
+    "input_sha256": "6409b80c881f43c5c7540fbe7291bf52b8e9ccc16a3df27f2dd8b197380a06b9",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 63,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "0ffc3f312de6255e1a4ca71349065f4b419ff2f3a173210294c38ed7f296c64d"
+  },
+  {
+    "case": "annot-rhs-alias",
+    "input_sha256": "bdfb6a31c4f931313e5664b81a9766215b621744b8e864d99446bc96b906b4b1",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 61,
+      "checked": 5,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "1cd501ac84a9ad97384dd1dcd164d7c1b90ff813ea5b3b21b07bacabfed9eb3e"
+  },
+  {
+    "case": "annot-rhs-bad-closed",
+    "input_sha256": "c26d5269702b87972c2e68432e03cda8f9e7605ea12f99ef442b504c7348fedc",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "应用实参类型不合",
+      "line": 63,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "0ffc3f312de6255e1a4ca71349065f4b419ff2f3a173210294c38ed7f296c64d"
+  },
+  {
+    "case": "annot-wrong-body",
+    "input_sha256": "ce2f75f95566521a1e7c1b9c5262515894639517bf383a0a8caeeba5d5cd4622",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "计算分支按字段传参的右式尚未证同",
+      "line": 63,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "f71737c99e1a74791dfa7a8f3a1af1ecdeadee5559556372f35c693007da25da"
+  },
+  {
+    "case": "annot-wrong-field-rhs",
+    "input_sha256": "b0dc9323f55df724ab7736ff74a946146d23b1fd55615ee235029a805ab70922",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "计算分支按字段传参的右式尚未证同",
+      "line": 63,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "f71737c99e1a74791dfa7a8f3a1af1ecdeadee5559556372f35c693007da25da"
+  },
+  {
+    "case": "annot-wrong-field",
+    "input_sha256": "eafc2aa766a86dfc1f5710202422a489d1a17f0be6fb73694a6b77c4b7efffb4",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "次前提与按构造子重建的类型尚未证同",
+      "line": 63,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "31ba60abb88baf909ff86f1bcb9bbee932951a75d82aaba1832dbdb2454a1de2"
+  },
+  {
+    "case": "annot-wrong-major-type",
+    "input_sha256": "4cf88491034793e478b72cc57e7732c577bb0e9a31a0ee12db913c2ec8ecf8a4",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "次前提与按构造子重建的类型尚未证同",
+      "line": 61,
+      "checked": 1,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "b7a31e5018eae97dbcd196f5e37b9dcd60270c4f9ed9634e3806cdaa4f0ee238"
+  },
+  {
+    "case": "nested-closure-10297",
+    "input_sha256": "bf5bd62a131eb01ef853068ad74b73538c4950b41efa373162863b5426e53df6",
+    "report": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "应用展开步数用尽",
+      "line": 7019,
+      "checked": 265,
+      "fragment": "binder-domain-v27"
+    },
+    "stdout_sha256": "825185021063352b9e26bc4a6ae51b3cbb40d5149d18363d65a3b63c644791a2"
+  }
+]

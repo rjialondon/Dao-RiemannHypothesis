@@ -1,0 +1,187 @@
+{
+  "repo": "con-leche-lean",
+  "commit": "f619b39396be03e2a51ee96aa9ff20f9df6f3b78",
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "dao_sha256": "7389752b9de72101e5bd3b31a3ae4637e114a95f5eb47a59da8cf9194c2364b6",
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": [
+    {
+      "fixture": "tests/e2e/restrict_l9c1_nest_ctorless_illtyped.ndjson",
+      "sha256": "7ea0602b48201c1fbf4db75182b30e89062d60c8ca361ff50d0d650c4148b1bd",
+      "lines": 66,
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219679670) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (93.2%)\ncon-leche: invalid: application type mismatch [at inductive T, fold position 12] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 66,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      }
+    },
+    {
+      "fixture": "tests/e2e/restrict_a01_ctorless_container.ndjson",
+      "sha256": "c42d743bbeaffb7bba59b40977bf47bc4f9700316418245edf7c617e78b34046",
+      "lines": 73,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.4%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 73,
+        "checked": 2,
+        "fragment": "binder-domain-v27"
+      }
+    },
+    {
+      "fixture": "tests/e2e/corner_tshadow_aux_good.ndjson",
+      "sha256": "6aa56e7e8da493bc1528851bdbfee55f58b17e2552978a3937289c901f9cd8d3",
+      "lines": 161,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (94.6%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 161,
+        "checked": 4,
+        "fragment": "binder-domain-v27"
+      }
+    },
+    {
+      "fixture": "tests/e2e/corner_tshadow_aux_nonfield_bad.ndjson",
+      "sha256": "b3f0508cd77f6088c53043a042839f55cb38854688199e45e2decd001aa81cc5",
+      "lines": 164,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 8 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 13 records, busy 0.001s (95.2%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 164,
+        "checked": 4,
+        "fragment": "binder-domain-v27"
+      }
+    },
+    {
+      "fixture": "tests/e2e/nested_p13.ndjson",
+      "sha256": "08565921ac4af30138a38deef0e96e3a2f27ab386db1ac3e17035869f8179de5",
+      "lines": 137,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.7%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 137,
+        "checked": 3,
+        "fragment": "binder-domain-v27"
+      }
+    },
+    {
+      "fixture": "tests/e2e/nested_nonuniform_param.ndjson",
+      "sha256": "aaab3a45abbef89db7b24cef96e7ca6a6901e87a38baeec56118846c64a75c56",
+      "lines": 142,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 14 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (94.0%)\ncon-leche: invalid: invalid occurrence of a datatype being declared in the type of E.mk: it must be applied to the parameters and universe levels of the mutual declaration [at inductive E, fold position 13] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 142,
+        "checked": 10,
+        "fragment": "binder-domain-v27"
+      }
+    },
+    {
+      "fixture": "tests/e2e/corner_rptie_order_base.ndjson",
+      "sha256": "1450d105f8f836f18121c7c2a2b4934c7376bc9cd5689f67f403f86ea1f6bfff",
+      "lines": 171,
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 12 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.001s wall, 1 worker, 15 records, busy 0.000s (94.8%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 171,
+        "checked": 7,
+        "fragment": "binder-domain-v27"
+      }
+    }
+  ]
+}

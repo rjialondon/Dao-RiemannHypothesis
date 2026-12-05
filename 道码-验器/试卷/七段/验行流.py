@@ -60,7 +60,7 @@ def main():
     names.update({"hadd-258", "hadd-265", "baseline-upstream-proj-from-prop"})
     names.update(c["name"] for c in cases if c["name"].startswith(("tree-", "rec-")))
     names.update({"nat-first", "expression-count-limit", "expression-depth-limit", "imax-symbolic-open", "eq-poly-aliases"})
-    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-")))
+    names.update(c["name"] for c in cases if c["name"].startswith(("nat-", "index-", "distance-", "twins-", "cond-", "cost-", "k-", "keys-", "spine-", "major-", "convert-", "void-", "annot-", "nested-closure-")))
     assert names <= {case['name'] for case in cases}
     for case in cases:
         if case['name'] in names:
@@ -107,7 +107,10 @@ def main():
         ('convert-closure-8805', 262144, 'incomplete', 6683, 205),
         ('convert-closure-8805', 524288, 'accepted', 6683, 206),
         ('void-8805-wrong', 524288, 'invalid', 6683, 205),
-        ('void-closure-9938', 524288, 'unsupported', 9806, 355),
+        ('void-closure-9938', 524288, 'accepted', 9806, 360),
+        ('annot-9938-bad-default', 524288, 'invalid', 9813, 355),
+        ('annot-9938-wrong-type', 524288, 'unsupported', 9812, 355),
+        ('nested-closure-10297', 524288, 'unsupported', 10165, 370),
     ]
     by_name = {case['name']: case for case in cases}
     for name, budget, status, line, checked in profiles:

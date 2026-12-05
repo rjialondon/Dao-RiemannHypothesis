@@ -1,0 +1,416 @@
+{
+  "previous_commit": "9171b815532114aaf565577ed78b90a9c8a529d4",
+  "previous_engine": "ef46fbd61cbefa94dc5afdde41caed4c632e691b602496f55813db3eb2cbd0fe",
+  "current_engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "7389752b9de72101e5bd3b31a3ae4637e114a95f5eb47a59da8cf9194c2364b6"
+  },
+  "closure_9938_at_524288": {
+    "previous": {
+      "fixture": "试卷/二十六段/导出/void-closure-9938.jsonl",
+      "budget": 524288,
+      "sha256": "1048c8c0dd49d2a546e909cfe2e4495d809036ee9bc55bd8af71f986b5e97336",
+      "both_stdout_sha256": "53ebd9da76a6ba884f5f8fe37cc1223a94de4f48c3b5ee59969f55fe5d90ce14",
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 9806,
+        "checked": 355,
+        "fragment": "empty-elim-v26",
+        "declaration_steps": 524288
+      }
+    },
+    "current": {
+      "fixture": "试卷/二十六段/导出/void-closure-9938.jsonl",
+      "sha256": "1048c8c0dd49d2a546e909cfe2e4495d809036ee9bc55bd8af71f986b5e97336",
+      "budget": 524288,
+      "report": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 9806,
+        "checked": 360,
+        "fragment": "binder-domain-v27",
+        "declaration_steps": 524288
+      },
+      "both_stdout_sha256": "e4723506e4c9ff76d84b9df39f4eb4a90c8a00c7cee9937e12d23cb212a4eda6"
+    }
+  },
+  "small": [
+    {
+      "case": "annot-ctor-alias",
+      "sha256": "e7adc2931270a53d4006ba30470e2224bd15908f453e466c4faf6722371553eb",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 58,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 58,
+        "checked": 5,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 0,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-ctor-bad-default",
+      "sha256": "2454532ddfe5af5602a26724fd4007966352f00e5fec1d2daadafb48aec69d23",
+      "previous": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 60,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 60,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-ctor-lookalike",
+      "sha256": "60bf0517aa32f062cff830a12f63658a91f5ab1bfa637e071c667ada30971d8a",
+      "previous": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造字段的域不是类型",
+        "line": 62,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造字段的域不是类型",
+        "line": 62,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-ctor-opt",
+      "sha256": "4be6f76b8ef7786184ee575355b125b3247cddcfaad4bbb916a2d63a1bc77626",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 61,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 61,
+        "checked": 5,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 0,
+      "con_leche_exit": 0
+    },
+    {
+      "case": "annot-dep-ctor",
+      "sha256": "e034b687a01e945b1fc4ae036af9c4966a2c0896432111e45eccebb88ec6ffd2",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 60,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 60,
+        "checked": 5,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 0,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-dep-minor",
+      "sha256": "7cc508fc903fcee919d381a58723b0f5903a5656c57ff13408ef621e82857f38",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 63,
+        "checked": 5,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 0,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-dep-rhs",
+      "sha256": "70f1fd70e48b0035a40d829aaf5e8c5124baaee9df471eff4387b4d49a69c0d3",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 63,
+        "checked": 5,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 0,
+      "con_leche_exit": 0
+    },
+    {
+      "case": "annot-erased-bad-minor",
+      "sha256": "d02617cf458fc1fed6835bda9fcc5e52bfc37d4422c5c746f88292504cd5aed6",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 61,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 61,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-erased-bad-rhs",
+      "sha256": "86f5be20a02da5c2f71168bab8671fcf26f27252b2e0281cb69457744f734612",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 61,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 61,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-minor-alias",
+      "sha256": "f8b822d592f13a218af8ce61fe7133b92af86709e6cf698024275e29658be590",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 61,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 61,
+        "checked": 5,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 0,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-minor-bad-closed",
+      "sha256": "6409b80c881f43c5c7540fbe7291bf52b8e9ccc16a3df27f2dd8b197380a06b9",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 63,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-rhs-alias",
+      "sha256": "bdfb6a31c4f931313e5664b81a9766215b621744b8e864d99446bc96b906b4b1",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 61,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 61,
+        "checked": 5,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 0,
+      "con_leche_exit": 0
+    },
+    {
+      "case": "annot-rhs-bad-closed",
+      "sha256": "c26d5269702b87972c2e68432e03cda8f9e7605ea12f99ef442b504c7348fedc",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "应用实参类型不合",
+        "line": 63,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-wrong-body",
+      "sha256": "ce2f75f95566521a1e7c1b9c5262515894639517bf383a0a8caeeba5d5cd4622",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-wrong-field-rhs",
+      "sha256": "b0dc9323f55df724ab7736ff74a946146d23b1fd55615ee235029a805ab70922",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "计算分支按字段传参的右式尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-wrong-field",
+      "sha256": "eafc2aa766a86dfc1f5710202422a489d1a17f0be6fb73694a6b77c4b7efffb4",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 63,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    },
+    {
+      "case": "annot-wrong-major-type",
+      "sha256": "4cf88491034793e478b72cc57e7732c577bb0e9a31a0ee12db913c2ec8ecf8a4",
+      "previous": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 61,
+        "checked": 1,
+        "fragment": "empty-elim-v26"
+      },
+      "current": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "次前提与按构造子重建的类型尚未证同",
+        "line": 61,
+        "checked": 1,
+        "fragment": "binder-domain-v27"
+      },
+      "nanoda_exit": 101,
+      "con_leche_exit": 1
+    }
+  ]
+}

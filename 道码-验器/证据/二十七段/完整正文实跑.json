@@ -1,0 +1,110 @@
+{
+  "file": "readable-solution.ndjson",
+  "input": {
+    "bytes": 4485867644,
+    "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1"
+  },
+  "sources": {
+    "源码/核验导出.dao": "fa87ddda2baf93db39724209607ae37603c77ef5962abf16fce5614a45ee737d",
+    "源码/表示/导出.dao": "f4a27063b6f7c3289820000e3dcb563c221630641ac8e0c5329093a4301d15ed",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "d22b6bbb0975fa34a7b4e2f6b6a9b17b3da577c844a424012c07962145fdd40b",
+    "源码/核验/小核.dao": "268ce8cc49b2050c6fd6783fc4ab22a94cc698c46835b31c4795d2b2dcfdc1cf",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356"
+  },
+  "engines": {
+    "香炉": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+    "四方": "7389752b9de72101e5bd3b31a3ae4637e114a95f5eb47a59da8cf9194c2364b6"
+  },
+  "entry": "工具/核文件.py",
+  "runs": [
+    {
+      "engine": "香炉",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "binder-domain-v27"
+      },
+      "stdout_sha256": "254706fe606467842510ff065ce747cd356c432a10dd88591809a90e9aa45a49"
+    },
+    {
+      "engine": "四方",
+      "steps": 65536,
+      "explicit": false,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 7151,
+        "checked": 277,
+        "fragment": "binder-domain-v27"
+      },
+      "stdout_sha256": "254706fe606467842510ff065ce747cd356c432a10dd88591809a90e9aa45a49"
+    },
+    {
+      "engine": "香炉",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "binder-domain-v27",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "a7ad2713e6bb54ffd5771519f3b4b522b42290b59a4fe6b1ce0875b7b0c84f40"
+    },
+    {
+      "engine": "四方",
+      "steps": 262144,
+      "explicit": true,
+      "report": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "应用展开步数用尽",
+        "line": 8805,
+        "checked": 316,
+        "fragment": "binder-domain-v27",
+        "declaration_steps": 262144
+      },
+      "stdout_sha256": "a7ad2713e6bb54ffd5771519f3b4b522b42290b59a4fe6b1ce0875b7b0c84f40"
+    },
+    {
+      "engine": "香炉",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 10297,
+        "checked": 382,
+        "fragment": "binder-domain-v27",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "a82b3d4665b600506e18e8034d26eacc7eec545b095e9454ab86395e05f2bf56"
+    },
+    {
+      "engine": "四方",
+      "steps": 524288,
+      "explicit": true,
+      "report": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "嵌套归纳族尚未支持",
+        "line": 10297,
+        "checked": 382,
+        "fragment": "binder-domain-v27",
+        "declaration_steps": 524288
+      },
+      "stdout_sha256": "a82b3d4665b600506e18e8034d26eacc7eec545b095e9454ab86395e05f2bf56"
+    }
+  ]
+}
