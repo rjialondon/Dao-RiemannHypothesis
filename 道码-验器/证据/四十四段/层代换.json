@@ -1,0 +1,297 @@
+{
+  "原器": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "上版验器": "6b015f8a0ae9ff72557807840fb7fb09dfc7b4295064a6ea2bf352982f17d843",
+  "层重": {
+    "源签": "fcb470ad63fa461bea58b7296802a4421b5da4beea94ed3ebe41aa4195b98bd9",
+    "两器同出": [
+      31,
+      31,
+      63,
+      -1
+    ]
+  },
+  "cases": {
+    "level44-bad-proof": {
+      "sha256": "084eeb92757760f0d3247370e3b30e4db5ac64501a9c59d5b230be3c50398f3e",
+      "上版": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 35,
+        "checked": 2,
+        "fragment": "generated-nodes-v43"
+      },
+      "本版双链": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 35,
+        "checked": 2,
+        "fragment": "universe-substitution-v44"
+      },
+      "原器": {
+        "sha256": "084eeb92757760f0d3247370e3b30e4db5ac64501a9c59d5b230be3c50398f3e",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220095457) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.9%)\ncon-leche: invalid: type mismatch in definition H [at def H, fold position 13] (--verified) t=0.0s\n"
+        }
+      }
+    },
+    "level44-exact63": {
+      "sha256": "82a72d83e1edda8b4c4489f004143f252f746dadd1f7d7d28c063c7a41345337",
+      "上版": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 35,
+        "checked": 3,
+        "fragment": "generated-nodes-v43"
+      },
+      "本版双链": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 35,
+        "checked": 3,
+        "fragment": "universe-substitution-v44"
+      },
+      "原器": {
+        "sha256": "82a72d83e1edda8b4c4489f004143f252f746dadd1f7d7d28c063c7a41345337",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 3 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.0%)\n"
+        }
+      }
+    },
+    "level44-over-first": {
+      "sha256": "f3d1229940c08aa3b6817249542cddee4df4b0c18cdc6022b437bde11e3227a3",
+      "上版": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 38,
+        "checked": 2,
+        "fragment": "generated-nodes-v43"
+      },
+      "本版双链": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "层实例化超过63节点",
+        "line": 38,
+        "checked": 2,
+        "fragment": "universe-substitution-v44"
+      },
+      "原器": {
+        "sha256": "f3d1229940c08aa3b6817249542cddee4df4b0c18cdc6022b437bde11e3227a3",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 3 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.5%)\n"
+        }
+      }
+    },
+    "level44-over-last": {
+      "sha256": "21d478f5be1aa4ce198ee91a11d7330b6fca5b3cac1b1d66d4d401d664194055",
+      "上版": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 38,
+        "checked": 2,
+        "fragment": "generated-nodes-v43"
+      },
+      "本版双链": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "层实例化超过63节点",
+        "line": 38,
+        "checked": 2,
+        "fragment": "universe-substitution-v44"
+      },
+      "原器": {
+        "sha256": "21d478f5be1aa4ce198ee91a11d7330b6fca5b3cac1b1d66d4d401d664194055",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 3 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (91.2%)\n"
+        }
+      }
+    },
+    "level44-over-middle": {
+      "sha256": "2fe993b90645f27c8ab8dccb3b07f2da341b43a638baa923c8b8ba930f25851d",
+      "上版": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "常量实参数量与声明不合",
+        "line": 38,
+        "checked": 2,
+        "fragment": "generated-nodes-v43"
+      },
+      "本版双链": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "层实例化超过63节点",
+        "line": 38,
+        "checked": 2,
+        "fragment": "universe-substitution-v44"
+      },
+      "原器": {
+        "sha256": "2fe993b90645f27c8ab8dccb3b07f2da341b43a638baa923c8b8ba930f25851d",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 3 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 14 records, busy 0.000s (92.0%)\n"
+        }
+      }
+    },
+    "level44-sort-within": {
+      "sha256": "b5bf71bd162248e6cfd317ae8ce97f4d7f2b274fdb3e2aab9d79adb267cfe898",
+      "上版": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 37,
+        "checked": 4,
+        "fragment": "generated-nodes-v43"
+      },
+      "本版双链": {
+        "status": "accepted",
+        "code": 0,
+        "reason": "支持范围内声明均通过",
+        "line": 37,
+        "checked": 4,
+        "fragment": "universe-substitution-v44"
+      },
+      "原器": {
+        "sha256": "b5bf71bd162248e6cfd317ae8ce97f4d7f2b274fdb3e2aab9d79adb267cfe898",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (90.6%)\n"
+        }
+      }
+    },
+    "level44-sort-over": {
+      "sha256": "d2d3727c32b128e1186cfabeeef0929abc12e1447a8515b5db97da4272efa7fa",
+      "上版": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "层实例化资源用尽",
+        "line": 43,
+        "checked": 3,
+        "fragment": "generated-nodes-v43"
+      },
+      "本版双链": {
+        "status": "incomplete",
+        "code": 3,
+        "reason": "层实例化超过63节点",
+        "line": 43,
+        "checked": 3,
+        "fragment": "universe-substitution-v44"
+      },
+      "原器": {
+        "sha256": "d2d3727c32b128e1186cfabeeef0929abc12e1447a8515b5db97da4272efa7fa",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "Checked 4 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (91.8%)\n"
+        }
+      }
+    },
+    "level44-sort-wrong": {
+      "sha256": "0c1b580dcf1d1798d6a4fbaa621785f5232d1cdebe2d1e6f3dd914979c26a4c5",
+      "上版": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 37,
+        "checked": 3,
+        "fragment": "generated-nodes-v43"
+      },
+      "本版双链": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "证明的推得型不等于声明型",
+        "line": 37,
+        "checked": 3,
+        "fragment": "universe-substitution-v44"
+      },
+      "原器": {
+        "sha256": "0c1b580dcf1d1798d6a4fbaa621785f5232d1cdebe2d1e6f3dd914979c26a4c5",
+        "permitted_axioms_nanoda": [],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220095525) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 15 records, busy 0.000s (90.3%)\ncon-leche: invalid: type mismatch in definition H [at def H, fold position 14] (--verified) t=0.0s\n"
+        }
+      }
+    }
+  }
+}

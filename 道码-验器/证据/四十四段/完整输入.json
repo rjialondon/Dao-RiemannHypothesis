@@ -1,0 +1,174 @@
+{
+  "正文": "readable-solution.ndjson",
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "bytes": 4485867644,
+  "两链同出": {
+    "status": "incomplete",
+    "code": 3,
+    "reason": "层实例化资源用尽",
+    "line": 64951,
+    "checked": 1788,
+    "fragment": "universe-substitution-v44",
+    "generated_nodes": 8192,
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "同题错证": {
+    "status": "invalid",
+    "code": 1,
+    "reason": "证明的推得型不等于声明型",
+    "line": 64951,
+    "checked": 1788,
+    "fragment": "universe-substitution-v44",
+    "generated_nodes": 8192,
+    "declaration_steps": 1048576,
+    "input_nodes": 16384,
+    "line_limit": 65536,
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "used_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "步额实验": {
+    "实验入口签": "6578a6d525b3099cfdb72c18f09849d2d38aeff60f18b1edddf548622c6f8a7f",
+    "编译成品签": "1ebee218b2be3999d889c88c6702e64da33b0ca07b0f6713e363dc2046e7801f",
+    "全输入": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "逐行输入超过65536条记录",
+      "line": 65537,
+      "checked": 1793,
+      "fragment": "universe-substitution-v44",
+      "generated_nodes": 8192,
+      "declaration_steps": 2097152,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "错证": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 64951,
+      "checked": 1788,
+      "fragment": "universe-substitution-v44",
+      "generated_nodes": 8192,
+      "declaration_steps": 2097152,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  },
+  "原器": {
+    "oracles": {
+      "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+      "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+    },
+    "nanoda_base": {
+      "num_threads": 1,
+      "permitted_axioms": [],
+      "unpermitted_axiom_hard_error": true,
+      "unsafe_permit_all_axioms": false,
+      "nat_extension": true,
+      "string_extension": true,
+      "print_success_message": true,
+      "pp_to_stdout": true,
+      "print_axioms": true
+    },
+    "lean_args": [
+      "--verified",
+      "--jobs=1"
+    ],
+    "cases": {
+      "本定理": {
+        "sha256": "c0755659f69736466f5201d7ac37f732b12edf21cd5245a7f93f4eb10b3e084c",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 1789 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1451 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.2s\ncon-leche: stats: check (one worker): 0.216s wall, 1 worker, 1452 records, busy 0.215s (99.6%)\n"
+        }
+      },
+      "本定理错": {
+        "sha256": "b6f3fd194098ed9f448d14ee79cf4283ceb551f18c02eacfd1e6b49da1d3f327",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 101,
+          "stdout": "",
+          "stderr": "\nthread 'thread_0' (220100759) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+        },
+        "con-leche": {
+          "exit": 1,
+          "stdout": "",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.2s\ncon-leche: stats: check (one worker): 0.218s wall, 1 worker, 1452 records, busy 0.218s (99.7%)\ncon-leche: invalid: type mismatch in theorem rat_add_continuous_lemma [at theorem rat_add_continuous_lemma, fold position 1451] (--verified) t=0.2s\n"
+        }
+      },
+      "至行限": {
+        "sha256": "be0a0ed3e9752ace80ca1559c3cdc354a4dceeab9eaba29a369be12a743e84c0",
+        "permitted_axioms_nanoda": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ],
+        "nanoda": {
+          "exit": 0,
+          "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\naxiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {α : Sort u} : Nonempty α → α\n\nChecked 1793 declarations with no errors\n",
+          "stderr": ""
+        },
+        "con-leche": {
+          "exit": 0,
+          "stdout": "con-leche: accepted 1455 declarations (--verified)\n",
+          "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.2s\ncon-leche: stats: check (one worker): 0.222s wall, 1 worker, 1456 records, busy 0.222s (99.7%)\n"
+        }
+      }
+    }
+  }
+}

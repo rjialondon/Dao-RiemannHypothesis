@@ -1,0 +1,172 @@
+{
+  "定理": "rat_add_continuous_lemma",
+  "按阶段": {
+    "本题前缀": "c0755659f69736466f5201d7ac37f732b12edf21cd5245a7f93f4eb10b3e084c",
+    "起步": 2097152,
+    "余步": {
+      "声明型成型": 2093647,
+      "声明型弱头": 2093646,
+      "证明推型": 733683,
+      "最终等型": 733682
+    },
+    "前缀回单": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 64951,
+      "checked": 1789,
+      "fragment": "universe-substitution-v44",
+      "generated_nodes": 8192,
+      "declaration_steps": 2097152,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "小核签": "555962306f5d3ffb6cf03ffdf1d075ee7f69c201679f5065805e4e6d44ed43b0",
+    "导出签": "6d8848120acd5442a1ba6de6a1dec0fc85d5fdf38af4b31c1a7d7dba5c0c31fa"
+  },
+  "单步采样": {
+    "说明": "每逢扣一步前的局部余步可被1024整除，记录所在益名；只取本题。不同子预算可能重复经过一个刻度；次数不能折算为总步数或耗时。",
+    "记录数": 1151,
+    "按益": {
+      "依限计内": 399,
+      "分应用": 281,
+      "依限移代计数": 231,
+      "代项诸层": 144,
+      "推型有境": 38,
+      "弱头在域": 25,
+      "等型有境": 18,
+      "定理应用": 9,
+      "取常分用": 6
+    },
+    "原始片段签": "de9e63f11f999a964f796f0e51b2eb3f7df7c83c3e920e0757c97d6d17a7ec19",
+    "小核签": "9b3e0a301a265cc728684208a9363cb5d9653d86bd6c5e06cd1e11eb9732b1bd"
+  },
+  "连续应用实验": {
+    "源码签": "cc6439697990cbfe3a56f895d0dbdcc169c9992e11a504a568be3de995fe8abc",
+    "四方编译签": "ddd10d58429589d29e496139afb6d2398e6201099671190d8572542be748730e",
+    "全输入": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "逐行输入超过65536条记录",
+      "line": 65537,
+      "checked": 1793,
+      "fragment": "universe-substitution-v44",
+      "generated_nodes": 8192,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "错证": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 64951,
+      "checked": 1788,
+      "fragment": "universe-substitution-v44",
+      "generated_nodes": 8192,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    },
+    "计数边界双链": [
+      [
+        "常满",
+        0,
+        1,
+        ""
+      ],
+      [
+        "常越",
+        3,
+        0,
+        "生成项超过4096节点"
+      ],
+      [
+        "宽满",
+        0,
+        1,
+        ""
+      ],
+      [
+        "宽越",
+        3,
+        0,
+        "生成项超过8192节点"
+      ],
+      [
+        "左参深64",
+        0,
+        1,
+        ""
+      ],
+      [
+        "左参深65",
+        3,
+        0,
+        "生成项深度超过64"
+      ],
+      [
+        "右参深64",
+        0,
+        1,
+        ""
+      ]
+    ],
+    "边界试卷签": "a99e85a1d55e489d805ffcf74172a977d27b3ab4e8d01a40ba61d93c1404e36e"
+  },
+  "同参替换实验": {
+    "小核签": "fa27c7cfdc74a480a2e8778352582b8728c59cce76721d7880ebe218f8819223",
+    "全输入回单": {
+      "status": "incomplete",
+      "code": 3,
+      "reason": "移位资源用尽",
+      "line": 64951,
+      "checked": 1788,
+      "fragment": "generated-nodes-v43",
+      "generated_nodes": 8192,
+      "declaration_steps": 1048576,
+      "input_nodes": 16384,
+      "line_limit": 65536,
+      "permitted_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "used_axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ]
+    }
+  }
+}

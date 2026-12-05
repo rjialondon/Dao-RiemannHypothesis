@@ -116,7 +116,7 @@
 坎籍 "报告" "reason" 因
 坎籍 "报告" "line" 行号
 坎籍 "报告" "checked" 已核
-坎籍 "报告" "fragment" "generated-nodes-v43"
+坎籍 "报告" "fragment" "universe-substitution-v44"
 艮 可读 == 1 {
     艮 带生成限 == 1 { 坎籍 "报告" "generated_nodes" 生成限 }
     艮 带步 == 1 { 坎籍 "报告" "declaration_steps" 步额 }

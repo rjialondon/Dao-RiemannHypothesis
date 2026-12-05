@@ -1,0 +1,85 @@
+{
+  "extends": "试卷/四十二段/清单.json",
+  "cases": [
+    {
+      "name": "level44-bad-proof",
+      "fixture": "试卷/四十四段/bad-proof.jsonl",
+      "sha256": "084eeb92757760f0d3247370e3b30e4db5ac64501a9c59d5b230be3c50398f3e",
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "line": 35,
+      "checked": 2,
+      "purpose": "用 Prop 替换函数体"
+    },
+    {
+      "name": "level44-exact63",
+      "fixture": "试卷/四十四段/exact63.jsonl",
+      "sha256": "82a72d83e1edda8b4c4489f004143f252f746dadd1f7d7d28c063c7a41345337",
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "line": 35,
+      "checked": 3,
+      "purpose": "条件层代入后恰为63节点"
+    },
+    {
+      "name": "level44-over-first",
+      "fixture": "试卷/四十四段/over-first.jsonl",
+      "sha256": "f3d1229940c08aa3b6817249542cddee4df4b0c18cdc6022b437bde11e3227a3",
+      "expected": "incomplete",
+      "reason": "层实例化超过63节点",
+      "line": 38,
+      "checked": 2,
+      "purpose": "条件层代入后65节点，越界位置为第一实参"
+    },
+    {
+      "name": "level44-over-last",
+      "fixture": "试卷/四十四段/over-last.jsonl",
+      "sha256": "21d478f5be1aa4ce198ee91a11d7330b6fca5b3cac1b1d66d4d401d664194055",
+      "expected": "incomplete",
+      "reason": "层实例化超过63节点",
+      "line": 38,
+      "checked": 2,
+      "purpose": "条件层代入后65节点，越界位置为第三实参"
+    },
+    {
+      "name": "level44-over-middle",
+      "fixture": "试卷/四十四段/over-middle.jsonl",
+      "sha256": "2fe993b90645f27c8ab8dccb3b07f2da341b43a638baa923c8b8ba930f25851d",
+      "expected": "incomplete",
+      "reason": "层实例化超过63节点",
+      "line": 38,
+      "checked": 2,
+      "purpose": "条件层代入后65节点，越界位置为第二实参"
+    },
+    {
+      "name": "level44-sort-within",
+      "fixture": "试卷/四十四段/sort-within.jsonl",
+      "sha256": "b5bf71bd162248e6cfd317ae8ce97f4d7f2b274fdb3e2aab9d79adb267cfe898",
+      "expected": "accepted",
+      "reason": "支持范围内声明均通过",
+      "line": 37,
+      "checked": 4,
+      "purpose": "Sort 内层代换完成，跨别名验证"
+    },
+    {
+      "name": "level44-sort-over",
+      "fixture": "试卷/四十四段/sort-over.jsonl",
+      "sha256": "d2d3727c32b128e1186cfabeeef0929abc12e1447a8515b5db97da4272efa7fa",
+      "expected": "incomplete",
+      "reason": "层实例化超过63节点",
+      "line": 43,
+      "checked": 3,
+      "purpose": "Sort 内层代换超过上限"
+    },
+    {
+      "name": "level44-sort-wrong",
+      "fixture": "试卷/四十四段/sort-wrong.jsonl",
+      "sha256": "0c1b580dcf1d1798d6a4fbaa621785f5232d1cdebe2d1e6f3dd914979c26a4c5",
+      "expected": "invalid",
+      "reason": "证明的推得型不等于声明型",
+      "line": 37,
+      "checked": 3,
+      "purpose": "同一签形的错体"
+    }
+  ]
+}
