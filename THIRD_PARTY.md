@@ -104,3 +104,5 @@
 第三十二段的真实字符串题复用第三十一段冻结正文前缀，另加等式见证。短题取原导出的 Eq、Nat、List 依赖组，重排编号后另建类型别名与定义。[证明正文来源与许可](证明正文/README.md)
 
 第三十三段的 propext、eq_false 和 Nat.succ_mul 闭包从冻结可读导出抽取，重排编号后保留依赖次序。其他小题在此基础上修改。公理及 Iff 的类型签形按冻结 con-leche 的 ConLeche/Kernel/StdAxioms.lean、DeclCheck.lean 以道码重写。[本段说明](道码-验器/说明/三十三段.md) · [正文来源与许可](证明正文/README.md) · [con-leche 许可](道码-验器/试卷/二十八段/LICENSE)
+
+第三十五段的 Acc 变式和 Quot.sound 闭包源于冻结正文，沿用原许可。无索引双构造子树由本项目编写。函数形归纳假设和计算右式的重建对照固定版 nanoda 的 src/inductive.rs（is_valid_ind_app、handle_rec_args_minor、handle_rec_ctor_args_rec_rule）。[本段说明](道码-验器/说明/三十五段.md) · [正文来源与许可](证明正文/README.md)

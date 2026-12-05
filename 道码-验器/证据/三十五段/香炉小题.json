@@ -1,0 +1,145 @@
+{
+  "nodes34-acc": {
+    "sha256": "ff06c4dc695e014e084f40aae6ae1392ec98dd3e2c8c741a670f48a3e6b113d9",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 116,
+      "checked": 3,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "nodes34-acc-mutated": {
+    "sha256": "c457ad52d90b66422e6b83932581b4257aaacdf7ec5e2afa9f182e063cfb0275",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "计算规则给出类型，未给出计算函数",
+      "line": 116,
+      "checked": 0,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-acc-renamed": {
+    "sha256": "8c66ad2e670bcdde50f42d6d50d66663ebb925b9914e36cbf173af83b93ae9ed",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 116,
+      "checked": 3,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-tree-iota": {
+    "sha256": "8cc05214a40cf6df8c4b0b84a49b968cdf201624a8d68d3ecc3689022d3796af",
+    "report": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 77,
+      "checked": 5,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-tree-iota-wrong": {
+    "sha256": "46640782e128ceb1bc1127772c9d88b0fc302f981fc72beca42ccd763249a976",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "证明的推得型不等于声明型",
+      "line": 77,
+      "checked": 4,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-negative-input": {
+    "sha256": "82ef935390cf24a3900e373a47e187bbdb90edb552ce3e38729dcde0dd7e8556",
+    "report": {
+      "status": "invalid",
+      "code": 1,
+      "reason": "字段函数的输入位置出现本族，不满足严格正性",
+      "line": 116,
+      "checked": 0,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-foreign-parameter": {
+    "sha256": "409b226bf17d763e062e4e867e15a40e8012ef34de607f440dbd95613e5fc83c",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "正递归或嵌套字段的递归假设尚待核验",
+      "line": 116,
+      "checked": 0,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-false-reflexive": {
+    "sha256": "a59979def0ab7a067b4b01b5ca6430562961b8f8f5000f060d4c385624384f51",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "反身族标记的语义尚待核验",
+      "line": 116,
+      "checked": 0,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-absent-rec-flag": {
+    "sha256": "ee5fa081463511363d6f6bba2ab411225bbddf36c36b96276b8b723d2ae69bb2",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "直接递归字段未报递归标记",
+      "line": 116,
+      "checked": 0,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-dropped-ih": {
+    "sha256": "36d35e6f527ff97bad1bce09e4801fe1bfe9e63aa3df85e2a4753590f4c3c631",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "计算分支按字段传参的右式尚未证同",
+      "line": 116,
+      "checked": 0,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-wrong-index": {
+    "sha256": "61147875047e439285d77e7af1b5c55ab1721bc08ab7fed27e7d23be6c3a92a9",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "计算分支按字段传参的右式尚未证同",
+      "line": 116,
+      "checked": 0,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-altered-minor": {
+    "sha256": "9d87ca116fd03cf3203c463d1e986c2c709bb371439ce58f563535104df534c4",
+    "report": {
+      "status": "unsupported",
+      "code": 2,
+      "reason": "次前提与按构造子重建的类型尚未证同",
+      "line": 116,
+      "checked": 0,
+      "fragment": "functional-recursion-v35"
+    }
+  },
+  "func35-quot-sound": {
+    "sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+    "report": {
+      "status": "policy-rejected",
+      "code": 5,
+      "reason": "空公理许可表：不接公理记录；未宣称已核其证明规则",
+      "line": 94,
+      "checked": 5,
+      "fragment": "functional-recursion-v35"
+    }
+  }
+}

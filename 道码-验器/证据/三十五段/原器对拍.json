@@ -1,0 +1,237 @@
+{
+  "oracles": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "nanoda_base": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": true,
+    "string_extension": true,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "cases": {
+    "absent-rec-flag.jsonl": {
+      "input_sha256": "ee5fa081463511363d6f6bba2ab411225bbddf36c36b96276b8b723d2ae69bb2",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219909360) panicked at src/inductive.rs:40:17:\nassertion `left == right` failed\n  left: false\n right: true\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.2%)\n"
+      }
+    },
+    "acc-renamed.jsonl": {
+      "input_sha256": "8c66ad2e670bcdde50f42d6d50d66663ebb925b9914e36cbf173af83b93ae9ed",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.5%)\n"
+      }
+    },
+    "altered-minor.jsonl": {
+      "input_sha256": "9d87ca116fd03cf3203c463d1e986c2c709bb371439ce58f563535104df534c4",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219909376) panicked at src/tc.rs:315:18:\ninfer_sort_of could not infer a sort\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.4%)\ncon-leche: invalid: generated recursor: the recursor family is not of the generated shape (official: invalid recursor) [at inductive Acc, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    "dropped-ih.jsonl": {
+      "input_sha256": "36d35e6f527ff97bad1bce09e4801fe1bfe9e63aa3df85e2a4753590f4c3c631",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219909384) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.3%)\ncon-leche: invalid: the recursor Acc.rec's rule for Acc.intro has a right-hand side whose type is not the generated one's [at inductive Acc, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    "false-reflexive.jsonl": {
+      "input_sha256": "a59979def0ab7a067b4b01b5ca6430562961b8f8f5000f060d4c385624384f51",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.8%)\n"
+      }
+    },
+    "foreign-parameter.jsonl": {
+      "input_sha256": "409b226bf17d763e062e4e867e15a40e8012ef34de607f440dbd95613e5fc83c",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219909401) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.8%)\ncon-leche: invalid: application type mismatch [at inductive Acc, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    "negative-input.jsonl": {
+      "input_sha256": "82ef935390cf24a3900e373a47e187bbdb90edb552ce3e38729dcde0dd7e8556",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219909409) panicked at src/tc.rs:554:27:\nno loose bvars allowed in infer\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.9%)\ncon-leche: invalid: loose bound variable in type of Acc.intro [at inductive Acc, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    "quot-sound.jsonl": {
+      "input_sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: export file declares unpermitted axiom \"Quot.sound\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.8%)\n"
+      }
+    },
+    "tree-iota-wrong.jsonl": {
+      "input_sha256": "46640782e128ceb1bc1127772c9d88b0fc302f981fc72beca42ccd763249a976",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219909424) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.6%)\ncon-leche: invalid: type mismatch in definition callTreeTest [at def callTreeTest, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    "tree-iota.jsonl": {
+      "input_sha256": "8cc05214a40cf6df8c4b0b84a49b968cdf201624a8d68d3ecc3689022d3796af",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (92.3%)\n"
+      }
+    },
+    "wrong-index.jsonl": {
+      "input_sha256": "61147875047e439285d77e7af1b5c55ab1721bc08ab7fed27e7d23be6c3a92a9",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219909440) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (93.7%)\ncon-leche: invalid: application type mismatch [at inductive Acc, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    "acc-wrong.jsonl": {
+      "input_sha256": "c457ad52d90b66422e6b83932581b4257aaacdf7ec5e2afa9f182e063cfb0275",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219909448) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.7%)\ncon-leche: invalid: the recursor Acc.rec's rule for Acc.intro is not written as a function of the recursor's 4 leading arguments and the constructor's 2 fields [at inductive Acc, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    "acc.jsonl": {
+      "input_sha256": "ff06c4dc695e014e084f40aae6ae1392ec98dd3e2c8c741a670f48a3e6b113d9",
+      "permitted_axioms_nanoda": [],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 3 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.5%)\n"
+      }
+    },
+    "前20028.jsonl": {
+      "input_sha256": "850b599c22e488557dbf6b34b902ad665e4312799983ac21ceb3c4605d4e0adc",
+      "permitted_axioms_nanoda": [
+        "propext"
+      ],
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom propext {a b : Prop} : Iff a b → Eq a b\n\nChecked 706 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 540 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.033s wall, 1 worker, 542 records, busy 0.032s (99.6%)\n"
+      }
+    },
+    "前20042.jsonl": {
+      "input_sha256": "760dbcffed42056e6b388064113384dc34f36cc64233d444aa155d55b79600e6",
+      "permitted_axioms_nanoda": [
+        "propext"
+      ],
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: export file declares unpermitted axiom \"Quot.sound\"\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 541 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.033s wall, 1 worker, 542 records, busy 0.032s (99.6%)\n"
+      }
+    }
+  }
+}

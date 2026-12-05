@@ -1,0 +1,61 @@
+{
+  "正文": "readable-solution.ndjson",
+  "sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "bytes": 4485867644,
+  "四方": {
+    "status": "policy-rejected",
+    "code": 5,
+    "reason": "本次公理许可仅含 propext",
+    "line": 20042,
+    "checked": 706,
+    "fragment": "functional-recursion-v35",
+    "declaration_steps": 524288,
+    "input_nodes": 8192,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext"
+    ],
+    "used_axioms": [
+      "propext"
+    ]
+  },
+  "香炉": {
+    "status": "policy-rejected",
+    "code": 5,
+    "reason": "本次公理许可仅含 propext",
+    "line": 20042,
+    "checked": 706,
+    "fragment": "functional-recursion-v35",
+    "declaration_steps": 524288,
+    "input_nodes": 8192,
+    "line_limit": 32768,
+    "permitted_axioms": [
+      "propext"
+    ],
+    "used_axioms": [
+      "propext"
+    ]
+  },
+  "前缀": {
+    "sha256": "850b599c22e488557dbf6b34b902ad665e4312799983ac21ceb3c4605d4e0adc",
+    "四方": {
+      "status": "accepted",
+      "code": 0,
+      "reason": "支持范围内声明均通过",
+      "line": 20028,
+      "checked": 706,
+      "fragment": "functional-recursion-v35",
+      "declaration_steps": 524288,
+      "input_nodes": 8192,
+      "line_limit": 32768,
+      "permitted_axioms": [
+        "propext"
+      ],
+      "used_axioms": [
+        "propext"
+      ]
+    }
+  },
+  "最后登记": "Quot.liftOn",
+  "首个拒收": "Quot.sound"
+}

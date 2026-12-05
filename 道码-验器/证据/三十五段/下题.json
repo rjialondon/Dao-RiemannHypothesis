@@ -1,0 +1,89 @@
+{
+  "mutation": "末行 axiom.type 从 67 改为 3（Sort 0），其余键值不变；末行以排序紧凑 JSON 写回。",
+  "nanoda_permitted_axioms": [
+    "Quot.sound"
+  ],
+  "dao_permitted_axioms": [
+    "propext"
+  ],
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "cases": {
+    "原型": {
+      "sha256": "b02c62d44c40547da3d0c7f6e83c1e29251619b7b7f28e5d0e80c1c82552992a",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 94,
+        "checked": 5,
+        "fragment": "functional-recursion-v35",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 94,
+        "checked": 5,
+        "fragment": "functional-recursion-v35",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)\n\nChecked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (92.5%)\n"
+      }
+    },
+    "改型": {
+      "sha256": "f5adc6be6da9b2e894b4bb549f4197dd9cf186553c67017a17289faccf10388c",
+      "四方": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 94,
+        "checked": 5,
+        "fragment": "functional-recursion-v35",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "香炉": {
+        "status": "policy-rejected",
+        "code": 5,
+        "reason": "本次公理许可仅含 propext",
+        "line": 94,
+        "checked": 5,
+        "fragment": "functional-recursion-v35",
+        "permitted_axioms": [
+          "propext"
+        ],
+        "used_axioms": []
+      },
+      "nanoda": {
+        "exit": 0,
+        "stdout": "axiom Quot.sound.{u} : Prop\n\nChecked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 2,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 9 records, busy 0.000s (88.9%)\ncon-leche: not implemented yet: quotient soundness axiom mismatch [at axiom Quot.sound, fold position 8] (--verified) t=0.0s\n"
+      }
+    }
+  }
+}
