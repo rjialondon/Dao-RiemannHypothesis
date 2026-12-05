@@ -43,11 +43,16 @@ def main():
         ('empty', b'', 'input-error', 0, 0),
         ('Eq', eq, 'accepted', 60, 3),
     ]
-    # 十一段同一份试卷经逐行入口再跑一次，核对组提交、错行和构造子归约。
-    manifest = json.loads((ROOT/'试卷/十一段/清单.json').read_text())
+    # 从同一继承清单取现役预期，保留早期原题的文件签。
+    sys.path.insert(0, str(ROOT / '工具'))
+    from 验首段 import load_cases, 现役清单
+    cases, _ = load_cases(现役清单())
     names = {'eq-iota', 'eq-neutral', 'bool-iota-true-wrong', 'atomic-2', 'atomic-28',
-             'atomic-29', 'bad-definition-before-group', 'readable-first-quot'}
-    for case in manifest['cases']:
+             'atomic-29', 'bad-definition-before-group', 'readable-first-quot',
+             'quot-prefix-121', 'quot-prefix-150', 'quot-flip-65', 'quot-dup',
+             'quot-use-lift', 'quot-use-ind-bad', 'quot-use-overapply', 'quot-let-bad'}
+    assert names <= {case['name'] for case in cases}
+    for case in cases:
         if case['name'] in names:
             raw = (ROOT/case['fixture']).read_bytes()
             assert hashlib.sha256(raw).hexdigest() == case['sha256']

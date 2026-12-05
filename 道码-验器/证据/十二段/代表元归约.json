@@ -1,0 +1,68 @@
+{
+  "entry": "试卷/十二段/归约/代表元.dao",
+  "entry_sha256": "2922f56939fd1f9eff209a5ea7f009890cb73ad00e73040dec3944041d5f1b6b",
+  "source_hashes": {
+    "源码/核验导出.dao": "e9c9e3f484289caed12b554a8a3ad86f8f643c1ed6f8a5a402d0e08570e11aa0",
+    "源码/表示/导出.dao": "9a5b5491ecf366de2cd0e995b6ff2c0fdc8351bd9e86c702714442c14c132982",
+    "源码/输入/严格JSON.dao": "742aab28a3d2c198c359e8e2b49acc76794a004873f2a59026b50795bb6e3b7b",
+    "源码/核验/无字段递归器.dao": "929c3a2d08cbc497ce207ffd110ae985731fcbcc7019d60179d4e467943e1383",
+    "源码/核验/小核.dao": "81b21978c889917f63487208191f0b94a3e4c3fb9d9527799d08b2bf5df0437e",
+    "源码/核验/商类型.dao": "ac0a7aa6287734e395f6eecf36a027b7d5dbd0dac5c14015df5bfefe23d34356",
+    "<entry>": "2922f56939fd1f9eff209a5ea7f009890cb73ad00e73040dec3944041d5f1b6b"
+  },
+  "compiled_entry_sha256": "734ab495e07abdc3dffdec13ef9a9f0c7ac9871247ce4f4d389770e9960e9dc3",
+  "xianglu_sha256": "cec5827b989000eb57483a29447ea093f7138376b5dc9f59628c51aa14a82fd4",
+  "checks": [
+    {
+      "primitive": "lift",
+      "case": "representative-0",
+      "passed": true
+    },
+    {
+      "primitive": "lift",
+      "case": "representative-1",
+      "passed": true
+    },
+    {
+      "primitive": "lift",
+      "case": "neutral",
+      "passed": true
+    },
+    {
+      "primitive": "lift",
+      "case": "partial",
+      "passed": true
+    },
+    {
+      "primitive": "lift",
+      "case": "overapplied",
+      "passed": true
+    },
+    {
+      "primitive": "ind",
+      "case": "representative-0",
+      "passed": true
+    },
+    {
+      "primitive": "ind",
+      "case": "representative-1",
+      "passed": true
+    },
+    {
+      "primitive": "ind",
+      "case": "neutral",
+      "passed": true
+    },
+    {
+      "primitive": "ind",
+      "case": "partial",
+      "passed": true
+    },
+    {
+      "primitive": "ind",
+      "case": "overapplied",
+      "passed": true
+    }
+  ],
+  "identical_stdout_sha256": "9538e71364e030fa5cb12310065b555dc371cca0eccc44a9530624b5be45929a"
+}

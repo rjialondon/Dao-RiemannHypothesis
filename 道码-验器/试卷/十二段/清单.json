@@ -1,0 +1,355 @@
+{
+  "extends": "试卷/十一段/清单.json",
+  "cases": [
+    {
+      "name": "readable-first-quot",
+      "fixture": "试卷/十一段/导出/readable-first-quot.jsonl",
+      "sha256": "7d35aefa5ec6b64b1eec8a9a1950191c0e8a3906aff34d885c00b15f4544147b",
+      "expected": "accepted",
+      "checked": 4,
+      "line": 65,
+      "purpose": "正文到首条 Quot 已通过",
+      "reason": "支持范围内声明均通过"
+    },
+    {
+      "name": "quot-prefix-73",
+      "fixture": "试卷/十二段/导出/quot-prefix-73.jsonl",
+      "sha256": "49bd17db5ed8e8e08294c2c7bc187234899819ce749475969d0b417fdb0bf372",
+      "expected": "accepted",
+      "checked": 5,
+      "purpose": "正文原字节前缀",
+      "line": 73
+    },
+    {
+      "name": "quot-prefix-100",
+      "fixture": "试卷/十二段/导出/quot-prefix-100.jsonl",
+      "sha256": "a7d2c46003f2d59563a4af682cdbfea80d2076f9e73ae1c44283fb401dfe8239",
+      "expected": "accepted",
+      "checked": 6,
+      "purpose": "正文原字节前缀",
+      "line": 100
+    },
+    {
+      "name": "quot-prefix-121",
+      "fixture": "试卷/十二段/导出/quot-prefix-121.jsonl",
+      "sha256": "34f325afef758de761141af185eb69818794d4da4f9d30bcd580a7abca275410",
+      "expected": "accepted",
+      "checked": 7,
+      "purpose": "正文原字节前缀",
+      "line": 121
+    },
+    {
+      "name": "quot-prefix-150",
+      "fixture": "试卷/十二段/导出/quot-prefix-150.jsonl",
+      "sha256": "f589427e97fd4095c5f7ed478e7ba2b276a1db378ba0a66895acbc458dc08f21",
+      "expected": "unsupported",
+      "checked": 7,
+      "purpose": "正文原字节前缀",
+      "line": 150
+    },
+    {
+      "name": "quot-flip-65",
+      "fixture": "试卷/十二段/导出/quot-flip-65.jsonl",
+      "sha256": "85e84c27e97bba69f663ec24c30caf9830e9d963dbee6954c76722029ad25ddc",
+      "expected": "invalid",
+      "checked": 3,
+      "purpose": "仅改记录种类",
+      "line": 65,
+      "reason": "商类型名称与kind不合"
+    },
+    {
+      "name": "quot-flip-73",
+      "fixture": "试卷/十二段/导出/quot-flip-73.jsonl",
+      "sha256": "076e52095fe87beb659f845507456ea5ba2c345f1ba6ca36feddf0034535d31c",
+      "expected": "invalid",
+      "checked": 4,
+      "purpose": "仅改记录种类",
+      "line": 73,
+      "reason": "商类型名称与kind不合"
+    },
+    {
+      "name": "quot-flip-100",
+      "fixture": "试卷/十二段/导出/quot-flip-100.jsonl",
+      "sha256": "56ab872d48fe9b04c29b9ebcd7093198a32d6302d3093b3214cbced984988441",
+      "expected": "invalid",
+      "checked": 5,
+      "purpose": "仅改记录种类",
+      "line": 100,
+      "reason": "商类型名称与kind不合"
+    },
+    {
+      "name": "quot-flip-121",
+      "fixture": "试卷/十二段/导出/quot-flip-121.jsonl",
+      "sha256": "856e9be560ef7f31391517ad7b9788bd25e3d4264e8be7d410b9895b131eda9c",
+      "expected": "invalid",
+      "checked": 6,
+      "purpose": "仅改记录种类",
+      "line": 121,
+      "reason": "商类型名称与kind不合"
+    },
+    {
+      "name": "quot-type-65",
+      "fixture": "试卷/十二段/导出/quot-type-65.jsonl",
+      "sha256": "ced552a7ae20c7345a4c0f9ae95a1e62c6e1af49a72e1656f55b87cde020b52c",
+      "expected": "invalid",
+      "checked": 3,
+      "purpose": "Eq 原族型含该商原语未绑定的层参数",
+      "line": 65,
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "quot-closed-wrong-type-65",
+      "fixture": "试卷/十二段/导出/quot-closed-wrong-type-65.jsonl",
+      "sha256": "7791dc983736f91bfa46cc89dfe474c63ff0c26c423349d628d509d6e49c0fd6",
+      "expected": "policy-rejected",
+      "checked": 3,
+      "purpose": "层封闭的 Prop 替换应有的 Π 签形",
+      "line": 65,
+      "reason": "商类型原语与固定签形不合"
+    },
+    {
+      "name": "quot-type-73",
+      "fixture": "试卷/十二段/导出/quot-type-73.jsonl",
+      "sha256": "6c64a94785ac8af69a0f6a5cf03a673f0581f084c748947acbfd28870436e9bb",
+      "expected": "invalid",
+      "checked": 4,
+      "purpose": "Eq 原族型含该商原语未绑定的层参数",
+      "line": 73,
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "quot-closed-wrong-type-73",
+      "fixture": "试卷/十二段/导出/quot-closed-wrong-type-73.jsonl",
+      "sha256": "dac470271b25aab753749abbeb812dbd8a99c84128ed1de68bba2aa4a4091fff",
+      "expected": "policy-rejected",
+      "checked": 4,
+      "purpose": "层封闭的 Prop 替换应有的 Π 签形",
+      "line": 73,
+      "reason": "商类型原语与固定签形不合"
+    },
+    {
+      "name": "quot-type-100",
+      "fixture": "试卷/十二段/导出/quot-type-100.jsonl",
+      "sha256": "19248b17474674cb058db66e29023aabc08c6c1028227a2d8d450e924c67a60b",
+      "expected": "invalid",
+      "checked": 5,
+      "purpose": "Eq 原族型含该商原语未绑定的层参数",
+      "line": 100,
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "quot-closed-wrong-type-100",
+      "fixture": "试卷/十二段/导出/quot-closed-wrong-type-100.jsonl",
+      "sha256": "91828be0bb548e7f21fb8cb6582a30d3daa3632c64c62ea0a315f37034aa6b92",
+      "expected": "policy-rejected",
+      "checked": 5,
+      "purpose": "层封闭的 Prop 替换应有的 Π 签形",
+      "line": 100,
+      "reason": "商类型原语与固定签形不合"
+    },
+    {
+      "name": "quot-type-121",
+      "fixture": "试卷/十二段/导出/quot-type-121.jsonl",
+      "sha256": "8481c15eb752fbe406e7b902a3f90ea30f1e71cb88ba84bd3f19aebe441b3a46",
+      "expected": "invalid",
+      "checked": 6,
+      "purpose": "Eq 原族型含该商原语未绑定的层参数",
+      "line": 121,
+      "reason": "本声明未绑定这个宇宙层参数"
+    },
+    {
+      "name": "quot-closed-wrong-type-121",
+      "fixture": "试卷/十二段/导出/quot-closed-wrong-type-121.jsonl",
+      "sha256": "4e360648dd0f3c246040036c8cd4f266b47be0e7fb758de14485182f317e1b4b",
+      "expected": "policy-rejected",
+      "checked": 6,
+      "purpose": "层封闭的 Prop 替换应有的 Π 签形",
+      "line": 121,
+      "reason": "商类型原语与固定签形不合"
+    },
+    {
+      "name": "quot-one-level",
+      "fixture": "试卷/十二段/导出/quot-one-level.jsonl",
+      "sha256": "e6338f4b3f21f6d2ef8d87f1e2876765972195c157003e6f767d45417122ab83",
+      "expected": "invalid",
+      "checked": 5,
+      "purpose": "升出少给一个层参数",
+      "line": 100
+    },
+    {
+      "name": "quot-flip-level-order",
+      "fixture": "试卷/十二段/导出/quot-flip-level-order.jsonl",
+      "sha256": "af6025607b51a14e3d1f7b82833288522ba3a7d9eb5e07b9e852bd17a1a0f1db",
+      "expected": "policy-rejected",
+      "checked": 5,
+      "purpose": "只对换两个形式层，原类型不变",
+      "line": 100
+    },
+    {
+      "name": "quot-bad-type-ref",
+      "fixture": "试卷/十二段/导出/quot-bad-type-ref.jsonl",
+      "sha256": "be78747aa1ede5e935713ad135eabb8c3d7c1e925641577ad83d1ed13e2b6de3",
+      "expected": "input-error",
+      "checked": 4,
+      "purpose": "构造原语引用不存在的类型",
+      "line": 73
+    },
+    {
+      "name": "quot-unknown-kind",
+      "fixture": "试卷/十二段/导出/quot-unknown-kind.jsonl",
+      "sha256": "b2565eac19b14f625639dc28b8f1aec5b1501ca5dd6b1160ed4d1fea4a2d7b8b",
+      "expected": "input-error",
+      "checked": 3,
+      "purpose": "未知的记录种类",
+      "line": 65
+    },
+    {
+      "name": "quot-65-without-60",
+      "fixture": "试卷/十二段/导出/quot-65-without-60.jsonl",
+      "sha256": "279600e059400164f0cee0d66241fc1f64eb3c35a0f97414b6913a838159e560",
+      "expected": "invalid",
+      "checked": 0,
+      "purpose": "跳过所需的前序声明",
+      "line": 64,
+      "reason": "商类型所需的前序声明未入账"
+    },
+    {
+      "name": "quot-73-without-65",
+      "fixture": "试卷/十二段/导出/quot-73-without-65.jsonl",
+      "sha256": "b57fa18c860e22d3626985f99b0530fa2dcb3ae200e243084549cabcd92cc327",
+      "expected": "invalid",
+      "checked": 3,
+      "purpose": "跳过所需的前序声明",
+      "line": 72,
+      "reason": "商类型所需的前序声明未入账"
+    },
+    {
+      "name": "quot-100-without-73",
+      "fixture": "试卷/十二段/导出/quot-100-without-73.jsonl",
+      "sha256": "679c1192a131f9bc832b5a51e09b42f1f7a86fba005df50646d22edaef3a977f",
+      "expected": "invalid",
+      "checked": 4,
+      "purpose": "跳过所需的前序声明",
+      "line": 99,
+      "reason": "商类型所需的前序声明未入账"
+    },
+    {
+      "name": "quot-121-without-73",
+      "fixture": "试卷/十二段/导出/quot-121-without-73.jsonl",
+      "sha256": "6d99cb65d4bfdd049ce518985dee658e7804cbe840860f98d4d6636134b2c484",
+      "expected": "invalid",
+      "checked": 4,
+      "purpose": "跳过所需的前序声明",
+      "line": 99,
+      "reason": "商类型所需的前序声明未入账"
+    },
+    {
+      "name": "quot-dup",
+      "fixture": "试卷/十二段/导出/quot-dup.jsonl",
+      "sha256": "a5778eefe0dc0df4c2b816153e53179bc10b24a7b5a41c01fac4d5e85eb9e42e",
+      "expected": "input-error",
+      "checked": 5,
+      "purpose": "重复原语不得覆盖",
+      "line": 74
+    },
+    {
+      "name": "quot-ind-no-lift",
+      "fixture": "试卷/十二段/导出/quot-ind-no-lift.jsonl",
+      "sha256": "72dfea81f54466afa576d60b709f1f3e3a223287298904da3a73b9ecf51880ee",
+      "expected": "accepted",
+      "checked": 6,
+      "purpose": "归纳与升出只共用构造原语，无须彼此先行",
+      "line": 120
+    },
+    {
+      "name": "quot-let",
+      "fixture": "试卷/十二段/导出/quot-let.jsonl",
+      "sha256": "8e3867679b36facdaccae701b7203ecc67518541d132ca6eb8b8d4bba6c21b2b",
+      "expected": "accepted",
+      "checked": 4,
+      "purpose": "原语签形外包一层；先验可能被擦掉的实参",
+      "line": 69
+    },
+    {
+      "name": "quot-let-bad",
+      "fixture": "试卷/十二段/导出/quot-let-bad.jsonl",
+      "sha256": "10a227b2c0adc3f6683905109a3cbe6bb25122d363b76f001ade1d53a3eb6d5f",
+      "expected": "invalid",
+      "checked": 3,
+      "purpose": "原语签形外包一层；先验可能被擦掉的实参",
+      "line": 69
+    },
+    {
+      "name": "quot-beta",
+      "fixture": "试卷/十二段/导出/quot-beta.jsonl",
+      "sha256": "f3a5e6da8d6842a3641b623bcf3aa05143c0b23f99d93ca4fde48d924904aafc",
+      "expected": "accepted",
+      "checked": 4,
+      "purpose": "原语签形外包一层；先验可能被擦掉的实参",
+      "line": 70
+    },
+    {
+      "name": "quot-beta-bad",
+      "fixture": "试卷/十二段/导出/quot-beta-bad.jsonl",
+      "sha256": "17a6bc591aa300aabbc1fedd7a20e21e6180468e0924405beefb5596ffac24f3",
+      "expected": "invalid",
+      "checked": 3,
+      "purpose": "原语签形外包一层；先验可能被擦掉的实参",
+      "line": 70
+    },
+    {
+      "name": "quot-use-lift",
+      "fixture": "试卷/十二段/导出/quot-use-lift.jsonl",
+      "sha256": "1904031fabb1444160eeb00c7fa6614ff115cfdc84f6b82237d918d2541c25d4",
+      "expected": "accepted",
+      "checked": 9,
+      "purpose": "经前序定义取商对象，在后继定义中执行并检查交付值",
+      "line": 160
+    },
+    {
+      "name": "quot-use-wrong-representative",
+      "fixture": "试卷/十二段/导出/quot-use-wrong-representative.jsonl",
+      "sha256": "4a810f4c9af368056b7e00bfb87d1972c3ca2bb6062a4c9ee6befd07968d125a",
+      "expected": "invalid",
+      "checked": 8,
+      "purpose": "经前序定义取商对象，在后继定义中执行并检查交付值",
+      "line": 160
+    },
+    {
+      "name": "quot-use-bad-coherence",
+      "fixture": "试卷/十二段/导出/quot-use-bad-coherence.jsonl",
+      "sha256": "1a662fd733dfcd4a23e6574021c62e34cf53aca9b3498884a5f46d8c5886c136",
+      "expected": "invalid",
+      "checked": 8,
+      "purpose": "经前序定义取商对象，在后继定义中执行并检查交付值",
+      "line": 159
+    },
+    {
+      "name": "quot-use-overapply",
+      "fixture": "试卷/十二段/导出/quot-use-overapply.jsonl",
+      "sha256": "31fd8015572bef51ae2905cf2360808cd81d1321220878dc4c27624ceeb0ec6c",
+      "expected": "accepted",
+      "checked": 9,
+      "purpose": "经前序定义取商对象，在后继定义中执行并检查交付值",
+      "line": 163
+    },
+    {
+      "name": "quot-use-ind",
+      "fixture": "试卷/十二段/导出/quot-use-ind.jsonl",
+      "sha256": "578e15bc9b5a6afb43730569e5f9bc9cffa82a09dace34196c9e9236beb19737",
+      "expected": "accepted",
+      "checked": 9,
+      "purpose": "经前序定义取商对象，在后继定义中执行并检查交付值",
+      "line": 150
+    },
+    {
+      "name": "quot-use-ind-bad",
+      "fixture": "试卷/十二段/导出/quot-use-ind-bad.jsonl",
+      "sha256": "6372610765bd369debf4199f50e9d1511522688e443f3170d280b55d92b11337",
+      "expected": "invalid",
+      "checked": 8,
+      "purpose": "经前序定义取商对象，在后继定义中执行并检查交付值",
+      "line": 150
+    }
+  ]
+}

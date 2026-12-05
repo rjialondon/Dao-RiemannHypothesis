@@ -1,0 +1,541 @@
+{
+  "config": {
+    "num_threads": 1,
+    "permitted_axioms": [],
+    "unpermitted_axiom_hard_error": true,
+    "unsafe_permit_all_axioms": false,
+    "nat_extension": false,
+    "string_extension": false,
+    "print_success_message": true,
+    "pp_to_stdout": true,
+    "print_axioms": true
+  },
+  "lean_args": [
+    "--verified",
+    "--jobs=1"
+  ],
+  "binaries": {
+    "nanoda": "e6c1d794d5e534230f26a9177506dda94eac177fe9234f73769d15080e98c2a0",
+    "con-leche": "244cd3baa6ac81d6ca0055f28664c21f3a4a21598e356df6b635822a9b606b73"
+  },
+  "cases": [
+    {
+      "case": "readable-first-quot",
+      "fixture_sha256": "7d35aefa5ec6b64b1eec8a9a1950191c0e8a3906aff34d885c00b15f4544147b",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (91.2%)\n"
+      }
+    },
+    {
+      "case": "quot-prefix-73",
+      "fixture_sha256": "49bd17db5ed8e8e08294c2c7bc187234899819ce749475969d0b417fdb0bf372",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.3%)\n"
+      }
+    },
+    {
+      "case": "quot-prefix-100",
+      "fixture_sha256": "a7d2c46003f2d59563a4af682cdbfea80d2076f9e73ae1c44283fb401dfe8239",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.0%)\n"
+      }
+    },
+    {
+      "case": "quot-prefix-121",
+      "fixture_sha256": "34f325afef758de761141af185eb69818794d4da4f9d30bcd580a7abca275410",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 5 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.2%)\n"
+      }
+    },
+    {
+      "case": "quot-prefix-150",
+      "fixture_sha256": "f589427e97fd4095c5f7ed478e7ba2b276a1db378ba0a66895acbc458dc08f21",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 10 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 6 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.8%)\n"
+      }
+    },
+    {
+      "case": "quot-flip-65",
+      "fixture_sha256": "85e84c27e97bba69f663ec24c30caf9830e9d963dbee6954c76722029ad25ddc",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (87.6%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-flip-73",
+      "fixture_sha256": "076e52095fe87beb659f845507456ea5ba2c345f1ba6ca36feddf0034535d31c",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 5 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 6 records, busy 0.000s (86.8%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.mk, fold position 5] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-flip-100",
+      "fixture_sha256": "56ab872d48fe9b04c29b9ebcd7093198a32d6302d3093b3214cbced984988441",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 7 records, busy 0.000s (86.1%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.lift, fold position 6] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-flip-121",
+      "fixture_sha256": "856e9be560ef7f31391517ad7b9788bd25e3d4264e8be7d410b9895b131eda9c",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 7 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 8 records, busy 0.000s (87.8%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.ind, fold position 7] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-type-65",
+      "fixture_sha256": "ced552a7ae20c7345a4c0f9ae95a1e62c6e1af49a72e1656f55b87cde020b52c",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302248) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (87.5%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-closed-wrong-type-65",
+      "fixture_sha256": "7791dc983736f91bfa46cc89dfe474c63ff0c26c423349d628d509d6e49c0fd6",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302256) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (87.4%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-type-73",
+      "fixture_sha256": "6c64a94785ac8af69a0f6a5cf03a673f0581f084c748947acbfd28870436e9bb",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302264) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 6 records, busy 0.000s (87.8%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.mk, fold position 5] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-closed-wrong-type-73",
+      "fixture_sha256": "dac470271b25aab753749abbeb812dbd8a99c84128ed1de68bba2aa4a4091fff",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302272) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 6 records, busy 0.000s (86.5%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.mk, fold position 5] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-type-100",
+      "fixture_sha256": "19248b17474674cb058db66e29023aabc08c6c1028227a2d8d450e924c67a60b",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302280) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 7 records, busy 0.000s (87.2%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.lift, fold position 6] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-closed-wrong-type-100",
+      "fixture_sha256": "91828be0bb548e7f21fb8cb6582a30d3daa3632c64c62ea0a315f37034aa6b92",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302288) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 7 records, busy 0.000s (86.2%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.lift, fold position 6] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-type-121",
+      "fixture_sha256": "8481c15eb752fbe406e7b902a3f90ea30f1e71cb88ba84bd3f19aebe441b3a46",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302296) panicked at src/tc.rs:207:11:\nassertion failed: used_levels.is_subset(&declar_uparams)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 8 records, busy 0.000s (87.7%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.ind, fold position 7] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-closed-wrong-type-121",
+      "fixture_sha256": "4e360648dd0f3c246040036c8cd4f266b47be0e7fb758de14485182f317e1b4b",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302304) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 8 records, busy 0.000s (87.3%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.ind, fold position 7] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-one-level",
+      "fixture_sha256": "e6338f4b3f21f6d2ef8d87f1e2876765972195c157003e6f767d45417122ab83",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302312) panicked at src/quot.rs:136:5:\nassertion `left == right` failed: invalid quotient universe parameter count for Quot.lift\n  left: 1\n right: 2\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 7 records, busy 0.000s (86.6%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.lift, fold position 6] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-flip-level-order",
+      "fixture_sha256": "af6025607b51a14e3d1f7b82833288522ba3a7d9eb5e07b9e852bd17a1a0f1db",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302320) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 7 records, busy 0.000s (87.0%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot.lift, fold position 6] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-bad-type-ref",
+      "fixture_sha256": "be78747aa1ede5e935713ad135eabb8c3d7c1e925641577ad83d1ed13e2b6de3",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219302327) panicked at src/parser.rs:591:9:\nassertion failed: (idx as usize) < self.dag.exprs.len()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: <fixture>:73: undefined expr index 300\n"
+      }
+    },
+    {
+      "case": "quot-unknown-kind",
+      "fixture_sha256": "b2565eac19b14f625639dc28b8f1aec5b1501ca5dd6b1160ed4d1fea4a2d7b8b",
+      "nanoda": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "Error: unknown variant `primitive`, expected one of `type`, `ctor`, `lift`, `ind` at line 1 column 68\n\nrun with `-h` or `--help` for help\n"
+      },
+      "con-leche": {
+        "exit": 3,
+        "stdout": "",
+        "stderr": "con-leche: <fixture>:65: unknown quotient kind \"primitive\"\n"
+      }
+    },
+    {
+      "case": "quot-65-without-60",
+      "fixture_sha256": "279600e059400164f0cee0d66241fc1f64eb3c35a0f97414b6913a838159e560",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302340) panicked at src/quot.rs:118:17:\ncannot add Quot; improperly formed `Eq` type := Quot \nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 1 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (88.1%)\n"
+      }
+    },
+    {
+      "case": "quot-73-without-65",
+      "fixture_sha256": "b57fa18c860e22d3626985f99b0530fa2dcb3ae200e243084549cabcd92cc327",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302348) panicked at src/quot.rs:153:9:\nexpected earlier quotient primitive Quot when checking Quot.mk\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 2 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.2%)\n"
+      }
+    },
+    {
+      "case": "quot-100-without-73",
+      "fixture_sha256": "679c1192a131f9bc832b5a51e09b42f1f7a86fba005df50646d22edaef3a977f",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302356) panicked at src/quot.rs:153:9:\nexpected earlier quotient primitive Quot.mk when checking Quot.lift\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 3 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.7%)\n"
+      }
+    },
+    {
+      "case": "quot-121-without-73",
+      "fixture_sha256": "6d99cb65d4bfdd049ce518985dee658e7804cbe840860f98d4d6636134b2c484",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302364) panicked at src/quot.rs:153:9:\nexpected earlier quotient primitive Quot.mk when checking Quot.lift\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (89.3%)\n"
+      }
+    },
+    {
+      "case": "quot-dup",
+      "fixture_sha256": "a5778eefe0dc0df4c2b816153e53179bc10b24a7b5a41c01fac4d5e85eb9e42e",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'main' (219302372) panicked at src/parser.rs:900:17:\nassertion failed: self.declars.insert(name, quot).is_none()\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (89.2%)\ncon-leche: invalid: duplicate declaration Quot.mk [at quot Quot.mk, fold position 11] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-ind-no-lift",
+      "fixture_sha256": "72dfea81f54466afa576d60b709f1f3e3a223287298904da3a73b9ecf51880ee",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 6 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 4 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 11 records, busy 0.000s (90.3%)\n"
+      }
+    },
+    {
+      "case": "quot-let",
+      "fixture_sha256": "8e3867679b36facdaccae701b7203ecc67518541d132ca6eb8b8d4bba6c21b2b",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (86.7%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-let-bad",
+      "fixture_sha256": "10a227b2c0adc3f6683905109a3cbe6bb25122d363b76f001ade1d53a3eb6d5f",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302400) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (86.6%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-beta",
+      "fixture_sha256": "f3a5e6da8d6842a3641b623bcf3aa05143c0b23f99d93ca4fde48d924904aafc",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 4 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (87.1%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-beta-bad",
+      "fixture_sha256": "17a6bc591aa300aabbc1fedd7a20e21e6180468e0924405beefb5596ffac24f3",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302416) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 5 records, busy 0.000s (87.1%)\ncon-leche: invalid: quotient declaration mismatch [at quot Quot, fold position 4] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-use-lift",
+      "fixture_sha256": "1904031fabb1444160eeb00c7fa6614ff115cfdc84f6b82237d918d2541c25d4",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.2%)\n"
+      }
+    },
+    {
+      "case": "quot-use-wrong-representative",
+      "fixture_sha256": "4a810f4c9af368056b7e00bfb87d1972c3ca2bb6062a4c9ee6befd07968d125a",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302432) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.6%)\ncon-leche: invalid: type mismatch in definition proof [at def proof, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-use-bad-coherence",
+      "fixture_sha256": "1a662fd733dfcd4a23e6574021c62e34cf53aca9b3498884a5f46d8c5886c136",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302440) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.2%)\ncon-leche: invalid: application type mismatch [at def proof, fold position 12] (--verified) t=0.0s\n"
+      }
+    },
+    {
+      "case": "quot-use-overapply",
+      "fixture_sha256": "31fd8015572bef51ae2905cf2360808cd81d1321220878dc4c27624ceeb0ec6c",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.9%)\n"
+      }
+    },
+    {
+      "case": "quot-use-ind",
+      "fixture_sha256": "578e15bc9b5a6afb43730569e5f9bc9cffa82a09dace34196c9e9236beb19737",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 9 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (89.9%)\n"
+      }
+    },
+    {
+      "case": "quot-use-ind-bad",
+      "fixture_sha256": "6372610765bd369debf4199f50e9d1511522688e443f3170d280b55d92b11337",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219302464) panicked at src/tc.rs:1006:71:\nassertion failed: self.def_eq(u, v)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (90.6%)\ncon-leche: invalid: application type mismatch [at def proof, fold position 12] (--verified) t=0.0s\n"
+      }
+    }
+  ]
+}

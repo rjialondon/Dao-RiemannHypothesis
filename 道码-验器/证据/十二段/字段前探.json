@@ -1,0 +1,214 @@
+{
+  "source": "readable-solution.ndjson",
+  "source_sha256": "baf221c81749bf4bcbd6cd56238adfb4e8e780c38ef92d6a7ab458d57df36fc1",
+  "recipe": "截取原件前 n 行。改题在组前插入列明的表达式，并改最后一行的 inductive 字段；改动和插入行均按键排序、紧凑 JSON 与 LF 编码。",
+  "cases": [
+    {
+      "name": "original-Zero",
+      "raw_prefix_lines": 150,
+      "insert_before_group": [],
+      "group_edits": [],
+      "sha256": "f589427e97fd4095c5f7ed478e7ba2b276a1db378ba0a66895acbc458dc08f21",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 10 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 6 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (90.6%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "构造子字段的层界与严格正性尚待核验",
+        "line": 150,
+        "checked": 7,
+        "fragment": "quotient-primitives-v12"
+      }
+    },
+    {
+      "name": "original-Add",
+      "raw_prefix_lines": 181,
+      "insert_before_group": [],
+      "group_edits": [],
+      "sha256": "9884bcd8deacf95eb6528818e7521ecabd416037da79f45e096fcf216664005c",
+      "nanoda": {
+        "exit": 0,
+        "stdout": "Checked 13 declarations with no errors\n",
+        "stderr": ""
+      },
+      "con-leche": {
+        "exit": 0,
+        "stdout": "con-leche: accepted 7 declarations (--verified)\n",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 13 records, busy 0.000s (91.1%)\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "构造子字段的层界与严格正性尚待核验",
+        "line": 150,
+        "checked": 7,
+        "fragment": "quotient-primitives-v12"
+      }
+    },
+    {
+      "name": "count-only",
+      "raw_prefix_lines": 150,
+      "insert_before_group": [],
+      "group_edits": [
+        [
+          [
+            "ctors",
+            0,
+            "numFields"
+          ],
+          0
+        ]
+      ],
+      "sha256": "0367ea23cadd7f486f394a14c2acde4356a04e2a1d36252c522245fe17cc1012",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219313058) panicked at src/inductive.rs:1317:25:\nassertion failed: old.aux_data_ck(new)\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: invalid: <fixture>:150: constructor Zero.mk declares 0 fields at 1 parameters; its type has 2 binders (--verified)\n"
+      },
+      "dao": {
+        "status": "invalid",
+        "code": 1,
+        "reason": "构造子字段数与绑定不合",
+        "line": 150,
+        "checked": 7,
+        "fragment": "quotient-primitives-v12"
+      }
+    },
+    {
+      "name": "larger-sort",
+      "raw_prefix_lines": 150,
+      "insert_before_group": [
+        {
+          "ie": 110,
+          "forallE": {
+            "type": 87,
+            "body": 90,
+            "name": 28,
+            "binderInfo": "default"
+          }
+        },
+        {
+          "ie": 111,
+          "forallE": {
+            "type": 87,
+            "body": 110,
+            "name": 3,
+            "binderInfo": "implicit"
+          }
+        }
+      ],
+      "group_edits": [
+        [
+          [
+            "ctors",
+            0,
+            "type"
+          ],
+          111
+        ]
+      ],
+      "sha256": "869c01aab2c84a299eedfd97f7c49300dcd77da83c32554992c5f9190def37aa",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219313092) panicked at src/inductive.rs:923:17:\nConstructor argument was too large for the corresponding inductive type\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (92.2%)\ncon-leche: invalid: direct sum: field universe too large [at inductive Zero, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "构造子字段的层界与严格正性尚待核验",
+        "line": 152,
+        "checked": 7,
+        "fragment": "quotient-primitives-v12"
+      }
+    },
+    {
+      "name": "negative-occurrence",
+      "raw_prefix_lines": 150,
+      "insert_before_group": [
+        {
+          "ie": 110,
+          "forallE": {
+            "type": 93,
+            "body": 2,
+            "name": 28,
+            "binderInfo": "default"
+          }
+        },
+        {
+          "ie": 111,
+          "forallE": {
+            "type": 110,
+            "body": 90,
+            "name": 28,
+            "binderInfo": "default"
+          }
+        },
+        {
+          "ie": 112,
+          "forallE": {
+            "type": 87,
+            "body": 111,
+            "name": 3,
+            "binderInfo": "implicit"
+          }
+        }
+      ],
+      "group_edits": [
+        [
+          [
+            "ctors",
+            0,
+            "type"
+          ],
+          112
+        ],
+        [
+          [
+            "types",
+            0,
+            "isRec"
+          ],
+          true
+        ]
+      ],
+      "sha256": "b4244b52bf8b3e4d5d9133c8cdc60fe38b320b5755f428735327ed04992d606b",
+      "nanoda": {
+        "exit": 101,
+        "stdout": "",
+        "stderr": "\nthread 'thread_0' (219313113) panicked at src/inductive.rs:783:25:\nnon-positive occurrence\nnote: run with `RUST_BACKTRACE=1` environment variable to display a backtrace\n"
+      },
+      "con-leche": {
+        "exit": 1,
+        "stdout": "",
+        "stderr": "con-leche: stats: phases: parse 0.0s (index 0.0s), check 0.0s\ncon-leche: stats: check (one worker): 0.000s wall, 1 worker, 12 records, busy 0.000s (91.6%)\ncon-leche: invalid: nested positivity: non positive occurrence of the datatypes being declared [at inductive Zero, fold position 11] (--verified) t=0.0s\n"
+      },
+      "dao": {
+        "status": "unsupported",
+        "code": 2,
+        "reason": "构造子字段的层界与严格正性尚待核验",
+        "line": 153,
+        "checked": 7,
+        "fragment": "quotient-primitives-v12"
+      }
+    }
+  ]
+}

@@ -23,6 +23,9 @@ def load_cases(manifest):
         by_name[case['name']] = case
     return list(by_name.values()), digest(base_path)
 
+def 现役清单():
+    return next((ROOT/f'试卷/{stage}/清单.json' for stage in ('十二段','十一段','十段','九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--compiled',type=Path,help='已由同源DAO编成的四方鼎程序；省略即用仓内固定香炉')
@@ -32,7 +35,7 @@ def main():
     args=ap.parse_args()
     out=args.output.resolve() if args.output else Path(tempfile.mkdtemp(prefix='dao-riemann-first-'))
     if args.output:out.mkdir(parents=True,exist_ok=False)
-    current=next((ROOT/f'试卷/{stage}/清单.json' for stage in ('十一段','十段','九段','八段','七段','六段','五段','四段','三段','二段','首段') if (ROOT/f'试卷/{stage}/清单.json').exists()),ROOT/'试卷/首段/清单.json')
+    current=现役清单()
     manifest=args.manifest.resolve(strict=True) if args.manifest else (current if current.exists() else ROOT/'试卷/首段/清单.json')
     cases, base_digest = load_cases(manifest)
     if args.case:

@@ -60,3 +60,5 @@
 第十段的层与 K 规则对照冻结 nanoda 的 src/inductive.rs 中 large_elim_test、large_elim_test_aux 和 init_k_target。十段组合题自行构造导出记录，另有一题从已收存的 Eq 首组只翻转 K 标记。[规则、试卷与证据](道码-验器/说明/十段.md)
 
 第十一段的基础保留名、Eq、Empty 与 False 的签形参考冻结 con-leche 的 ConLeche/Kernel/Basis/Names.lean、Eq.lean、Empty.lean 与 False.lean。道码按已核族与构造子信息独立登记并计算。十一段另截取冻结完整正文前 65 行供首个 Quot 记录对照。[试卷与证据](道码-验器/证据/十一段/README.md)
+
+第十二段由道码重建商类型四签形，参照冻结 con-leche 的 ConLeche/Kernel/Basis/Quot.lean，并对照 nanoda 的 src/quot.rs 与 src/tc.rs 的 reduce_quot。真实前缀来自已收存可读版导出。[规则与回单](道码-验器/说明/十二段.md)
